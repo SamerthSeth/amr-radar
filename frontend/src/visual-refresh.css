@@ -757,3 +757,12 @@ a, .text-action, .panel-bottom-link, .country-open, .method-card > a { color: va
 .sidebar-foot .status-dot { background: #79d2b8; box-shadow: 0 0 0 3px #79d2b822; }
 .demo-banner.official-banner { color: #315f52; background: #eaf5ef; border-color: #cde4d7; }
 .demo-banner.official-banner strong, .demo-banner.official-banner a { color: #075d55; }
+
+/* Keep country names crisp and easy to scan on the light country cards. */
+.country-title h2 {
+  color: #18383a;
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
