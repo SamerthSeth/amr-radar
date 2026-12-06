@@ -318,7 +318,7 @@ def export_observations(db: Annotated[Session, Depends(get_db)], country_code: s
     output = io.StringIO()
     mode, dataset_name, _batch = active_dataset(db)
     output.write("# SYNTHETIC DEMO DATA — NOT OFFICIAL WHO SURVEILLANCE DATA\n" if mode == "synthetic_demo" else f"# Active reported source dataset: {dataset_name}; not modelled estimates\n")
-    writer = csv.DictWriter(output, fieldnames=["country_code", "country_name", "reporting_year", "pathogen", "antibiotic", "infection_type", "tested_count", "resistant_count", "resistance_percentage", "observation_type", "source_name"])
+    writer = csv.DictWriter(output, fieldnames=["id", "country_code", "country_name", "reporting_year", "pathogen", "antibiotic", "infection_type", "tested_count", "resistant_count", "intermediate_count", "susceptible_count", "denominator", "resistance_percentage", "confidence_interval_95", "confidence_interval_method", "observation_type", "source_name", "source_url", "source_row_id"])
     writer.writeheader()
     rows = db.scalars(query).all()
     for row in serialize_many(db, rows):
