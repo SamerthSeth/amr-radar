@@ -58,13 +58,13 @@ export function StatCard({ label, value, note, icon: Icon, accent = 'teal' }: { 
   return <div className={`stat-card accent-${accent}`}><div className="stat-top"><span>{label}</span><span className="stat-icon"><Icon size={17} /></span></div><strong className="stat-value">{value}</strong><span className="stat-note">{note}</span></div>;
 }
 
-export function TrendChart({ rows, height = 270, color = '#8056d8', compact = false }: { rows: { year: number; resistance: number | null; measurements?: number; tested?: number | null }[]; height?: number; color?: string; compact?: boolean }) {
+export function TrendChart({ rows, height = 270, color = 'var(--chart-teal)', compact = false }: { rows: { year: number; resistance: number | null; measurements?: number; tested?: number | null }[]; height?: number; color?: string; compact?: boolean }) {
   return <div className="chart-wrap" style={{ height }}><ResponsiveContainer width="100%" height="100%"><LineChart data={rows} margin={{ top: 10, right: 18, bottom: 2, left: compact ? -20 : -8 }}>
-    <CartesianGrid vertical={false} stroke="#e8dfee" strokeDasharray="3 5" />
-    <XAxis dataKey="year" tickLine={false} axisLine={false} tick={{ fill: '#8e8297', fontSize: 11 }} tickMargin={11} />
-    {!compact && <YAxis domain={[0, 100]} tickFormatter={(v) => `${v}%`} tickLine={false} axisLine={false} tick={{ fill: '#8e8297', fontSize: 11 }} width={42} />}
-    <Tooltip contentStyle={{ background: '#fffdfd', border: '1px solid #e2d5eb', borderRadius: 9, color: '#30213a', fontSize: 12, boxShadow: '0 8px 24px #30213a18' }} formatter={(value) => [value === null ? 'No result' : `${Number(value).toFixed(1)}%`, 'Average result']} labelFormatter={(year) => `Year ${year}`} />
-    <Line type="linear" dataKey="resistance" stroke={color} strokeWidth={2.5} dot={{ r: 3, fill: '#fffdfd', stroke: color, strokeWidth: 2 }} activeDot={{ r: 5, fill: color }} connectNulls={false} name="Mean resistance" />
+    <CartesianGrid vertical={false} stroke="var(--chart-grid)" strokeDasharray="3 5" />
+    <XAxis dataKey="year" tickLine={false} axisLine={false} tick={{ fill: 'var(--muted)', fontSize: 11 }} tickMargin={11} />
+    {!compact && <YAxis domain={[0, 100]} tickFormatter={(v) => `${v}%`} tickLine={false} axisLine={false} tick={{ fill: 'var(--muted)', fontSize: 11 }} width={42} />}
+    <Tooltip contentStyle={{ background: 'var(--panel)', border: '1px solid var(--line)', borderRadius: 9, color: 'var(--text)', fontSize: 12, boxShadow: '0 8px 24px #183b3518' }} formatter={(value) => [value === null ? 'No result' : `${Number(value).toFixed(1)}%`, 'Average result']} labelFormatter={(year) => `Year ${year}`} />
+    <Line type="linear" dataKey="resistance" stroke={color} strokeWidth={2.7} dot={{ r: 3.5, fill: 'var(--panel)', stroke: color, strokeWidth: 2 }} activeDot={{ r: 5, fill: color }} connectNulls={false} name="Mean resistance" />
   </LineChart></ResponsiveContainer></div>;
 }
 
@@ -93,13 +93,13 @@ export function CountryMap({ rows, dataMode = 'synthetic_demo', onCountry }: { r
   const matchedCodes = new Set([...numericCoverage.values()].map((entry) => entry.code));
   const unmatchedCodes = dataMode === 'official' ? [...rowsByCode.keys()].filter((code) => !matchedCodes.has(code)) : [];
     return <div className={`map-frame map-frame-${dataMode}`}><svg viewBox="0 0 1000 400" role="img" aria-label={dataMode === 'official' ? 'Map of country boundaries with imported source reporting coverage' : dataMode === 'empty' ? 'World map without active surveillance coverage' : 'Illustrative global map of countries with synthetic surveillance records'}>
-    <defs><pattern id="mapGrid" width="50" height="40" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 40" fill="none" stroke="#403248" strokeWidth=".7" /></pattern></defs>
+    <defs><pattern id="mapGrid" width="50" height="40" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 40" fill="none" stroke="var(--map-grid)" strokeWidth=".7" /></pattern></defs>
     <rect width="1000" height="400" rx="10" fill="url(#mapGrid)" />
     <g opacity=".95">{shapes.features.map((shape) => {
       const entry = dataMode === 'official' ? numericCoverage.get(String(shape.id).padStart(3, '0')) : undefined;
       const countryName = entry?.rows[0]?.country_name ?? shape.properties?.name ?? 'Country';
       const yearCount = entry ? new Set(entry.rows.map((row) => row.reporting_year)).size : 0;
-        return <path key={shape.id} d={drawPath(shape as never) ?? ''} fill={entry ? '#8056d8' : '#2a2232'} stroke={entry ? '#c5a9ff' : '#493a50'} strokeWidth={entry ? 1.2 : .8} role={entry ? 'button' : undefined} tabIndex={entry ? 0 : -1} aria-label={entry ? `${countryName}: ${entry.rows.length} observations, ${yearCount} reporting years` : undefined} onClick={entry ? () => onCountry(entry.code) : undefined} onKeyDown={entry ? (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onCountry(entry.code); } } : undefined}><title>{entry ? `${countryName}: ${entry.rows.length} observations · ${yearCount} reporting years` : `${countryName}: no active surveillance records`}</title></path>;
+        return <path key={shape.id} d={drawPath(shape as never) ?? ''} fill={entry ? 'var(--map-covered)' : 'var(--map-empty)'} stroke={entry ? 'var(--map-covered-outline)' : 'var(--map-empty-outline)'} strokeWidth={entry ? 1.2 : .8} role={entry ? 'button' : undefined} tabIndex={entry ? 0 : -1} aria-label={entry ? `${countryName}: ${entry.rows.length} observations, ${yearCount} reporting years` : undefined} onClick={entry ? () => onCountry(entry.code) : undefined} onKeyDown={entry ? (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onCountry(entry.code); } } : undefined}><title>{entry ? `${countryName}: ${entry.rows.length} observations · ${yearCount} reporting years` : `${countryName}: no active surveillance records`}</title></path>;
     })}</g>
     {dataMode === 'synthetic_demo' && locations.filter((location) => coverage.includes(location.code)).map((location) => {
       const countryRows = rows.filter((row) => row.country_code === location.code);
@@ -107,7 +107,7 @@ export function CountryMap({ rows, dataMode = 'synthetic_demo', onCountry }: { r
       const years = new Set(countryRows.map((row) => row.reporting_year)).size;
       return <g key={location.code} role="button" tabIndex={0} aria-label={`${country?.country_name ?? location.code}: ${countryRows.length} observations`} onClick={() => onCountry(location.code)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onCountry(location.code); } }} style={{ cursor: 'pointer' }}>
         <title>{country?.country_name}: {countryRows.length} synthetic observations · {years} reporting years</title>
-          <circle cx={location.x} cy={location.y} r="18" fill="#ef796b" opacity=".12" /><circle cx={location.x} cy={location.y} r="8" fill="#ef796b" opacity=".28" /><circle cx={location.x} cy={location.y} r="4" fill="#ffb5a8" stroke="#fff0ea" strokeWidth="1.5" />
+          <circle cx={location.x} cy={location.y} r="18" fill="var(--coral)" opacity=".12" /><circle cx={location.x} cy={location.y} r="8" fill="var(--coral)" opacity=".28" /><circle cx={location.x} cy={location.y} r="4" fill="#c24f49" stroke="#fff8f0" strokeWidth="1.5" />
       </g>;
     })}
   </svg><div className="map-legend"><span><i />{dataMode === 'official' ? 'Reports available' : dataMode === 'empty' ? 'No data loaded' : 'Sample reports'}</span><span>{dataMode === 'official' ? 'No report shown' : 'No sample report shown'}</span></div><div className="map-caveat">{dataMode === 'synthetic_demo' ? 'Sample locations are for illustration only.' : dataMode === 'empty' ? 'Add a data file to see reports.' : unmatchedCodes.length ? 'Some country codes are not shown on the map. See the country list.' : 'Choose a marked country to view its reports.'}</div></div>;

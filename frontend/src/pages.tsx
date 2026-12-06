@@ -52,7 +52,7 @@ export function DashboardPage() {
     </div>
     <div className="dashboard-grid dashboard-bottom-grid">
       <Panel title="Resistance over time" subtitle="Average result for each year" action={<Link className="text-action" to="/explore">Explore the data <ArrowRight size={14} /></Link>}>
-        <TrendChart rows={series} height={250} color="#c49bff" /><ChartCaption>{singleYear ? `Only ${years[0]} data are available; this is not a trend.` : 'Some years have no reports, so the line has gaps.'}</ChartCaption>
+        <TrendChart rows={series} height={250} color="var(--chart-blue)" /><ChartCaption>{singleYear ? `Only ${years[0]} data are available; this is not a trend.` : 'Some years have no reports, so the line has gaps.'}</ChartCaption>
       </Panel>
       <Panel title="Changes to review" subtitle="Unusual changes can be worth checking" action={<Link className="text-action" to="/signals">See changes <ArrowRight size={14} /></Link>}>
         {signals.length === 0 ? <div className="signal-empty"><span><ShieldCheck size={19} /></span><strong>No changes to review</strong><p>{singleYear ? `Only ${years[0]} reports are available, so changes between years cannot be checked yet.` : 'There may not be enough reports, or the data may not show a large change.'}</p></div> : signals.slice(0, 3).map((signal) => <SignalRow key={`${signal.country_code}-${signal.pathogen}-${signal.antibiotic}-${signal.infection_type}`} signal={signal} />)}
