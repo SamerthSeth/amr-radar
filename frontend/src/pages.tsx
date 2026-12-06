@@ -98,7 +98,7 @@ export function ExplorePage() {
         </div>
       </details>
     </Panel>
-    <div className="explorer-summary"><span><strong>{filtered.length.toLocaleString()}</strong> reports across <strong>{new Set(filtered.map((row) => row.country_code)).size}</strong> countries</span></div>
+    <div className="explorer-summary"><span><strong>{filtered.length.toLocaleString()}</strong> {filtered.length === 1 ? 'report' : 'reports'} across <strong>{new Set(filtered.map((row) => row.country_code)).size}</strong> {new Set(filtered.map((row) => row.country_code)).size === 1 ? 'country' : 'countries'}</span></div>
     {filtered.length === 0 ? <EmptyState title="No results found" message="Try removing a filter or choosing another option." /> : <>
       <div className="dashboard-grid explorer-chart-grid">
         <Panel title="Resistance over time" subtitle="Average result for each year" action={<span className="chart-unit">Percent</span>}><TrendChart rows={series} height={300} /><ChartCaption>Gaps mean there were no reports for those years.</ChartCaption></Panel>

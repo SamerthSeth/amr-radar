@@ -51,6 +51,14 @@ flowchart LR
 
 ## Quick start
 
+### Run from GitHub
+
+[Launch AMR Radar in GitHub Codespaces](https://codespaces.new/SamerthSeth/amr-radar?quickstart=1), or open the repository and choose **Code → Codespaces → Create codespace on main**. The Codespaces setup installs the frontend and starts the demo; GitHub opens the preview on port 5173. It uses the clearly labelled fictional sample data and does not need the API.
+
+### Run on Windows
+
+Install Node.js 22 or newer, then double-click `run-demo.bat`. A terminal opens the preview URL; keep that window open while using the site.
+
 ### Frontend-only preview
 
 Requires Node.js 22 or newer. This runs the interface against the clearly labelled bundled fixture.

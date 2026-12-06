@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from .models import AMRObservation, Antibiotic, Country, DataSource, ImportBatch, InfectionType, Pathogen
 
-REPO_ROOT = Path(__file__).resolve().parents[3]
+REPO_ROOT = Path(__file__).resolve().parents[2]
 DEMO_PATH = Path(os.getenv("DEMO_DATA_PATH", REPO_ROOT / "data/sample/synthetic_demo.json"))
 
 

@@ -1,0 +1,13 @@
+{
+  "name": "AMR Radar",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm ci --prefix frontend",
+  "postStartCommand": "bash -lc 'cd frontend && nohup npm run dev >/tmp/amr-radar-vite.log 2>&1 </dev/null &'",
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "AMR Radar demo",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
