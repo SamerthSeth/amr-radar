@@ -1,0 +1,778 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Urinary tract","Escherichia coli","Cefepime",3.66959795,17.271487944,36.846109949,53.339386602,76.923076923,71,1531098
+"Urinary tract","Escherichia coli","Cefotaxime",3.948367502,21.601764835,45.180210019,61.178451178,82.575757576,70,1703800
+"Urinary tract","Escherichia coli","Ceftazidime",2.885345482,14.540237628,37.731064318,54.983570051,83.673469388,74,2339900
+"Urinary tract","Escherichia coli","Ceftriaxone",5.92264303,25.160894882,45.52,62.325962326,81.326781327,69,1550393
+"Urinary tract","Escherichia coli","Ciprofloxacin",6.922102991,30.139766702,46.037758905,58.496435861,85.714285714,79,3466516
+"Urinary tract","Escherichia coli","Co-trimoxazole",16.571322812,35.862089447,50.321770172,69.154701577,91.262135922,72,2340943
+"Urinary tract","Escherichia coli","Colistin",0,0.921129251,2.489035088,6.568459476,52.307692308,38,100518
+"Urinary tract","Escherichia coli","Doripenem",2.536231884,3.985211777,7.151979566,25.868725869,92.361111111,10,12907
+"Urinary tract","Escherichia coli","Ertapenem",0,0.775278812,3.30611432,10.360523482,45.833333333,59,1613888
+"Urinary tract","Escherichia coli","Imipenem",0,0.714376834,3.542673108,7.518796992,40.545454545,69,1105840
+"Urinary tract","Escherichia coli","Levofloxacin",3.448275862,33.861848573,46.054180997,56.053643048,96.944444444,52,935219
+"Urinary tract","Escherichia coli","Meropenem",0,0.312141669,3.089566883,9.125874126,65.517241379,76,2490957
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Urinary tract","Escherichia coli","Cefepime",3.66959795,9.543918919,14.350612548,28.855794965,38.837209302,18,1288155
+"Urinary tract","Escherichia coli","Cefotaxime",4.727720783,17.404991627,21.842573588,33.536811664,41.486068111,18,1511542
+"Urinary tract","Escherichia coli","Ceftazidime",4.037075732,7.047403698,11.295138565,27.467935613,38.269163662,19,2114464
+"Urinary tract","Escherichia coli","Ceftriaxone",5.92264303,11.456917045,24.098632408,36.610711431,45.575699364,17,1322372
+"Urinary tract","Escherichia coli","Ciprofloxacin",6.922102991,14.635425965,31.735994787,38.433994695,71.243458759,20,3100202
+"Urinary tract","Escherichia coli","Co-trimoxazole",16.571322812,22.355334101,32.050667355,36.963561827,58.845671267,18,1958987
+"Urinary tract","Escherichia coli","Colistin",0.354609929,1.007862842,1.436828695,2.88466701,28.742038217,10,45289
+"Urinary tract","Escherichia coli","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Urinary tract","Escherichia coli","Ertapenem",0.086349158,0.178165076,0.578731613,1.173674422,3.734439834,15,1363627
+"Urinary tract","Escherichia coli","Imipenem",0.024113817,0.074704723,1.311728395,2.084144916,3.979294727,17,816834
+"Urinary tract","Escherichia coli","Levofloxacin",11.125779122,16.174796748,34.000482783,37.368073879,70.938980217,13,856318
+"Urinary tract","Escherichia coli","Meropenem",0,0.024495,0.074136266,0.983985598,3.133903134,19,2190414
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Urinary tract","Escherichia coli","Cefepime","AFG","Afghanistan","Eastern Mediterranean Region",141,80,56.737588652
+"Urinary tract","Escherichia coli","Cefotaxime","AFG","Afghanistan","Eastern Mediterranean Region",132,109,82.575757576
+"Urinary tract","Escherichia coli","Ceftazidime","AFG","Afghanistan","Eastern Mediterranean Region",147,123,83.673469388
+"Urinary tract","Escherichia coli","Ceftriaxone","AFG","Afghanistan","Eastern Mediterranean Region",148,114,77.027027027
+"Urinary tract","Escherichia coli","Ciprofloxacin","AFG","Afghanistan","Eastern Mediterranean Region",147,107,72.789115646
+"Urinary tract","Escherichia coli","Co-trimoxazole","AFG","Afghanistan","Eastern Mediterranean Region",12,3,25
+"Urinary tract","Escherichia coli","Imipenem","AFG","Afghanistan","Eastern Mediterranean Region",112,2,1.785714286
+"Urinary tract","Escherichia coli","Meropenem","AFG","Afghanistan","Eastern Mediterranean Region",65,6,9.230769231
+"Urinary tract","Escherichia coli","Cefepime","ARE","United Arab Emirates","Eastern Mediterranean Region",34123,8546,25.044691264
+"Urinary tract","Escherichia coli","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",12384,4162,33.607881137
+"Urinary tract","Escherichia coli","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",32171,8379,26.045195984
+"Urinary tract","Escherichia coli","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",27917,9992,35.791811441
+"Urinary tract","Escherichia coli","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",36973,12868,34.803775728
+"Urinary tract","Escherichia coli","Co-trimoxazole","ARE","United Arab Emirates","Eastern Mediterranean Region",36899,13515,36.627008862
+"Urinary tract","Escherichia coli","Colistin","ARE","United Arab Emirates","Eastern Mediterranean Region",189,58,30.687830688
+"Urinary tract","Escherichia coli","Doripenem","ARE","United Arab Emirates","Eastern Mediterranean Region",144,133,92.361111111
+"Urinary tract","Escherichia coli","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",32696,291,0.890017127
+"Urinary tract","Escherichia coli","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",32307,275,0.851208716
+"Urinary tract","Escherichia coli","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",6199,2983,48.120664623
+"Urinary tract","Escherichia coli","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",35116,251,0.714773892
+"Urinary tract","Escherichia coli","Cefepime","ARG","Argentina","Region of the Americas",25778,1673,6.490030258
+"Urinary tract","Escherichia coli","Cefotaxime","ARG","Argentina","Region of the Americas",7856,1808,23.014256619
+"Urinary tract","Escherichia coli","Ceftazidime","ARG","Argentina","Region of the Americas",26587,1566,5.890096664
+"Urinary tract","Escherichia coli","Ciprofloxacin","ARG","Argentina","Region of the Americas",38178,10923,28.610718215
+"Urinary tract","Escherichia coli","Co-trimoxazole","ARG","Argentina","Region of the Americas",37706,13383,35.493024983
+"Urinary tract","Escherichia coli","Colistin","ARG","Argentina","Region of the Americas",4233,64,1.511930073
+"Urinary tract","Escherichia coli","Imipenem","ARG","Argentina","Region of the Americas",15678,112,0.714376834
+"Urinary tract","Escherichia coli","Meropenem","ARG","Argentina","Region of the Americas",15962,96,0.601428392
+"Urinary tract","Escherichia coli","Cefepime","AUS","Australia","Western Pacific Region",92760,7255,7.821259163
+"Urinary tract","Escherichia coli","Cefotaxime","AUS","Australia","Western Pacific Region",10892,1747,16.039294895
+"Urinary tract","Escherichia coli","Ceftazidime","AUS","Australia","Western Pacific Region",85736,9684,11.295138565
+"Urinary tract","Escherichia coli","Ceftriaxone","AUS","Australia","Western Pacific Region",114001,13061,11.456917045
+"Urinary tract","Escherichia coli","Ciprofloxacin","AUS","Australia","Western Pacific Region",90124,13468,14.943855133
+"Urinary tract","Escherichia coli","Co-trimoxazole","AUS","Australia","Western Pacific Region",88918,22802,25.643851639
+"Urinary tract","Escherichia coli","Ertapenem","AUS","Australia","Western Pacific Region",8305,228,2.745334136
+"Urinary tract","Escherichia coli","Meropenem","AUS","Australia","Western Pacific Region",94758,56,0.059097913
+"Urinary tract","Escherichia coli","Cefepime","BDI","Burundi","African Region",48,21,43.75
+"Urinary tract","Escherichia coli","Cefotaxime","BDI","Burundi","African Region",1198,643,53.67278798
+"Urinary tract","Escherichia coli","Ceftazidime","BDI","Burundi","African Region",23,13,56.52173913
+"Urinary tract","Escherichia coli","Ceftriaxone","BDI","Burundi","African Region",951,476,50.052576236
+"Urinary tract","Escherichia coli","Ciprofloxacin","BDI","Burundi","African Region",1486,818,55.047106326
+"Urinary tract","Escherichia coli","Co-trimoxazole","BDI","Burundi","African Region",577,457,79.202772964
+"Urinary tract","Escherichia coli","Imipenem","BDI","Burundi","African Region",28,0,0
+"Urinary tract","Escherichia coli","Meropenem","BDI","Burundi","African Region",476,0,0
+"Urinary tract","Escherichia coli","Cefepime","BEL","Belgium","European Region",124519,6251,5.020117412
+"Urinary tract","Escherichia coli","Cefotaxime","BEL","Belgium","European Region",112960,6837,6.052584986
+"Urinary tract","Escherichia coli","Ceftazidime","BEL","Belgium","European Region",124118,6919,5.574533911
+"Urinary tract","Escherichia coli","Ceftriaxone","BEL","Belgium","European Region",27302,1617,5.92264303
+"Urinary tract","Escherichia coli","Ciprofloxacin","BEL","Belgium","European Region",128251,21918,17.089925225
+"Urinary tract","Escherichia coli","Colistin","BEL","Belgium","European Region",11672,176,1.507882111
+"Urinary tract","Escherichia coli","Ertapenem","BEL","Belgium","European Region",106748,154,0.144264998
+"Urinary tract","Escherichia coli","Imipenem","BEL","Belgium","European Region",8329,5,0.060031216
+"Urinary tract","Escherichia coli","Levofloxacin","BEL","Belgium","European Region",24600,3979,16.174796748
+"Urinary tract","Escherichia coli","Meropenem","BEL","Belgium","European Region",131583,21,0.015959508
+"Urinary tract","Escherichia coli","Cefepime","BFA","Burkina Faso","African Region",979,575,58.73340143
+"Urinary tract","Escherichia coli","Cefotaxime","BFA","Burkina Faso","African Region",329,193,58.662613982
+"Urinary tract","Escherichia coli","Ceftazidime","BFA","Burkina Faso","African Region",571,362,63.397548161
+"Urinary tract","Escherichia coli","Ceftriaxone","BFA","Burkina Faso","African Region",1221,761,62.325962326
+"Urinary tract","Escherichia coli","Ciprofloxacin","BFA","Burkina Faso","African Region",1331,866,65.063861758
+"Urinary tract","Escherichia coli","Co-trimoxazole","BFA","Burkina Faso","African Region",1150,929,80.782608696
+"Urinary tract","Escherichia coli","Ertapenem","BFA","Burkina Faso","African Region",184,23,12.5
+"Urinary tract","Escherichia coli","Imipenem","BFA","Burkina Faso","African Region",1253,30,2.394253791
+"Urinary tract","Escherichia coli","Levofloxacin","BFA","Burkina Faso","African Region",293,184,62.798634812
+"Urinary tract","Escherichia coli","Meropenem","BFA","Burkina Faso","African Region",204,5,2.450980392
+"Urinary tract","Escherichia coli","Cefepime","BGD","Bangladesh","South-East Asia Region",354,188,53.107344633
+"Urinary tract","Escherichia coli","Ceftazidime","BGD","Bangladesh","South-East Asia Region",345,186,53.913043478
+"Urinary tract","Escherichia coli","Ceftriaxone","BGD","Bangladesh","South-East Asia Region",347,217,62.536023055
+"Urinary tract","Escherichia coli","Ciprofloxacin","BGD","Bangladesh","South-East Asia Region",342,197,57.602339181
+"Urinary tract","Escherichia coli","Co-trimoxazole","BGD","Bangladesh","South-East Asia Region",347,168,48.414985591
+"Urinary tract","Escherichia coli","Imipenem","BGD","Bangladesh","South-East Asia Region",345,44,12.753623188
+"Urinary tract","Escherichia coli","Meropenem","BGD","Bangladesh","South-East Asia Region",351,52,14.814814815
+"Urinary tract","Escherichia coli","Cefepime","BHR","Bahrain","Eastern Mediterranean Region",1720,668,38.837209302
+"Urinary tract","Escherichia coli","Cefotaxime","BHR","Bahrain","Eastern Mediterranean Region",551,216,39.201451906
+"Urinary tract","Escherichia coli","Ceftazidime","BHR","Bahrain","Eastern Mediterranean Region",3020,1025,33.940397351
+"Urinary tract","Escherichia coli","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",6234,2360,37.856913699
+"Urinary tract","Escherichia coli","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",6260,1866,29.808306709
+"Urinary tract","Escherichia coli","Co-trimoxazole","BHR","Bahrain","Eastern Mediterranean Region",3779,1309,34.638793332
+"Urinary tract","Escherichia coli","Colistin","BHR","Bahrain","Eastern Mediterranean Region",27,1,3.703703704
+"Urinary tract","Escherichia coli","Ertapenem","BHR","Bahrain","Eastern Mediterranean Region",2410,90,3.734439834
+"Urinary tract","Escherichia coli","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",3827,99,2.586882676
+"Urinary tract","Escherichia coli","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",3032,1133,37.368073879
+"Urinary tract","Escherichia coli","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",4577,81,1.769718156
+"Urinary tract","Escherichia coli","Cefepime","BRA","Brazil","Region of the Americas",4260,808,18.96713615
+"Urinary tract","Escherichia coli","Cefotaxime","BRA","Brazil","Region of the Americas",595,127,21.344537815
+"Urinary tract","Escherichia coli","Ceftazidime","BRA","Brazil","Region of the Americas",1584,287,18.118686869
+"Urinary tract","Escherichia coli","Ceftriaxone","BRA","Brazil","Region of the Americas",4909,868,17.681808922
+"Urinary tract","Escherichia coli","Ciprofloxacin","BRA","Brazil","Region of the Americas",4933,1778,36.042975877
+"Urinary tract","Escherichia coli","Co-trimoxazole","BRA","Brazil","Region of the Americas",4847,1843,38.023519703
+"Urinary tract","Escherichia coli","Colistin","BRA","Brazil","Region of the Americas",42,0,0
+"Urinary tract","Escherichia coli","Ertapenem","BRA","Brazil","Region of the Americas",3126,72,2.303262956
+"Urinary tract","Escherichia coli","Imipenem","BRA","Brazil","Region of the Americas",621,22,3.542673108
+"Urinary tract","Escherichia coli","Levofloxacin","BRA","Brazil","Region of the Americas",836,266,31.818181818
+"Urinary tract","Escherichia coli","Meropenem","BRA","Brazil","Region of the Americas",3836,52,1.355578728
+"Urinary tract","Escherichia coli","Ceftriaxone","BTN","Bhutan","South-East Asia Region",2502,916,36.610711431
+"Urinary tract","Escherichia coli","Co-trimoxazole","BTN","Bhutan","South-East Asia Region",3115,1207,38.747993579
+"Urinary tract","Escherichia coli","Meropenem","BTN","Bhutan","South-East Asia Region",65,26,40
+"Urinary tract","Escherichia coli","Ceftazidime","CAN","Canada","Region of the Americas",104280,5148,4.936708861
+"Urinary tract","Escherichia coli","Ceftriaxone","CAN","Canada","Region of the Americas",151853,17782,11.710009022
+"Urinary tract","Escherichia coli","Ciprofloxacin","CAN","Canada","Region of the Americas",485531,96226,19.818713944
+"Urinary tract","Escherichia coli","Co-trimoxazole","CAN","Canada","Region of the Americas",522431,107597,20.595447054
+"Urinary tract","Escherichia coli","Ertapenem","CAN","Canada","Region of the Americas",104228,90,0.086349158
+"Urinary tract","Escherichia coli","Imipenem","CAN","Canada","Region of the Americas",2559,2,0.07815553
+"Urinary tract","Escherichia coli","Meropenem","CAN","Canada","Region of the Americas",104352,67,0.064205765
+"Urinary tract","Escherichia coli","Cefepime","CHE","Switzerland","European Region",94043,3451,3.66959795
+"Urinary tract","Escherichia coli","Ceftazidime","CHE","Switzerland","European Region",98643,5328,5.401295581
+"Urinary tract","Escherichia coli","Ceftriaxone","CHE","Switzerland","European Region",121641,7750,6.371207077
+"Urinary tract","Escherichia coli","Ciprofloxacin","CHE","Switzerland","European Region",134811,16176,11.999020851
+"Urinary tract","Escherichia coli","Co-trimoxazole","CHE","Switzerland","European Region",135551,29127,21.48785328
+"Urinary tract","Escherichia coli","Colistin","CHE","Switzerland","European Region",78,21,26.923076923
+"Urinary tract","Escherichia coli","Ertapenem","CHE","Switzerland","European Region",84720,117,0.138101983
+"Urinary tract","Escherichia coli","Imipenem","CHE","Switzerland","European Region",83039,23,0.027697829
+"Urinary tract","Escherichia coli","Levofloxacin","CHE","Switzerland","European Region",33383,4275,12.80591918
+"Urinary tract","Escherichia coli","Meropenem","CHE","Switzerland","European Region",87160,21,0.024093621
+"Urinary tract","Escherichia coli","Cefepime","CIV","Côte d’Ivoire","African Region",140,75,53.571428571
+"Urinary tract","Escherichia coli","Cefotaxime","CIV","Côte d’Ivoire","African Region",151,78,51.655629139
+"Urinary tract","Escherichia coli","Ceftazidime","CIV","Côte d’Ivoire","African Region",71,34,47.887323944
+"Urinary tract","Escherichia coli","Ceftriaxone","CIV","Côte d’Ivoire","African Region",97,51,52.577319588
+"Urinary tract","Escherichia coli","Ciprofloxacin","CIV","Côte d’Ivoire","African Region",101,56,55.445544554
+"Urinary tract","Escherichia coli","Co-trimoxazole","CIV","Côte d’Ivoire","African Region",17,11,64.705882353
+"Urinary tract","Escherichia coli","Ertapenem","CIV","Côte d’Ivoire","African Region",122,13,10.655737705
+"Urinary tract","Escherichia coli","Imipenem","CIV","Côte d’Ivoire","African Region",23,1,4.347826087
+"Urinary tract","Escherichia coli","Levofloxacin","CIV","Côte d’Ivoire","African Region",92,49,53.260869565
+"Urinary tract","Escherichia coli","Meropenem","CIV","Côte d’Ivoire","African Region",131,3,2.290076336
+"Urinary tract","Escherichia coli","Cefepime","CMR","Cameroon","African Region",359,195,54.317548747
+"Urinary tract","Escherichia coli","Cefotaxime","CMR","Cameroon","African Region",371,214,57.681940701
+"Urinary tract","Escherichia coli","Ceftazidime","CMR","Cameroon","African Region",470,275,58.510638298
+"Urinary tract","Escherichia coli","Ceftriaxone","CMR","Cameroon","African Region",471,285,60.50955414
+"Urinary tract","Escherichia coli","Ciprofloxacin","CMR","Cameroon","African Region",536,292,54.47761194
+"Urinary tract","Escherichia coli","Co-trimoxazole","CMR","Cameroon","African Region",312,252,80.769230769
+"Urinary tract","Escherichia coli","Ertapenem","CMR","Cameroon","African Region",132,19,14.393939394
+"Urinary tract","Escherichia coli","Imipenem","CMR","Cameroon","African Region",383,39,10.182767624
+"Urinary tract","Escherichia coli","Levofloxacin","CMR","Cameroon","African Region",407,204,50.122850123
+"Urinary tract","Escherichia coli","Meropenem","CMR","Cameroon","African Region",214,11,5.140186916
+"Urinary tract","Escherichia coli","Cefotaxime","CPV","Cabo Verde","African Region",28,18,64.285714286
+"Urinary tract","Escherichia coli","Ceftriaxone","CPV","Cabo Verde","African Region",265,64,24.150943396
+"Urinary tract","Escherichia coli","Ciprofloxacin","CPV","Cabo Verde","African Region",280,66,23.571428571
+"Urinary tract","Escherichia coli","Co-trimoxazole","CPV","Cabo Verde","African Region",67,29,43.28358209
+"Urinary tract","Escherichia coli","Imipenem","CPV","Cabo Verde","African Region",193,9,4.663212435
+"Urinary tract","Escherichia coli","Cefepime","DEU","Germany","European Region",273309,20061,7.340043687
+"Urinary tract","Escherichia coli","Cefotaxime","DEU","Germany","European Region",636889,50787,7.974230988
+"Urinary tract","Escherichia coli","Ceftazidime","DEU","Germany","European Region",647844,52114,8.044220522
+"Urinary tract","Escherichia coli","Ceftriaxone","DEU","Germany","European Region",322134,26736,8.299651698
+"Urinary tract","Escherichia coli","Ciprofloxacin","DEU","Germany","European Region",717170,98325,13.710138461
+"Urinary tract","Escherichia coli","Co-trimoxazole","DEU","Germany","European Region",716175,143280,20.00628338
+"Urinary tract","Escherichia coli","Ertapenem","DEU","Germany","European Region",426098,405,0.095048557
+"Urinary tract","Escherichia coli","Imipenem","DEU","Germany","European Region",155278,116,0.074704723
+"Urinary tract","Escherichia coli","Levofloxacin","DEU","Germany","European Region",213344,27269,12.781704665
+"Urinary tract","Escherichia coli","Meropenem","DEU","Germany","European Region",662747,165,0.024896378
+"Urinary tract","Escherichia coli","Cefepime","DZA","Algeria","African Region",43,4,9.302325581
+"Urinary tract","Escherichia coli","Cefotaxime","DZA","Algeria","African Region",1252,231,18.450479233
+"Urinary tract","Escherichia coli","Ceftazidime","DZA","Algeria","African Region",135,31,22.962962963
+"Urinary tract","Escherichia coli","Ciprofloxacin","DZA","Algeria","African Region",1112,370,33.273381295
+"Urinary tract","Escherichia coli","Co-trimoxazole","DZA","Algeria","African Region",1197,571,47.702589808
+"Urinary tract","Escherichia coli","Colistin","DZA","Algeria","African Region",946,4,0.422832981
+"Urinary tract","Escherichia coli","Ertapenem","DZA","Algeria","African Region",1116,5,0.448028674
+"Urinary tract","Escherichia coli","Imipenem","DZA","Algeria","African Region",1142,2,0.175131349
+"Urinary tract","Escherichia coli","Levofloxacin","DZA","Algeria","African Region",26,6,23.076923077
+"Urinary tract","Escherichia coli","Meropenem","DZA","Algeria","African Region",109,0,0
+"Urinary tract","Escherichia coli","Cefepime","EGY","Egypt","Eastern Mediterranean Region",1617,984,60.853432282
+"Urinary tract","Escherichia coli","Cefotaxime","EGY","Egypt","Eastern Mediterranean Region",1639,1243,75.838926174
+"Urinary tract","Escherichia coli","Ceftazidime","EGY","Egypt","Eastern Mediterranean Region",1770,1205,68.079096045
+"Urinary tract","Escherichia coli","Ceftriaxone","EGY","Egypt","Eastern Mediterranean Region",691,553,80.02894356
+"Urinary tract","Escherichia coli","Ciprofloxacin","EGY","Egypt","Eastern Mediterranean Region",1794,1269,70.735785953
+"Urinary tract","Escherichia coli","Co-trimoxazole","EGY","Egypt","Eastern Mediterranean Region",551,369,66.969147005
+"Urinary tract","Escherichia coli","Colistin","EGY","Egypt","Eastern Mediterranean Region",122,7,5.737704918
+"Urinary tract","Escherichia coli","Doripenem","EGY","Egypt","Eastern Mediterranean Region",37,11,29.72972973
+"Urinary tract","Escherichia coli","Ertapenem","EGY","Egypt","Eastern Mediterranean Region",886,193,21.783295711
+"Urinary tract","Escherichia coli","Imipenem","EGY","Egypt","Eastern Mediterranean Region",1505,251,16.677740864
+"Urinary tract","Escherichia coli","Levofloxacin","EGY","Egypt","Eastern Mediterranean Region",1131,726,64.190981432
+"Urinary tract","Escherichia coli","Meropenem","EGY","Egypt","Eastern Mediterranean Region",1636,310,18.948655257
+"Urinary tract","Escherichia coli","Cefepime","ETH","Ethiopia","African Region",621,433,69.726247987
+"Urinary tract","Escherichia coli","Cefotaxime","ETH","Ethiopia","African Region",292,241,82.534246575
+"Urinary tract","Escherichia coli","Ceftazidime","ETH","Ethiopia","African Region",876,570,65.068493151
+"Urinary tract","Escherichia coli","Ceftriaxone","ETH","Ethiopia","African Region",826,642,77.723970944
+"Urinary tract","Escherichia coli","Ciprofloxacin","ETH","Ethiopia","African Region",1006,783,77.833001988
+"Urinary tract","Escherichia coli","Co-trimoxazole","ETH","Ethiopia","African Region",1032,785,76.065891473
+"Urinary tract","Escherichia coli","Ertapenem","ETH","Ethiopia","African Region",342,41,11.988304094
+"Urinary tract","Escherichia coli","Imipenem","ETH","Ethiopia","African Region",264,16,6.060606061
+"Urinary tract","Escherichia coli","Levofloxacin","ETH","Ethiopia","African Region",74,54,72.972972973
+"Urinary tract","Escherichia coli","Meropenem","ETH","Ethiopia","African Region",1048,98,9.351145038
+"Urinary tract","Escherichia coli","Ceftazidime","FIN","Finland","European Region",27952,2964,10.603892387
+"Urinary tract","Escherichia coli","Ceftriaxone","FIN","Finland","European Region",28565,3618,12.665849816
+"Urinary tract","Escherichia coli","Ciprofloxacin","FIN","Finland","European Region",96358,6670,6.922102991
+"Urinary tract","Escherichia coli","Co-trimoxazole","FIN","Finland","European Region",59434,9849,16.571322812
+"Urinary tract","Escherichia coli","Ertapenem","FIN","Finland","European Region",22163,47,0.212065154
+"Urinary tract","Escherichia coli","Imipenem","FIN","Finland","European Region",19,4,21.052631579
+"Urinary tract","Escherichia coli","Levofloxacin","FIN","Finland","European Region",1041,417,40.057636888
+"Urinary tract","Escherichia coli","Meropenem","FIN","Finland","European Region",27318,6,0.021963541
+"Urinary tract","Escherichia coli","Cefepime","GAB","Gabon","African Region",347,102,29.39481268
+"Urinary tract","Escherichia coli","Cefotaxime","GAB","Gabon","African Region",284,143,50.352112676
+"Urinary tract","Escherichia coli","Ceftazidime","GAB","Gabon","African Region",324,124,38.271604938
+"Urinary tract","Escherichia coli","Ceftriaxone","GAB","Gabon","African Region",72,17,23.611111111
+"Urinary tract","Escherichia coli","Ciprofloxacin","GAB","Gabon","African Region",388,158,40.721649485
+"Urinary tract","Escherichia coli","Co-trimoxazole","GAB","Gabon","African Region",333,229,68.768768769
+"Urinary tract","Escherichia coli","Imipenem","GAB","Gabon","African Region",314,34,10.828025478
+"Urinary tract","Escherichia coli","Levofloxacin","GAB","Gabon","African Region",199,77,38.693467337
+"Urinary tract","Escherichia coli","Meropenem","GAB","Gabon","African Region",72,34,47.222222222
+"Urinary tract","Escherichia coli","Cefepime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",101792,10058,9.880933669
+"Urinary tract","Escherichia coli","Cefotaxime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",302785,31187,10.300047889
+"Urinary tract","Escherichia coli","Ceftazidime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",368432,33643,9.131400096
+"Urinary tract","Escherichia coli","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",79273,7423,9.363843932
+"Urinary tract","Escherichia coli","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",805145,98645,12.251830416
+"Urinary tract","Escherichia coli","Co-trimoxazole","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",80524,20097,24.957776564
+"Urinary tract","Escherichia coli","Ertapenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",488132,1116,0.228626683
+"Urinary tract","Escherichia coli","Imipenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",35989,34,0.094473311
+"Urinary tract","Escherichia coli","Levofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",59843,6658,11.125779122
+"Urinary tract","Escherichia coli","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",427591,317,0.074136266
+"Urinary tract","Escherichia coli","Cefepime","GIN","Guinea","African Region",20,12,60
+"Urinary tract","Escherichia coli","Cefotaxime","GIN","Guinea","African Region",176,87,49.431818182
+"Urinary tract","Escherichia coli","Ceftazidime","GIN","Guinea","African Region",203,95,46.798029557
+"Urinary tract","Escherichia coli","Ciprofloxacin","GIN","Guinea","African Region",204,120,58.823529412
+"Urinary tract","Escherichia coli","Co-trimoxazole","GIN","Guinea","African Region",195,126,64.615384615
+"Urinary tract","Escherichia coli","Colistin","GIN","Guinea","African Region",11,1,9.090909091
+"Urinary tract","Escherichia coli","Ertapenem","GIN","Guinea","African Region",192,15,7.8125
+"Urinary tract","Escherichia coli","Imipenem","GIN","Guinea","African Region",204,10,4.901960784
+"Urinary tract","Escherichia coli","Levofloxacin","GIN","Guinea","African Region",62,15,24.193548387
+"Urinary tract","Escherichia coli","Cefotaxime","GNB","Guinea-Bissau","African Region",12,4,33.333333333
+"Urinary tract","Escherichia coli","Ceftriaxone","GNB","Guinea-Bissau","African Region",10,7,70
+"Urinary tract","Escherichia coli","Ciprofloxacin","GNB","Guinea-Bissau","African Region",15,7,46.666666667
+"Urinary tract","Escherichia coli","Cefepime","HKG","China, Hong Kong SAR","Western Pacific Region",8631,822,9.523809524
+"Urinary tract","Escherichia coli","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",19311,4486,23.230283258
+"Urinary tract","Escherichia coli","Ceftazidime","HKG","China, Hong Kong SAR","Western Pacific Region",18147,1098,6.050586874
+"Urinary tract","Escherichia coli","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",14478,3489,24.098632408
+"Urinary tract","Escherichia coli","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",6304,2731,43.321700508
+"Urinary tract","Escherichia coli","Co-trimoxazole","HKG","China, Hong Kong SAR","Western Pacific Region",30889,10582,34.258150151
+"Urinary tract","Escherichia coli","Colistin","HKG","China, Hong Kong SAR","Western Pacific Region",48,1,2.083333333
+"Urinary tract","Escherichia coli","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",18666,133,0.712525447
+"Urinary tract","Escherichia coli","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",5134,107,2.084144916
+"Urinary tract","Escherichia coli","Levofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",23842,8850,37.11936918
+"Urinary tract","Escherichia coli","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",17570,161,0.916334661
+"Urinary tract","Escherichia coli","Cefepime","IDN","Indonesia","Western Pacific Region",8052,3175,39.431197218
+"Urinary tract","Escherichia coli","Cefotaxime","IDN","Indonesia","Western Pacific Region",5165,2984,57.773475315
+"Urinary tract","Escherichia coli","Ceftazidime","IDN","Indonesia","Western Pacific Region",8392,3898,46.448999047
+"Urinary tract","Escherichia coli","Ceftriaxone","IDN","Indonesia","Western Pacific Region",8051,4964,61.656937026
+"Urinary tract","Escherichia coli","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",7884,5295,67.161339422
+"Urinary tract","Escherichia coli","Co-trimoxazole","IDN","Indonesia","Western Pacific Region",7627,3678,48.223416809
+"Urinary tract","Escherichia coli","Ertapenem","IDN","Indonesia","Western Pacific Region",5036,275,5.460683082
+"Urinary tract","Escherichia coli","Imipenem","IDN","Indonesia","Western Pacific Region",3732,189,5.064308682
+"Urinary tract","Escherichia coli","Levofloxacin","IDN","Indonesia","Western Pacific Region",4749,3124,65.782269952
+"Urinary tract","Escherichia coli","Meropenem","IDN","Indonesia","Western Pacific Region",8618,490,5.685773961
+"Urinary tract","Escherichia coli","Cefepime","IND","India","South-East Asia Region",55606,30034,54.012156961
+"Urinary tract","Escherichia coli","Cefotaxime","IND","India","South-East Asia Region",59900,43672,72.908180301
+"Urinary tract","Escherichia coli","Ceftazidime","IND","India","South-East Asia Region",24392,15007,61.524270253
+"Urinary tract","Escherichia coli","Ceftriaxone","IND","India","South-East Asia Region",66116,47360,71.631677657
+"Urinary tract","Escherichia coli","Ciprofloxacin","IND","India","South-East Asia Region",91411,62647,68.533327499
+"Urinary tract","Escherichia coli","Co-trimoxazole","IND","India","South-East Asia Region",79601,40457,50.824738383
+"Urinary tract","Escherichia coli","Colistin","IND","India","South-East Asia Region",41210,34,0.082504247
+"Urinary tract","Escherichia coli","Ertapenem","IND","India","South-East Asia Region",50464,9965,19.746750159
+"Urinary tract","Escherichia coli","Imipenem","IND","India","South-East Asia Region",71231,14534,20.404037568
+"Urinary tract","Escherichia coli","Meropenem","IND","India","South-East Asia Region",67325,11892,17.663572224
+"Urinary tract","Escherichia coli","Cefepime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",3058,1537,50.261608895
+"Urinary tract","Escherichia coli","Cefotaxime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",3073,2149,69.93166287
+"Urinary tract","Escherichia coli","Ceftazidime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",3441,2065,60.011624528
+"Urinary tract","Escherichia coli","Ceftriaxone","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2605,1751,67.216890595
+"Urinary tract","Escherichia coli","Ciprofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",3763,2510,66.702099389
+"Urinary tract","Escherichia coli","Co-trimoxazole","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",3948,2534,64.184397163
+"Urinary tract","Escherichia coli","Colistin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",393,3,0.763358779
+"Urinary tract","Escherichia coli","Imipenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2879,614,21.326849601
+"Urinary tract","Escherichia coli","Levofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",324,194,59.87654321
+"Urinary tract","Escherichia coli","Meropenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2213,321,14.505196566
+"Urinary tract","Escherichia coli","Cefepime","IRQ","Iraq","Eastern Mediterranean Region",7263,2973,40.933498554
+"Urinary tract","Escherichia coli","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",4660,3217,69.034334764
+"Urinary tract","Escherichia coli","Ceftazidime","IRQ","Iraq","Eastern Mediterranean Region",8074,4555,56.415655189
+"Urinary tract","Escherichia coli","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",5380,3624,67.360594796
+"Urinary tract","Escherichia coli","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",7724,4493,58.16934231
+"Urinary tract","Escherichia coli","Co-trimoxazole","IRQ","Iraq","Eastern Mediterranean Region",7338,5282,71.98146634
+"Urinary tract","Escherichia coli","Colistin","IRQ","Iraq","Eastern Mediterranean Region",839,56,6.674612634
+"Urinary tract","Escherichia coli","Doripenem","IRQ","Iraq","Eastern Mediterranean Region",290,20,6.896551724
+"Urinary tract","Escherichia coli","Ertapenem","IRQ","Iraq","Eastern Mediterranean Region",1805,120,6.648199446
+"Urinary tract","Escherichia coli","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",7544,1082,14.34252386
+"Urinary tract","Escherichia coli","Levofloxacin","IRQ","Iraq","Eastern Mediterranean Region",5116,2553,49.902267396
+"Urinary tract","Escherichia coli","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",6862,581,8.466919266
+"Urinary tract","Escherichia coli","Cefepime","JOR","Jordan","Eastern Mediterranean Region",7847,2364,30.126162865
+"Urinary tract","Escherichia coli","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",6291,2442,38.817358131
+"Urinary tract","Escherichia coli","Ceftazidime","JOR","Jordan","Eastern Mediterranean Region",12440,3594,28.890675241
+"Urinary tract","Escherichia coli","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",16538,7092,42.883057202
+"Urinary tract","Escherichia coli","Ciprofloxacin","JOR","Jordan","Eastern Mediterranean Region",16367,7535,46.037758905
+"Urinary tract","Escherichia coli","Co-trimoxazole","JOR","Jordan","Eastern Mediterranean Region",15143,8911,58.845671267
+"Urinary tract","Escherichia coli","Colistin","JOR","Jordan","Eastern Mediterranean Region",272,13,4.779411765
+"Urinary tract","Escherichia coli","Doripenem","JOR","Jordan","Eastern Mediterranean Region",276,7,2.536231884
+"Urinary tract","Escherichia coli","Ertapenem","JOR","Jordan","Eastern Mediterranean Region",10042,332,3.30611432
+"Urinary tract","Escherichia coli","Imipenem","JOR","Jordan","Eastern Mediterranean Region",15458,474,3.066373399
+"Urinary tract","Escherichia coli","Levofloxacin","JOR","Jordan","Eastern Mediterranean Region",5488,2193,39.959912536
+"Urinary tract","Escherichia coli","Meropenem","JOR","Jordan","Eastern Mediterranean Region",11630,226,1.943250215
+"Urinary tract","Escherichia coli","Cefepime","JPN","Japan","Western Pacific Region",463830,57662,12.431709894
+"Urinary tract","Escherichia coli","Cefotaxime","JPN","Japan","Western Pacific Region",304242,64989,21.360956081
+"Urinary tract","Escherichia coli","Ceftazidime","JPN","Japan","Western Pacific Region",470601,45413,9.650000744
+"Urinary tract","Escherichia coli","Ceftriaxone","JPN","Japan","Western Pacific Region",381039,87223,22.890832697
+"Urinary tract","Escherichia coli","Ciprofloxacin","JPN","Japan","Western Pacific Region",265243,97194,36.643379844
+"Urinary tract","Escherichia coli","Imipenem","JPN","Japan","Western Pacific Region",407086,102,0.025056131
+"Urinary tract","Escherichia coli","Levofloxacin","JPN","Japan","Western Pacific Region",476405,161980,34.000482783
+"Urinary tract","Escherichia coli","Meropenem","JPN","Japan","Western Pacific Region",496084,100,0.020157876
+"Urinary tract","Escherichia coli","Cefepime","KEN","Kenya","African Region",1271,265,20.849724626
+"Urinary tract","Escherichia coli","Cefotaxime","KEN","Kenya","African Region",1254,695,55.422647528
+"Urinary tract","Escherichia coli","Ceftazidime","KEN","Kenya","African Region",1274,472,37.04866562
+"Urinary tract","Escherichia coli","Ceftriaxone","KEN","Kenya","African Region",1261,714,56.621728787
+"Urinary tract","Escherichia coli","Ciprofloxacin","KEN","Kenya","African Region",1364,759,55.64516129
+"Urinary tract","Escherichia coli","Co-trimoxazole","KEN","Kenya","African Region",1258,919,73.052464229
+"Urinary tract","Escherichia coli","Levofloxacin","KEN","Kenya","African Region",102,51,50
+"Urinary tract","Escherichia coli","Meropenem","KEN","Kenya","African Region",1287,63,4.895104895
+"Urinary tract","Escherichia coli","Cefepime","KOR","Republic of Korea","Western Pacific Region",49896,8532,17.0995671
+"Urinary tract","Escherichia coli","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",34258,11416,33.323603246
+"Urinary tract","Escherichia coli","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",51116,6814,13.330464043
+"Urinary tract","Escherichia coli","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",51116,25099,49.102042413
+"Urinary tract","Escherichia coli","Co-trimoxazole","KOR","Republic of Korea","Western Pacific Region",51118,18374,35.94428577
+"Urinary tract","Escherichia coli","Colistin","KOR","Republic of Korea","Western Pacific Region",1725,3,0.173913043
+"Urinary tract","Escherichia coli","Ertapenem","KOR","Republic of Korea","Western Pacific Region",51117,172,0.33648297
+"Urinary tract","Escherichia coli","Imipenem","KOR","Republic of Korea","Western Pacific Region",51089,148,0.28969054
+"Urinary tract","Escherichia coli","Meropenem","KOR","Republic of Korea","Western Pacific Region",51118,148,0.289526194
+"Urinary tract","Escherichia coli","Cefepime","KWT","Kuwait","Eastern Mediterranean Region",5257,1937,36.846109949
+"Urinary tract","Escherichia coli","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",7752,3216,41.486068111
+"Urinary tract","Escherichia coli","Ceftazidime","KWT","Kuwait","Eastern Mediterranean Region",9163,3144,34.311906581
+"Urinary tract","Escherichia coli","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",8925,3414,38.25210084
+"Urinary tract","Escherichia coli","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",12888,4914,38.12849162
+"Urinary tract","Escherichia coli","Co-trimoxazole","KWT","Kuwait","Eastern Mediterranean Region",9516,3590,37.725935267
+"Urinary tract","Escherichia coli","Colistin","KWT","Kuwait","Eastern Mediterranean Region",2256,8,0.354609929
+"Urinary tract","Escherichia coli","Ertapenem","KWT","Kuwait","Eastern Mediterranean Region",6421,124,1.93116337
+"Urinary tract","Escherichia coli","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",11593,180,1.552661089
+"Urinary tract","Escherichia coli","Levofloxacin","KWT","Kuwait","Eastern Mediterranean Region",4017,1373,34.179736121
+"Urinary tract","Escherichia coli","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",12221,160,1.309221831
+"Urinary tract","Escherichia coli","Cefepime","LAO","Lao People's Democratic Republic","Western Pacific Region",183,101,55.191256831
+"Urinary tract","Escherichia coli","Ceftazidime","LAO","Lao People's Democratic Republic","Western Pacific Region",186,79,42.47311828
+"Urinary tract","Escherichia coli","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",525,332,63.238095238
+"Urinary tract","Escherichia coli","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",516,272,52.713178295
+"Urinary tract","Escherichia coli","Co-trimoxazole","LAO","Lao People's Democratic Republic","Western Pacific Region",525,386,73.523809524
+"Urinary tract","Escherichia coli","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",185,2,1.081081081
+"Urinary tract","Escherichia coli","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",527,7,1.328273245
+"Urinary tract","Escherichia coli","Cefepime","LBN","Lebanon","Eastern Mediterranean Region",2314,1097,47.407087295
+"Urinary tract","Escherichia coli","Cefotaxime","LBN","Lebanon","Eastern Mediterranean Region",2325,1226,52.731182796
+"Urinary tract","Escherichia coli","Ceftazidime","LBN","Lebanon","Eastern Mediterranean Region",2790,1396,50.035842294
+"Urinary tract","Escherichia coli","Ceftriaxone","LBN","Lebanon","Eastern Mediterranean Region",1761,931,52.867688813
+"Urinary tract","Escherichia coli","Ciprofloxacin","LBN","Lebanon","Eastern Mediterranean Region",3132,1515,48.37164751
+"Urinary tract","Escherichia coli","Co-trimoxazole","LBN","Lebanon","Eastern Mediterranean Region",3130,1513,48.338658147
+"Urinary tract","Escherichia coli","Colistin","LBN","Lebanon","Eastern Mediterranean Region",1256,361,28.742038217
+"Urinary tract","Escherichia coli","Ertapenem","LBN","Lebanon","Eastern Mediterranean Region",2554,187,7.321848081
+"Urinary tract","Escherichia coli","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",3091,123,3.979294727
+"Urinary tract","Escherichia coli","Levofloxacin","LBN","Lebanon","Eastern Mediterranean Region",2057,1031,50.121536218
+"Urinary tract","Escherichia coli","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",2215,117,5.282167043
+"Urinary tract","Escherichia coli","Cefepime","LBY","Libya","Eastern Mediterranean Region",185,58,31.351351351
+"Urinary tract","Escherichia coli","Cefotaxime","LBY","Libya","Eastern Mediterranean Region",331,157,47.432024169
+"Urinary tract","Escherichia coli","Ceftazidime","LBY","Libya","Eastern Mediterranean Region",344,128,37.209302326
+"Urinary tract","Escherichia coli","Ceftriaxone","LBY","Libya","Eastern Mediterranean Region",350,166,47.428571429
+"Urinary tract","Escherichia coli","Ciprofloxacin","LBY","Libya","Eastern Mediterranean Region",382,137,35.863874346
+"Urinary tract","Escherichia coli","Co-trimoxazole","LBY","Libya","Eastern Mediterranean Region",157,82,52.229299363
+"Urinary tract","Escherichia coli","Ertapenem","LBY","Libya","Eastern Mediterranean Region",116,14,12.068965517
+"Urinary tract","Escherichia coli","Imipenem","LBY","Libya","Eastern Mediterranean Region",413,22,5.326876513
+"Urinary tract","Escherichia coli","Levofloxacin","LBY","Libya","Eastern Mediterranean Region",303,71,23.432343234
+"Urinary tract","Escherichia coli","Meropenem","LBY","Libya","Eastern Mediterranean Region",185,14,7.567567568
+"Urinary tract","Escherichia coli","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",3075,1518,49.365853659
+"Urinary tract","Escherichia coli","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",1250,569,45.52
+"Urinary tract","Escherichia coli","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",2757,1595,57.852738484
+"Urinary tract","Escherichia coli","Imipenem","LKA","Sri Lanka","South-East Asia Region",932,75,8.0472103
+"Urinary tract","Escherichia coli","Meropenem","LKA","Sri Lanka","South-East Asia Region",1844,116,6.290672451
+"Urinary tract","Escherichia coli","Cefepime","LTU","Lithuania","European Region",32,14,43.75
+"Urinary tract","Escherichia coli","Ciprofloxacin","LTU","Lithuania","European Region",295,50,16.949152542
+"Urinary tract","Escherichia coli","Co-trimoxazole","LTU","Lithuania","European Region",295,80,27.118644068
+"Urinary tract","Escherichia coli","Meropenem","LTU","Lithuania","European Region",32,0,0
+"Urinary tract","Escherichia coli","Cefepime","LVA","Latvia","European Region",610,74,12.131147541
+"Urinary tract","Escherichia coli","Cefotaxime","LVA","Latvia","European Region",1568,267,17.028061224
+"Urinary tract","Escherichia coli","Ceftazidime","LVA","Latvia","European Region",1598,229,14.330413016
+"Urinary tract","Escherichia coli","Ciprofloxacin","LVA","Latvia","European Region",1590,379,23.836477987
+"Urinary tract","Escherichia coli","Co-trimoxazole","LVA","Latvia","European Region",969,353,36.429308566
+"Urinary tract","Escherichia coli","Ertapenem","LVA","Latvia","European Region",1596,8,0.501253133
+"Urinary tract","Escherichia coli","Imipenem","LVA","Latvia","European Region",969,2,0.206398349
+"Urinary tract","Escherichia coli","Meropenem","LVA","Latvia","European Region",1583,5,0.31585597
+"Urinary tract","Escherichia coli","Cefepime","MAR","Morocco","Eastern Mediterranean Region",3693,878,23.774708909
+"Urinary tract","Escherichia coli","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",2103,397,18.877793628
+"Urinary tract","Escherichia coli","Ceftazidime","MAR","Morocco","Eastern Mediterranean Region",4555,1116,24.500548847
+"Urinary tract","Escherichia coli","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",5344,1209,22.623502994
+"Urinary tract","Escherichia coli","Ciprofloxacin","MAR","Morocco","Eastern Mediterranean Region",5354,2281,42.603660814
+"Urinary tract","Escherichia coli","Co-trimoxazole","MAR","Morocco","Eastern Mediterranean Region",4953,2181,44.033918837
+"Urinary tract","Escherichia coli","Colistin","MAR","Morocco","Eastern Mediterranean Region",3801,158,4.156800842
+"Urinary tract","Escherichia coli","Ertapenem","MAR","Morocco","Eastern Mediterranean Region",5292,197,3.722600151
+"Urinary tract","Escherichia coli","Imipenem","MAR","Morocco","Eastern Mediterranean Region",4967,128,2.577008254
+"Urinary tract","Escherichia coli","Levofloxacin","MAR","Morocco","Eastern Mediterranean Region",4936,2050,41.531604538
+"Urinary tract","Escherichia coli","Meropenem","MAR","Morocco","Eastern Mediterranean Region",3543,123,3.471634208
+"Urinary tract","Escherichia coli","Cefepime","MDA","Republic of Moldova","European Region",2493,271,10.870437224
+"Urinary tract","Escherichia coli","Cefotaxime","MDA","Republic of Moldova","European Region",2687,522,19.426870115
+"Urinary tract","Escherichia coli","Ceftazidime","MDA","Republic of Moldova","European Region",2740,338,12.335766423
+"Urinary tract","Escherichia coli","Ceftriaxone","MDA","Republic of Moldova","European Region",2109,520,24.656235183
+"Urinary tract","Escherichia coli","Ciprofloxacin","MDA","Republic of Moldova","European Region",2704,638,23.594674556
+"Urinary tract","Escherichia coli","Co-trimoxazole","MDA","Republic of Moldova","European Region",2239,505,22.554711925
+"Urinary tract","Escherichia coli","Doripenem","MDA","Republic of Moldova","European Region",877,25,2.850627138
+"Urinary tract","Escherichia coli","Ertapenem","MDA","Republic of Moldova","European Region",2665,63,2.363977486
+"Urinary tract","Escherichia coli","Imipenem","MDA","Republic of Moldova","European Region",2592,34,1.311728395
+"Urinary tract","Escherichia coli","Levofloxacin","MDA","Republic of Moldova","European Region",2098,533,25.40514776
+"Urinary tract","Escherichia coli","Meropenem","MDA","Republic of Moldova","European Region",2720,31,1.139705882
+"Urinary tract","Escherichia coli","Cefepime","MDG","Madagascar","African Region",367,136,37.057220708
+"Urinary tract","Escherichia coli","Cefotaxime","MDG","Madagascar","African Region",248,94,37.903225806
+"Urinary tract","Escherichia coli","Ceftazidime","MDG","Madagascar","African Region",256,92,35.9375
+"Urinary tract","Escherichia coli","Ceftriaxone","MDG","Madagascar","African Region",802,630,78.55361596
+"Urinary tract","Escherichia coli","Ciprofloxacin","MDG","Madagascar","African Region",382,159,41.623036649
+"Urinary tract","Escherichia coli","Co-trimoxazole","MDG","Madagascar","African Region",305,222,72.786885246
+"Urinary tract","Escherichia coli","Colistin","MDG","Madagascar","African Region",153,14,9.150326797
+"Urinary tract","Escherichia coli","Ertapenem","MDG","Madagascar","African Region",374,134,35.828877005
+"Urinary tract","Escherichia coli","Imipenem","MDG","Madagascar","African Region",334,7,2.095808383
+"Urinary tract","Escherichia coli","Levofloxacin","MDG","Madagascar","African Region",309,146,47.249190939
+"Urinary tract","Escherichia coli","Cefepime","MDV","Maldives","South-East Asia Region",751,131,17.443408788
+"Urinary tract","Escherichia coli","Cefotaxime","MDV","Maldives","South-East Asia Region",767,150,19.556714472
+"Urinary tract","Escherichia coli","Ceftazidime","MDV","Maldives","South-East Asia Region",1707,317,18.570591681
+"Urinary tract","Escherichia coli","Ceftriaxone","MDV","Maldives","South-East Asia Region",2531,823,32.516791782
+"Urinary tract","Escherichia coli","Ciprofloxacin","MDV","Maldives","South-East Asia Region",3128,1053,33.663682864
+"Urinary tract","Escherichia coli","Co-trimoxazole","MDV","Maldives","South-East Asia Region",2869,803,27.988846288
+"Urinary tract","Escherichia coli","Colistin","MDV","Maldives","South-East Asia Region",483,5,1.035196687
+"Urinary tract","Escherichia coli","Doripenem","MDV","Maldives","South-East Asia Region",27,2,7.407407407
+"Urinary tract","Escherichia coli","Ertapenem","MDV","Maldives","South-East Asia Region",1112,22,1.978417266
+"Urinary tract","Escherichia coli","Imipenem","MDV","Maldives","South-East Asia Region",564,22,3.90070922
+"Urinary tract","Escherichia coli","Levofloxacin","MDV","Maldives","South-East Asia Region",478,125,26.150627615
+"Urinary tract","Escherichia coli","Meropenem","MDV","Maldives","South-East Asia Region",702,22,3.133903134
+"Urinary tract","Escherichia coli","Cefepime","MLI","Mali","African Region",129,98,75.968992248
+"Urinary tract","Escherichia coli","Cefotaxime","MLI","Mali","African Region",174,134,77.011494253
+"Urinary tract","Escherichia coli","Ceftazidime","MLI","Mali","African Region",113,79,69.911504425
+"Urinary tract","Escherichia coli","Ceftriaxone","MLI","Mali","African Region",92,69,75
+"Urinary tract","Escherichia coli","Ciprofloxacin","MLI","Mali","African Region",221,145,65.610859729
+"Urinary tract","Escherichia coli","Co-trimoxazole","MLI","Mali","African Region",203,175,86.206896552
+"Urinary tract","Escherichia coli","Ertapenem","MLI","Mali","African Region",71,12,16.901408451
+"Urinary tract","Escherichia coli","Imipenem","MLI","Mali","African Region",125,20,16
+"Urinary tract","Escherichia coli","Meropenem","MLI","Mali","African Region",11,1,9.090909091
+"Urinary tract","Escherichia coli","Cefepime","MLT","Malta","European Region",4144,398,9.604247104
+"Urinary tract","Escherichia coli","Cefotaxime","MLT","Malta","European Region",3647,676,18.535782835
+"Urinary tract","Escherichia coli","Ceftazidime","MLT","Malta","European Region",4145,499,12.038600724
+"Urinary tract","Escherichia coli","Ceftriaxone","MLT","Malta","European Region",102,20,19.607843137
+"Urinary tract","Escherichia coli","Ciprofloxacin","MLT","Malta","European Region",4147,1401,33.783457921
+"Urinary tract","Escherichia coli","Co-trimoxazole","MLT","Malta","European Region",4145,1237,29.84318456
+"Urinary tract","Escherichia coli","Colistin","MLT","Malta","European Region",801,8,0.998751561
+"Urinary tract","Escherichia coli","Ertapenem","MLT","Malta","European Region",4147,24,0.578731613
+"Urinary tract","Escherichia coli","Imipenem","MLT","Malta","European Region",4147,1,0.024113817
+"Urinary tract","Escherichia coli","Meropenem","MLT","Malta","European Region",4147,0,0
+"Urinary tract","Escherichia coli","Cefepime","MMR","Myanmar","South-East Asia Region",545,379,69.541284404
+"Urinary tract","Escherichia coli","Cefotaxime","MMR","Myanmar","South-East Asia Region",530,428,80.754716981
+"Urinary tract","Escherichia coli","Ceftazidime","MMR","Myanmar","South-East Asia Region",531,406,76.459510358
+"Urinary tract","Escherichia coli","Ceftriaxone","MMR","Myanmar","South-East Asia Region",407,331,81.326781327
+"Urinary tract","Escherichia coli","Ciprofloxacin","MMR","Myanmar","South-East Asia Region",358,289,80.726256983
+"Urinary tract","Escherichia coli","Co-trimoxazole","MMR","Myanmar","South-East Asia Region",314,245,78.025477707
+"Urinary tract","Escherichia coli","Colistin","MMR","Myanmar","South-East Asia Region",195,102,52.307692308
+"Urinary tract","Escherichia coli","Ertapenem","MMR","Myanmar","South-East Asia Region",168,77,45.833333333
+"Urinary tract","Escherichia coli","Imipenem","MMR","Myanmar","South-East Asia Region",550,223,40.545454545
+"Urinary tract","Escherichia coli","Levofloxacin","MMR","Myanmar","South-East Asia Region",534,408,76.404494382
+"Urinary tract","Escherichia coli","Meropenem","MMR","Myanmar","South-East Asia Region",428,194,45.327102804
+"Urinary tract","Escherichia coli","Cefepime","MWI","Malawi","African Region",72,49,68.055555556
+"Urinary tract","Escherichia coli","Cefotaxime","MWI","Malawi","African Region",140,94,67.142857143
+"Urinary tract","Escherichia coli","Ceftazidime","MWI","Malawi","African Region",163,106,65.030674847
+"Urinary tract","Escherichia coli","Ceftriaxone","MWI","Malawi","African Region",296,206,69.594594595
+"Urinary tract","Escherichia coli","Ciprofloxacin","MWI","Malawi","African Region",354,259,73.163841808
+"Urinary tract","Escherichia coli","Co-trimoxazole","MWI","Malawi","African Region",206,188,91.262135922
+"Urinary tract","Escherichia coli","Ertapenem","MWI","Malawi","African Region",88,19,21.590909091
+"Urinary tract","Escherichia coli","Meropenem","MWI","Malawi","African Region",381,36,9.448818898
+"Urinary tract","Escherichia coli","Cefepime","MYS","Malaysia","Western Pacific Region",19041,2593,13.617982249
+"Urinary tract","Escherichia coli","Cefotaxime","MYS","Malaysia","Western Pacific Region",19069,4257,22.324191095
+"Urinary tract","Escherichia coli","Ceftazidime","MYS","Malaysia","Western Pacific Region",19651,2981,15.169711465
+"Urinary tract","Escherichia coli","Ceftriaxone","MYS","Malaysia","Western Pacific Region",3470,979,28.213256484
+"Urinary tract","Escherichia coli","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",18611,5671,30.471226694
+"Urinary tract","Escherichia coli","Co-trimoxazole","MYS","Malaysia","Western Pacific Region",16929,5536,32.701281824
+"Urinary tract","Escherichia coli","Colistin","MYS","Malaysia","Western Pacific Region",23,0,0
+"Urinary tract","Escherichia coli","Ertapenem","MYS","Malaysia","Western Pacific Region",19331,162,0.838032176
+"Urinary tract","Escherichia coli","Imipenem","MYS","Malaysia","Western Pacific Region",18299,118,0.644843981
+"Urinary tract","Escherichia coli","Meropenem","MYS","Malaysia","Western Pacific Region",18114,108,0.596223915
+"Urinary tract","Escherichia coli","Cefepime","NAM","Namibia","African Region",440,62,14.090909091
+"Urinary tract","Escherichia coli","Cefotaxime","NAM","Namibia","African Region",342,118,34.502923977
+"Urinary tract","Escherichia coli","Ceftazidime","NAM","Namibia","African Region",516,103,19.96124031
+"Urinary tract","Escherichia coli","Ceftriaxone","NAM","Namibia","African Region",512,151,29.4921875
+"Urinary tract","Escherichia coli","Ciprofloxacin","NAM","Namibia","African Region",1042,253,24.280230326
+"Urinary tract","Escherichia coli","Co-trimoxazole","NAM","Namibia","African Region",161,133,82.608695652
+"Urinary tract","Escherichia coli","Ertapenem","NAM","Namibia","African Region",470,9,1.914893617
+"Urinary tract","Escherichia coli","Imipenem","NAM","Namibia","African Region",653,9,1.378254211
+"Urinary tract","Escherichia coli","Meropenem","NAM","Namibia","African Region",590,12,2.033898305
+"Urinary tract","Escherichia coli","Cefepime","NER","Niger","African Region",121,61,50.41322314
+"Urinary tract","Escherichia coli","Cefotaxime","NER","Niger","African Region",55,34,61.818181818
+"Urinary tract","Escherichia coli","Ceftazidime","NER","Niger","African Region",108,55,50.925925926
+"Urinary tract","Escherichia coli","Ceftriaxone","NER","Niger","African Region",93,49,52.688172043
+"Urinary tract","Escherichia coli","Ciprofloxacin","NER","Niger","African Region",84,45,53.571428571
+"Urinary tract","Escherichia coli","Ertapenem","NER","Niger","African Region",39,5,12.820512821
+"Urinary tract","Escherichia coli","Imipenem","NER","Niger","African Region",133,10,7.518796992
+"Urinary tract","Escherichia coli","Levofloxacin","NER","Niger","African Region",102,56,54.901960784
+"Urinary tract","Escherichia coli","Meropenem","NER","Niger","African Region",76,6,7.894736842
+"Urinary tract","Escherichia coli","Cefepime","NGA","Nigeria","African Region",15,7,46.666666667
+"Urinary tract","Escherichia coli","Ceftazidime","NGA","Nigeria","African Region",15,7,46.666666667
+"Urinary tract","Escherichia coli","Ceftriaxone","NGA","Nigeria","African Region",15,7,46.666666667
+"Urinary tract","Escherichia coli","Ciprofloxacin","NGA","Nigeria","African Region",15,11,73.333333333
+"Urinary tract","Escherichia coli","Ertapenem","NGA","Nigeria","African Region",14,0,0
+"Urinary tract","Escherichia coli","Meropenem","NGA","Nigeria","African Region",15,0,0
+"Urinary tract","Escherichia coli","Cefotaxime","NOR","Norway","European Region",1317,52,3.948367502
+"Urinary tract","Escherichia coli","Ceftazidime","NOR","Norway","European Region",1317,38,2.885345482
+"Urinary tract","Escherichia coli","Ciprofloxacin","NOR","Norway","European Region",1317,95,7.213363705
+"Urinary tract","Escherichia coli","Co-trimoxazole","NOR","Norway","European Region",1317,226,17.160212604
+"Urinary tract","Escherichia coli","Meropenem","NOR","Norway","European Region",1317,0,0
+"Urinary tract","Escherichia coli","Cefepime","NPL","Nepal","South-East Asia Region",4695,2358,50.223642173
+"Urinary tract","Escherichia coli","Cefotaxime","NPL","Nepal","South-East Asia Region",5565,3030,54.447439353
+"Urinary tract","Escherichia coli","Ceftazidime","NPL","Nepal","South-East Asia Region",2279,1616,70.908293111
+"Urinary tract","Escherichia coli","Ceftriaxone","NPL","Nepal","South-East Asia Region",9204,4880,53.020425902
+"Urinary tract","Escherichia coli","Ciprofloxacin","NPL","Nepal","South-East Asia Region",12080,6516,53.940397351
+"Urinary tract","Escherichia coli","Co-trimoxazole","NPL","Nepal","South-East Asia Region",11822,4776,40.399255625
+"Urinary tract","Escherichia coli","Ertapenem","NPL","Nepal","South-East Asia Region",72,19,26.388888889
+"Urinary tract","Escherichia coli","Imipenem","NPL","Nepal","South-East Asia Region",4788,556,11.612364244
+"Urinary tract","Escherichia coli","Levofloxacin","NPL","Nepal","South-East Asia Region",4218,2147,50.900900901
+"Urinary tract","Escherichia coli","Meropenem","NPL","Nepal","South-East Asia Region",7874,781,9.918719837
+"Urinary tract","Escherichia coli","Cefepime","OMN","Oman","Eastern Mediterranean Region",6740,2347,34.821958457
+"Urinary tract","Escherichia coli","Cefotaxime","OMN","Oman","Eastern Mediterranean Region",1808,818,45.243362832
+"Urinary tract","Escherichia coli","Ceftazidime","OMN","Oman","Eastern Mediterranean Region",8597,3290,38.269163662
+"Urinary tract","Escherichia coli","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",8329,3796,45.575699364
+"Urinary tract","Escherichia coli","Ciprofloxacin","OMN","Oman","Eastern Mediterranean Region",8930,3514,39.350503919
+"Urinary tract","Escherichia coli","Co-trimoxazole","OMN","Oman","Eastern Mediterranean Region",9281,3441,37.075746148
+"Urinary tract","Escherichia coli","Colistin","OMN","Oman","Eastern Mediterranean Region",65,1,1.538461538
+"Urinary tract","Escherichia coli","Ertapenem","OMN","Oman","Eastern Mediterranean Region",5951,77,1.293900185
+"Urinary tract","Escherichia coli","Imipenem","OMN","Oman","Eastern Mediterranean Region",6234,82,1.31536734
+"Urinary tract","Escherichia coli","Levofloxacin","OMN","Oman","Eastern Mediterranean Region",360,349,96.944444444
+"Urinary tract","Escherichia coli","Meropenem","OMN","Oman","Eastern Mediterranean Region",8463,89,1.051636536
+"Urinary tract","Escherichia coli","Cefepime","PAK","Pakistan","Eastern Mediterranean Region",9515,6055,63.636363636
+"Urinary tract","Escherichia coli","Cefotaxime","PAK","Pakistan","Eastern Mediterranean Region",8366,5930,70.882142003
+"Urinary tract","Escherichia coli","Ceftazidime","PAK","Pakistan","Eastern Mediterranean Region",5449,2691,49.385208295
+"Urinary tract","Escherichia coli","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",36767,26772,72.815296326
+"Urinary tract","Escherichia coli","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",36424,25754,70.706127828
+"Urinary tract","Escherichia coli","Co-trimoxazole","PAK","Pakistan","Eastern Mediterranean Region",36307,23609,65.026028039
+"Urinary tract","Escherichia coli","Colistin","PAK","Pakistan","Eastern Mediterranean Region",3814,51,1.337178815
+"Urinary tract","Escherichia coli","Ertapenem","PAK","Pakistan","Eastern Mediterranean Region",33199,2983,8.985210398
+"Urinary tract","Escherichia coli","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",16725,2562,15.31838565
+"Urinary tract","Escherichia coli","Levofloxacin","PAK","Pakistan","Eastern Mediterranean Region",10531,7512,71.332257146
+"Urinary tract","Escherichia coli","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",18778,2602,13.85664075
+"Urinary tract","Escherichia coli","Cefepime","PER","Peru","Region of the Americas",11709,5037,43.018191135
+"Urinary tract","Escherichia coli","Cefotaxime","PER","Peru","Region of the Americas",25,20,80
+"Urinary tract","Escherichia coli","Ceftazidime","PER","Peru","Region of the Americas",9139,3745,40.978225189
+"Urinary tract","Escherichia coli","Ceftriaxone","PER","Peru","Region of the Americas",9940,4635,46.629778672
+"Urinary tract","Escherichia coli","Ciprofloxacin","PER","Peru","Region of the Americas",12107,7293,60.237878913
+"Urinary tract","Escherichia coli","Co-trimoxazole","PER","Peru","Region of the Americas",10833,6725,62.078833195
+"Urinary tract","Escherichia coli","Colistin","PER","Peru","Region of the Americas",1804,89,4.933481153
+"Urinary tract","Escherichia coli","Ertapenem","PER","Peru","Region of the Americas",11523,228,1.978651393
+"Urinary tract","Escherichia coli","Imipenem","PER","Peru","Region of the Americas",2919,142,4.864679685
+"Urinary tract","Escherichia coli","Levofloxacin","PER","Peru","Region of the Americas",2126,1052,49.482596425
+"Urinary tract","Escherichia coli","Meropenem","PER","Peru","Region of the Americas",11813,162,1.371370524
+"Urinary tract","Escherichia coli","Cefepime","PHL","Philippines","Western Pacific Region",8158,1560,19.122333905
+"Urinary tract","Escherichia coli","Cefotaxime","PHL","Philippines","Western Pacific Region",3903,1707,43.735588009
+"Urinary tract","Escherichia coli","Ceftazidime","PHL","Philippines","Western Pacific Region",7992,2101,26.288788789
+"Urinary tract","Escherichia coli","Ceftriaxone","PHL","Philippines","Western Pacific Region",8456,3332,39.40397351
+"Urinary tract","Escherichia coli","Ciprofloxacin","PHL","Philippines","Western Pacific Region",8425,4136,49.091988131
+"Urinary tract","Escherichia coli","Co-trimoxazole","PHL","Philippines","Western Pacific Region",8276,4320,52.199130014
+"Urinary tract","Escherichia coli","Colistin","PHL","Philippines","Western Pacific Region",677,7,1.033973412
+"Urinary tract","Escherichia coli","Ertapenem","PHL","Philippines","Western Pacific Region",7991,537,6.720060068
+"Urinary tract","Escherichia coli","Imipenem","PHL","Philippines","Western Pacific Region",8423,693,8.227472397
+"Urinary tract","Escherichia coli","Levofloxacin","PHL","Philippines","Western Pacific Region",4367,1959,44.859171056
+"Urinary tract","Escherichia coli","Meropenem","PHL","Philippines","Western Pacific Region",8357,653,7.813808783
+"Urinary tract","Escherichia coli","Ceftazidime","PNG","Papua New Guinea","Western Pacific Region",47,31,65.957446809
+"Urinary tract","Escherichia coli","Ceftriaxone","PNG","Papua New Guinea","Western Pacific Region",91,36,39.56043956
+"Urinary tract","Escherichia coli","Ciprofloxacin","PNG","Papua New Guinea","Western Pacific Region",92,27,29.347826087
+"Urinary tract","Escherichia coli","Co-trimoxazole","PNG","Papua New Guinea","Western Pacific Region",83,65,78.313253012
+"Urinary tract","Escherichia coli","Meropenem","PNG","Papua New Guinea","Western Pacific Region",48,14,29.166666667
+"Urinary tract","Escherichia coli","Cefepime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",628,136,21.656050955
+"Urinary tract","Escherichia coli","Cefotaxime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",4051,1618,39.940755369
+"Urinary tract","Escherichia coli","Ceftazidime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",4865,1861,38.25282631
+"Urinary tract","Escherichia coli","Ceftriaxone","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",5002,1937,38.724510196
+"Urinary tract","Escherichia coli","Ciprofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",4524,1519,33.57648099
+"Urinary tract","Escherichia coli","Co-trimoxazole","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",4691,2337,49.818801961
+"Urinary tract","Escherichia coli","Colistin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",454,3,0.660792952
+"Urinary tract","Escherichia coli","Ertapenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",4828,57,1.18061309
+"Urinary tract","Escherichia coli","Imipenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2652,9,0.339366516
+"Urinary tract","Escherichia coli","Levofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1776,594,33.445945946
+"Urinary tract","Escherichia coli","Meropenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",5139,36,0.700525394
+"Urinary tract","Escherichia coli","Cefepime","QAT","Qatar","Eastern Mediterranean Region",8998,2802,31.14025339
+"Urinary tract","Escherichia coli","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",1505,562,37.342192691
+"Urinary tract","Escherichia coli","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",9023,2798,31.009642026
+"Urinary tract","Escherichia coli","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",9110,3294,36.158068057
+"Urinary tract","Escherichia coli","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",4013,2859,71.243458759
+"Urinary tract","Escherichia coli","Co-trimoxazole","QAT","Qatar","Eastern Mediterranean Region",9122,3463,37.963165972
+"Urinary tract","Escherichia coli","Colistin","QAT","Qatar","Eastern Mediterranean Region",26,0,0
+"Urinary tract","Escherichia coli","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",9018,95,1.053448658
+"Urinary tract","Escherichia coli","Imipenem","QAT","Qatar","Eastern Mediterranean Region",8994,162,1.801200801
+"Urinary tract","Escherichia coli","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",3589,2546,70.938980217
+"Urinary tract","Escherichia coli","Meropenem","QAT","Qatar","Eastern Mediterranean Region",9046,64,0.707495025
+"Urinary tract","Escherichia coli","Cefepime","SAU","Saudi Arabia","Eastern Mediterranean Region",4527,1898,41.926220455
+"Urinary tract","Escherichia coli","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",4116,1756,42.662779397
+"Urinary tract","Escherichia coli","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",5761,2294,39.819475785
+"Urinary tract","Escherichia coli","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",5237,1964,37.502386863
+"Urinary tract","Escherichia coli","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",7673,2818,36.726182719
+"Urinary tract","Escherichia coli","Co-trimoxazole","SAU","Saudi Arabia","Eastern Mediterranean Region",6961,2663,38.255997701
+"Urinary tract","Escherichia coli","Colistin","SAU","Saudi Arabia","Eastern Mediterranean Region",778,76,9.768637532
+"Urinary tract","Escherichia coli","Doripenem","SAU","Saudi Arabia","Eastern Mediterranean Region",28,4,14.285714286
+"Urinary tract","Escherichia coli","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",4960,99,1.995967742
+"Urinary tract","Escherichia coli","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",6425,125,1.945525292
+"Urinary tract","Escherichia coli","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",3603,1348,37.413266722
+"Urinary tract","Escherichia coli","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",6311,209,3.311678023
+"Urinary tract","Escherichia coli","Cefepime","SDN","Sudan","Eastern Mediterranean Region",13,10,76.923076923
+"Urinary tract","Escherichia coli","Cefotaxime","SDN","Sudan","Eastern Mediterranean Region",30,21,70
+"Urinary tract","Escherichia coli","Ceftazidime","SDN","Sudan","Eastern Mediterranean Region",22,15,68.181818182
+"Urinary tract","Escherichia coli","Ceftriaxone","SDN","Sudan","Eastern Mediterranean Region",64,38,59.375
+"Urinary tract","Escherichia coli","Ciprofloxacin","SDN","Sudan","Eastern Mediterranean Region",74,40,54.054054054
+"Urinary tract","Escherichia coli","Colistin","SDN","Sudan","Eastern Mediterranean Region",16,1,6.25
+"Urinary tract","Escherichia coli","Imipenem","SDN","Sudan","Eastern Mediterranean Region",77,6,7.792207792
+"Urinary tract","Escherichia coli","Levofloxacin","SDN","Sudan","Eastern Mediterranean Region",32,17,53.125
+"Urinary tract","Escherichia coli","Meropenem","SDN","Sudan","Eastern Mediterranean Region",29,19,65.517241379
+"Urinary tract","Escherichia coli","Cefepime","SEN","Senegal","African Region",2244,875,38.992869875
+"Urinary tract","Escherichia coli","Cefotaxime","SEN","Senegal","African Region",2244,1015,45.231729055
+"Urinary tract","Escherichia coli","Ceftazidime","SEN","Senegal","African Region",2244,955,42.557932264
+"Urinary tract","Escherichia coli","Ceftriaxone","SEN","Senegal","African Region",2241,981,43.775100402
+"Urinary tract","Escherichia coli","Ciprofloxacin","SEN","Senegal","African Region",2244,1235,55.035650624
+"Urinary tract","Escherichia coli","Co-trimoxazole","SEN","Senegal","African Region",2242,1213,54.103479037
+"Urinary tract","Escherichia coli","Colistin","SEN","Senegal","African Region",2244,75,3.342245989
+"Urinary tract","Escherichia coli","Doripenem","SEN","Senegal","African Region",2100,135,6.428571429
+"Urinary tract","Escherichia coli","Ertapenem","SEN","Senegal","African Region",2243,127,5.662059741
+"Urinary tract","Escherichia coli","Imipenem","SEN","Senegal","African Region",2244,90,4.010695187
+"Urinary tract","Escherichia coli","Levofloxacin","SEN","Senegal","African Region",2244,1233,54.946524064
+"Urinary tract","Escherichia coli","Meropenem","SEN","Senegal","African Region",2233,68,3.045230631
+"Urinary tract","Escherichia coli","Cefepime","SGP","Singapore","Western Pacific Region",7302,1188,16.269515201
+"Urinary tract","Escherichia coli","Cefotaxime","SGP","Singapore","Western Pacific Region",4043,1006,24.882512985
+"Urinary tract","Escherichia coli","Ceftazidime","SGP","Singapore","Western Pacific Region",3264,699,21.415441176
+"Urinary tract","Escherichia coli","Ceftriaxone","SGP","Singapore","Western Pacific Region",3263,821,25.160894882
+"Urinary tract","Escherichia coli","Ciprofloxacin","SGP","Singapore","Western Pacific Region",7310,3205,43.844049248
+"Urinary tract","Escherichia coli","Co-trimoxazole","SGP","Singapore","Western Pacific Region",7303,2601,35.615500479
+"Urinary tract","Escherichia coli","Ertapenem","SGP","Singapore","Western Pacific Region",3264,21,0.643382353
+"Urinary tract","Escherichia coli","Meropenem","SGP","Singapore","Western Pacific Region",7309,22,0.300998769
+"Urinary tract","Escherichia coli","Cefepime","SLE","Sierra Leone","African Region",54,17,31.481481481
+"Urinary tract","Escherichia coli","Cefotaxime","SLE","Sierra Leone","African Region",54,32,59.259259259
+"Urinary tract","Escherichia coli","Ceftazidime","SLE","Sierra Leone","African Region",54,37,68.518518519
+"Urinary tract","Escherichia coli","Ciprofloxacin","SLE","Sierra Leone","African Region",54,34,62.962962963
+"Urinary tract","Escherichia coli","Co-trimoxazole","SLE","Sierra Leone","African Region",54,36,66.666666667
+"Urinary tract","Escherichia coli","Meropenem","SLE","Sierra Leone","African Region",54,11,20.37037037
+"Urinary tract","Escherichia coli","Cefotaxime","SWE","Sweden","European Region",37333,1765,4.727720783
+"Urinary tract","Escherichia coli","Ceftazidime","SWE","Sweden","European Region",37329,1507,4.037075732
+"Urinary tract","Escherichia coli","Ciprofloxacin","SWE","Sweden","European Region",223733,25509,11.401536653
+"Urinary tract","Escherichia coli","Co-trimoxazole","SWE","Sweden","European Region",223893,43929,19.620533022
+"Urinary tract","Escherichia coli","Imipenem","SWE","Sweden","European Region",18072,34,0.188136344
+"Urinary tract","Escherichia coli","Meropenem","SWE","Sweden","European Region",48040,28,0.058284763
+"Urinary tract","Escherichia coli","Cefepime","SWZ","Eswatini","African Region",166,39,23.493975904
+"Urinary tract","Escherichia coli","Cefotaxime","SWZ","Eswatini","African Region",119,24,20.168067227
+"Urinary tract","Escherichia coli","Ceftazidime","SWZ","Eswatini","African Region",168,20,11.904761905
+"Urinary tract","Escherichia coli","Ceftriaxone","SWZ","Eswatini","African Region",199,61,30.653266332
+"Urinary tract","Escherichia coli","Ciprofloxacin","SWZ","Eswatini","African Region",290,98,33.793103448
+"Urinary tract","Escherichia coli","Co-trimoxazole","SWZ","Eswatini","African Region",285,164,57.543859649
+"Urinary tract","Escherichia coli","Colistin","SWZ","Eswatini","African Region",91,18,19.78021978
+"Urinary tract","Escherichia coli","Ertapenem","SWZ","Eswatini","African Region",274,13,4.744525547
+"Urinary tract","Escherichia coli","Imipenem","SWZ","Eswatini","African Region",186,6,3.225806452
+"Urinary tract","Escherichia coli","Levofloxacin","SWZ","Eswatini","African Region",90,31,34.444444444
+"Urinary tract","Escherichia coli","Meropenem","SWZ","Eswatini","African Region",175,9,5.142857143
+"Urinary tract","Escherichia coli","Cefepime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",311,134,43.08681672
+"Urinary tract","Escherichia coli","Cefotaxime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",287,189,65.853658537
+"Urinary tract","Escherichia coli","Ceftazidime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",406,204,50.246305419
+"Urinary tract","Escherichia coli","Ceftriaxone","SYR","Syrian Arab Republic","Eastern Mediterranean Region",390,225,57.692307692
+"Urinary tract","Escherichia coli","Ciprofloxacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",438,213,48.630136986
+"Urinary tract","Escherichia coli","Co-trimoxazole","SYR","Syrian Arab Republic","Eastern Mediterranean Region",334,194,58.083832335
+"Urinary tract","Escherichia coli","Colistin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",187,8,4.278074866
+"Urinary tract","Escherichia coli","Doripenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",45,20,44.444444444
+"Urinary tract","Escherichia coli","Imipenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",322,35,10.869565217
+"Urinary tract","Escherichia coli","Levofloxacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",298,157,52.684563758
+"Urinary tract","Escherichia coli","Meropenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",289,27,9.342560554
+"Urinary tract","Escherichia coli","Imipenem","TGO","Togo","African Region",100,7,7
+"Urinary tract","Escherichia coli","Levofloxacin","TGO","Togo","African Region",64,38,59.375
+"Urinary tract","Escherichia coli","Cefepime","THA","Thailand","South-East Asia Region",20419,5555,27.205054116
+"Urinary tract","Escherichia coli","Cefotaxime","THA","Thailand","South-East Asia Region",12666,5716,45.128690984
+"Urinary tract","Escherichia coli","Ceftazidime","THA","Thailand","South-East Asia Region",25567,6511,25.466421559
+"Urinary tract","Escherichia coli","Ceftriaxone","THA","Thailand","South-East Asia Region",24347,10970,45.056885859
+"Urinary tract","Escherichia coli","Ciprofloxacin","THA","Thailand","South-East Asia Region",28693,17688,61.645697557
+"Urinary tract","Escherichia coli","Co-trimoxazole","THA","Thailand","South-East Asia Region",24532,13350,54.418718409
+"Urinary tract","Escherichia coli","Colistin","THA","Thailand","South-East Asia Region",17426,238,1.365775278
+"Urinary tract","Escherichia coli","Doripenem","THA","Thailand","South-East Asia Region",9083,288,3.17075856
+"Urinary tract","Escherichia coli","Ertapenem","THA","Thailand","South-East Asia Region",28674,1593,5.555555556
+"Urinary tract","Escherichia coli","Imipenem","THA","Thailand","South-East Asia Region",27260,1415,5.190755686
+"Urinary tract","Escherichia coli","Levofloxacin","THA","Thailand","South-East Asia Region",13842,8273,59.767374657
+"Urinary tract","Escherichia coli","Meropenem","THA","Thailand","South-East Asia Region",29229,1493,5.107940744
+"Urinary tract","Escherichia coli","Co-trimoxazole","TLS","Timor-Leste","South-East Asia Region",64,45,70.3125
+"Urinary tract","Escherichia coli","Meropenem","TLS","Timor-Leste","South-East Asia Region",29,6,20.689655172
+"Urinary tract","Escherichia coli","Cefepime","TTO","Trinidad and Tobago","Region of the Americas",24,16,66.666666667
+"Urinary tract","Escherichia coli","Ceftazidime","TTO","Trinidad and Tobago","Region of the Americas",291,29,9.965635739
+"Urinary tract","Escherichia coli","Ceftriaxone","TTO","Trinidad and Tobago","Region of the Americas",283,46,16.254416961
+"Urinary tract","Escherichia coli","Ciprofloxacin","TTO","Trinidad and Tobago","Region of the Americas",274,103,37.591240876
+"Urinary tract","Escherichia coli","Ertapenem","TTO","Trinidad and Tobago","Region of the Americas",30,9,30
+"Urinary tract","Escherichia coli","Meropenem","TTO","Trinidad and Tobago","Region of the Americas",33,5,15.151515152
+"Urinary tract","Escherichia coli","Cefepime","TUN","Tunisia","Eastern Mediterranean Region",4778,659,13.79238175
+"Urinary tract","Escherichia coli","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",5672,895,15.779266573
+"Urinary tract","Escherichia coli","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",5674,777,13.694043003
+"Urinary tract","Escherichia coli","Ciprofloxacin","TUN","Tunisia","Eastern Mediterranean Region",4835,1089,22.523267839
+"Urinary tract","Escherichia coli","Co-trimoxazole","TUN","Tunisia","Eastern Mediterranean Region",4299,1552,36.101418935
+"Urinary tract","Escherichia coli","Colistin","TUN","Tunisia","Eastern Mediterranean Region",1117,10,0.895255148
+"Urinary tract","Escherichia coli","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",5328,64,1.201201201
+"Urinary tract","Escherichia coli","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",5408,18,0.332840237
+"Urinary tract","Escherichia coli","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",4085,893,21.860465116
+"Urinary tract","Escherichia coli","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",1825,5,0.273972603
+"Urinary tract","Escherichia coli","Cefepime","TZA","United Republic of Tanzania","African Region",1354,731,53.988183161
+"Urinary tract","Escherichia coli","Cefotaxime","TZA","United Republic of Tanzania","African Region",500,329,65.8
+"Urinary tract","Escherichia coli","Ceftazidime","TZA","United Republic of Tanzania","African Region",1601,886,55.340412242
+"Urinary tract","Escherichia coli","Ceftriaxone","TZA","United Republic of Tanzania","African Region",1475,895,60.677966102
+"Urinary tract","Escherichia coli","Ciprofloxacin","TZA","United Republic of Tanzania","African Region",1251,817,65.307753797
+"Urinary tract","Escherichia coli","Co-trimoxazole","TZA","United Republic of Tanzania","African Region",1203,970,80.631753948
+"Urinary tract","Escherichia coli","Imipenem","TZA","United Republic of Tanzania","African Region",144,21,14.583333333
+"Urinary tract","Escherichia coli","Meropenem","TZA","United Republic of Tanzania","African Region",1535,102,6.64495114
+"Urinary tract","Escherichia coli","Cefepime","UGA","Uganda","African Region",151,99,65.562913907
+"Urinary tract","Escherichia coli","Cefotaxime","UGA","Uganda","African Region",23,13,56.52173913
+"Urinary tract","Escherichia coli","Ceftazidime","UGA","Uganda","African Region",75,51,68
+"Urinary tract","Escherichia coli","Ceftriaxone","UGA","Uganda","African Region",149,110,73.825503356
+"Urinary tract","Escherichia coli","Ciprofloxacin","UGA","Uganda","African Region",119,102,85.714285714
+"Urinary tract","Escherichia coli","Co-trimoxazole","UGA","Uganda","African Region",151,122,80.794701987
+"Urinary tract","Escherichia coli","Ertapenem","UGA","Uganda","African Region",135,12,8.888888889
+"Urinary tract","Escherichia coli","Imipenem","UGA","Uganda","African Region",151,9,5.960264901
+"Urinary tract","Escherichia coli","Levofloxacin","UGA","Uganda","African Region",67,64,95.52238806
+"Urinary tract","Escherichia coli","Meropenem","UGA","Uganda","African Region",128,9,7.03125
+"Urinary tract","Escherichia coli","Cefepime","VNM","Viet Nam","Western Pacific Region",10314,3737,36.232305604
+"Urinary tract","Escherichia coli","Cefotaxime","VNM","Viet Nam","Western Pacific Region",8970,5566,62.051282051
+"Urinary tract","Escherichia coli","Ceftazidime","VNM","Viet Nam","Western Pacific Region",9782,4549,46.503782458
+"Urinary tract","Escherichia coli","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",8824,5589,63.33862194
+"Urinary tract","Escherichia coli","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",12452,9281,74.534211372
+"Urinary tract","Escherichia coli","Co-trimoxazole","VNM","Viet Nam","Western Pacific Region",11749,8446,71.886969104
+"Urinary tract","Escherichia coli","Colistin","VNM","Viet Nam","Western Pacific Region",760,22,2.894736842
+"Urinary tract","Escherichia coli","Ertapenem","VNM","Viet Nam","Western Pacific Region",7809,786,10.065309259
+"Urinary tract","Escherichia coli","Imipenem","VNM","Viet Nam","Western Pacific Region",11299,772,6.83246305
+"Urinary tract","Escherichia coli","Levofloxacin","VNM","Viet Nam","Western Pacific Region",7478,5612,75.046803958
+"Urinary tract","Escherichia coli","Meropenem","VNM","Viet Nam","Western Pacific Region",10417,589,5.654219065
+"Urinary tract","Escherichia coli","Cefepime","YEM","Yemen","Eastern Mediterranean Region",412,254,61.650485437
+"Urinary tract","Escherichia coli","Cefotaxime","YEM","Yemen","Eastern Mediterranean Region",1257,935,74.383452665
+"Urinary tract","Escherichia coli","Ceftazidime","YEM","Yemen","Eastern Mediterranean Region",1215,1015,83.53909465
+"Urinary tract","Escherichia coli","Ceftriaxone","YEM","Yemen","Eastern Mediterranean Region",1023,814,79.569892473
+"Urinary tract","Escherichia coli","Ciprofloxacin","YEM","Yemen","Eastern Mediterranean Region",578,297,51.384083045
+"Urinary tract","Escherichia coli","Co-trimoxazole","YEM","Yemen","Eastern Mediterranean Region",722,399,55.263157895
+"Urinary tract","Escherichia coli","Colistin","YEM","Yemen","Eastern Mediterranean Region",284,33,11.61971831
+"Urinary tract","Escherichia coli","Ertapenem","YEM","Yemen","Eastern Mediterranean Region",147,23,15.646258503
+"Urinary tract","Escherichia coli","Imipenem","YEM","Yemen","Eastern Mediterranean Region",512,19,3.7109375
+"Urinary tract","Escherichia coli","Levofloxacin","YEM","Yemen","Eastern Mediterranean Region",815,359,44.049079755
+"Urinary tract","Escherichia coli","Meropenem","YEM","Yemen","Eastern Mediterranean Region",517,56,10.83172147
+"Urinary tract","Escherichia coli","Cefepime","ZAF","South Africa","African Region",25484,3233,12.686391461
+"Urinary tract","Escherichia coli","Cefotaxime","ZAF","South Africa","African Region",25780,5247,20.352986811
+"Urinary tract","Escherichia coli","Ceftazidime","ZAF","South Africa","African Region",25601,4126,16.116557947
+"Urinary tract","Escherichia coli","Ciprofloxacin","ZAF","South Africa","African Region",26192,7629,29.127214417
+"Urinary tract","Escherichia coli","Co-trimoxazole","ZAF","South Africa","African Region",26048,14982,57.516891892
+"Urinary tract","Escherichia coli","Ertapenem","ZAF","South Africa","African Region",25009,101,0.403854612
+"Urinary tract","Escherichia coli","Imipenem","ZAF","South Africa","African Region",25455,96,0.377136123
+"Urinary tract","Escherichia coli","Cefepime","ZMB","Zambia","African Region",254,120,47.244094488
+"Urinary tract","Escherichia coli","Cefotaxime","ZMB","Zambia","African Region",371,183,49.326145553
+"Urinary tract","Escherichia coli","Ceftazidime","ZMB","Zambia","African Region",378,171,45.238095238
+"Urinary tract","Escherichia coli","Ceftriaxone","ZMB","Zambia","African Region",482,226,46.887966805
+"Urinary tract","Escherichia coli","Ciprofloxacin","ZMB","Zambia","African Region",722,393,54.432132964
+"Urinary tract","Escherichia coli","Co-trimoxazole","ZMB","Zambia","African Region",364,273,75
+"Urinary tract","Escherichia coli","Ertapenem","ZMB","Zambia","African Region",217,13,5.99078341
+"Urinary tract","Escherichia coli","Imipenem","ZMB","Zambia","African Region",279,12,4.301075269
+"Urinary tract","Escherichia coli","Levofloxacin","ZMB","Zambia","African Region",183,72,39.344262295
+"Urinary tract","Escherichia coli","Meropenem","ZMB","Zambia","African Region",532,20,3.759398496
+"Urinary tract","Escherichia coli","Cefepime","ZWE","Zimbabwe","African Region",29,7,24.137931034
+"Urinary tract","Escherichia coli","Cefotaxime","ZWE","Zimbabwe","African Region",52,7,13.461538462
+"Urinary tract","Escherichia coli","Ceftriaxone","ZWE","Zimbabwe","African Region",35,8,22.857142857
+"Urinary tract","Escherichia coli","Ciprofloxacin","ZWE","Zimbabwe","African Region",60,6,10
+"Urinary tract","Escherichia coli","Ertapenem","ZWE","Zimbabwe","African Region",28,0,0
+"Urinary tract","Escherichia coli","Imipenem","ZWE","Zimbabwe","African Region",59,0,0
+"Urinary tract","Escherichia coli","Levofloxacin","ZWE","Zimbabwe","African Region",29,1,3.448275862
+"Urinary tract","Escherichia coli","Meropenem","ZWE","Zimbabwe","African Region",25,0,0

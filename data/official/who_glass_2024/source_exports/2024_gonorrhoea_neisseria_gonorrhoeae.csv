@@ -1,0 +1,165 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin",0,4.25566343,6,15.14084507,32,21,15086
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime",0,0,0,0.734019394,24.315068493,26,9137
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.545726216,14.876033058,36,17254
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin",36.923076923,60.036337209,72.086720867,83.470718232,100,36,15012
+"Gonorrhoea","Neisseria gonorrhoeae","Gentamicin",0,0,0,0,0,3,1616
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,5.555555556,16,9012
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin",2.777777778,4.25566343,4.761904762,15.14084507,20.774193548,5,7464
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime",0,0,0.774193548,1.511339324,4.248623131,7,4641
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.516129032,1.754385965,9,8009
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin",56.09929078,64.741641337,72.222222222,80.633802817,98.039215686,9,7472
+"Gonorrhoea","Neisseria gonorrhoeae","Gentamicin",NA,NA,NA,NA,NA,NA,NA
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0,4,5399
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","ARE","United Arab Emirates","Eastern Mediterranean Region",109,9,8.256880734
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","ARE","United Arab Emirates","Eastern Mediterranean Region",74,1,1.351351351
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",181,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",181,154,85.082872928
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","AUS","Australia","Western Pacific Region",6180,263,4.25566343
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","AUS","Australia","Western Pacific Region",6180,50,0.809061489
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","AUS","Australia","Western Pacific Region",5640,3164,56.09929078
+"Gonorrhoea","Neisseria gonorrhoeae","Gentamicin","AUS","Australia","Western Pacific Region",1096,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","AUS","Australia","Western Pacific Region",4465,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","AUT","Austria","European Region",329,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","AUT","Austria","European Region",329,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","AUT","Austria","European Region",329,213,64.741641337
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","BEL","Belgium","European Region",163,1,0.613496933
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","BEL","Belgium","European Region",163,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","BEL","Belgium","European Region",163,89,54.601226994
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","BHR","Bahrain","Eastern Mediterranean Region",21,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",26,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",26,15,57.692307692
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","CAN","Canada","Region of the Americas",1271,142,11.172305271
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","CAN","Canada","Region of the Americas",1271,54,4.248623131
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","CAN","Canada","Region of the Americas",1271,15,1.180173092
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","CAN","Canada","Region of the Americas",1271,936,73.642800944
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","CAN","Canada","Region of the Americas",1269,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","CHE","Switzerland","European Region",116,31,26.724137931
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","CHE","Switzerland","European Region",216,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","CHE","Switzerland","European Region",204,140,68.62745098
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","COL","Colombia","Region of the Americas",434,35,8.064516129
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","COL","Colombia","Region of the Americas",276,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","COL","Colombia","Region of the Americas",452,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","COL","Colombia","Region of the Americas",440,377,85.681818182
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","COL","Colombia","Region of the Americas",455,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","DEU","Germany","European Region",163,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","DEU","Germany","European Region",163,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","DEU","Germany","European Region",163,113,69.325153374
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","FRA","France","European Region",197,1,0.507614213
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","FRA","France","European Region",197,1,0.507614213
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","FRA","France","European Region",197,121,61.421319797
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","FRA","France","European Region",197,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2050,123,6
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2050,26,1.268292683
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2050,2,0.097560976
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","GRC","Greece","European Region",80,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","GRC","Greece","European Region",80,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","GRC","Greece","European Region",80,47,58.75
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","GRC","Greece","European Region",80,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","IRL","Ireland","European Region",115,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","IRL","Ireland","European Region",115,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","IRL","Ireland","European Region",115,59,51.304347826
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","IRL","Ireland","European Region",115,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","ISL","Iceland","European Region",57,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","ISL","Iceland","European Region",57,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","ISL","Iceland","European Region",57,45,78.947368421
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","ITA","Italy","European Region",82,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","ITA","Italy","European Region",82,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","ITA","Italy","European Region",82,59,71.951219512
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","ITA","Italy","European Region",82,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","JPN","Japan","Western Pacific Region",788,150,19.035532995
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","JPN","Japan","Western Pacific Region",584,142,24.315068493
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","JPN","Japan","Western Pacific Region",788,5,0.634517766
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","JPN","Japan","Western Pacific Region",788,684,86.802030457
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","JPN","Japan","Western Pacific Region",788,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",17,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",21,16,76.19047619
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","LUX","Luxembourg","European Region",57,1,1.754385965
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","LUX","Luxembourg","European Region",57,1,1.754385965
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","LUX","Luxembourg","European Region",57,38,66.666666667
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","LUX","Luxembourg","European Region",57,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","MDG","Madagascar","African Region",44,44,100
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","MLT","Malta","European Region",36,1,2.777777778
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","MLT","Malta","European Region",33,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","MLT","Malta","European Region",36,26,72.222222222
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","MLT","Malta","European Region",36,2,5.555555556
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","MUS","Mauritius","African Region",102,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","MUS","Mauritius","African Region",102,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","MUS","Mauritius","African Region",102,100,98.039215686
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","MUS","Mauritius","African Region",102,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","MYS","Malaysia","Western Pacific Region",79,6,7.594936709
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","MYS","Malaysia","Western Pacific Region",453,11,2.428256071
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",375,311,82.933333333
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","MYS","Malaysia","Western Pacific Region",12,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","NLD","Netherlands (Kingdom of the)","European Region",51,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","NLD","Netherlands (Kingdom of the)","European Region",74,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","NLD","Netherlands (Kingdom of the)","European Region",74,33,44.594594595
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","NOR","Norway","European Region",775,161,20.774193548
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","NOR","Norway","European Region",775,6,0.774193548
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","NOR","Norway","European Region",775,4,0.516129032
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","NOR","Norway","European Region",775,442,57.032258065
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","NOR","Norway","European Region",775,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","NPL","Nepal","South-East Asia Region",25,8,32
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","NPL","Nepal","South-East Asia Region",37,3,8.108108108
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","NPL","Nepal","South-East Asia Region",39,32,82.051282051
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",39,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","OMN","Oman","Eastern Mediterranean Region",39,37,94.871794872
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","PAK","Pakistan","Eastern Mediterranean Region",14,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","PAK","Pakistan","Eastern Mediterranean Region",13,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",10,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",14,9,64.285714286
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","PHL","Philippines","Western Pacific Region",114,6,5.263157895
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","PHL","Philippines","Western Pacific Region",77,7,9.090909091
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","PHL","Philippines","Western Pacific Region",79,6,7.594936709
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","PHL","Philippines","Western Pacific Region",119,105,88.235294118
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","PHL","Philippines","Western Pacific Region",61,2,3.278688525
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","POL","Poland","European Region",16,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","POL","Poland","European Region",16,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","POL","Poland","European Region",16,9,56.25
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","QAT","Qatar","Eastern Mediterranean Region",189,9,4.761904762
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","QAT","Qatar","Eastern Mediterranean Region",82,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",192,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",192,156,81.25
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",22,17,77.272727273
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","SGP","Singapore","Western Pacific Region",284,43,15.14084507
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","SGP","Singapore","Western Pacific Region",284,1,0.352112676
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","SGP","Singapore","Western Pacific Region",284,229,80.633802817
+"Gonorrhoea","Neisseria gonorrhoeae","Gentamicin","SGP","Singapore","Western Pacific Region",284,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","SGP","Singapore","Western Pacific Region",284,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","SWE","Sweden","European Region",118,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","SWE","Sweden","European Region",118,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","SWE","Sweden","European Region",118,76,64.406779661
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","THA","Thailand","South-East Asia Region",218,13,5.963302752
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","THA","Thailand","South-East Asia Region",218,1,0.458715596
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","THA","Thailand","South-East Asia Region",310,4,1.290322581
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","THA","Thailand","South-East Asia Region",332,294,88.554216867
+"Gonorrhoea","Neisseria gonorrhoeae","Spectinomycin","THA","Thailand","South-East Asia Region",234,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","USA","United States of America","Region of the Americas",1820,96,5.274725275
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","USA","United States of America","Region of the Americas",1820,9,0.494505495
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","USA","United States of America","Region of the Americas",1820,2,0.10989011
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","USA","United States of America","Region of the Americas",1820,672,36.923076923
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","VNM","Viet Nam","Western Pacific Region",197,34,17.258883249
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",121,18,14.876033058
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",668,644,96.407185629
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","ZAF","South Africa","African Region",236,10,4.237288136
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","ZAF","South Africa","African Region",236,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","ZAF","South Africa","African Region",236,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Gentamicin","ZAF","South Africa","African Region",236,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Azithromycin","ZWE","Zimbabwe","African Region",130,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Cefixime","ZWE","Zimbabwe","African Region",131,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ceftriaxone","ZWE","Zimbabwe","African Region",131,0,0
+"Gonorrhoea","Neisseria gonorrhoeae","Ciprofloxacin","ZWE","Zimbabwe","African Region",129,78,60.465116279

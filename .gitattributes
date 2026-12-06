@@ -1,0 +1,2 @@
+# Preserve the source download bytes and their SHA-256 hashes exactly.
+data/official/who_glass_2024/source_exports/*.csv -text

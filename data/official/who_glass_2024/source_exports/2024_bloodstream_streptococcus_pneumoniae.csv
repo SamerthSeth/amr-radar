@@ -1,0 +1,242 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime",0,0,0,1.55707196,40.476190476,44,16199
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone",0,0,0.148148148,1.545031056,17.073170732,51,22867
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole",5.867014342,21.494252874,35.384615385,53.658008658,86.363636364,35,9661
+"Bloodstream","Streptococcus pneumoniae","Oxacillin",0,9.090909091,18.181818182,40,92.857142857,29,5300
+"Bloodstream","Streptococcus pneumoniae","Penicillin G",0,0.988330555,3.360502452,25.089712919,88.888888889,58,30539
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime",0,0,0,0.199194501,1.538461538,11,7258
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone",0,0,0.028628686,0.276243094,5.263157895,13,12106
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole",5.867014342,11.764705882,16.576009161,26.435935199,39.833641405,9,7851
+"Bloodstream","Streptococcus pneumoniae","Oxacillin",5.422993492,6.237300115,7.174887892,8.852655225,22.68907563,7,3478
+"Bloodstream","Streptococcus pneumoniae","Penicillin G",0,0.197472354,0.980392157,2.355562935,20.343839542,15,18917
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",141,2,1.418439716
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",230,1,0.434782609
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","ARE","United Arab Emirates","Eastern Mediterranean Region",260,92,35.384615385
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","ARE","United Arab Emirates","Eastern Mediterranean Region",20,8,40
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","ARE","United Arab Emirates","Eastern Mediterranean Region",250,6,2.4
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","AUS","Australia","Western Pacific Region",408,1,0.245098039
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","AUS","Australia","Western Pacific Region",965,3,0.310880829
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","AUS","Australia","Western Pacific Region",491,65,13.238289206
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","AUS","Australia","Western Pacific Region",1136,12,1.056338028
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","AUT","Austria","European Region",490,2,0.408163265
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","AUT","Austria","European Region",362,1,0.276243094
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","AUT","Austria","European Region",182,7,3.846153846
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","AUT","Austria","European Region",634,14,2.208201893
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","BEL","Belgium","European Region",487,1,0.205338809
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","BEL","Belgium","European Region",675,1,0.148148148
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","BEL","Belgium","European Region",291,36,12.371134021
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BEL","Belgium","European Region",816,8,0.980392157
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","BEN","Benin","African Region",15,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","BEN","Benin","African Region",19,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BEN","Benin","African Region",12,6,50
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","BHR","Bahrain","Eastern Mediterranean Region",15,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","BHR","Bahrain","Eastern Mediterranean Region",10,2,20
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BHR","Bahrain","Eastern Mediterranean Region",13,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","BIH","Bosnia and Herzegovina","European Region",22,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","BIH","Bosnia and Herzegovina","European Region",32,1,3.125
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","BIH","Bosnia and Herzegovina","European Region",33,13,39.393939394
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BIH","Bosnia and Herzegovina","European Region",33,13,39.393939394
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","BRA","Brazil","Region of the Americas",56,1,1.785714286
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","BRA","Brazil","Region of the Americas",66,35,53.03030303
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BRA","Brazil","Region of the Americas",59,12,20.338983051
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","BRN","Brunei Darussalam","Western Pacific Region",16,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","BRN","Brunei Darussalam","Western Pacific Region",16,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","BRN","Brunei Darussalam","Western Pacific Region",17,2,11.764705882
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","BRN","Brunei Darussalam","Western Pacific Region",15,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","BTN","Bhutan","South-East Asia Region",11,7,63.636363636
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","CAN","Canada","Region of the Americas",3493,1,0.028628686
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","CAN","Canada","Region of the Americas",3493,579,16.576009161
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","CAN","Canada","Region of the Americas",3493,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","CHE","Switzerland","European Region",669,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","CHE","Switzerland","European Region",767,45,5.867014342
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","CHE","Switzerland","European Region",317,25,7.886435331
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","CHE","Switzerland","European Region",1175,40,3.404255319
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","COL","Colombia","Region of the Americas",609,10,1.642036125
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","COL","Colombia","Region of the Americas",1040,28,2.692307692
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","COL","Colombia","Region of the Americas",1358,359,26.435935199
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","COL","Colombia","Region of the Americas",1169,19,1.625320787
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","CYP","Cyprus","European Region",17,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","CYP","Cyprus","European Region",14,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","CZE","Czechia","European Region",434,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","CZE","Czechia","European Region",461,25,5.422993492
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","CZE","Czechia","European Region",437,5,1.14416476
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","DEU","Germany","European Region",4144,8,0.193050193
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","DEU","Germany","European Region",4084,7,0.171400588
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","DEU","Germany","European Region",5143,80,1.555512347
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","DNK","Denmark","European Region",56,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","DNK","Denmark","European Region",343,22,6.413994169
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","DNK","Denmark","European Region",563,3,0.53285968
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","EST","Estonia","European Region",122,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","EST","Estonia","European Region",45,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","EST","Estonia","European Region",11,2,18.181818182
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","EST","Estonia","European Region",159,1,0.628930818
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","FIN","Finland","European Region",142,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","FIN","Finland","European Region",296,18,6.081081081
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","FIN","Finland","European Region",276,14,5.072463768
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","FRA","France","European Region",730,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","FRA","France","European Region",730,22,3.01369863
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1285,4,0.311284047
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1870,9,0.481283422
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",427,40,9.367681499
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",4275,107,2.502923977
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","GEO","Georgia","European Region",10,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","GEO","Georgia","European Region",33,2,6.060606061
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","GEO","Georgia","European Region",19,2,10.526315789
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","GEO","Georgia","European Region",11,1,9.090909091
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","GHA","Ghana","African Region",11,8,72.727272727
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","GRC","Greece","European Region",48,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","GRC","Greece","European Region",42,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","GRC","Greece","European Region",46,2,4.347826087
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",62,1,1.612903226
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",42,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","HKG","China, Hong Kong SAR","Western Pacific Region",65,27,41.538461538
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","HKG","China, Hong Kong SAR","Western Pacific Region",69,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","HRV","Croatia","European Region",96,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","HRV","Croatia","European Region",119,27,22.68907563
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","HRV","Croatia","European Region",93,1,1.075268817
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","IDN","Indonesia","Western Pacific Region",33,3,9.090909091
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","IDN","Indonesia","Western Pacific Region",34,1,2.941176471
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","IDN","Indonesia","Western Pacific Region",42,19,45.238095238
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","IDN","Indonesia","Western Pacific Region",12,5,41.666666667
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","IRL","Ireland","European Region",325,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","IRL","Ireland","European Region",233,1,0.429184549
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","IRL","Ireland","European Region",94,24,25.531914894
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","IRL","Ireland","European Region",349,71,20.343839542
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",12,8,66.666666667
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",11,6,54.545454545
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","ISL","Iceland","European Region",34,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","ISL","Iceland","European Region",35,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","ITA","Italy","European Region",1570,14,0.891719745
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","ITA","Italy","European Region",1403,15,1.069137562
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","ITA","Italy","European Region",1289,42,3.258339798
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",53,7,13.20754717
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",41,7,17.073170732
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","JOR","Jordan","Eastern Mediterranean Region",26,9,34.615384615
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","JOR","Jordan","Eastern Mediterranean Region",14,13,92.857142857
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","JOR","Jordan","Eastern Mediterranean Region",57,18,31.578947368
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","JPN","Japan","Western Pacific Region",2265,12,0.529801325
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","JPN","Japan","Western Pacific Region",2441,13,0.532568619
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","JPN","Japan","Western Pacific Region",2515,7,0.27833002
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","KHM","Cambodia","Western Pacific Region",74,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","KHM","Cambodia","Western Pacific Region",35,19,54.285714286
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","KHM","Cambodia","Western Pacific Region",37,11,29.72972973
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",42,17,40.476190476
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","KOR","Republic of Korea","Western Pacific Region",42,7,16.666666667
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","KOR","Republic of Korea","Western Pacific Region",67,26,38.805970149
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","KOR","Republic of Korea","Western Pacific Region",27,22,81.481481481
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","KOR","Republic of Korea","Western Pacific Region",27,24,88.888888889
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",76,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",74,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","KWT","Kuwait","Eastern Mediterranean Region",44,14,31.818181818
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","KWT","Kuwait","Eastern Mediterranean Region",52,3,5.769230769
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",11,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","LAO","Lao People's Democratic Republic","Western Pacific Region",16,9,56.25
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","LAO","Lao People's Democratic Republic","Western Pacific Region",16,10,62.5
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","LAO","Lao People's Democratic Republic","Western Pacific Region",16,9,56.25
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",50,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","LKA","Sri Lanka","South-East Asia Region",18,16,88.888888889
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","LKA","Sri Lanka","South-East Asia Region",20,16,80
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","LTU","Lithuania","European Region",54,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","LTU","Lithuania","European Region",80,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","LTU","Lithuania","European Region",208,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","LUX","Luxembourg","European Region",29,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","LUX","Luxembourg","European Region",16,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","LUX","Luxembourg","European Region",31,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","LVA","Latvia","European Region",65,1,1.538461538
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","LVA","Latvia","European Region",41,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","LVA","Latvia","European Region",41,0,0
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","LVA","Latvia","European Region",41,0,0
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",13,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",13,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","MAR","Morocco","Eastern Mediterranean Region",15,1,6.666666667
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","MAR","Morocco","Eastern Mediterranean Region",12,3,25
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","MAR","Morocco","Eastern Mediterranean Region",15,4,26.666666667
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","MLI","Mali","African Region",21,14,66.666666667
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","MLT","Malta","European Region",19,1,5.263157895
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","MLT","Malta","European Region",24,2,8.333333333
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","MYS","Malaysia","Western Pacific Region",50,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","MYS","Malaysia","Western Pacific Region",211,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","MYS","Malaysia","Western Pacific Region",306,73,23.85620915
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","MYS","Malaysia","Western Pacific Region",119,30,25.210084034
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","MYS","Malaysia","Western Pacific Region",312,25,8.012820513
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","NLD","Netherlands (Kingdom of the)","European Region",758,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","NLD","Netherlands (Kingdom of the)","European Region",1418,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","NLD","Netherlands (Kingdom of the)","European Region",892,64,7.174887892
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","NLD","Netherlands (Kingdom of the)","European Region",761,9,1.182654402
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","NOR","Norway","European Region",388,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","NOR","Norway","European Region",90,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","NOR","Norway","European Region",297,18,6.060606061
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","NOR","Norway","European Region",494,5,1.012145749
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","NPL","Nepal","South-East Asia Region",22,19,86.363636364
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","NPL","Nepal","South-East Asia Region",20,10,50
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","NPL","Nepal","South-East Asia Region",24,12,50
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","OMN","Oman","Eastern Mediterranean Region",39,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",98,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","OMN","Oman","Eastern Mediterranean Region",87,20,22.988505747
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","OMN","Oman","Eastern Mediterranean Region",94,37,39.361702128
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",168,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","PAK","Pakistan","Eastern Mediterranean Region",73,58,79.452054795
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","PAK","Pakistan","Eastern Mediterranean Region",126,67,53.174603175
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","PHL","Philippines","Western Pacific Region",82,1,1.219512195
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","PHL","Philippines","Western Pacific Region",118,23,19.491525424
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","PHL","Philippines","Western Pacific Region",91,7,7.692307692
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","PNG","Papua New Guinea","Western Pacific Region",12,6,50
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","POL","Poland","European Region",387,2,0.516795866
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","POL","Poland","European Region",475,2,0.421052632
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","POL","Poland","European Region",217,30,13.824884793
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","POL","Poland","European Region",545,15,2.752293578
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",31,1,3.225806452
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",30,1,3.333333333
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",29,8,27.586206897
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",22,5,22.727272727
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",20,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",93,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","QAT","Qatar","Eastern Mediterranean Region",33,15,45.454545455
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","QAT","Qatar","Eastern Mediterranean Region",89,33,37.078651685
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","RUS","Russian Federation","European Region",58,3,5.172413793
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","RUS","Russian Federation","European Region",57,2,3.50877193
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","RUS","Russian Federation","European Region",35,7,20
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","RUS","Russian Federation","European Region",55,3,5.454545455
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",21,2,9.523809524
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",24,2,8.333333333
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","SAU","Saudi Arabia","Eastern Mediterranean Region",16,5,31.25
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","SAU","Saudi Arabia","Eastern Mediterranean Region",21,3,14.285714286
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","SGP","Singapore","Western Pacific Region",24,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","SGP","Singapore","Western Pacific Region",14,6,42.857142857
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","SGP","Singapore","Western Pacific Region",16,0,0
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","SWE","Sweden","European Region",1049,103,9.818875119
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","SWE","Sweden","European Region",1266,5,0.394944708
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","THA","Thailand","South-East Asia Region",551,10,1.814882033
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","THA","Thailand","South-East Asia Region",460,6,1.304347826
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","THA","Thailand","South-East Asia Region",643,249,38.724727838
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","THA","Thailand","South-East Asia Region",141,14,9.929078014
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","THA","Thailand","South-East Asia Region",603,20,3.316749585
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",13,0,0
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","TUN","Tunisia","Eastern Mediterranean Region",16,4,25
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","TUN","Tunisia","Eastern Mediterranean Region",14,2,14.285714286
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","TUR","Türkiye","European Region",183,5,2.732240437
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","TUR","Türkiye","European Region",131,5,3.816793893
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","TUR","Türkiye","European Region",228,59,25.877192982
+"Bloodstream","Streptococcus pneumoniae","Oxacillin","UKR","Ukraine","European Region",67,7,10.447761194
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","VNM","Viet Nam","Western Pacific Region",60,6,10
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",74,4,5.405405405
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","VNM","Viet Nam","Western Pacific Region",82,53,64.634146341
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","VNM","Viet Nam","Western Pacific Region",71,3,4.225352113
+"Bloodstream","Streptococcus pneumoniae","Cefotaxime","ZAF","South Africa","African Region",10,0,0
+"Bloodstream","Streptococcus pneumoniae","Ceftriaxone","ZAF","South Africa","African Region",909,4,0.440044004
+"Bloodstream","Streptococcus pneumoniae","Co-trimoxazole","ZAF","South Africa","African Region",1082,431,39.833641405
+"Bloodstream","Streptococcus pneumoniae","Penicillin G","ZAF","South Africa","African Region",370,124,33.513513514

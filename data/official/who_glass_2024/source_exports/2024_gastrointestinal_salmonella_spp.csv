@@ -1,0 +1,340 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gastrointestinal","Salmonella spp.","Cefotaxime",0,0.791677488,2.273901809,12.316176471,84,46,12889
+"Gastrointestinal","Salmonella spp.","Ceftazidime",0,0.543478261,1.678657074,6.464562569,81.666666667,39,14372
+"Gastrointestinal","Salmonella spp.","Ceftriaxone",0,2.435713739,6.655215762,12.053571429,61.403508772,36,18105
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin",0,7.405133331,16.745283019,27.14987715,96.96969697,63,35574
+"Gastrointestinal","Salmonella spp.","Doripenem",0,0,0,0,0,1,124
+"Gastrointestinal","Salmonella spp.","Ertapenem",0,0,0,0.434408602,20,24,5006
+"Gastrointestinal","Salmonella spp.","Imipenem",0,0,0,2.083333333,40,33,3456
+"Gastrointestinal","Salmonella spp.","Levofloxacin",0,3.304794521,9.773846843,22.545454545,40,18,1462
+"Gastrointestinal","Salmonella spp.","Meropenem",0,0,0,0,27.272727273,47,21517
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gastrointestinal","Salmonella spp.","Cefotaxime",0,0.542743831,0.772488666,1.327799559,3.973509934,12,4263
+"Gastrointestinal","Salmonella spp.","Ceftazidime",0,0.133749443,0.679347826,1.389189607,1.678657074,10,5206
+"Gastrointestinal","Salmonella spp.","Ceftriaxone",0,2.173913043,3.668639053,6.981317601,11.904761905,9,15049
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin",1.840490798,6.962755461,12.146239872,17.058962264,33.502835908,16,17964
+"Gastrointestinal","Salmonella spp.","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Gastrointestinal","Salmonella spp.","Ertapenem",0,0,0,0.261172374,0.537634409,6,3173
+"Gastrointestinal","Salmonella spp.","Imipenem",0,0,0,0.514719369,1.265822785,8,1736
+"Gastrointestinal","Salmonella spp.","Levofloxacin",0.36101083,2.739726027,5,5.911330049,13.675213675,5,843
+"Gastrointestinal","Salmonella spp.","Meropenem",0,0,0,0,1.730769231,12,10847
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Gastrointestinal","Salmonella spp.","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",453,18,3.973509934
+"Gastrointestinal","Salmonella spp.","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",502,16,3.187250996
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",845,31,3.668639053
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",1285,96,7.470817121
+"Gastrointestinal","Salmonella spp.","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",717,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",752,3,0.39893617
+"Gastrointestinal","Salmonella spp.","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",203,12,5.911330049
+"Gastrointestinal","Salmonella spp.","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",758,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","ARG","Argentina","Region of the Americas",90,2,2.222222222
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","ARG","Argentina","Region of the Americas",775,16,2.064516129
+"Gastrointestinal","Salmonella spp.","Meropenem","ARG","Argentina","Region of the Americas",157,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","AUS","Australia","Western Pacific Region",142,3,2.112676056
+"Gastrointestinal","Salmonella spp.","Ceftazidime","AUS","Australia","Western Pacific Region",2243,12,0.534997771
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","AUS","Australia","Western Pacific Region",2564,27,1.053042122
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","AUS","Australia","Western Pacific Region",2597,161,6.199460916
+"Gastrointestinal","Salmonella spp.","Ertapenem","AUS","Australia","Western Pacific Region",1723,6,0.348229832
+"Gastrointestinal","Salmonella spp.","Meropenem","AUS","Australia","Western Pacific Region",2386,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","AUT","Austria","European Region",918,18,1.960784314
+"Gastrointestinal","Salmonella spp.","Ceftazidime","AUT","Austria","European Region",918,15,1.633986928
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","AUT","Austria","European Region",918,170,18.518518519
+"Gastrointestinal","Salmonella spp.","Meropenem","AUT","Austria","European Region",918,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","BEL","Belgium","European Region",381,11,2.887139108
+"Gastrointestinal","Salmonella spp.","Ceftazidime","BEL","Belgium","European Region",381,9,2.362204724
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","BEL","Belgium","European Region",381,126,33.070866142
+"Gastrointestinal","Salmonella spp.","Meropenem","BEL","Belgium","European Region",381,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","BFA","Burkina Faso","African Region",14,1,7.142857143
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","BFA","Burkina Faso","African Region",28,1,3.571428571
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","BFA","Burkina Faso","African Region",19,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","BFA","Burkina Faso","African Region",12,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","BGD","Bangladesh","South-East Asia Region",14,3,21.428571429
+"Gastrointestinal","Salmonella spp.","Ceftazidime","BHR","Bahrain","Eastern Mediterranean Region",43,3,6.976744186
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",525,29,5.523809524
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",526,14,2.661596958
+"Gastrointestinal","Salmonella spp.","Ertapenem","BHR","Bahrain","Eastern Mediterranean Region",10,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",116,1,0.862068966
+"Gastrointestinal","Salmonella spp.","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",146,4,2.739726027
+"Gastrointestinal","Salmonella spp.","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",126,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","BTN","Bhutan","South-East Asia Region",38,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","BTN","Bhutan","South-East Asia Region",35,13,37.142857143
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","CAN","Canada","Region of the Americas",5113,129,2.522980638
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","CAN","Canada","Region of the Americas",5113,1713,33.502835908
+"Gastrointestinal","Salmonella spp.","Meropenem","CAN","Canada","Region of the Americas",5113,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","CHE","Switzerland","European Region",368,2,0.543478261
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","CHE","Switzerland","European Region",567,8,1.410934744
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","CHE","Switzerland","European Region",690,86,12.463768116
+"Gastrointestinal","Salmonella spp.","Ertapenem","CHE","Switzerland","European Region",315,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","CHE","Switzerland","European Region",74,2,2.702702703
+"Gastrointestinal","Salmonella spp.","Meropenem","CHE","Switzerland","European Region",272,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","CMR","Cameroon","African Region",50,42,84
+"Gastrointestinal","Salmonella spp.","Ceftazidime","CMR","Cameroon","African Region",60,49,81.666666667
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","CMR","Cameroon","African Region",57,35,61.403508772
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","CMR","Cameroon","African Region",71,14,19.718309859
+"Gastrointestinal","Salmonella spp.","Imipenem","CMR","Cameroon","African Region",16,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","CMR","Cameroon","African Region",15,4,26.666666667
+"Gastrointestinal","Salmonella spp.","Cefotaxime","CYP","Cyprus","European Region",103,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","CYP","Cyprus","European Region",146,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","CYP","Cyprus","European Region",150,27,18
+"Gastrointestinal","Salmonella spp.","Meropenem","CYP","Cyprus","European Region",147,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","CZE","Czechia","European Region",160,5,3.125
+"Gastrointestinal","Salmonella spp.","Ceftazidime","CZE","Czechia","European Region",160,4,2.5
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","CZE","Czechia","European Region",160,45,28.125
+"Gastrointestinal","Salmonella spp.","Meropenem","CZE","Czechia","European Region",160,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","DEU","Germany","European Region",2308,42,1.819757366
+"Gastrointestinal","Salmonella spp.","Ceftazidime","DEU","Germany","European Region",2308,33,1.429809359
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","DEU","Germany","European Region",2307,238,10.316428262
+"Gastrointestinal","Salmonella spp.","Meropenem","DEU","Germany","European Region",2303,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","EGY","Egypt","Eastern Mediterranean Region",14,11,78.571428571
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","EGY","Egypt","Eastern Mediterranean Region",14,12,85.714285714
+"Gastrointestinal","Salmonella spp.","Ertapenem","EGY","Egypt","Eastern Mediterranean Region",12,1,8.333333333
+"Gastrointestinal","Salmonella spp.","Imipenem","EGY","Egypt","Eastern Mediterranean Region",10,4,40
+"Gastrointestinal","Salmonella spp.","Cefotaxime","EST","Estonia","European Region",132,1,0.757575758
+"Gastrointestinal","Salmonella spp.","Ceftazidime","EST","Estonia","European Region",132,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","EST","Estonia","European Region",132,31,23.484848485
+"Gastrointestinal","Salmonella spp.","Meropenem","EST","Estonia","European Region",132,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","FIN","Finland","European Region",67,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","FIN","Finland","European Region",67,11,16.417910448
+"Gastrointestinal","Salmonella spp.","Meropenem","FIN","Finland","European Region",67,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","FRA","France","European Region",1243,10,0.804505229
+"Gastrointestinal","Salmonella spp.","Ceftazidime","FRA","France","European Region",1243,10,0.804505229
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","FRA","France","European Region",1243,265,21.319388576
+"Gastrointestinal","Salmonella spp.","Meropenem","FRA","France","European Region",1243,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","GAB","Gabon","African Region",14,5,35.714285714
+"Gastrointestinal","Salmonella spp.","Ceftazidime","GAB","Gabon","African Region",14,2,14.285714286
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","GAB","Gabon","African Region",14,4,28.571428571
+"Gastrointestinal","Salmonella spp.","Imipenem","GAB","Gabon","African Region",15,5,33.333333333
+"Gastrointestinal","Salmonella spp.","Levofloxacin","GAB","Gabon","African Region",10,4,40
+"Gastrointestinal","Salmonella spp.","Meropenem","GAB","Gabon","African Region",11,3,27.272727273
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",4087,846,20.69977979
+"Gastrointestinal","Salmonella spp.","Cefotaxime","GEO","Georgia","European Region",37,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","GEO","Georgia","European Region",46,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","GEO","Georgia","European Region",56,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","GEO","Georgia","European Region",11,1,9.090909091
+"Gastrointestinal","Salmonella spp.","Ertapenem","GEO","Georgia","European Region",36,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","GEO","Georgia","European Region",44,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","GEO","Georgia","European Region",38,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","GEO","Georgia","European Region",53,1,1.886792453
+"Gastrointestinal","Salmonella spp.","Cefotaxime","GIN","Guinea","African Region",12,5,41.666666667
+"Gastrointestinal","Salmonella spp.","Ceftazidime","GIN","Guinea","African Region",12,5,41.666666667
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","GIN","Guinea","African Region",10,4,40
+"Gastrointestinal","Salmonella spp.","Imipenem","GIN","Guinea","African Region",12,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","GRC","Greece","European Region",399,3,0.751879699
+"Gastrointestinal","Salmonella spp.","Ceftazidime","GRC","Greece","European Region",399,1,0.250626566
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","GRC","Greece","European Region",399,80,20.050125313
+"Gastrointestinal","Salmonella spp.","Meropenem","GRC","Greece","European Region",399,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",204,24,11.764705882
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",2034,142,6.981317601
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",2139,69,3.225806452
+"Gastrointestinal","Salmonella spp.","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",141,9,6.382978723
+"Gastrointestinal","Salmonella spp.","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",36,7,19.444444444
+"Gastrointestinal","Salmonella spp.","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",520,9,1.730769231
+"Gastrointestinal","Salmonella spp.","Cefotaxime","HRV","Croatia","European Region",102,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","HRV","Croatia","European Region",305,4,1.31147541
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","HRV","Croatia","European Region",327,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","HRV","Croatia","European Region",326,6,1.840490798
+"Gastrointestinal","Salmonella spp.","Imipenem","HRV","Croatia","European Region",51,1,1.960784314
+"Gastrointestinal","Salmonella spp.","Levofloxacin","HRV","Croatia","European Region",277,1,0.36101083
+"Gastrointestinal","Salmonella spp.","Meropenem","HRV","Croatia","European Region",50,1,2
+"Gastrointestinal","Salmonella spp.","Ceftazidime","IDN","Indonesia","Western Pacific Region",23,9,39.130434783
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","IDN","Indonesia","Western Pacific Region",21,9,42.857142857
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",11,3,27.272727273
+"Gastrointestinal","Salmonella spp.","Ertapenem","IDN","Indonesia","Western Pacific Region",15,3,20
+"Gastrointestinal","Salmonella spp.","Levofloxacin","IDN","Indonesia","Western Pacific Region",14,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","IDN","Indonesia","Western Pacific Region",23,2,8.695652174
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",10,5,50
+"Gastrointestinal","Salmonella spp.","Cefotaxime","ITA","Italy","European Region",1036,18,1.737451737
+"Gastrointestinal","Salmonella spp.","Ceftazidime","ITA","Italy","European Region",1035,12,1.15942029
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","ITA","Italy","European Region",1034,168,16.247582205
+"Gastrointestinal","Salmonella spp.","Meropenem","ITA","Italy","European Region",1035,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",15,4,26.666666667
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",20,5,25
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","JOR","Jordan","Eastern Mediterranean Region",39,12,30.769230769
+"Gastrointestinal","Salmonella spp.","Imipenem","JOR","Jordan","Eastern Mediterranean Region",12,1,8.333333333
+"Gastrointestinal","Salmonella spp.","Levofloxacin","JOR","Jordan","Eastern Mediterranean Region",22,3,13.636363636
+"Gastrointestinal","Salmonella spp.","Meropenem","JOR","Jordan","Eastern Mediterranean Region",10,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","JPN","Japan","Western Pacific Region",103,1,0.970873786
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","JPN","Japan","Western Pacific Region",103,1,0.970873786
+"Gastrointestinal","Salmonella spp.","Imipenem","JPN","Japan","Western Pacific Region",102,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","JPN","Japan","Western Pacific Region",103,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","KEN","Kenya","African Region",31,1,3.225806452
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","KEN","Kenya","African Region",32,1,3.125
+"Gastrointestinal","Salmonella spp.","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",88,11,12.5
+"Gastrointestinal","Salmonella spp.","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",88,4,4.545454545
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","KOR","Republic of Korea","Western Pacific Region",88,11,12.5
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",517,26,5.02901354
+"Gastrointestinal","Salmonella spp.","Imipenem","KOR","Republic of Korea","Western Pacific Region",88,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",169,15,8.875739645
+"Gastrointestinal","Salmonella spp.","Ceftazidime","KWT","Kuwait","Eastern Mediterranean Region",76,2,2.631578947
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",312,18,5.769230769
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",315,60,19.047619048
+"Gastrointestinal","Salmonella spp.","Ertapenem","KWT","Kuwait","Eastern Mediterranean Region",38,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",79,1,1.265822785
+"Gastrointestinal","Salmonella spp.","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",223,1,0.448430493
+"Gastrointestinal","Salmonella spp.","Ceftazidime","LAO","Lao People's Democratic Republic","Western Pacific Region",25,1,4
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",79,5,6.329113924
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",42,17,40.476190476
+"Gastrointestinal","Salmonella spp.","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",25,1,4
+"Gastrointestinal","Salmonella spp.","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",25,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","LBN","Lebanon","Eastern Mediterranean Region",17,2,11.764705882
+"Gastrointestinal","Salmonella spp.","Ceftazidime","LBN","Lebanon","Eastern Mediterranean Region",17,2,11.764705882
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","LBN","Lebanon","Eastern Mediterranean Region",14,1,7.142857143
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","LBN","Lebanon","Eastern Mediterranean Region",28,12,42.857142857
+"Gastrointestinal","Salmonella spp.","Ertapenem","LBN","Lebanon","Eastern Mediterranean Region",27,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",27,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","LBN","Lebanon","Eastern Mediterranean Region",25,6,24
+"Gastrointestinal","Salmonella spp.","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",17,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",21,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",20,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",24,2,8.333333333
+"Gastrointestinal","Salmonella spp.","Cefotaxime","LTU","Lithuania","European Region",381,3,0.787401575
+"Gastrointestinal","Salmonella spp.","Ceftazidime","LTU","Lithuania","European Region",368,3,0.815217391
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","LTU","Lithuania","European Region",381,47,12.335958005
+"Gastrointestinal","Salmonella spp.","Meropenem","LTU","Lithuania","European Region",369,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","LUX","Luxembourg","European Region",184,1,0.543478261
+"Gastrointestinal","Salmonella spp.","Ceftazidime","LUX","Luxembourg","European Region",184,1,0.543478261
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","LUX","Luxembourg","European Region",184,22,11.956521739
+"Gastrointestinal","Salmonella spp.","Meropenem","LUX","Luxembourg","European Region",184,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","MDA","Republic of Moldova","European Region",185,1,0.540540541
+"Gastrointestinal","Salmonella spp.","Ceftazidime","MDA","Republic of Moldova","European Region",184,1,0.543478261
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","MDA","Republic of Moldova","European Region",159,3,1.886792453
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","MDA","Republic of Moldova","European Region",33,32,96.96969697
+"Gastrointestinal","Salmonella spp.","Doripenem","MDA","Republic of Moldova","European Region",124,0,0
+"Gastrointestinal","Salmonella spp.","Ertapenem","MDA","Republic of Moldova","European Region",186,1,0.537634409
+"Gastrointestinal","Salmonella spp.","Imipenem","MDA","Republic of Moldova","European Region",184,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","MDA","Republic of Moldova","European Region",100,5,5
+"Gastrointestinal","Salmonella spp.","Meropenem","MDA","Republic of Moldova","European Region",186,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","MDV","Maldives","South-East Asia Region",42,5,11.904761905
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","MDV","Maldives","South-East Asia Region",51,6,11.764705882
+"Gastrointestinal","Salmonella spp.","Ertapenem","MDV","Maldives","South-East Asia Region",19,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","MDV","Maldives","South-East Asia Region",26,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","MDV","Maldives","South-East Asia Region",29,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","MLT","Malta","European Region",68,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","MLT","Malta","European Region",69,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","MLT","Malta","European Region",69,9,13.043478261
+"Gastrointestinal","Salmonella spp.","Ertapenem","MLT","Malta","European Region",69,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","MLT","Malta","European Region",69,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","MLT","Malta","European Region",69,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","MUS","Mauritius","African Region",77,1,1.298701299
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","MUS","Mauritius","African Region",77,1,1.298701299
+"Gastrointestinal","Salmonella spp.","Cefotaxime","MYS","Malaysia","Western Pacific Region",64,40,62.5
+"Gastrointestinal","Salmonella spp.","Ceftazidime","MYS","Malaysia","Western Pacific Region",23,9,39.130434783
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","MYS","Malaysia","Western Pacific Region",3139,304,9.684612934
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",2979,215,7.217186975
+"Gastrointestinal","Salmonella spp.","Ertapenem","MYS","Malaysia","Western Pacific Region",111,2,1.801801802
+"Gastrointestinal","Salmonella spp.","Imipenem","MYS","Malaysia","Western Pacific Region",112,1,0.892857143
+"Gastrointestinal","Salmonella spp.","Meropenem","MYS","Malaysia","Western Pacific Region",126,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","NAM","Namibia","African Region",43,1,2.325581395
+"Gastrointestinal","Salmonella spp.","Ceftazidime","NAM","Namibia","African Region",45,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","NAM","Namibia","African Region",27,2,7.407407407
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","NAM","Namibia","African Region",77,0,0
+"Gastrointestinal","Salmonella spp.","Ertapenem","NAM","Namibia","African Region",50,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","NAM","Namibia","African Region",52,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","NAM","Namibia","African Region",60,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","NLD","Netherlands (Kingdom of the)","European Region",939,10,1.064962726
+"Gastrointestinal","Salmonella spp.","Ceftazidime","NLD","Netherlands (Kingdom of the)","European Region",939,7,0.745473908
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","NLD","Netherlands (Kingdom of the)","European Region",939,212,22.577209798
+"Gastrointestinal","Salmonella spp.","Meropenem","NLD","Netherlands (Kingdom of the)","European Region",939,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","NOR","Norway","European Region",424,6,1.41509434
+"Gastrointestinal","Salmonella spp.","Ceftazidime","NOR","Norway","European Region",424,6,1.41509434
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","NOR","Norway","European Region",424,71,16.745283019
+"Gastrointestinal","Salmonella spp.","Meropenem","NOR","Norway","European Region",424,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","NPL","Nepal","South-East Asia Region",44,8,18.181818182
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","NPL","Nepal","South-East Asia Region",47,12,25.531914894
+"Gastrointestinal","Salmonella spp.","Imipenem","NPL","Nepal","South-East Asia Region",10,1,10
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",31,5,16.129032258
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",37,10,27.027027027
+"Gastrointestinal","Salmonella spp.","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",14,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",36,0,0
+"Gastrointestinal","Salmonella spp.","Ceftazidime","PER","Peru","Region of the Americas",30,4,13.333333333
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","PER","Peru","Region of the Americas",47,24,51.063829787
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","PER","Peru","Region of the Americas",67,15,22.388059701
+"Gastrointestinal","Salmonella spp.","Ertapenem","PER","Peru","Region of the Americas",58,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","PER","Peru","Region of the Americas",19,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","PER","Peru","Region of the Americas",62,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","PHL","Philippines","Western Pacific Region",55,16,29.090909091
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","PHL","Philippines","Western Pacific Region",77,19,24.675324675
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","PHL","Philippines","Western Pacific Region",66,6,9.090909091
+"Gastrointestinal","Salmonella spp.","Ertapenem","PHL","Philippines","Western Pacific Region",45,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","PHL","Philippines","Western Pacific Region",48,1,2.083333333
+"Gastrointestinal","Salmonella spp.","Levofloxacin","PHL","Philippines","Western Pacific Region",11,2,18.181818182
+"Gastrointestinal","Salmonella spp.","Meropenem","PHL","Philippines","Western Pacific Region",48,1,2.083333333
+"Gastrointestinal","Salmonella spp.","Cefotaxime","POL","Poland","European Region",649,2,0.30816641
+"Gastrointestinal","Salmonella spp.","Ceftazidime","POL","Poland","European Region",649,3,0.462249615
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","POL","Poland","European Region",649,327,50.385208012
+"Gastrointestinal","Salmonella spp.","Meropenem","POL","Poland","European Region",649,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",103,2,1.941747573
+"Gastrointestinal","Salmonella spp.","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",417,7,1.678657074
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",460,10,2.173913043
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",123,18,14.634146341
+"Gastrointestinal","Salmonella spp.","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",459,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","QAT","Qatar","Eastern Mediterranean Region",458,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",117,16,13.675213675
+"Gastrointestinal","Salmonella spp.","Meropenem","QAT","Qatar","Eastern Mediterranean Region",459,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",65,9,13.846153846
+"Gastrointestinal","Salmonella spp.","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",84,5,5.952380952
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",65,4,6.153846154
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",96,33,34.375
+"Gastrointestinal","Salmonella spp.","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",48,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",89,2,2.247191011
+"Gastrointestinal","Salmonella spp.","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",47,13,27.659574468
+"Gastrointestinal","Salmonella spp.","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",89,5,5.617977528
+"Gastrointestinal","Salmonella spp.","Cefotaxime","SGP","Singapore","Western Pacific Region",178,7,3.93258427
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","SGP","Singapore","Western Pacific Region",82,7,8.536585366
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","SGP","Singapore","Western Pacific Region",260,62,23.846153846
+"Gastrointestinal","Salmonella spp.","Meropenem","SGP","Singapore","Western Pacific Region",182,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","TCD","Chad","African Region",64,7,10.9375
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","TCD","Chad","African Region",37,9,24.324324324
+"Gastrointestinal","Salmonella spp.","Imipenem","TCD","Chad","African Region",47,2,4.255319149
+"Gastrointestinal","Salmonella spp.","Cefotaxime","THA","Thailand","South-East Asia Region",475,34,7.157894737
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","THA","Thailand","South-East Asia Region",729,35,4.801097394
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","THA","Thailand","South-East Asia Region",2311,44,1.903937689
+"Gastrointestinal","Salmonella spp.","Ertapenem","THA","Thailand","South-East Asia Region",312,5,1.602564103
+"Gastrointestinal","Salmonella spp.","Imipenem","THA","Thailand","South-East Asia Region",300,4,1.333333333
+"Gastrointestinal","Salmonella spp.","Levofloxacin","THA","Thailand","South-East Asia Region",304,16,5.263157895
+"Gastrointestinal","Salmonella spp.","Meropenem","THA","Thailand","South-East Asia Region",323,7,2.167182663
+"Gastrointestinal","Salmonella spp.","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",39,1,2.564102564
+"Gastrointestinal","Salmonella spp.","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",36,1,2.777777778
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","TUN","Tunisia","Eastern Mediterranean Region",16,5,31.25
+"Gastrointestinal","Salmonella spp.","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",37,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",34,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",19,1,5.263157895
+"Gastrointestinal","Salmonella spp.","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",15,0,0
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","UGA","Uganda","African Region",10,0,0
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","UGA","Uganda","African Region",10,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","UGA","Uganda","African Region",10,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","VNM","Viet Nam","Western Pacific Region",87,20,22.988505747
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",303,34,11.221122112
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",327,24,7.339449541
+"Gastrointestinal","Salmonella spp.","Ertapenem","VNM","Viet Nam","Western Pacific Region",63,0,0
+"Gastrointestinal","Salmonella spp.","Imipenem","VNM","Viet Nam","Western Pacific Region",87,0,0
+"Gastrointestinal","Salmonella spp.","Levofloxacin","VNM","Viet Nam","Western Pacific Region",28,4,14.285714286
+"Gastrointestinal","Salmonella spp.","Meropenem","VNM","Viet Nam","Western Pacific Region",79,0,0
+"Gastrointestinal","Salmonella spp.","Cefotaxime","YEM","Yemen","Eastern Mediterranean Region",17,9,52.941176471
+"Gastrointestinal","Salmonella spp.","Ceftazidime","YEM","Yemen","Eastern Mediterranean Region",25,15,60
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","YEM","Yemen","Eastern Mediterranean Region",37,10,27.027027027
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","YEM","Yemen","Eastern Mediterranean Region",32,3,9.375
+"Gastrointestinal","Salmonella spp.","Levofloxacin","YEM","Yemen","Eastern Mediterranean Region",12,3,25
+"Gastrointestinal","Salmonella spp.","Cefotaxime","ZAF","South Africa","African Region",547,23,4.204753199
+"Gastrointestinal","Salmonella spp.","Ceftazidime","ZAF","South Africa","African Region",337,10,2.96735905
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","ZAF","South Africa","African Region",573,34,5.933682373
+"Gastrointestinal","Salmonella spp.","Ertapenem","ZAF","South Africa","African Region",500,2,0.4
+"Gastrointestinal","Salmonella spp.","Imipenem","ZAF","South Africa","African Region",500,4,0.8
+"Gastrointestinal","Salmonella spp.","Meropenem","ZAF","South Africa","African Region",499,5,1.002004008
+"Gastrointestinal","Salmonella spp.","Cefotaxime","ZMB","Zambia","African Region",31,4,12.903225806
+"Gastrointestinal","Salmonella spp.","Ceftriaxone","ZMB","Zambia","African Region",50,5,10
+"Gastrointestinal","Salmonella spp.","Ciprofloxacin","ZMB","Zambia","African Region",71,11,15.492957746
+"Gastrointestinal","Salmonella spp.","Ertapenem","ZMB","Zambia","African Region",15,0,0
+"Gastrointestinal","Salmonella spp.","Meropenem","ZMB","Zambia","African Region",58,0,0

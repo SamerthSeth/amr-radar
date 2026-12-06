@@ -2,6 +2,7 @@ export interface Observation {
   id?: number;
   country_code: string;
   country_name: string;
+  who_region?: string | null;
   reporting_year: number;
   pathogen: string;
   antibiotic: string;

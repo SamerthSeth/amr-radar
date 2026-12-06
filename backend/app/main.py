@@ -307,7 +307,7 @@ def methodology():
             "confidence_intervals": "Wilson score intervals are available only when resistant counts and valid denominators are present.",
             "signals": "Candidate signals compare the latest eligible value with a historical median and MAD-scaled deviation. They do not establish causation or outbreaks.",
             "quality_score": "Equal-weight mean of measurement completeness, sample-size availability, and duplicate-free component percentages; AMR Radar assessment only.",
-            "limitations": ["Synthetic demo values are fictional.", "Country comparisons depend on reporting coverage, definitions, and sample sizes.", "This platform is exploratory research software, not clinical decision support."]}
+            "limitations": ["The bundled WHO GLASS snapshot contains 2024 observations only, so it cannot establish historical trends by itself.", "Country comparisons depend on reporting coverage, definitions, and sample sizes.", "The separate synthetic development fixture is fictional and must not be cited.", "This platform is exploratory research software, not clinical decision support."]}
 
 
 @app.get("/api/v1/export/observations")

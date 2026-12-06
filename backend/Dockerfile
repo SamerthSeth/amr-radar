@@ -6,7 +6,11 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY backend/app ./app
 COPY backend/migrations ./migrations
 COPY backend/alembic.ini ./alembic.ini
-COPY data/sample/synthetic_demo.json /data/synthetic_demo.json
-ENV DEMO_DATA_PATH=/data/synthetic_demo.json
+COPY frontend/public/glass_amr_2024.json /data/glass_amr_2024.json
+ENV SEED_DATA_PATH=/data/glass_amr_2024.json \
+    SEED_DATA_KIND=official \
+    SEED_DATASET_VERSION="Dashboard refresh 2026-11-30; latest AMR observation year 2024" \
+    SEED_DATA_RETRIEVED_AT=2026-12-06 \
+    SEED_ORIGINAL_FILENAME="WHO GLASS 2024 dashboard export bundle (10 files)"
 EXPOSE 8000
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

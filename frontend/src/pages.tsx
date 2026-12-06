@@ -13,7 +13,7 @@ function useRows() {
 }
 
 function LoadingBlock() { return <div className="loading-block"><span className="spinner" />Loading surveillance records…</div>; }
-function ErrorBlock({ message }: { message: string }) { return <div className="error-block"><CircleAlert size={18} /><div><strong>Data could not be loaded</strong><p>{message}</p><span>Check the bundled fixture or API connection, then refresh.</span></div></div>; }
+function ErrorBlock({ message }: { message: string }) { return <div className="error-block"><CircleAlert size={18} /><div><strong>Data could not be loaded</strong><p>{message}</p><span>Check the data bundle or API connection, then refresh.</span></div></div>; }
 function useCountrySummaries(rows: Observation[]): CountrySummary[] {
   return useMemo(() => [...new Set(rows.map((row) => row.country_code))].map((code) => {
     const matched = rows.filter((row) => row.country_code === code);
@@ -31,9 +31,10 @@ export function DashboardPage() {
   if (loading) return <LoadingBlock />;
   if (error) return <ErrorBlock message={error} />;
   const years = [...new Set(rows.map((row) => row.reporting_year))].sort();
+  const singleYear = years.length === 1;
   const measured = rows.filter((row) => row.resistance_percentage !== null).length;
   return <>
-    <PageHeading title="Antibiotic resistance at a glance" subtitle="See where reports are available and how resistance changes over time." action={<Link className="secondary-button" to="/explore">Explore the data <ArrowRight size={14} /></Link>} />
+    <PageHeading title="Antibiotic resistance at a glance" subtitle={singleYear ? `Explore country reports from ${years[0]} and see where data are available.` : 'See where reports are available and how resistance changes over time.'} action={<Link className="secondary-button" to="/explore">Explore the data <ArrowRight size={14} /></Link>} />
     <div className="stat-grid">
       <StatCard label="Countries with reports" value={countries.length} note="Countries in this dataset" icon={Globe2} />
       <StatCard label="Years covered" value={years.length ? `${years[0]}–${years.at(-1)}` : '—'} note={`${years.length} years with reports`} icon={Activity} accent="blue" />
@@ -51,10 +52,10 @@ export function DashboardPage() {
     </div>
     <div className="dashboard-grid dashboard-bottom-grid">
       <Panel title="Resistance over time" subtitle="Average result for each year" action={<Link className="text-action" to="/explore">Explore the data <ArrowRight size={14} /></Link>}>
-        <TrendChart rows={series} height={250} color="#c49bff" /><ChartCaption>Some years have no reports, so the line has gaps.</ChartCaption>
+        <TrendChart rows={series} height={250} color="#c49bff" /><ChartCaption>{singleYear ? `Only ${years[0]} data are available; this is not a trend.` : 'Some years have no reports, so the line has gaps.'}</ChartCaption>
       </Panel>
       <Panel title="Changes to review" subtitle="Unusual changes can be worth checking" action={<Link className="text-action" to="/signals">See changes <ArrowRight size={14} /></Link>}>
-        {signals.length === 0 ? <div className="signal-empty"><span><ShieldCheck size={19} /></span><strong>No changes to review</strong><p>There may not be enough reports, or the data may not show a large change.</p></div> : signals.slice(0, 3).map((signal) => <SignalRow key={`${signal.country_code}-${signal.pathogen}-${signal.antibiotic}-${signal.infection_type}`} signal={signal} />)}
+        {signals.length === 0 ? <div className="signal-empty"><span><ShieldCheck size={19} /></span><strong>No changes to review</strong><p>{singleYear ? `Only ${years[0]} reports are available, so changes between years cannot be checked yet.` : 'There may not be enough reports, or the data may not show a large change.'}</p></div> : signals.slice(0, 3).map((signal) => <SignalRow key={`${signal.country_code}-${signal.pathogen}-${signal.antibiotic}-${signal.infection_type}`} signal={signal} />)}
       </Panel>
     </div>
     <div className="dashboard-bottomline"><Info size={14} /><span>No reports does not mean low resistance. It means no data are available here.</span></div>
@@ -190,11 +191,12 @@ export function SignalsPage() {
   if (loading) return <LoadingBlock />; if (error) return <ErrorBlock message={error} />;
   const visible = signals.filter((signal) => !pathogen || signal.pathogen === pathogen);
   const insufficient = rows.length > 0 && signals.length === 0;
+  const availableYears = [...new Set(rows.map((row) => row.reporting_year))].length;
   const current = visible[selected];
   return <><PageHeading title="Changes to review" subtitle="These are unusual changes in the reports. They are clues to check, not proof of a health problem." />
     <div className="signals-explainer"><span><Signal size={18} /></span><div><strong>Ask an expert to review changes</strong><p>Changes can happen when testing or reporting changes, too.</p></div><Link to="/methodology">How this works <ArrowUpRight size={14} /></Link></div>
     <div className="signal-filters"><SelectField label="Bacteria" value={pathogen} values={distinctValues(rows, 'pathogen')} onChange={(value) => { setPathogen(value); setSelected(0); }} /><span>{visible.length} change{visible.length === 1 ? '' : 's'}</span></div>
-    {visible.length === 0 ? <EmptyState title="No changes to review" message={insufficient ? 'There may not be enough reports, or the data may not show a large change.' : 'Try another type of bacteria.'} /> : <div className="signal-detail-layout"><div className="signal-list">{visible.map((signal, index) => <button className={`signal-card ${selected === index ? 'selected' : ''}`} key={`${signal.country_code}-${signal.pathogen}-${signal.antibiotic}-${signal.infection_type}`} onClick={() => setSelected(index)}><div className="signal-card-meta"><span className={signal.change_pp > 0 ? 'signal-direction increase' : 'signal-direction decrease'}>{signal.change_pp > 0 ? <TrendingUp size={13} /> : <ArrowDownRight size={13} />}{signal.change_pp > 0 ? 'Went up' : 'Went down'}</span><span>{signal.latest_year}</span></div><strong>{signal.pathogen}</strong><span className="signal-card-country">{signal.country_name}</span><span className="signal-card-bottom"><span>{signal.antibiotic}</span><b className={signal.change_pp > 0 ? 'up-text' : 'down-text'}>{signal.change_pp > 0 ? '+' : ''}{signal.change_pp} points</b></span></button>)}</div>
+    {visible.length === 0 ? <EmptyState title="No changes to review" message={insufficient ? availableYears < 4 ? `Only ${availableYears} year${availableYears === 1 ? '' : 's'} of reports are available. More years are needed to compare changes.` : 'There may not be enough reports, or the data may not show a large change.' : 'Try another type of bacteria.'} /> : <div className="signal-detail-layout"><div className="signal-list">{visible.map((signal, index) => <button className={`signal-card ${selected === index ? 'selected' : ''}`} key={`${signal.country_code}-${signal.pathogen}-${signal.antibiotic}-${signal.infection_type}`} onClick={() => setSelected(index)}><div className="signal-card-meta"><span className={signal.change_pp > 0 ? 'signal-direction increase' : 'signal-direction decrease'}>{signal.change_pp > 0 ? <TrendingUp size={13} /> : <ArrowDownRight size={13} />}{signal.change_pp > 0 ? 'Went up' : 'Went down'}</span><span>{signal.latest_year}</span></div><strong>{signal.pathogen}</strong><span className="signal-card-country">{signal.country_name}</span><span className="signal-card-bottom"><span>{signal.antibiotic}</span><b className={signal.change_pp > 0 ? 'up-text' : 'down-text'}>{signal.change_pp > 0 ? '+' : ''}{signal.change_pp} points</b></span></button>)}</div>
       {current && <Panel className="evidence-panel" title="What changed?" subtitle={`${current.country_name} · ${current.pathogen} · ${current.antibiotic}`}><div className="evidence-stats"><div><span>Latest result</span><strong>{current.latest_value.toFixed(1)}%</strong><small>In {current.latest_year}</small></div><div><span>Change since last year</span><strong className={current.change_pp > 0 ? 'up-text' : 'down-text'}>{current.change_pp > 0 ? '+' : ''}{current.change_pp} points</strong><small>Compared with the previous report</small></div></div><TrendChart rows={(current.series ?? []).map((point) => ({ year: point.year, resistance: point.resistance_percentage ?? point.resistance ?? null, tested: point.tested_count ?? null }))} height={190} compact /><ChartCaption>Gaps mean no report was available. A change can have several explanations.</ChartCaption><details className="inline-details"><summary>Why is this shown?</summary><div className="evidence-block"><p>{current.reason}</p><p>{current.follow_up}</p><div className="config-chips"><i>At least {current.config.minimum_years} years of reports</i><i>At least {current.config.minimum_sample_size} samples</i></div></div></details><div className="evidence-disclaimer"><Info size={14} />This change alone does not confirm an outbreak or risk.</div></Panel>}</div>}
   </>;
 }

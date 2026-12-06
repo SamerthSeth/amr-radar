@@ -1,0 +1,300 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Salmonella spp.","Cefotaxime",0,0,1.694915254,6.787330317,70,35,3501
+"Bloodstream","Salmonella spp.","Ceftazidime",0,0,0.943396226,3.448275862,17.647058824,29,3138
+"Bloodstream","Salmonella spp.","Ceftriaxone",0,2.604096934,5.572755418,7.725412303,89.361702128,40,6057
+"Bloodstream","Salmonella spp.","Ciprofloxacin",0,6.666666667,16.197183099,27.272727273,66.666666667,53,7954
+"Bloodstream","Salmonella spp.","Doripenem",0,0,0,0,0,1,18
+"Bloodstream","Salmonella spp.","Ertapenem",0,0,0,0,2.727272727,23,3122
+"Bloodstream","Salmonella spp.","Imipenem",0,0,0,0,8.333333333,26,3775
+"Bloodstream","Salmonella spp.","Levofloxacin",0,6.714761376,11.111111111,21.527777778,76.086956522,15,1887
+"Bloodstream","Salmonella spp.","Meropenem",0,0,0,0,10,45,6494
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Salmonella spp.","Cefotaxime",0,0,1.216545012,3.636363636,5.882352941,9,2284
+"Bloodstream","Salmonella spp.","Ceftazidime",0,1.363636364,3.03030303,4.695562436,8.080808081,7,466
+"Bloodstream","Salmonella spp.","Ceftriaxone",0,3.376763089,5.266757866,6.415470494,10.416666667,10,2609
+"Bloodstream","Salmonella spp.","Ciprofloxacin",0,2.977667494,10.416666667,20.8,41.176470588,13,3594
+"Bloodstream","Salmonella spp.","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Bloodstream","Salmonella spp.","Ertapenem",0,0,0.084889643,0.170213135,0.267737617,6,2163
+"Bloodstream","Salmonella spp.","Imipenem",0,0,0,0,0.16722408,7,1840
+"Bloodstream","Salmonella spp.","Levofloxacin",0.563063063,2.393018018,7.057057057,11.904761905,14.285714286,4,1271
+"Bloodstream","Salmonella spp.","Meropenem",0,0,0,0,0.132275132,11,1963
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Bloodstream","Salmonella spp.","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",46,2,4.347826087
+"Bloodstream","Salmonella spp.","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",99,8,8.080808081
+"Bloodstream","Salmonella spp.","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",110,7,6.363636364
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",142,23,16.197183099
+"Bloodstream","Salmonella spp.","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",103,0,0
+"Bloodstream","Salmonella spp.","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",116,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",27,6,22.222222222
+"Bloodstream","Salmonella spp.","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",129,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","ARG","Argentina","Region of the Americas",59,1,1.694915254
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ARG","Argentina","Region of the Americas",310,3,0.967741935
+"Bloodstream","Salmonella spp.","Meropenem","ARG","Argentina","Region of the Americas",85,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","AUS","Australia","Western Pacific Region",148,1,0.675675676
+"Bloodstream","Salmonella spp.","Ceftriaxone","AUS","Australia","Western Pacific Region",148,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","AUS","Australia","Western Pacific Region",144,31,21.527777778
+"Bloodstream","Salmonella spp.","Ertapenem","AUS","Australia","Western Pacific Region",64,0,0
+"Bloodstream","Salmonella spp.","Meropenem","AUS","Australia","Western Pacific Region",148,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","AUT","Austria","European Region",30,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","AUT","Austria","European Region",30,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","AUT","Austria","European Region",30,8,26.666666667
+"Bloodstream","Salmonella spp.","Meropenem","AUT","Austria","European Region",30,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","BEL","Belgium","European Region",110,4,3.636363636
+"Bloodstream","Salmonella spp.","Ceftazidime","BEL","Belgium","European Region",110,3,2.727272727
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BEL","Belgium","European Region",110,41,37.272727273
+"Bloodstream","Salmonella spp.","Meropenem","BEL","Belgium","European Region",110,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BEN","Benin","African Region",11,3,27.272727273
+"Bloodstream","Salmonella spp.","Ertapenem","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Imipenem","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Meropenem","BEN","Benin","African Region",15,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","BGD","Bangladesh","South-East Asia Region",82,4,4.87804878
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BGD","Bangladesh","South-East Asia Region",82,7,8.536585366
+"Bloodstream","Salmonella spp.","Imipenem","BGD","Bangladesh","South-East Asia Region",82,2,2.43902439
+"Bloodstream","Salmonella spp.","Meropenem","BGD","Bangladesh","South-East Asia Region",82,2,2.43902439
+"Bloodstream","Salmonella spp.","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",48,5,10.416666667
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",48,5,10.416666667
+"Bloodstream","Salmonella spp.","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",14,2,14.285714286
+"Bloodstream","Salmonella spp.","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",14,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","BRA","Brazil","Region of the Americas",10,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","BRA","Brazil","Region of the Americas",23,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BRA","Brazil","Region of the Americas",23,3,13.043478261
+"Bloodstream","Salmonella spp.","Ertapenem","BRA","Brazil","Region of the Americas",13,0,0
+"Bloodstream","Salmonella spp.","Meropenem","BRA","Brazil","Region of the Americas",19,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","BRN","Brunei Darussalam","Western Pacific Region",12,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","BRN","Brunei Darussalam","Western Pacific Region",43,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","BRN","Brunei Darussalam","Western Pacific Region",37,1,2.702702703
+"Bloodstream","Salmonella spp.","Imipenem","BRN","Brunei Darussalam","Western Pacific Region",12,0,0
+"Bloodstream","Salmonella spp.","Meropenem","BRN","Brunei Darussalam","Western Pacific Region",38,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","CAN","Canada","Region of the Americas",534,21,3.93258427
+"Bloodstream","Salmonella spp.","Ciprofloxacin","CAN","Canada","Region of the Americas",534,181,33.895131086
+"Bloodstream","Salmonella spp.","Meropenem","CAN","Canada","Region of the Americas",534,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","CHE","Switzerland","European Region",114,4,3.50877193
+"Bloodstream","Salmonella spp.","Ceftriaxone","CHE","Switzerland","European Region",132,4,3.03030303
+"Bloodstream","Salmonella spp.","Ciprofloxacin","CHE","Switzerland","European Region",125,26,20.8
+"Bloodstream","Salmonella spp.","Ertapenem","CHE","Switzerland","European Region",96,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","CHE","Switzerland","European Region",36,4,11.111111111
+"Bloodstream","Salmonella spp.","Meropenem","CHE","Switzerland","European Region",109,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","CMR","Cameroon","African Region",12,2,16.666666667
+"Bloodstream","Salmonella spp.","Ceftriaxone","COD","Democratic Republic of the Congo","African Region",141,126,89.361702128
+"Bloodstream","Salmonella spp.","Ciprofloxacin","COD","Democratic Republic of the Congo","African Region",116,71,61.206896552
+"Bloodstream","Salmonella spp.","Meropenem","COD","Democratic Republic of the Congo","African Region",125,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","COL","Colombia","Region of the Americas",34,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","COL","Colombia","Region of the Americas",639,50,7.824726135
+"Bloodstream","Salmonella spp.","Ciprofloxacin","COL","Colombia","Region of the Americas",737,182,24.694708277
+"Bloodstream","Salmonella spp.","Ertapenem","COL","Colombia","Region of the Americas",747,2,0.267737617
+"Bloodstream","Salmonella spp.","Imipenem","COL","Colombia","Region of the Americas",484,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","COL","Colombia","Region of the Americas",164,25,15.243902439
+"Bloodstream","Salmonella spp.","Meropenem","COL","Colombia","Region of the Americas",756,1,0.132275132
+"Bloodstream","Salmonella spp.","Cefotaxime","CZE","Czechia","European Region",10,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","CZE","Czechia","European Region",10,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","CZE","Czechia","European Region",10,2,20
+"Bloodstream","Salmonella spp.","Meropenem","CZE","Czechia","European Region",10,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","DEU","Germany","European Region",411,5,1.216545012
+"Bloodstream","Salmonella spp.","Ceftazidime","DEU","Germany","European Region",414,4,0.966183575
+"Bloodstream","Salmonella spp.","Ceftriaxone","DEU","Germany","European Region",274,3,1.094890511
+"Bloodstream","Salmonella spp.","Ciprofloxacin","DEU","Germany","European Region",431,135,31.3225058
+"Bloodstream","Salmonella spp.","Ertapenem","DEU","Germany","European Region",310,0,0
+"Bloodstream","Salmonella spp.","Imipenem","DEU","Germany","European Region",383,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","DEU","Germany","European Region",129,29,22.480620155
+"Bloodstream","Salmonella spp.","Meropenem","DEU","Germany","European Region",436,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","ETH","Ethiopia","African Region",21,12,57.142857143
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ETH","Ethiopia","African Region",29,7,24.137931034
+"Bloodstream","Salmonella spp.","Cefotaxime","FRA","France","European Region",69,1,1.449275362
+"Bloodstream","Salmonella spp.","Ceftazidime","FRA","France","European Region",69,1,1.449275362
+"Bloodstream","Salmonella spp.","Ciprofloxacin","FRA","France","European Region",69,13,18.84057971
+"Bloodstream","Salmonella spp.","Meropenem","FRA","France","European Region",69,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",387,23,5.943152455
+"Bloodstream","Salmonella spp.","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",455,211,46.373626374
+"Bloodstream","Salmonella spp.","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",311,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","GHA","Ghana","African Region",11,4,36.363636364
+"Bloodstream","Salmonella spp.","Ceftriaxone","GHA","Ghana","African Region",17,6,35.294117647
+"Bloodstream","Salmonella spp.","Ciprofloxacin","GHA","Ghana","African Region",18,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","GRC","Greece","European Region",20,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","GRC","Greece","European Region",20,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","GRC","Greece","European Region",20,4,20
+"Bloodstream","Salmonella spp.","Meropenem","GRC","Greece","European Region",19,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",49,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","HKG","China, Hong Kong SAR","Western Pacific Region",15,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",188,6,3.191489362
+"Bloodstream","Salmonella spp.","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",222,1,0.45045045
+"Bloodstream","Salmonella spp.","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",50,0,0
+"Bloodstream","Salmonella spp.","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",18,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",14,0,0
+"Bloodstream","Salmonella spp.","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",137,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","IDN","Indonesia","Western Pacific Region",120,13,10.833333333
+"Bloodstream","Salmonella spp.","Ceftazidime","IDN","Indonesia","Western Pacific Region",181,20,11.049723757
+"Bloodstream","Salmonella spp.","Ceftriaxone","IDN","Indonesia","Western Pacific Region",203,29,14.285714286
+"Bloodstream","Salmonella spp.","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",95,26,27.368421053
+"Bloodstream","Salmonella spp.","Ertapenem","IDN","Indonesia","Western Pacific Region",110,3,2.727272727
+"Bloodstream","Salmonella spp.","Imipenem","IDN","Indonesia","Western Pacific Region",96,8,8.333333333
+"Bloodstream","Salmonella spp.","Levofloxacin","IDN","Indonesia","Western Pacific Region",114,11,9.649122807
+"Bloodstream","Salmonella spp.","Meropenem","IDN","Indonesia","Western Pacific Region",215,6,2.790697674
+"Bloodstream","Salmonella spp.","Ceftriaxone","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",10,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",30,21,70
+"Bloodstream","Salmonella spp.","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",33,26,78.787878788
+"Bloodstream","Salmonella spp.","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",39,15,38.461538462
+"Bloodstream","Salmonella spp.","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",16,0,0
+"Bloodstream","Salmonella spp.","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",14,1,7.142857143
+"Bloodstream","Salmonella spp.","Cefotaxime","ITA","Italy","European Region",71,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","ITA","Italy","European Region",71,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ITA","Italy","European Region",71,10,14.084507042
+"Bloodstream","Salmonella spp.","Meropenem","ITA","Italy","European Region",71,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","JPN","Japan","Western Pacific Region",631,9,1.426307448
+"Bloodstream","Salmonella spp.","Ceftazidime","JPN","Japan","Western Pacific Region",908,9,0.991189427
+"Bloodstream","Salmonella spp.","Ceftriaxone","JPN","Japan","Western Pacific Region",679,9,1.325478645
+"Bloodstream","Salmonella spp.","Ciprofloxacin","JPN","Japan","Western Pacific Region",535,3,0.560747664
+"Bloodstream","Salmonella spp.","Imipenem","JPN","Japan","Western Pacific Region",752,2,0.265957447
+"Bloodstream","Salmonella spp.","Levofloxacin","JPN","Japan","Western Pacific Region",888,5,0.563063063
+"Bloodstream","Salmonella spp.","Meropenem","JPN","Japan","Western Pacific Region",897,1,0.11148272
+"Bloodstream","Salmonella spp.","Ceftriaxone","KEN","Kenya","African Region",33,1,3.03030303
+"Bloodstream","Salmonella spp.","Ciprofloxacin","KEN","Kenya","African Region",31,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","KHM","Cambodia","Western Pacific Region",45,3,6.666666667
+"Bloodstream","Salmonella spp.","Ciprofloxacin","KHM","Cambodia","Western Pacific Region",45,14,31.111111111
+"Bloodstream","Salmonella spp.","Meropenem","KHM","Cambodia","Western Pacific Region",15,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",123,6,4.87804878
+"Bloodstream","Salmonella spp.","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",145,5,3.448275862
+"Bloodstream","Salmonella spp.","Ceftriaxone","KOR","Republic of Korea","Western Pacific Region",47,3,6.382978723
+"Bloodstream","Salmonella spp.","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",204,13,6.37254902
+"Bloodstream","Salmonella spp.","Imipenem","KOR","Republic of Korea","Western Pacific Region",69,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",18,1,5.555555556
+"Bloodstream","Salmonella spp.","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",31,1,3.225806452
+"Bloodstream","Salmonella spp.","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",31,4,12.903225806
+"Bloodstream","Salmonella spp.","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",31,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",28,4,14.285714286
+"Bloodstream","Salmonella spp.","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",14,7,50
+"Bloodstream","Salmonella spp.","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",55,2,3.636363636
+"Bloodstream","Salmonella spp.","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",15,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",56,8,14.285714286
+"Bloodstream","Salmonella spp.","Imipenem","LKA","Sri Lanka","South-East Asia Region",13,0,0
+"Bloodstream","Salmonella spp.","Meropenem","LKA","Sri Lanka","South-East Asia Region",20,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","LTU","Lithuania","European Region",10,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","LTU","Lithuania","European Region",10,1,10
+"Bloodstream","Salmonella spp.","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",10,1,10
+"Bloodstream","Salmonella spp.","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",19,1,5.263157895
+"Bloodstream","Salmonella spp.","Ciprofloxacin","MAR","Morocco","Eastern Mediterranean Region",33,22,66.666666667
+"Bloodstream","Salmonella spp.","Ertapenem","MAR","Morocco","Eastern Mediterranean Region",10,0,0
+"Bloodstream","Salmonella spp.","Imipenem","MAR","Morocco","Eastern Mediterranean Region",11,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","MAR","Morocco","Eastern Mediterranean Region",46,35,76.086956522
+"Bloodstream","Salmonella spp.","Meropenem","MAR","Morocco","Eastern Mediterranean Region",10,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","MDV","Maldives","South-East Asia Region",17,1,5.882352941
+"Bloodstream","Salmonella spp.","Ciprofloxacin","MDV","Maldives","South-East Asia Region",19,2,10.526315789
+"Bloodstream","Salmonella spp.","Meropenem","MDV","Maldives","South-East Asia Region",12,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","MLI","Mali","African Region",13,1,7.692307692
+"Bloodstream","Salmonella spp.","Ceftriaxone","MLI","Mali","African Region",13,1,7.692307692
+"Bloodstream","Salmonella spp.","Ciprofloxacin","MLI","Mali","African Region",13,1,7.692307692
+"Bloodstream","Salmonella spp.","Ertapenem","MLI","Mali","African Region",13,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","MUS","Mauritius","African Region",13,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","MUS","Mauritius","African Region",13,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","MUS","Mauritius","African Region",12,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","MUS","Mauritius","African Region",13,0,0
+"Bloodstream","Salmonella spp.","Imipenem","MUS","Mauritius","African Region",12,0,0
+"Bloodstream","Salmonella spp.","Meropenem","MUS","Mauritius","African Region",12,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","MYS","Malaysia","Western Pacific Region",70,18,25.714285714
+"Bloodstream","Salmonella spp.","Ceftazidime","MYS","Malaysia","Western Pacific Region",34,6,17.647058824
+"Bloodstream","Salmonella spp.","Ceftriaxone","MYS","Malaysia","Western Pacific Region",855,55,6.432748538
+"Bloodstream","Salmonella spp.","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",785,26,3.312101911
+"Bloodstream","Salmonella spp.","Ertapenem","MYS","Malaysia","Western Pacific Region",69,0,0
+"Bloodstream","Salmonella spp.","Imipenem","MYS","Malaysia","Western Pacific Region",71,0,0
+"Bloodstream","Salmonella spp.","Meropenem","MYS","Malaysia","Western Pacific Region",83,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","NAM","Namibia","African Region",10,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","NAM","Namibia","African Region",17,0,0
+"Bloodstream","Salmonella spp.","Ertapenem","NAM","Namibia","African Region",10,0,0
+"Bloodstream","Salmonella spp.","Imipenem","NAM","Namibia","African Region",12,0,0
+"Bloodstream","Salmonella spp.","Meropenem","NAM","Namibia","African Region",13,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","NLD","Netherlands (Kingdom of the)","European Region",87,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","NLD","Netherlands (Kingdom of the)","European Region",87,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","NLD","Netherlands (Kingdom of the)","European Region",87,24,27.586206897
+"Bloodstream","Salmonella spp.","Meropenem","NLD","Netherlands (Kingdom of the)","European Region",87,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","NOR","Norway","European Region",85,5,5.882352941
+"Bloodstream","Salmonella spp.","Ceftazidime","NOR","Norway","European Region",85,5,5.882352941
+"Bloodstream","Salmonella spp.","Ciprofloxacin","NOR","Norway","European Region",85,35,41.176470588
+"Bloodstream","Salmonella spp.","Meropenem","NOR","Norway","European Region",85,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","PAK","Pakistan","Eastern Mediterranean Region",47,29,61.70212766
+"Bloodstream","Salmonella spp.","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",108,56,51.851851852
+"Bloodstream","Salmonella spp.","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",147,37,25.170068027
+"Bloodstream","Salmonella spp.","Ertapenem","PAK","Pakistan","Eastern Mediterranean Region",22,0,0
+"Bloodstream","Salmonella spp.","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",40,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","PAK","Pakistan","Eastern Mediterranean Region",24,5,20.833333333
+"Bloodstream","Salmonella spp.","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",139,1,0.71942446
+"Bloodstream","Salmonella spp.","Ceftazidime","PER","Peru","Region of the Americas",13,1,7.692307692
+"Bloodstream","Salmonella spp.","Ceftriaxone","PER","Peru","Region of the Americas",11,1,9.090909091
+"Bloodstream","Salmonella spp.","Ciprofloxacin","PER","Peru","Region of the Americas",28,7,25
+"Bloodstream","Salmonella spp.","Ertapenem","PER","Peru","Region of the Americas",26,0,0
+"Bloodstream","Salmonella spp.","Imipenem","PER","Peru","Region of the Americas",24,0,0
+"Bloodstream","Salmonella spp.","Meropenem","PER","Peru","Region of the Americas",26,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","PHL","Philippines","Western Pacific Region",88,9,10.227272727
+"Bloodstream","Salmonella spp.","Ceftriaxone","PHL","Philippines","Western Pacific Region",156,12,7.692307692
+"Bloodstream","Salmonella spp.","Ciprofloxacin","PHL","Philippines","Western Pacific Region",109,3,2.752293578
+"Bloodstream","Salmonella spp.","Ertapenem","PHL","Philippines","Western Pacific Region",73,0,0
+"Bloodstream","Salmonella spp.","Imipenem","PHL","Philippines","Western Pacific Region",98,1,1.020408163
+"Bloodstream","Salmonella spp.","Levofloxacin","PHL","Philippines","Western Pacific Region",12,1,8.333333333
+"Bloodstream","Salmonella spp.","Meropenem","PHL","Philippines","Western Pacific Region",100,1,1
+"Bloodstream","Salmonella spp.","Cefotaxime","POL","Poland","European Region",55,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","POL","Poland","European Region",17,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","POL","Poland","European Region",51,13,25.490196078
+"Bloodstream","Salmonella spp.","Ertapenem","POL","Poland","European Region",23,0,0
+"Bloodstream","Salmonella spp.","Imipenem","POL","Poland","European Region",37,0,0
+"Bloodstream","Salmonella spp.","Meropenem","POL","Poland","European Region",48,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",33,1,3.03030303
+"Bloodstream","Salmonella spp.","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",43,2,4.651162791
+"Bloodstream","Salmonella spp.","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",41,3,7.317073171
+"Bloodstream","Salmonella spp.","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",41,0,0
+"Bloodstream","Salmonella spp.","Imipenem","QAT","Qatar","Eastern Mediterranean Region",43,0,0
+"Bloodstream","Salmonella spp.","Meropenem","QAT","Qatar","Eastern Mediterranean Region",41,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",28,3,10.714285714
+"Bloodstream","Salmonella spp.","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",36,3,8.333333333
+"Bloodstream","Salmonella spp.","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",27,2,7.407407407
+"Bloodstream","Salmonella spp.","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",37,12,32.432432432
+"Bloodstream","Salmonella spp.","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",13,0,0
+"Bloodstream","Salmonella spp.","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",33,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",16,5,31.25
+"Bloodstream","Salmonella spp.","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",37,2,5.405405405
+"Bloodstream","Salmonella spp.","Cefotaxime","SGP","Singapore","Western Pacific Region",32,0,0
+"Bloodstream","Salmonella spp.","Ceftriaxone","SGP","Singapore","Western Pacific Region",26,1,3.846153846
+"Bloodstream","Salmonella spp.","Ciprofloxacin","SGP","Singapore","Western Pacific Region",58,8,13.793103448
+"Bloodstream","Salmonella spp.","Meropenem","SGP","Singapore","Western Pacific Region",33,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","THA","Thailand","South-East Asia Region",345,14,4.057971014
+"Bloodstream","Salmonella spp.","Ceftazidime","THA","Thailand","South-East Asia Region",106,1,0.943396226
+"Bloodstream","Salmonella spp.","Ceftriaxone","THA","Thailand","South-East Asia Region",674,23,3.412462908
+"Bloodstream","Salmonella spp.","Ciprofloxacin","THA","Thailand","South-East Asia Region",806,24,2.977667494
+"Bloodstream","Salmonella spp.","Doripenem","THA","Thailand","South-East Asia Region",18,0,0
+"Bloodstream","Salmonella spp.","Ertapenem","THA","Thailand","South-East Asia Region",589,1,0.169779287
+"Bloodstream","Salmonella spp.","Imipenem","THA","Thailand","South-East Asia Region",575,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","THA","Thailand","South-East Asia Region",333,10,3.003003003
+"Bloodstream","Salmonella spp.","Meropenem","THA","Thailand","South-East Asia Region",597,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",25,0,0
+"Bloodstream","Salmonella spp.","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",26,0,0
+"Bloodstream","Salmonella spp.","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",27,0,0
+"Bloodstream","Salmonella spp.","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",27,0,0
+"Bloodstream","Salmonella spp.","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",17,1,5.882352941
+"Bloodstream","Salmonella spp.","Cefotaxime","VNM","Viet Nam","Western Pacific Region",73,3,4.109589041
+"Bloodstream","Salmonella spp.","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",156,12,7.692307692
+"Bloodstream","Salmonella spp.","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",180,12,6.666666667
+"Bloodstream","Salmonella spp.","Ertapenem","VNM","Viet Nam","Western Pacific Region",111,2,1.801801802
+"Bloodstream","Salmonella spp.","Imipenem","VNM","Viet Nam","Western Pacific Region",138,1,0.724637681
+"Bloodstream","Salmonella spp.","Levofloxacin","VNM","Viet Nam","Western Pacific Region",53,4,7.547169811
+"Bloodstream","Salmonella spp.","Meropenem","VNM","Viet Nam","Western Pacific Region",128,0,0
+"Bloodstream","Salmonella spp.","Cefotaxime","ZAF","South Africa","African Region",608,7,1.151315789
+"Bloodstream","Salmonella spp.","Ceftazidime","ZAF","South Africa","African Region",307,6,1.954397394
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ZAF","South Africa","African Region",585,20,3.418803419
+"Bloodstream","Salmonella spp.","Ertapenem","ZAF","South Africa","African Region",587,1,0.170357751
+"Bloodstream","Salmonella spp.","Imipenem","ZAF","South Africa","African Region",598,1,0.16722408
+"Bloodstream","Salmonella spp.","Meropenem","ZAF","South Africa","African Region",594,2,0.336700337
+"Bloodstream","Salmonella spp.","Ceftriaxone","ZMB","Zambia","African Region",14,0,0
+"Bloodstream","Salmonella spp.","Ciprofloxacin","ZMB","Zambia","African Region",14,2,14.285714286
+"Bloodstream","Salmonella spp.","Meropenem","ZMB","Zambia","African Region",10,1,10

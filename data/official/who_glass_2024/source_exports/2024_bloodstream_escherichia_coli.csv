@@ -1,0 +1,973 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Escherichia coli","Cefepime",4.432989691,16.57817766,36.470281543,52.4056353,81.632653061,70,247394
+"Bloodstream","Escherichia coli","Cefotaxime",6.48694187,26.662251231,51.077586207,66.855069729,96.666666667,78,272736
+"Bloodstream","Escherichia coli","Ceftazidime",5.062263129,17.413775841,38.601036269,53.219838238,85.507246377,87,370141
+"Bloodstream","Escherichia coli","Ceftriaxone",4.418604651,25.936939448,52.546248474,68.031189084,95.833333333,84,215307
+"Bloodstream","Escherichia coli","Ciprofloxacin",10,30.556387111,46.976744186,61.060414619,92.720306513,95,355535
+"Bloodstream","Escherichia coli","Co-trimoxazole",17.570878544,46.882722186,57.277801069,72.935654559,94.339622642,60,87876
+"Bloodstream","Escherichia coli","Colistin",0,0.356506239,1.856540084,3.333333333,55.882352941,49,28391
+"Bloodstream","Escherichia coli","Doripenem",2.17080834,4.026580641,5.882352941,6.35026738,6.818181818,3,3738
+"Bloodstream","Escherichia coli","Ertapenem",0,0.653562675,2.961275626,7.879310345,38.461538462,71,203510
+"Bloodstream","Escherichia coli","Imipenem",0,0.294105038,2.559300874,7.28378005,64.705882353,83,276013
+"Bloodstream","Escherichia coli","Levofloxacin",7.876106195,32.378783668,44.47761194,64.067483633,97.368421053,62,185710
+"Bloodstream","Escherichia coli","Meropenem",0,0.148432983,2.161744637,8.034290271,52.173913043,94,379725
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance",6.48694187,25.991191404,52.979285791,67.232280399,96.666666667,96,265750
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Escherichia coli","Cefepime",4.432989691,8.32615448,11.606363252,20.159906536,44.253859348,18,197122
+"Bloodstream","Escherichia coli","Cefotaxime",6.48694187,9.791155474,11.841815161,22.344283246,63.687150838,20,226771
+"Bloodstream","Escherichia coli","Ceftazidime",5.062263129,8.184900636,9.813940424,13.283226278,27.551020408,22,294278
+"Bloodstream","Escherichia coli","Ceftriaxone",7.189542484,10.812125142,14.560029828,29.754601227,62.640449438,21,139163
+"Bloodstream","Escherichia coli","Ciprofloxacin",10,14.449198371,17.566406016,26.429308546,48.24120603,24,272706
+"Bloodstream","Escherichia coli","Co-trimoxazole",17.570878544,28.527219464,36.192039393,43.503854429,53.910614525,15,48690
+"Bloodstream","Escherichia coli","Colistin",0.042354934,0.742864713,1.357505693,2.339424142,8.851674641,12,13262
+"Bloodstream","Escherichia coli","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Bloodstream","Escherichia coli","Ertapenem",0,0.319971388,0.43760848,1.045457766,4.013961606,18,143748
+"Bloodstream","Escherichia coli","Imipenem",0,0.066979236,0.165837479,1.036658654,5.322128852,21,209463
+"Bloodstream","Escherichia coli","Levofloxacin",7.876106195,14.874051172,26.848105534,32.812726283,51.700680272,16,160548
+"Bloodstream","Escherichia coli","Meropenem",0,0.030567171,0.068828219,0.326591512,5.322128852,24,284060
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance",6.48694187,10.344518243,14.53807943,24.817905305,63.687150838,24,184179
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Bloodstream","Escherichia coli","Cefepime","ARE","United Arab Emirates","Eastern Mediterranean Region",1644,614,37.347931873
+"Bloodstream","Escherichia coli","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",826,370,44.794188862
+"Bloodstream","Escherichia coli","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",1728,649,37.55787037
+"Bloodstream","Escherichia coli","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",1214,659,54.283360791
+"Bloodstream","Escherichia coli","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",1761,910,51.675184554
+"Bloodstream","Escherichia coli","Co-trimoxazole","ARE","United Arab Emirates","Eastern Mediterranean Region",1731,821,47.429231658
+"Bloodstream","Escherichia coli","Colistin","ARE","United Arab Emirates","Eastern Mediterranean Region",33,3,9.090909091
+"Bloodstream","Escherichia coli","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",1661,44,2.649006623
+"Bloodstream","Escherichia coli","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",1602,41,2.559300874
+"Bloodstream","Escherichia coli","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",335,148,44.179104478
+"Bloodstream","Escherichia coli","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",1757,36,2.048947069
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ARE","United Arab Emirates","Eastern Mediterranean Region",1214,659,54.283360791
+"Bloodstream","Escherichia coli","Cefepime","ARG","Argentina","Region of the Americas",2330,267,11.459227468
+"Bloodstream","Escherichia coli","Cefotaxime","ARG","Argentina","Region of the Americas",1732,376,21.709006928
+"Bloodstream","Escherichia coli","Ceftazidime","ARG","Argentina","Region of the Americas",2441,227,9.299467431
+"Bloodstream","Escherichia coli","Ciprofloxacin","ARG","Argentina","Region of the Americas",2459,881,35.827572184
+"Bloodstream","Escherichia coli","Co-trimoxazole","ARG","Argentina","Region of the Americas",2101,950,45.216563541
+"Bloodstream","Escherichia coli","Colistin","ARG","Argentina","Region of the Americas",649,6,0.92449923
+"Bloodstream","Escherichia coli","Ertapenem","ARG","Argentina","Region of the Americas",1895,24,1.266490765
+"Bloodstream","Escherichia coli","Imipenem","ARG","Argentina","Region of the Americas",2380,25,1.050420168
+"Bloodstream","Escherichia coli","Meropenem","ARG","Argentina","Region of the Americas",2389,19,0.795311846
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ARG","Argentina","Region of the Americas",1732,376,21.709006928
+"Bloodstream","Escherichia coli","Cefepime","AUS","Australia","Western Pacific Region",5358,297,5.543113102
+"Bloodstream","Escherichia coli","Ceftazidime","AUS","Australia","Western Pacific Region",5364,480,8.948545861
+"Bloodstream","Escherichia coli","Ceftriaxone","AUS","Australia","Western Pacific Region",5364,781,14.560029828
+"Bloodstream","Escherichia coli","Ciprofloxacin","AUS","Australia","Western Pacific Region",5363,812,15.140779415
+"Bloodstream","Escherichia coli","Co-trimoxazole","AUS","Australia","Western Pacific Region",5331,1574,29.52541737
+"Bloodstream","Escherichia coli","Colistin","AUS","Australia","Western Pacific Region",522,2,0.383141762
+"Bloodstream","Escherichia coli","Ertapenem","AUS","Australia","Western Pacific Region",2144,12,0.559701493
+"Bloodstream","Escherichia coli","Imipenem","AUS","Australia","Western Pacific Region",520,2,0.384615385
+"Bloodstream","Escherichia coli","Meropenem","AUS","Australia","Western Pacific Region",5363,9,0.167816521
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","AUS","Australia","Western Pacific Region",5364,781,14.560029828
+"Bloodstream","Escherichia coli","Cefepime","AUT","Austria","European Region",5440,484,8.897058824
+"Bloodstream","Escherichia coli","Cefotaxime","AUT","Austria","European Region",5837,601,10.296385129
+"Bloodstream","Escherichia coli","Ceftazidime","AUT","Austria","European Region",4968,488,9.822866345
+"Bloodstream","Escherichia coli","Ceftriaxone","AUT","Austria","European Region",1336,151,11.30239521
+"Bloodstream","Escherichia coli","Ciprofloxacin","AUT","Austria","European Region",5937,902,15.192858346
+"Bloodstream","Escherichia coli","Colistin","AUT","Austria","European Region",418,37,8.851674641
+"Bloodstream","Escherichia coli","Ertapenem","AUT","Austria","European Region",2209,9,0.407424174
+"Bloodstream","Escherichia coli","Imipenem","AUT","Austria","European Region",2986,2,0.066979236
+"Bloodstream","Escherichia coli","Levofloxacin","AUT","Austria","European Region",1668,248,14.868105516
+"Bloodstream","Escherichia coli","Meropenem","AUT","Austria","European Region",5862,4,0.068236097
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","AUT","Austria","European Region",1336,151,11.30239521
+"Bloodstream","Escherichia coli","Cefepime","BEL","Belgium","European Region",4669,385,8.245877061
+"Bloodstream","Escherichia coli","Cefotaxime","BEL","Belgium","European Region",3321,398,11.984342066
+"Bloodstream","Escherichia coli","Ceftazidime","BEL","Belgium","European Region",5455,514,9.422548121
+"Bloodstream","Escherichia coli","Ceftriaxone","BEL","Belgium","European Region",3049,277,9.084945884
+"Bloodstream","Escherichia coli","Ciprofloxacin","BEL","Belgium","European Region",5046,1038,20.570749108
+"Bloodstream","Escherichia coli","Colistin","BEL","Belgium","European Region",865,13,1.502890173
+"Bloodstream","Escherichia coli","Ertapenem","BEL","Belgium","European Region",2974,13,0.437121722
+"Bloodstream","Escherichia coli","Imipenem","BEL","Belgium","European Region",829,0,0
+"Bloodstream","Escherichia coli","Levofloxacin","BEL","Belgium","European Region",2210,468,21.176470588
+"Bloodstream","Escherichia coli","Meropenem","BEL","Belgium","European Region",5302,5,0.094304036
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BEL","Belgium","European Region",3321,398,11.984342066
+"Bloodstream","Escherichia coli","Cefepime","BEN","Benin","African Region",168,137,81.547619048
+"Bloodstream","Escherichia coli","Cefotaxime","BEN","Benin","African Region",171,141,82.456140351
+"Bloodstream","Escherichia coli","Ceftazidime","BEN","Benin","African Region",171,141,82.456140351
+"Bloodstream","Escherichia coli","Ceftriaxone","BEN","Benin","African Region",171,141,82.456140351
+"Bloodstream","Escherichia coli","Ciprofloxacin","BEN","Benin","African Region",170,133,78.235294118
+"Bloodstream","Escherichia coli","Co-trimoxazole","BEN","Benin","African Region",168,154,91.666666667
+"Bloodstream","Escherichia coli","Ertapenem","BEN","Benin","African Region",170,15,8.823529412
+"Bloodstream","Escherichia coli","Imipenem","BEN","Benin","African Region",169,10,5.917159763
+"Bloodstream","Escherichia coli","Levofloxacin","BEN","Benin","African Region",166,134,80.722891566
+"Bloodstream","Escherichia coli","Meropenem","BEN","Benin","African Region",171,14,8.187134503
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BEN","Benin","African Region",171,141,82.456140351
+"Bloodstream","Escherichia coli","Cefepime","BFA","Burkina Faso","African Region",39,29,74.358974359
+"Bloodstream","Escherichia coli","Cefotaxime","BFA","Burkina Faso","African Region",25,20,80
+"Bloodstream","Escherichia coli","Ceftazidime","BFA","Burkina Faso","African Region",29,22,75.862068966
+"Bloodstream","Escherichia coli","Ceftriaxone","BFA","Burkina Faso","African Region",58,45,77.586206897
+"Bloodstream","Escherichia coli","Ciprofloxacin","BFA","Burkina Faso","African Region",51,38,74.509803922
+"Bloodstream","Escherichia coli","Co-trimoxazole","BFA","Burkina Faso","African Region",35,29,82.857142857
+"Bloodstream","Escherichia coli","Imipenem","BFA","Burkina Faso","African Region",44,1,2.272727273
+"Bloodstream","Escherichia coli","Levofloxacin","BFA","Burkina Faso","African Region",15,10,66.666666667
+"Bloodstream","Escherichia coli","Meropenem","BFA","Burkina Faso","African Region",14,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BFA","Burkina Faso","African Region",25,20,80
+"Bloodstream","Escherichia coli","Cefepime","BGD","Bangladesh","South-East Asia Region",60,46,76.666666667
+"Bloodstream","Escherichia coli","Ceftazidime","BGD","Bangladesh","South-East Asia Region",52,41,78.846153846
+"Bloodstream","Escherichia coli","Ceftriaxone","BGD","Bangladesh","South-East Asia Region",56,45,80.357142857
+"Bloodstream","Escherichia coli","Ciprofloxacin","BGD","Bangladesh","South-East Asia Region",54,34,62.962962963
+"Bloodstream","Escherichia coli","Co-trimoxazole","BGD","Bangladesh","South-East Asia Region",56,35,62.5
+"Bloodstream","Escherichia coli","Imipenem","BGD","Bangladesh","South-East Asia Region",54,14,25.925925926
+"Bloodstream","Escherichia coli","Meropenem","BGD","Bangladesh","South-East Asia Region",56,17,30.357142857
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BGD","Bangladesh","South-East Asia Region",56,45,80.357142857
+"Bloodstream","Escherichia coli","Cefepime","BHR","Bahrain","Eastern Mediterranean Region",171,89,52.046783626
+"Bloodstream","Escherichia coli","Ceftazidime","BHR","Bahrain","Eastern Mediterranean Region",89,39,43.820224719
+"Bloodstream","Escherichia coli","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",291,166,57.04467354
+"Bloodstream","Escherichia coli","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",292,142,48.630136986
+"Bloodstream","Escherichia coli","Co-trimoxazole","BHR","Bahrain","Eastern Mediterranean Region",141,60,42.553191489
+"Bloodstream","Escherichia coli","Ertapenem","BHR","Bahrain","Eastern Mediterranean Region",138,20,14.492753623
+"Bloodstream","Escherichia coli","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",155,16,10.322580645
+"Bloodstream","Escherichia coli","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",147,76,51.700680272
+"Bloodstream","Escherichia coli","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",290,16,5.517241379
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BHR","Bahrain","Eastern Mediterranean Region",291,166,57.04467354
+"Bloodstream","Escherichia coli","Cefotaxime","BIH","Bosnia and Herzegovina","European Region",375,112,29.866666667
+"Bloodstream","Escherichia coli","Ceftazidime","BIH","Bosnia and Herzegovina","European Region",375,115,30.666666667
+"Bloodstream","Escherichia coli","Ceftriaxone","BIH","Bosnia and Herzegovina","European Region",375,111,29.6
+"Bloodstream","Escherichia coli","Ciprofloxacin","BIH","Bosnia and Herzegovina","European Region",374,124,33.155080214
+"Bloodstream","Escherichia coli","Colistin","BIH","Bosnia and Herzegovina","European Region",17,0,0
+"Bloodstream","Escherichia coli","Ertapenem","BIH","Bosnia and Herzegovina","European Region",250,5,2
+"Bloodstream","Escherichia coli","Imipenem","BIH","Bosnia and Herzegovina","European Region",375,1,0.266666667
+"Bloodstream","Escherichia coli","Levofloxacin","BIH","Bosnia and Herzegovina","European Region",367,122,33.242506812
+"Bloodstream","Escherichia coli","Meropenem","BIH","Bosnia and Herzegovina","European Region",375,1,0.266666667
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BIH","Bosnia and Herzegovina","European Region",375,115,30.666666667
+"Bloodstream","Escherichia coli","Cefepime","BRA","Brazil","Region of the Americas",714,237,33.193277311
+"Bloodstream","Escherichia coli","Cefotaxime","BRA","Brazil","Region of the Americas",35,9,25.714285714
+"Bloodstream","Escherichia coli","Ceftazidime","BRA","Brazil","Region of the Americas",472,154,32.627118644
+"Bloodstream","Escherichia coli","Ceftriaxone","BRA","Brazil","Region of the Americas",693,277,39.971139971
+"Bloodstream","Escherichia coli","Ciprofloxacin","BRA","Brazil","Region of the Americas",652,288,44.171779141
+"Bloodstream","Escherichia coli","Co-trimoxazole","BRA","Brazil","Region of the Americas",381,190,49.868766404
+"Bloodstream","Escherichia coli","Colistin","BRA","Brazil","Region of the Americas",19,0,0
+"Bloodstream","Escherichia coli","Ertapenem","BRA","Brazil","Region of the Americas",502,17,3.386454183
+"Bloodstream","Escherichia coli","Imipenem","BRA","Brazil","Region of the Americas",52,1,1.923076923
+"Bloodstream","Escherichia coli","Levofloxacin","BRA","Brazil","Region of the Americas",170,85,50
+"Bloodstream","Escherichia coli","Meropenem","BRA","Brazil","Region of the Americas",735,9,1.224489796
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BRA","Brazil","Region of the Americas",693,277,39.971139971
+"Bloodstream","Escherichia coli","Ceftazidime","BRN","Brunei Darussalam","Western Pacific Region",313,62,19.808306709
+"Bloodstream","Escherichia coli","Ceftriaxone","BRN","Brunei Darussalam","Western Pacific Region",314,76,24.203821656
+"Bloodstream","Escherichia coli","Ciprofloxacin","BRN","Brunei Darussalam","Western Pacific Region",312,101,32.371794872
+"Bloodstream","Escherichia coli","Co-trimoxazole","BRN","Brunei Darussalam","Western Pacific Region",313,95,30.3514377
+"Bloodstream","Escherichia coli","Ertapenem","BRN","Brunei Darussalam","Western Pacific Region",128,0,0
+"Bloodstream","Escherichia coli","Imipenem","BRN","Brunei Darussalam","Western Pacific Region",311,1,0.321543408
+"Bloodstream","Escherichia coli","Levofloxacin","BRN","Brunei Darussalam","Western Pacific Region",48,12,25
+"Bloodstream","Escherichia coli","Meropenem","BRN","Brunei Darussalam","Western Pacific Region",312,1,0.320512821
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BRN","Brunei Darussalam","Western Pacific Region",314,76,24.203821656
+"Bloodstream","Escherichia coli","Ceftriaxone","BTN","Bhutan","South-East Asia Region",128,78,60.9375
+"Bloodstream","Escherichia coli","Ciprofloxacin","BTN","Bhutan","South-East Asia Region",126,78,61.904761905
+"Bloodstream","Escherichia coli","Co-trimoxazole","BTN","Bhutan","South-East Asia Region",128,64,50
+"Bloodstream","Escherichia coli","Meropenem","BTN","Bhutan","South-East Asia Region",31,9,29.032258065
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","BTN","Bhutan","South-East Asia Region",128,78,60.9375
+"Bloodstream","Escherichia coli","Ceftazidime","CAN","Canada","Region of the Americas",4194,515,12.279446829
+"Bloodstream","Escherichia coli","Ceftriaxone","CAN","Canada","Region of the Americas",4272,1119,26.193820225
+"Bloodstream","Escherichia coli","Ciprofloxacin","CAN","Canada","Region of the Americas",12382,3112,25.133257955
+"Bloodstream","Escherichia coli","Co-trimoxazole","CAN","Canada","Region of the Americas",11743,2998,25.53010304
+"Bloodstream","Escherichia coli","Ertapenem","CAN","Canada","Region of the Americas",4238,11,0.259556395
+"Bloodstream","Escherichia coli","Imipenem","CAN","Canada","Region of the Americas",131,0,0
+"Bloodstream","Escherichia coli","Meropenem","CAN","Canada","Region of the Americas",4254,10,0.235072873
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","CAN","Canada","Region of the Americas",4272,1119,26.193820225
+"Bloodstream","Escherichia coli","Cefepime","CHE","Switzerland","European Region",6102,425,6.964929531
+"Bloodstream","Escherichia coli","Ceftazidime","CHE","Switzerland","European Region",6163,514,8.34009411
+"Bloodstream","Escherichia coli","Ceftriaxone","CHE","Switzerland","European Region",6169,667,10.812125142
+"Bloodstream","Escherichia coli","Ciprofloxacin","CHE","Switzerland","European Region",6203,923,14.879896824
+"Bloodstream","Escherichia coli","Co-trimoxazole","CHE","Switzerland","European Region",5836,1574,26.970527759
+"Bloodstream","Escherichia coli","Colistin","CHE","Switzerland","European Region",561,2,0.356506239
+"Bloodstream","Escherichia coli","Ertapenem","CHE","Switzerland","European Region",5250,23,0.438095238
+"Bloodstream","Escherichia coli","Imipenem","CHE","Switzerland","European Region",5567,6,0.107777977
+"Bloodstream","Escherichia coli","Levofloxacin","CHE","Switzerland","European Region",1900,254,13.368421053
+"Bloodstream","Escherichia coli","Meropenem","CHE","Switzerland","European Region",5700,2,0.035087719
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","CHE","Switzerland","European Region",6169,667,10.812125142
+"Bloodstream","Escherichia coli","Cefepime","CMR","Cameroon","African Region",49,34,69.387755102
+"Bloodstream","Escherichia coli","Cefotaxime","CMR","Cameroon","African Region",47,27,57.446808511
+"Bloodstream","Escherichia coli","Ceftazidime","CMR","Cameroon","African Region",51,33,64.705882353
+"Bloodstream","Escherichia coli","Ceftriaxone","CMR","Cameroon","African Region",64,37,57.8125
+"Bloodstream","Escherichia coli","Ciprofloxacin","CMR","Cameroon","African Region",55,30,54.545454545
+"Bloodstream","Escherichia coli","Co-trimoxazole","CMR","Cameroon","African Region",37,29,78.378378378
+"Bloodstream","Escherichia coli","Ertapenem","CMR","Cameroon","African Region",21,3,14.285714286
+"Bloodstream","Escherichia coli","Imipenem","CMR","Cameroon","African Region",36,8,22.222222222
+"Bloodstream","Escherichia coli","Levofloxacin","CMR","Cameroon","African Region",41,22,53.658536585
+"Bloodstream","Escherichia coli","Meropenem","CMR","Cameroon","African Region",25,3,12
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","CMR","Cameroon","African Region",51,33,64.705882353
+"Bloodstream","Escherichia coli","Ceftriaxone","COD","Democratic Republic of the Congo","African Region",106,93,87.735849057
+"Bloodstream","Escherichia coli","Ciprofloxacin","COD","Democratic Republic of the Congo","African Region",99,74,74.747474747
+"Bloodstream","Escherichia coli","Co-trimoxazole","COD","Democratic Republic of the Congo","African Region",103,93,90.291262136
+"Bloodstream","Escherichia coli","Meropenem","COD","Democratic Republic of the Congo","African Region",73,7,9.589041096
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","COD","Democratic Republic of the Congo","African Region",106,93,87.735849057
+"Bloodstream","Escherichia coli","Cefepime","CYP","Cyprus","European Region",137,51,37.226277372
+"Bloodstream","Escherichia coli","Cefotaxime","CYP","Cyprus","European Region",317,124,39.116719243
+"Bloodstream","Escherichia coli","Ceftazidime","CYP","Cyprus","European Region",398,122,30.653266332
+"Bloodstream","Escherichia coli","Ciprofloxacin","CYP","Cyprus","European Region",398,192,48.24120603
+"Bloodstream","Escherichia coli","Colistin","CYP","Cyprus","European Region",129,3,2.325581395
+"Bloodstream","Escherichia coli","Ertapenem","CYP","Cyprus","European Region",237,9,3.797468354
+"Bloodstream","Escherichia coli","Imipenem","CYP","Cyprus","European Region",239,5,2.092050209
+"Bloodstream","Escherichia coli","Levofloxacin","CYP","Cyprus","European Region",134,60,44.776119403
+"Bloodstream","Escherichia coli","Meropenem","CYP","Cyprus","European Region",398,9,2.261306533
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","CYP","Cyprus","European Region",317,124,39.116719243
+"Bloodstream","Escherichia coli","Cefepime","CZE","Czechia","European Region",105,33,31.428571429
+"Bloodstream","Escherichia coli","Cefotaxime","CZE","Czechia","European Region",4267,663,15.537848606
+"Bloodstream","Escherichia coli","Ceftazidime","CZE","Czechia","European Region",4047,549,13.565604151
+"Bloodstream","Escherichia coli","Ciprofloxacin","CZE","Czechia","European Region",4267,819,19.193812983
+"Bloodstream","Escherichia coli","Colistin","CZE","Czechia","European Region",513,14,2.729044834
+"Bloodstream","Escherichia coli","Imipenem","CZE","Czechia","European Region",346,2,0.578034682
+"Bloodstream","Escherichia coli","Meropenem","CZE","Czechia","European Region",1992,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","CZE","Czechia","European Region",4267,663,15.537848606
+"Bloodstream","Escherichia coli","Cefepime","DEU","Germany","European Region",13900,1181,8.496402878
+"Bloodstream","Escherichia coli","Cefotaxime","DEU","Germany","European Region",49723,5299,10.657040002
+"Bloodstream","Escherichia coli","Ceftazidime","DEU","Germany","European Region",52474,5447,10.380378854
+"Bloodstream","Escherichia coli","Ceftriaxone","DEU","Germany","European Region",28855,3054,10.583954254
+"Bloodstream","Escherichia coli","Ciprofloxacin","DEU","Germany","European Region",52777,8785,16.64550846
+"Bloodstream","Escherichia coli","Ertapenem","DEU","Germany","European Region",36324,57,0.156921044
+"Bloodstream","Escherichia coli","Imipenem","DEU","Germany","European Region",48313,29,0.060025252
+"Bloodstream","Escherichia coli","Levofloxacin","DEU","Germany","European Region",19884,3198,16.083283042
+"Bloodstream","Escherichia coli","Meropenem","DEU","Germany","European Region",52911,28,0.052919053
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","DEU","Germany","European Region",49723,5299,10.657040002
+"Bloodstream","Escherichia coli","Cefepime","DNK","Denmark","European Region",588,34,5.782312925
+"Bloodstream","Escherichia coli","Cefotaxime","DNK","Denmark","European Region",2759,181,6.560347952
+"Bloodstream","Escherichia coli","Ceftazidime","DNK","Denmark","European Region",4742,300,6.326444538
+"Bloodstream","Escherichia coli","Ceftriaxone","DNK","Denmark","European Region",2230,174,7.802690583
+"Bloodstream","Escherichia coli","Ciprofloxacin","DNK","Denmark","European Region",5942,637,10.720296197
+"Bloodstream","Escherichia coli","Ertapenem","DNK","Denmark","European Region",630,6,0.952380952
+"Bloodstream","Escherichia coli","Meropenem","DNK","Denmark","European Region",5542,3,0.054132082
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","DNK","Denmark","European Region",2230,174,7.802690583
+"Bloodstream","Escherichia coli","Cefotaxime","DZA","Algeria","African Region",48,20,41.666666667
+"Bloodstream","Escherichia coli","Ciprofloxacin","DZA","Algeria","African Region",41,19,46.341463415
+"Bloodstream","Escherichia coli","Co-trimoxazole","DZA","Algeria","African Region",44,26,59.090909091
+"Bloodstream","Escherichia coli","Colistin","DZA","Algeria","African Region",19,0,0
+"Bloodstream","Escherichia coli","Ertapenem","DZA","Algeria","African Region",41,2,4.87804878
+"Bloodstream","Escherichia coli","Imipenem","DZA","Algeria","African Region",43,3,6.976744186
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","DZA","Algeria","African Region",48,20,41.666666667
+"Bloodstream","Escherichia coli","Cefepime","EGY","Egypt","Eastern Mediterranean Region",260,181,69.615384615
+"Bloodstream","Escherichia coli","Cefotaxime","EGY","Egypt","Eastern Mediterranean Region",216,177,81.944444444
+"Bloodstream","Escherichia coli","Ceftazidime","EGY","Egypt","Eastern Mediterranean Region",289,217,75.08650519
+"Bloodstream","Escherichia coli","Ceftriaxone","EGY","Egypt","Eastern Mediterranean Region",122,98,80.327868852
+"Bloodstream","Escherichia coli","Ciprofloxacin","EGY","Egypt","Eastern Mediterranean Region",270,198,73.333333333
+"Bloodstream","Escherichia coli","Co-trimoxazole","EGY","Egypt","Eastern Mediterranean Region",121,84,69.421487603
+"Bloodstream","Escherichia coli","Colistin","EGY","Egypt","Eastern Mediterranean Region",38,1,2.631578947
+"Bloodstream","Escherichia coli","Ertapenem","EGY","Egypt","Eastern Mediterranean Region",168,56,33.333333333
+"Bloodstream","Escherichia coli","Imipenem","EGY","Egypt","Eastern Mediterranean Region",221,50,22.624434389
+"Bloodstream","Escherichia coli","Levofloxacin","EGY","Egypt","Eastern Mediterranean Region",189,128,67.724867725
+"Bloodstream","Escherichia coli","Meropenem","EGY","Egypt","Eastern Mediterranean Region",271,88,32.472324723
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","EGY","Egypt","Eastern Mediterranean Region",216,177,81.944444444
+"Bloodstream","Escherichia coli","Cefepime","EST","Estonia","European Region",772,67,8.678756477
+"Bloodstream","Escherichia coli","Cefotaxime","EST","Estonia","European Region",1080,101,9.351851852
+"Bloodstream","Escherichia coli","Ceftazidime","EST","Estonia","European Region",489,46,9.406952965
+"Bloodstream","Escherichia coli","Ciprofloxacin","EST","Estonia","European Region",1084,159,14.667896679
+"Bloodstream","Escherichia coli","Ertapenem","EST","Estonia","European Region",804,1,0.124378109
+"Bloodstream","Escherichia coli","Imipenem","EST","Estonia","European Region",237,0,0
+"Bloodstream","Escherichia coli","Meropenem","EST","Estonia","European Region",771,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","EST","Estonia","European Region",489,46,9.406952965
+"Bloodstream","Escherichia coli","Cefepime","ETH","Ethiopia","African Region",158,102,64.556962025
+"Bloodstream","Escherichia coli","Cefotaxime","ETH","Ethiopia","African Region",45,41,91.111111111
+"Bloodstream","Escherichia coli","Ceftazidime","ETH","Ethiopia","African Region",206,129,62.621359223
+"Bloodstream","Escherichia coli","Ceftriaxone","ETH","Ethiopia","African Region",189,139,73.544973545
+"Bloodstream","Escherichia coli","Ciprofloxacin","ETH","Ethiopia","African Region",240,135,56.25
+"Bloodstream","Escherichia coli","Co-trimoxazole","ETH","Ethiopia","African Region",229,165,72.052401747
+"Bloodstream","Escherichia coli","Ertapenem","ETH","Ethiopia","African Region",110,23,20.909090909
+"Bloodstream","Escherichia coli","Imipenem","ETH","Ethiopia","African Region",41,2,4.87804878
+"Bloodstream","Escherichia coli","Meropenem","ETH","Ethiopia","African Region",247,40,16.194331984
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ETH","Ethiopia","African Region",45,41,91.111111111
+"Bloodstream","Escherichia coli","Ceftazidime","FIN","Finland","European Region",3212,205,6.382316314
+"Bloodstream","Escherichia coli","Ceftriaxone","FIN","Finland","European Region",3213,231,7.189542484
+"Bloodstream","Escherichia coli","Ciprofloxacin","FIN","Finland","European Region",2213,227,10.257568911
+"Bloodstream","Escherichia coli","Co-trimoxazole","FIN","Finland","European Region",2857,502,17.570878544
+"Bloodstream","Escherichia coli","Ertapenem","FIN","Finland","European Region",1923,6,0.31201248
+"Bloodstream","Escherichia coli","Levofloxacin","FIN","Finland","European Region",1130,89,7.876106195
+"Bloodstream","Escherichia coli","Meropenem","FIN","Finland","European Region",3212,1,0.03113325
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","FIN","Finland","European Region",3213,231,7.189542484
+"Bloodstream","Escherichia coli","Cefepime","FRA","France","European Region",16555,1369,8.269405014
+"Bloodstream","Escherichia coli","Cefotaxime","FRA","France","European Region",18747,1863,9.937590014
+"Bloodstream","Escherichia coli","Ceftazidime","FRA","France","European Region",20502,1645,8.023607453
+"Bloodstream","Escherichia coli","Ceftriaxone","FRA","France","European Region",5371,596,11.09663005
+"Bloodstream","Escherichia coli","Ciprofloxacin","FRA","France","European Region",19571,2166,11.067395636
+"Bloodstream","Escherichia coli","Colistin","FRA","France","European Region",784,21,2.678571429
+"Bloodstream","Escherichia coli","Ertapenem","FRA","France","European Region",20067,69,0.343848109
+"Bloodstream","Escherichia coli","Imipenem","FRA","France","European Region",19796,29,0.146494241
+"Bloodstream","Escherichia coli","Levofloxacin","FRA","France","European Region",13179,1418,10.759541695
+"Bloodstream","Escherichia coli","Meropenem","FRA","France","European Region",8880,13,0.146396396
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","FRA","France","European Region",5371,596,11.09663005
+"Bloodstream","Escherichia coli","Cefotaxime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",22267,2988,13.418960794
+"Bloodstream","Escherichia coli","Ceftazidime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",30162,3840,12.731251243
+"Bloodstream","Escherichia coli","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",10773,1536,14.257866889
+"Bloodstream","Escherichia coli","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",36782,6800,18.487303572
+"Bloodstream","Escherichia coli","Colistin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1849,55,2.974580855
+"Bloodstream","Escherichia coli","Ertapenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",33287,121,0.363505272
+"Bloodstream","Escherichia coli","Imipenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",4324,6,0.138760407
+"Bloodstream","Escherichia coli","Levofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",4949,1112,22.469185694
+"Bloodstream","Escherichia coli","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",36883,57,0.154542743
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",10773,1536,14.257866889
+"Bloodstream","Escherichia coli","Cefotaxime","GEO","Georgia","European Region",142,54,38.028169014
+"Bloodstream","Escherichia coli","Ceftazidime","GEO","Georgia","European Region",241,92,38.174273859
+"Bloodstream","Escherichia coli","Ceftriaxone","GEO","Georgia","European Region",228,89,39.035087719
+"Bloodstream","Escherichia coli","Ciprofloxacin","GEO","Georgia","European Region",230,90,39.130434783
+"Bloodstream","Escherichia coli","Colistin","GEO","Georgia","European Region",95,1,1.052631579
+"Bloodstream","Escherichia coli","Ertapenem","GEO","Georgia","European Region",125,2,1.6
+"Bloodstream","Escherichia coli","Imipenem","GEO","Georgia","European Region",180,6,3.333333333
+"Bloodstream","Escherichia coli","Levofloxacin","GEO","Georgia","European Region",191,68,35.602094241
+"Bloodstream","Escherichia coli","Meropenem","GEO","Georgia","European Region",248,1,0.403225806
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","GEO","Georgia","European Region",228,89,39.035087719
+"Bloodstream","Escherichia coli","Cefepime","GHA","Ghana","African Region",14,5,35.714285714
+"Bloodstream","Escherichia coli","Cefotaxime","GHA","Ghana","African Region",51,40,78.431372549
+"Bloodstream","Escherichia coli","Ceftazidime","GHA","Ghana","African Region",33,16,48.484848485
+"Bloodstream","Escherichia coli","Ceftriaxone","GHA","Ghana","African Region",107,76,71.028037383
+"Bloodstream","Escherichia coli","Ciprofloxacin","GHA","Ghana","African Region",135,80,59.259259259
+"Bloodstream","Escherichia coli","Co-trimoxazole","GHA","Ghana","African Region",111,81,72.972972973
+"Bloodstream","Escherichia coli","Levofloxacin","GHA","Ghana","African Region",100,39,39
+"Bloodstream","Escherichia coli","Meropenem","GHA","Ghana","African Region",78,10,12.820512821
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","GHA","Ghana","African Region",51,40,78.431372549
+"Bloodstream","Escherichia coli","Cefepime","GRC","Greece","European Region",1414,299,21.145685997
+"Bloodstream","Escherichia coli","Cefotaxime","GRC","Greece","European Region",1174,298,25.38330494
+"Bloodstream","Escherichia coli","Ceftazidime","GRC","Greece","European Region",1483,305,20.56641942
+"Bloodstream","Escherichia coli","Ceftriaxone","GRC","Greece","European Region",902,227,25.166297118
+"Bloodstream","Escherichia coli","Ciprofloxacin","GRC","Greece","European Region",1465,532,36.313993174
+"Bloodstream","Escherichia coli","Colistin","GRC","Greece","European Region",1185,22,1.856540084
+"Bloodstream","Escherichia coli","Ertapenem","GRC","Greece","European Region",1303,15,1.151189563
+"Bloodstream","Escherichia coli","Imipenem","GRC","Greece","European Region",1329,17,1.279157261
+"Bloodstream","Escherichia coli","Levofloxacin","GRC","Greece","European Region",1332,468,35.135135135
+"Bloodstream","Escherichia coli","Meropenem","GRC","Greece","European Region",1373,12,0.873998543
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","GRC","Greece","European Region",1174,298,25.38330494
+"Bloodstream","Escherichia coli","Cefepime","HKG","China, Hong Kong SAR","Western Pacific Region",6105,784,12.841932842
+"Bloodstream","Escherichia coli","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",5751,1702,29.594853069
+"Bloodstream","Escherichia coli","Ceftazidime","HKG","China, Hong Kong SAR","Western Pacific Region",5145,446,8.668610301
+"Bloodstream","Escherichia coli","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",3402,995,29.24750147
+"Bloodstream","Escherichia coli","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",1026,365,35.575048733
+"Bloodstream","Escherichia coli","Co-trimoxazole","HKG","China, Hong Kong SAR","Western Pacific Region",4134,1637,39.598451863
+"Bloodstream","Escherichia coli","Colistin","HKG","China, Hong Kong SAR","Western Pacific Region",41,3,7.317073171
+"Bloodstream","Escherichia coli","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",6068,59,0.972313777
+"Bloodstream","Escherichia coli","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",3289,44,1.337792642
+"Bloodstream","Escherichia coli","Levofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",6499,2098,32.281889521
+"Bloodstream","Escherichia coli","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",4189,55,1.312962521
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","HKG","China, Hong Kong SAR","Western Pacific Region",5751,1702,29.594853069
+"Bloodstream","Escherichia coli","Ceftazidime","HRV","Croatia","European Region",1045,192,18.373205742
+"Bloodstream","Escherichia coli","Ceftriaxone","HRV","Croatia","European Region",1053,198,18.803418803
+"Bloodstream","Escherichia coli","Ciprofloxacin","HRV","Croatia","European Region",1044,305,29.214559387
+"Bloodstream","Escherichia coli","Colistin","HRV","Croatia","European Region",32,0,0
+"Bloodstream","Escherichia coli","Imipenem","HRV","Croatia","European Region",1037,0,0
+"Bloodstream","Escherichia coli","Levofloxacin","HRV","Croatia","European Region",60,15,25
+"Bloodstream","Escherichia coli","Meropenem","HRV","Croatia","European Region",1048,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","HRV","Croatia","European Region",1053,198,18.803418803
+"Bloodstream","Escherichia coli","Cefepime","IDN","Indonesia","Western Pacific Region",2269,869,38.298810048
+"Bloodstream","Escherichia coli","Cefotaxime","IDN","Indonesia","Western Pacific Region",1218,827,67.89819376
+"Bloodstream","Escherichia coli","Ceftazidime","IDN","Indonesia","Western Pacific Region",2348,1074,45.741056218
+"Bloodstream","Escherichia coli","Ceftriaxone","IDN","Indonesia","Western Pacific Region",2195,1479,67.380410023
+"Bloodstream","Escherichia coli","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",2243,1494,66.60722247
+"Bloodstream","Escherichia coli","Co-trimoxazole","IDN","Indonesia","Western Pacific Region",2071,960,46.354418155
+"Bloodstream","Escherichia coli","Ertapenem","IDN","Indonesia","Western Pacific Region",1396,76,5.444126074
+"Bloodstream","Escherichia coli","Imipenem","IDN","Indonesia","Western Pacific Region",846,68,8.037825059
+"Bloodstream","Escherichia coli","Levofloxacin","IDN","Indonesia","Western Pacific Region",1182,708,59.898477157
+"Bloodstream","Escherichia coli","Meropenem","IDN","Indonesia","Western Pacific Region",2419,146,6.035551881
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","IDN","Indonesia","Western Pacific Region",1218,827,67.89819376
+"Bloodstream","Escherichia coli","Cefepime","IND","India","South-East Asia Region",6559,4181,63.744473243
+"Bloodstream","Escherichia coli","Cefotaxime","IND","India","South-East Asia Region",6221,4953,79.617424851
+"Bloodstream","Escherichia coli","Ceftazidime","IND","India","South-East Asia Region",3905,2492,63.815620999
+"Bloodstream","Escherichia coli","Ceftriaxone","IND","India","South-East Asia Region",7535,6035,80.092899801
+"Bloodstream","Escherichia coli","Ciprofloxacin","IND","India","South-East Asia Region",9802,7483,76.341562946
+"Bloodstream","Escherichia coli","Co-trimoxazole","IND","India","South-East Asia Region",6815,3864,56.698459281
+"Bloodstream","Escherichia coli","Colistin","IND","India","South-East Asia Region",6625,10,0.150943396
+"Bloodstream","Escherichia coli","Ertapenem","IND","India","South-East Asia Region",6244,1930,30.909673286
+"Bloodstream","Escherichia coli","Imipenem","IND","India","South-East Asia Region",9803,3049,31.102723656
+"Bloodstream","Escherichia coli","Meropenem","IND","India","South-East Asia Region",9299,2694,28.970857081
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","IND","India","South-East Asia Region",7535,6035,80.092899801
+"Bloodstream","Escherichia coli","Cefotaxime","IRL","Ireland","European Region",2248,263,11.699288256
+"Bloodstream","Escherichia coli","Ceftazidime","IRL","Ireland","European Region",2416,262,10.844370861
+"Bloodstream","Escherichia coli","Ceftriaxone","IRL","Ireland","European Region",900,101,11.222222222
+"Bloodstream","Escherichia coli","Ciprofloxacin","IRL","Ireland","European Region",2870,432,15.052264808
+"Bloodstream","Escherichia coli","Ertapenem","IRL","Ireland","European Region",2150,2,0.093023256
+"Bloodstream","Escherichia coli","Imipenem","IRL","Ireland","European Region",174,0,0
+"Bloodstream","Escherichia coli","Meropenem","IRL","Ireland","European Region",2881,2,0.06942034
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","IRL","Ireland","European Region",2248,263,11.699288256
+"Bloodstream","Escherichia coli","Cefepime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",576,295,51.215277778
+"Bloodstream","Escherichia coli","Cefotaxime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",520,381,73.269230769
+"Bloodstream","Escherichia coli","Ceftazidime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",623,350,56.179775281
+"Bloodstream","Escherichia coli","Ceftriaxone","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",455,308,67.692307692
+"Bloodstream","Escherichia coli","Ciprofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",571,400,70.052539405
+"Bloodstream","Escherichia coli","Co-trimoxazole","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",635,417,65.669291339
+"Bloodstream","Escherichia coli","Colistin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",115,0,0
+"Bloodstream","Escherichia coli","Imipenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",554,114,20.577617329
+"Bloodstream","Escherichia coli","Levofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",125,85,68
+"Bloodstream","Escherichia coli","Meropenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",424,70,16.509433962
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",520,381,73.269230769
+"Bloodstream","Escherichia coli","Cefepime","IRQ","Iraq","Eastern Mediterranean Region",524,266,50.763358779
+"Bloodstream","Escherichia coli","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",197,166,84.263959391
+"Bloodstream","Escherichia coli","Ceftazidime","IRQ","Iraq","Eastern Mediterranean Region",543,353,65.009208103
+"Bloodstream","Escherichia coli","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",312,265,84.935897436
+"Bloodstream","Escherichia coli","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",529,376,71.077504726
+"Bloodstream","Escherichia coli","Co-trimoxazole","IRQ","Iraq","Eastern Mediterranean Region",550,394,71.636363636
+"Bloodstream","Escherichia coli","Colistin","IRQ","Iraq","Eastern Mediterranean Region",71,2,2.816901408
+"Bloodstream","Escherichia coli","Doripenem","IRQ","Iraq","Eastern Mediterranean Region",17,1,5.882352941
+"Bloodstream","Escherichia coli","Ertapenem","IRQ","Iraq","Eastern Mediterranean Region",144,14,9.722222222
+"Bloodstream","Escherichia coli","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",515,100,19.417475728
+"Bloodstream","Escherichia coli","Levofloxacin","IRQ","Iraq","Eastern Mediterranean Region",259,157,60.617760618
+"Bloodstream","Escherichia coli","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",473,65,13.742071882
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","IRQ","Iraq","Eastern Mediterranean Region",312,265,84.935897436
+"Bloodstream","Escherichia coli","Ceftriaxone","ISL","Iceland","European Region",290,41,14.137931034
+"Bloodstream","Escherichia coli","Ciprofloxacin","ISL","Iceland","European Region",290,40,13.793103448
+"Bloodstream","Escherichia coli","Meropenem","ISL","Iceland","European Region",290,1,0.344827586
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ISL","Iceland","European Region",290,41,14.137931034
+"Bloodstream","Escherichia coli","Cefepime","ITA","Italy","European Region",30237,6439,21.295102027
+"Bloodstream","Escherichia coli","Cefotaxime","ITA","Italy","European Region",21396,5706,26.668536175
+"Bloodstream","Escherichia coli","Ceftazidime","ITA","Italy","European Region",30760,7200,23.407022107
+"Bloodstream","Escherichia coli","Ceftriaxone","ITA","Italy","European Region",7770,2473,31.827541828
+"Bloodstream","Escherichia coli","Ciprofloxacin","ITA","Italy","European Region",30782,10580,34.370736145
+"Bloodstream","Escherichia coli","Ertapenem","ITA","Italy","European Region",23368,250,1.069839096
+"Bloodstream","Escherichia coli","Imipenem","ITA","Italy","European Region",16695,82,0.491165019
+"Bloodstream","Escherichia coli","Levofloxacin","ITA","Italy","European Region",16670,5446,32.669466107
+"Bloodstream","Escherichia coli","Meropenem","ITA","Italy","European Region",31039,111,0.357614614
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ITA","Italy","European Region",7770,2473,31.827541828
+"Bloodstream","Escherichia coli","Cefepime","JOR","Jordan","Eastern Mediterranean Region",365,162,44.383561644
+"Bloodstream","Escherichia coli","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",185,102,55.135135135
+"Bloodstream","Escherichia coli","Ceftazidime","JOR","Jordan","Eastern Mediterranean Region",485,213,43.917525773
+"Bloodstream","Escherichia coli","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",517,313,60.541586074
+"Bloodstream","Escherichia coli","Ciprofloxacin","JOR","Jordan","Eastern Mediterranean Region",474,312,65.82278481
+"Bloodstream","Escherichia coli","Co-trimoxazole","JOR","Jordan","Eastern Mediterranean Region",444,286,64.414414414
+"Bloodstream","Escherichia coli","Colistin","JOR","Jordan","Eastern Mediterranean Region",33,0,0
+"Bloodstream","Escherichia coli","Ertapenem","JOR","Jordan","Eastern Mediterranean Region",396,36,9.090909091
+"Bloodstream","Escherichia coli","Imipenem","JOR","Jordan","Eastern Mediterranean Region",542,48,8.856088561
+"Bloodstream","Escherichia coli","Levofloxacin","JOR","Jordan","Eastern Mediterranean Region",173,101,58.38150289
+"Bloodstream","Escherichia coli","Meropenem","JOR","Jordan","Eastern Mediterranean Region",423,29,6.855791962
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","JOR","Jordan","Eastern Mediterranean Region",517,313,60.541586074
+"Bloodstream","Escherichia coli","Cefepime","JPN","Japan","Western Pacific Region",96290,12061,12.525703604
+"Bloodstream","Escherichia coli","Cefotaxime","JPN","Japan","Western Pacific Region",64838,13553,20.902865604
+"Bloodstream","Escherichia coli","Ceftazidime","JPN","Japan","Western Pacific Region",96879,9499,9.805014503
+"Bloodstream","Escherichia coli","Ceftriaxone","JPN","Japan","Western Pacific Region",75738,16474,21.751300536
+"Bloodstream","Escherichia coli","Ciprofloxacin","JPN","Japan","Western Pacific Region",58983,18164,30.795313904
+"Bloodstream","Escherichia coli","Imipenem","JPN","Japan","Western Pacific Region",83271,20,0.024017965
+"Bloodstream","Escherichia coli","Levofloxacin","JPN","Japan","Western Pacific Region",94908,27235,28.696211068
+"Bloodstream","Escherichia coli","Meropenem","JPN","Japan","Western Pacific Region",100454,29,0.028868935
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","JPN","Japan","Western Pacific Region",75738,16474,21.751300536
+"Bloodstream","Escherichia coli","Cefepime","KEN","Kenya","African Region",285,93,32.631578947
+"Bloodstream","Escherichia coli","Cefotaxime","KEN","Kenya","African Region",285,196,68.771929825
+"Bloodstream","Escherichia coli","Ceftazidime","KEN","Kenya","African Region",281,148,52.669039146
+"Bloodstream","Escherichia coli","Ceftriaxone","KEN","Kenya","African Region",305,221,72.459016393
+"Bloodstream","Escherichia coli","Ciprofloxacin","KEN","Kenya","African Region",294,184,62.585034014
+"Bloodstream","Escherichia coli","Co-trimoxazole","KEN","Kenya","African Region",268,207,77.23880597
+"Bloodstream","Escherichia coli","Levofloxacin","KEN","Kenya","African Region",22,17,77.272727273
+"Bloodstream","Escherichia coli","Meropenem","KEN","Kenya","African Region",302,19,6.291390728
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","KEN","Kenya","African Region",305,221,72.459016393
+"Bloodstream","Escherichia coli","Cefepime","KHM","Cambodia","Western Pacific Region",722,488,67.590027701
+"Bloodstream","Escherichia coli","Ceftazidime","KHM","Cambodia","Western Pacific Region",1094,657,60.054844607
+"Bloodstream","Escherichia coli","Ceftriaxone","KHM","Cambodia","Western Pacific Region",1127,888,78.793256433
+"Bloodstream","Escherichia coli","Ciprofloxacin","KHM","Cambodia","Western Pacific Region",806,617,76.550868486
+"Bloodstream","Escherichia coli","Co-trimoxazole","KHM","Cambodia","Western Pacific Region",1068,807,75.561797753
+"Bloodstream","Escherichia coli","Colistin","KHM","Cambodia","Western Pacific Region",13,0,0
+"Bloodstream","Escherichia coli","Ertapenem","KHM","Cambodia","Western Pacific Region",413,35,8.474576271
+"Bloodstream","Escherichia coli","Imipenem","KHM","Cambodia","Western Pacific Region",1085,69,6.359447005
+"Bloodstream","Escherichia coli","Levofloxacin","KHM","Cambodia","Western Pacific Region",357,276,77.31092437
+"Bloodstream","Escherichia coli","Meropenem","KHM","Cambodia","Western Pacific Region",1117,65,5.81915846
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","KHM","Cambodia","Western Pacific Region",1127,888,78.793256433
+"Bloodstream","Escherichia coli","Cefepime","KOR","Republic of Korea","Western Pacific Region",7180,1809,25.194986072
+"Bloodstream","Escherichia coli","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",5714,2414,42.247112356
+"Bloodstream","Escherichia coli","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",7311,1307,17.877171386
+"Bloodstream","Escherichia coli","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",7311,3612,49.405006155
+"Bloodstream","Escherichia coli","Co-trimoxazole","KOR","Republic of Korea","Western Pacific Region",7311,2646,36.192039393
+"Bloodstream","Escherichia coli","Colistin","KOR","Republic of Korea","Western Pacific Region",2361,1,0.042354934
+"Bloodstream","Escherichia coli","Ertapenem","KOR","Republic of Korea","Western Pacific Region",3743,31,0.828212664
+"Bloodstream","Escherichia coli","Imipenem","KOR","Republic of Korea","Western Pacific Region",7311,19,0.259882369
+"Bloodstream","Escherichia coli","Meropenem","KOR","Republic of Korea","Western Pacific Region",7311,19,0.259882369
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","KOR","Republic of Korea","Western Pacific Region",5714,2414,42.247112356
+"Bloodstream","Escherichia coli","Cefepime","KWT","Kuwait","Eastern Mediterranean Region",252,102,40.476190476
+"Bloodstream","Escherichia coli","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",367,210,57.220708447
+"Bloodstream","Escherichia coli","Ceftazidime","KWT","Kuwait","Eastern Mediterranean Region",436,178,40.825688073
+"Bloodstream","Escherichia coli","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",463,243,52.483801296
+"Bloodstream","Escherichia coli","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",541,321,59.334565619
+"Bloodstream","Escherichia coli","Co-trimoxazole","KWT","Kuwait","Eastern Mediterranean Region",454,222,48.898678414
+"Bloodstream","Escherichia coli","Colistin","KWT","Kuwait","Eastern Mediterranean Region",165,2,1.212121212
+"Bloodstream","Escherichia coli","Ertapenem","KWT","Kuwait","Eastern Mediterranean Region",194,13,6.701030928
+"Bloodstream","Escherichia coli","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",428,17,3.971962617
+"Bloodstream","Escherichia coli","Levofloxacin","KWT","Kuwait","Eastern Mediterranean Region",30,25,83.333333333
+"Bloodstream","Escherichia coli","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",544,25,4.595588235
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","KWT","Kuwait","Eastern Mediterranean Region",367,210,57.220708447
+"Bloodstream","Escherichia coli","Cefepime","LAO","Lao People's Democratic Republic","Western Pacific Region",96,48,50
+"Bloodstream","Escherichia coli","Ceftazidime","LAO","Lao People's Democratic Republic","Western Pacific Region",296,119,40.202702703
+"Bloodstream","Escherichia coli","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",296,149,50.337837838
+"Bloodstream","Escherichia coli","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",297,104,35.016835017
+"Bloodstream","Escherichia coli","Co-trimoxazole","LAO","Lao People's Democratic Republic","Western Pacific Region",295,196,66.440677966
+"Bloodstream","Escherichia coli","Ertapenem","LAO","Lao People's Democratic Republic","Western Pacific Region",137,3,2.189781022
+"Bloodstream","Escherichia coli","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",97,2,2.06185567
+"Bloodstream","Escherichia coli","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",296,1,0.337837838
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LAO","Lao People's Democratic Republic","Western Pacific Region",296,149,50.337837838
+"Bloodstream","Escherichia coli","Cefepime","LBN","Lebanon","Eastern Mediterranean Region",81,38,46.913580247
+"Bloodstream","Escherichia coli","Cefotaxime","LBN","Lebanon","Eastern Mediterranean Region",54,31,57.407407407
+"Bloodstream","Escherichia coli","Ceftazidime","LBN","Lebanon","Eastern Mediterranean Region",75,37,49.333333333
+"Bloodstream","Escherichia coli","Ceftriaxone","LBN","Lebanon","Eastern Mediterranean Region",54,34,62.962962963
+"Bloodstream","Escherichia coli","Ciprofloxacin","LBN","Lebanon","Eastern Mediterranean Region",83,37,44.578313253
+"Bloodstream","Escherichia coli","Co-trimoxazole","LBN","Lebanon","Eastern Mediterranean Region",85,40,47.058823529
+"Bloodstream","Escherichia coli","Colistin","LBN","Lebanon","Eastern Mediterranean Region",24,4,16.666666667
+"Bloodstream","Escherichia coli","Ertapenem","LBN","Lebanon","Eastern Mediterranean Region",69,4,5.797101449
+"Bloodstream","Escherichia coli","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",85,5,5.882352941
+"Bloodstream","Escherichia coli","Levofloxacin","LBN","Lebanon","Eastern Mediterranean Region",74,32,43.243243243
+"Bloodstream","Escherichia coli","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",75,3,4
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LBN","Lebanon","Eastern Mediterranean Region",54,34,62.962962963
+"Bloodstream","Escherichia coli","Cefotaxime","LBY","Libya","Eastern Mediterranean Region",11,10,90.909090909
+"Bloodstream","Escherichia coli","Ceftazidime","LBY","Libya","Eastern Mediterranean Region",12,10,83.333333333
+"Bloodstream","Escherichia coli","Ceftriaxone","LBY","Libya","Eastern Mediterranean Region",13,10,76.923076923
+"Bloodstream","Escherichia coli","Ciprofloxacin","LBY","Libya","Eastern Mediterranean Region",11,5,45.454545455
+"Bloodstream","Escherichia coli","Imipenem","LBY","Libya","Eastern Mediterranean Region",12,2,16.666666667
+"Bloodstream","Escherichia coli","Levofloxacin","LBY","Libya","Eastern Mediterranean Region",12,6,50
+"Bloodstream","Escherichia coli","Meropenem","LBY","Libya","Eastern Mediterranean Region",10,2,20
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LBY","Libya","Eastern Mediterranean Region",11,10,90.909090909
+"Bloodstream","Escherichia coli","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",601,399,66.389351082
+"Bloodstream","Escherichia coli","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",131,85,64.885496183
+"Bloodstream","Escherichia coli","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",563,374,66.429840142
+"Bloodstream","Escherichia coli","Imipenem","LKA","Sri Lanka","South-East Asia Region",262,34,12.977099237
+"Bloodstream","Escherichia coli","Meropenem","LKA","Sri Lanka","South-East Asia Region",545,59,10.825688073
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LKA","Sri Lanka","South-East Asia Region",601,399,66.389351082
+"Bloodstream","Escherichia coli","Cefotaxime","LTU","Lithuania","European Region",1208,221,18.294701987
+"Bloodstream","Escherichia coli","Ceftazidime","LTU","Lithuania","European Region",1693,228,13.467217956
+"Bloodstream","Escherichia coli","Ceftriaxone","LTU","Lithuania","European Region",672,80,11.904761905
+"Bloodstream","Escherichia coli","Ciprofloxacin","LTU","Lithuania","European Region",1721,345,20.046484602
+"Bloodstream","Escherichia coli","Imipenem","LTU","Lithuania","European Region",1458,7,0.480109739
+"Bloodstream","Escherichia coli","Meropenem","LTU","Lithuania","European Region",1703,3,0.176159718
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LTU","Lithuania","European Region",1208,221,18.294701987
+"Bloodstream","Escherichia coli","Cefepime","LUX","Luxembourg","European Region",524,56,10.687022901
+"Bloodstream","Escherichia coli","Cefotaxime","LUX","Luxembourg","European Region",397,45,11.335012594
+"Bloodstream","Escherichia coli","Ceftazidime","LUX","Luxembourg","European Region",524,58,11.06870229
+"Bloodstream","Escherichia coli","Ceftriaxone","LUX","Luxembourg","European Region",124,18,14.516129032
+"Bloodstream","Escherichia coli","Ciprofloxacin","LUX","Luxembourg","European Region",524,98,18.702290076
+"Bloodstream","Escherichia coli","Ertapenem","LUX","Luxembourg","European Region",181,2,1.104972376
+"Bloodstream","Escherichia coli","Imipenem","LUX","Luxembourg","European Region",124,0,0
+"Bloodstream","Escherichia coli","Levofloxacin","LUX","Luxembourg","European Region",121,18,14.876033058
+"Bloodstream","Escherichia coli","Meropenem","LUX","Luxembourg","European Region",524,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LUX","Luxembourg","European Region",124,18,14.516129032
+"Bloodstream","Escherichia coli","Cefepime","LVA","Latvia","European Region",295,84,28.474576271
+"Bloodstream","Escherichia coli","Cefotaxime","LVA","Latvia","European Region",606,172,28.382838284
+"Bloodstream","Escherichia coli","Ceftazidime","LVA","Latvia","European Region",588,162,27.551020408
+"Bloodstream","Escherichia coli","Ceftriaxone","LVA","Latvia","European Region",326,97,29.754601227
+"Bloodstream","Escherichia coli","Ciprofloxacin","LVA","Latvia","European Region",630,191,30.317460317
+"Bloodstream","Escherichia coli","Ertapenem","LVA","Latvia","European Region",301,2,0.664451827
+"Bloodstream","Escherichia coli","Imipenem","LVA","Latvia","European Region",520,3,0.576923077
+"Bloodstream","Escherichia coli","Levofloxacin","LVA","Latvia","European Region",351,107,30.484330484
+"Bloodstream","Escherichia coli","Meropenem","LVA","Latvia","European Region",626,3,0.479233227
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","LVA","Latvia","European Region",326,97,29.754601227
+"Bloodstream","Escherichia coli","Cefepime","MAR","Morocco","Eastern Mediterranean Region",250,127,50.8
+"Bloodstream","Escherichia coli","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",91,53,58.241758242
+"Bloodstream","Escherichia coli","Ceftazidime","MAR","Morocco","Eastern Mediterranean Region",265,140,52.830188679
+"Bloodstream","Escherichia coli","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",292,153,52.397260274
+"Bloodstream","Escherichia coli","Ciprofloxacin","MAR","Morocco","Eastern Mediterranean Region",325,184,56.615384615
+"Bloodstream","Escherichia coli","Co-trimoxazole","MAR","Morocco","Eastern Mediterranean Region",280,162,57.857142857
+"Bloodstream","Escherichia coli","Colistin","MAR","Morocco","Eastern Mediterranean Region",236,30,12.711864407
+"Bloodstream","Escherichia coli","Ertapenem","MAR","Morocco","Eastern Mediterranean Region",321,56,17.445482866
+"Bloodstream","Escherichia coli","Imipenem","MAR","Morocco","Eastern Mediterranean Region",322,32,9.937888199
+"Bloodstream","Escherichia coli","Levofloxacin","MAR","Morocco","Eastern Mediterranean Region",322,176,54.658385093
+"Bloodstream","Escherichia coli","Meropenem","MAR","Morocco","Eastern Mediterranean Region",193,20,10.362694301
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MAR","Morocco","Eastern Mediterranean Region",91,53,58.241758242
+"Bloodstream","Escherichia coli","Cefotaxime","MDA","Republic of Moldova","European Region",97,65,67.010309278
+"Bloodstream","Escherichia coli","Ceftazidime","MDA","Republic of Moldova","European Region",102,50,49.019607843
+"Bloodstream","Escherichia coli","Ceftriaxone","MDA","Republic of Moldova","European Region",98,65,66.326530612
+"Bloodstream","Escherichia coli","Ciprofloxacin","MDA","Republic of Moldova","European Region",102,62,60.784313725
+"Bloodstream","Escherichia coli","Ertapenem","MDA","Republic of Moldova","European Region",99,19,19.191919192
+"Bloodstream","Escherichia coli","Imipenem","MDA","Republic of Moldova","European Region",99,12,12.121212121
+"Bloodstream","Escherichia coli","Levofloxacin","MDA","Republic of Moldova","European Region",92,60,65.217391304
+"Bloodstream","Escherichia coli","Meropenem","MDA","Republic of Moldova","European Region",100,9,9
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MDA","Republic of Moldova","European Region",97,65,67.010309278
+"Bloodstream","Escherichia coli","Ceftriaxone","MDG","Madagascar","African Region",24,23,95.833333333
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MDG","Madagascar","African Region",24,23,95.833333333
+"Bloodstream","Escherichia coli","Cefepime","MDV","Maldives","South-East Asia Region",80,26,32.5
+"Bloodstream","Escherichia coli","Ceftazidime","MDV","Maldives","South-East Asia Region",13,4,30.769230769
+"Bloodstream","Escherichia coli","Ceftriaxone","MDV","Maldives","South-East Asia Region",85,44,51.764705882
+"Bloodstream","Escherichia coli","Ciprofloxacin","MDV","Maldives","South-East Asia Region",94,47,50
+"Bloodstream","Escherichia coli","Co-trimoxazole","MDV","Maldives","South-East Asia Region",93,34,36.559139785
+"Bloodstream","Escherichia coli","Colistin","MDV","Maldives","South-East Asia Region",42,1,2.380952381
+"Bloodstream","Escherichia coli","Ertapenem","MDV","Maldives","South-East Asia Region",42,3,7.142857143
+"Bloodstream","Escherichia coli","Imipenem","MDV","Maldives","South-East Asia Region",55,4,7.272727273
+"Bloodstream","Escherichia coli","Levofloxacin","MDV","Maldives","South-East Asia Region",10,4,40
+"Bloodstream","Escherichia coli","Meropenem","MDV","Maldives","South-East Asia Region",66,5,7.575757576
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MDV","Maldives","South-East Asia Region",85,44,51.764705882
+"Bloodstream","Escherichia coli","Cefotaxime","MKD","North Macedonia","European Region",10,5,50
+"Bloodstream","Escherichia coli","Ceftazidime","MKD","North Macedonia","European Region",73,35,47.945205479
+"Bloodstream","Escherichia coli","Ceftriaxone","MKD","North Macedonia","European Region",58,37,63.793103448
+"Bloodstream","Escherichia coli","Ciprofloxacin","MKD","North Macedonia","European Region",79,53,67.088607595
+"Bloodstream","Escherichia coli","Colistin","MKD","North Macedonia","European Region",30,1,3.333333333
+"Bloodstream","Escherichia coli","Ertapenem","MKD","North Macedonia","European Region",53,1,1.886792453
+"Bloodstream","Escherichia coli","Imipenem","MKD","North Macedonia","European Region",75,1,1.333333333
+"Bloodstream","Escherichia coli","Levofloxacin","MKD","North Macedonia","European Region",39,26,66.666666667
+"Bloodstream","Escherichia coli","Meropenem","MKD","North Macedonia","European Region",77,1,1.298701299
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MKD","North Macedonia","European Region",58,37,63.793103448
+"Bloodstream","Escherichia coli","Cefepime","MLI","Mali","African Region",50,28,56
+"Bloodstream","Escherichia coli","Cefotaxime","MLI","Mali","African Region",54,32,59.259259259
+"Bloodstream","Escherichia coli","Ceftriaxone","MLI","Mali","African Region",50,29,58
+"Bloodstream","Escherichia coli","Ciprofloxacin","MLI","Mali","African Region",54,26,48.148148148
+"Bloodstream","Escherichia coli","Co-trimoxazole","MLI","Mali","African Region",53,50,94.339622642
+"Bloodstream","Escherichia coli","Ertapenem","MLI","Mali","African Region",50,4,8
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MLI","Mali","African Region",54,32,59.259259259
+"Bloodstream","Escherichia coli","Cefepime","MLT","Malta","European Region",602,145,24.086378738
+"Bloodstream","Escherichia coli","Cefotaxime","MLT","Malta","European Region",603,212,35.157545605
+"Bloodstream","Escherichia coli","Ceftazidime","MLT","Malta","European Region",603,159,26.368159204
+"Bloodstream","Escherichia coli","Ciprofloxacin","MLT","Malta","European Region",603,281,46.600331675
+"Bloodstream","Escherichia coli","Co-trimoxazole","MLT","Malta","European Region",603,166,27.529021559
+"Bloodstream","Escherichia coli","Colistin","MLT","Malta","European Region",222,1,0.45045045
+"Bloodstream","Escherichia coli","Ertapenem","MLT","Malta","European Region",603,5,0.829187396
+"Bloodstream","Escherichia coli","Imipenem","MLT","Malta","European Region",603,1,0.165837479
+"Bloodstream","Escherichia coli","Meropenem","MLT","Malta","European Region",603,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MLT","Malta","European Region",603,212,35.157545605
+"Bloodstream","Escherichia coli","Cefepime","MMR","Myanmar","South-East Asia Region",37,26,70.27027027
+"Bloodstream","Escherichia coli","Cefotaxime","MMR","Myanmar","South-East Asia Region",32,25,78.125
+"Bloodstream","Escherichia coli","Ceftazidime","MMR","Myanmar","South-East Asia Region",26,20,76.923076923
+"Bloodstream","Escherichia coli","Ceftriaxone","MMR","Myanmar","South-East Asia Region",20,17,85
+"Bloodstream","Escherichia coli","Ciprofloxacin","MMR","Myanmar","South-East Asia Region",27,17,62.962962963
+"Bloodstream","Escherichia coli","Co-trimoxazole","MMR","Myanmar","South-East Asia Region",21,15,71.428571429
+"Bloodstream","Escherichia coli","Colistin","MMR","Myanmar","South-East Asia Region",34,19,55.882352941
+"Bloodstream","Escherichia coli","Ertapenem","MMR","Myanmar","South-East Asia Region",32,7,21.875
+"Bloodstream","Escherichia coli","Imipenem","MMR","Myanmar","South-East Asia Region",37,14,37.837837838
+"Bloodstream","Escherichia coli","Levofloxacin","MMR","Myanmar","South-East Asia Region",30,21,70
+"Bloodstream","Escherichia coli","Meropenem","MMR","Myanmar","South-East Asia Region",53,16,30.188679245
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MMR","Myanmar","South-East Asia Region",20,17,85
+"Bloodstream","Escherichia coli","Cefotaxime","MUS","Mauritius","African Region",358,228,63.687150838
+"Bloodstream","Escherichia coli","Ceftazidime","MUS","Mauritius","African Region",357,206,57.703081232
+"Bloodstream","Escherichia coli","Ceftriaxone","MUS","Mauritius","African Region",356,223,62.640449438
+"Bloodstream","Escherichia coli","Ciprofloxacin","MUS","Mauritius","African Region",357,210,58.823529412
+"Bloodstream","Escherichia coli","Co-trimoxazole","MUS","Mauritius","African Region",358,193,53.910614525
+"Bloodstream","Escherichia coli","Colistin","MUS","Mauritius","African Region",357,3,0.840336134
+"Bloodstream","Escherichia coli","Imipenem","MUS","Mauritius","African Region",357,19,5.322128852
+"Bloodstream","Escherichia coli","Meropenem","MUS","Mauritius","African Region",357,19,5.322128852
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MUS","Mauritius","African Region",358,228,63.687150838
+"Bloodstream","Escherichia coli","Cefepime","MWI","Malawi","African Region",13,7,53.846153846
+"Bloodstream","Escherichia coli","Cefotaxime","MWI","Malawi","African Region",17,11,64.705882353
+"Bloodstream","Escherichia coli","Ceftazidime","MWI","Malawi","African Region",35,22,62.857142857
+"Bloodstream","Escherichia coli","Ceftriaxone","MWI","Malawi","African Region",44,29,65.909090909
+"Bloodstream","Escherichia coli","Ciprofloxacin","MWI","Malawi","African Region",56,32,57.142857143
+"Bloodstream","Escherichia coli","Co-trimoxazole","MWI","Malawi","African Region",38,32,84.210526316
+"Bloodstream","Escherichia coli","Ertapenem","MWI","Malawi","African Region",13,5,38.461538462
+"Bloodstream","Escherichia coli","Meropenem","MWI","Malawi","African Region",56,4,7.142857143
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MWI","Malawi","African Region",44,29,65.909090909
+"Bloodstream","Escherichia coli","Cefepime","MYS","Malaysia","Western Pacific Region",7309,1205,16.486523464
+"Bloodstream","Escherichia coli","Cefotaxime","MYS","Malaysia","Western Pacific Region",7125,1999,28.056140351
+"Bloodstream","Escherichia coli","Ceftazidime","MYS","Malaysia","Western Pacific Region",7321,1365,18.644993853
+"Bloodstream","Escherichia coli","Ceftriaxone","MYS","Malaysia","Western Pacific Region",1489,419,28.139691068
+"Bloodstream","Escherichia coli","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",6665,1953,29.302325581
+"Bloodstream","Escherichia coli","Co-trimoxazole","MYS","Malaysia","Western Pacific Region",6335,2518,39.747434886
+"Bloodstream","Escherichia coli","Colistin","MYS","Malaysia","Western Pacific Region",26,1,3.846153846
+"Bloodstream","Escherichia coli","Ertapenem","MYS","Malaysia","Western Pacific Region",7301,90,1.232707848
+"Bloodstream","Escherichia coli","Imipenem","MYS","Malaysia","Western Pacific Region",6656,69,1.036658654
+"Bloodstream","Escherichia coli","Meropenem","MYS","Malaysia","Western Pacific Region",6587,60,0.910885077
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","MYS","Malaysia","Western Pacific Region",1489,419,28.139691068
+"Bloodstream","Escherichia coli","Cefepime","NAM","Namibia","African Region",47,8,17.021276596
+"Bloodstream","Escherichia coli","Cefotaxime","NAM","Namibia","African Region",42,24,57.142857143
+"Bloodstream","Escherichia coli","Ceftazidime","NAM","Namibia","African Region",51,15,29.411764706
+"Bloodstream","Escherichia coli","Ceftriaxone","NAM","Namibia","African Region",14,6,42.857142857
+"Bloodstream","Escherichia coli","Ciprofloxacin","NAM","Namibia","African Region",60,17,28.333333333
+"Bloodstream","Escherichia coli","Ertapenem","NAM","Namibia","African Region",53,0,0
+"Bloodstream","Escherichia coli","Imipenem","NAM","Namibia","African Region",68,1,1.470588235
+"Bloodstream","Escherichia coli","Meropenem","NAM","Namibia","African Region",68,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","NAM","Namibia","African Region",42,24,57.142857143
+"Bloodstream","Escherichia coli","Cefepime","NLD","Netherlands (Kingdom of the)","European Region",1453,134,9.222298692
+"Bloodstream","Escherichia coli","Cefotaxime","NLD","Netherlands (Kingdom of the)","European Region",7302,620,8.490824432
+"Bloodstream","Escherichia coli","Ceftazidime","NLD","Netherlands (Kingdom of the)","European Region",8951,728,8.133169478
+"Bloodstream","Escherichia coli","Ceftriaxone","NLD","Netherlands (Kingdom of the)","European Region",6021,541,8.985218402
+"Bloodstream","Escherichia coli","Ciprofloxacin","NLD","Netherlands (Kingdom of the)","European Region",8991,1230,13.680347014
+"Bloodstream","Escherichia coli","Ertapenem","NLD","Netherlands (Kingdom of the)","European Region",1439,7,0.486448923
+"Bloodstream","Escherichia coli","Imipenem","NLD","Netherlands (Kingdom of the)","European Region",8953,9,0.100524964
+"Bloodstream","Escherichia coli","Levofloxacin","NLD","Netherlands (Kingdom of the)","European Region",1138,162,14.235500879
+"Bloodstream","Escherichia coli","Meropenem","NLD","Netherlands (Kingdom of the)","European Region",8983,7,0.077924969
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","NLD","Netherlands (Kingdom of the)","European Region",6021,541,8.985218402
+"Bloodstream","Escherichia coli","Cefepime","NOR","Norway","European Region",970,43,4.432989691
+"Bloodstream","Escherichia coli","Cefotaxime","NOR","Norway","European Region",3561,231,6.48694187
+"Bloodstream","Escherichia coli","Ceftazidime","NOR","Norway","European Region",3694,187,5.062263129
+"Bloodstream","Escherichia coli","Ceftriaxone","NOR","Norway","European Region",430,19,4.418604651
+"Bloodstream","Escherichia coli","Ciprofloxacin","NOR","Norway","European Region",3960,396,10
+"Bloodstream","Escherichia coli","Ertapenem","NOR","Norway","European Region",107,1,0.934579439
+"Bloodstream","Escherichia coli","Imipenem","NOR","Norway","European Region",108,0,0
+"Bloodstream","Escherichia coli","Meropenem","NOR","Norway","European Region",3973,1,0.025169897
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","NOR","Norway","European Region",3561,231,6.48694187
+"Bloodstream","Escherichia coli","Cefepime","NPL","Nepal","South-East Asia Region",223,165,73.99103139
+"Bloodstream","Escherichia coli","Cefotaxime","NPL","Nepal","South-East Asia Region",125,91,72.8
+"Bloodstream","Escherichia coli","Ceftazidime","NPL","Nepal","South-East Asia Region",188,156,82.978723404
+"Bloodstream","Escherichia coli","Ceftriaxone","NPL","Nepal","South-East Asia Region",348,244,70.114942529
+"Bloodstream","Escherichia coli","Ciprofloxacin","NPL","Nepal","South-East Asia Region",419,257,61.336515513
+"Bloodstream","Escherichia coli","Co-trimoxazole","NPL","Nepal","South-East Asia Region",341,176,51.612903226
+"Bloodstream","Escherichia coli","Imipenem","NPL","Nepal","South-East Asia Region",272,81,29.779411765
+"Bloodstream","Escherichia coli","Levofloxacin","NPL","Nepal","South-East Asia Region",245,136,55.510204082
+"Bloodstream","Escherichia coli","Meropenem","NPL","Nepal","South-East Asia Region",311,71,22.829581994
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","NPL","Nepal","South-East Asia Region",188,156,82.978723404
+"Bloodstream","Escherichia coli","Cefepime","OMN","Oman","Eastern Mediterranean Region",518,260,50.193050193
+"Bloodstream","Escherichia coli","Cefotaxime","OMN","Oman","Eastern Mediterranean Region",231,140,60.606060606
+"Bloodstream","Escherichia coli","Ceftazidime","OMN","Oman","Eastern Mediterranean Region",644,340,52.795031056
+"Bloodstream","Escherichia coli","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",647,395,61.051004637
+"Bloodstream","Escherichia coli","Ciprofloxacin","OMN","Oman","Eastern Mediterranean Region",645,303,46.976744186
+"Bloodstream","Escherichia coli","Co-trimoxazole","OMN","Oman","Eastern Mediterranean Region",672,317,47.172619048
+"Bloodstream","Escherichia coli","Colistin","OMN","Oman","Eastern Mediterranean Region",39,0,0
+"Bloodstream","Escherichia coli","Ertapenem","OMN","Oman","Eastern Mediterranean Region",439,13,2.961275626
+"Bloodstream","Escherichia coli","Imipenem","OMN","Oman","Eastern Mediterranean Region",528,8,1.515151515
+"Bloodstream","Escherichia coli","Levofloxacin","OMN","Oman","Eastern Mediterranean Region",110,89,80.909090909
+"Bloodstream","Escherichia coli","Meropenem","OMN","Oman","Eastern Mediterranean Region",662,11,1.66163142
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","OMN","Oman","Eastern Mediterranean Region",647,395,61.051004637
+"Bloodstream","Escherichia coli","Cefepime","PAK","Pakistan","Eastern Mediterranean Region",660,490,74.242424242
+"Bloodstream","Escherichia coli","Cefotaxime","PAK","Pakistan","Eastern Mediterranean Region",271,228,84.132841328
+"Bloodstream","Escherichia coli","Ceftazidime","PAK","Pakistan","Eastern Mediterranean Region",471,352,74.734607219
+"Bloodstream","Escherichia coli","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",2258,1956,86.625332152
+"Bloodstream","Escherichia coli","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",1512,1195,79.034391534
+"Bloodstream","Escherichia coli","Co-trimoxazole","PAK","Pakistan","Eastern Mediterranean Region",2227,1624,72.923215088
+"Bloodstream","Escherichia coli","Colistin","PAK","Pakistan","Eastern Mediterranean Region",672,6,0.892857143
+"Bloodstream","Escherichia coli","Ertapenem","PAK","Pakistan","Eastern Mediterranean Region",2066,525,25.41142304
+"Bloodstream","Escherichia coli","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",2256,533,23.625886525
+"Bloodstream","Escherichia coli","Levofloxacin","PAK","Pakistan","Eastern Mediterranean Region",1361,1019,74.871418075
+"Bloodstream","Escherichia coli","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",2023,512,25.308947108
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","PAK","Pakistan","Eastern Mediterranean Region",2258,1956,86.625332152
+"Bloodstream","Escherichia coli","Cefepime","PER","Peru","Region of the Americas",593,233,39.291736931
+"Bloodstream","Escherichia coli","Ceftazidime","PER","Peru","Region of the Americas",348,121,34.770114943
+"Bloodstream","Escherichia coli","Ceftriaxone","PER","Peru","Region of the Americas",117,81,69.230769231
+"Bloodstream","Escherichia coli","Ciprofloxacin","PER","Peru","Region of the Americas",598,381,63.712374582
+"Bloodstream","Escherichia coli","Ertapenem","PER","Peru","Region of the Americas",593,32,5.396290051
+"Bloodstream","Escherichia coli","Imipenem","PER","Peru","Region of the Americas",585,25,4.273504274
+"Bloodstream","Escherichia coli","Meropenem","PER","Peru","Region of the Americas",598,26,4.347826087
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","PER","Peru","Region of the Americas",117,81,69.230769231
+"Bloodstream","Escherichia coli","Cefepime","PHL","Philippines","Western Pacific Region",1564,254,16.240409207
+"Bloodstream","Escherichia coli","Cefotaxime","PHL","Philippines","Western Pacific Region",792,319,40.277777778
+"Bloodstream","Escherichia coli","Ceftazidime","PHL","Philippines","Western Pacific Region",1550,372,24
+"Bloodstream","Escherichia coli","Ceftriaxone","PHL","Philippines","Western Pacific Region",1616,633,39.170792079
+"Bloodstream","Escherichia coli","Ciprofloxacin","PHL","Philippines","Western Pacific Region",1599,724,45.278298937
+"Bloodstream","Escherichia coli","Co-trimoxazole","PHL","Philippines","Western Pacific Region",1623,877,54.035736291
+"Bloodstream","Escherichia coli","Colistin","PHL","Philippines","Western Pacific Region",132,4,3.03030303
+"Bloodstream","Escherichia coli","Ertapenem","PHL","Philippines","Western Pacific Region",1519,97,6.385780118
+"Bloodstream","Escherichia coli","Imipenem","PHL","Philippines","Western Pacific Region",1610,120,7.453416149
+"Bloodstream","Escherichia coli","Levofloxacin","PHL","Philippines","Western Pacific Region",891,369,41.414141414
+"Bloodstream","Escherichia coli","Meropenem","PHL","Philippines","Western Pacific Region",1593,119,7.470182046
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","PHL","Philippines","Western Pacific Region",792,319,40.277777778
+"Bloodstream","Escherichia coli","Ceftazidime","PNG","Papua New Guinea","Western Pacific Region",36,16,44.444444444
+"Bloodstream","Escherichia coli","Ceftriaxone","PNG","Papua New Guinea","Western Pacific Region",38,18,47.368421053
+"Bloodstream","Escherichia coli","Ciprofloxacin","PNG","Papua New Guinea","Western Pacific Region",37,12,32.432432432
+"Bloodstream","Escherichia coli","Co-trimoxazole","PNG","Papua New Guinea","Western Pacific Region",37,31,83.783783784
+"Bloodstream","Escherichia coli","Meropenem","PNG","Papua New Guinea","Western Pacific Region",38,1,2.631578947
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","PNG","Papua New Guinea","Western Pacific Region",38,18,47.368421053
+"Bloodstream","Escherichia coli","Cefepime","POL","Poland","European Region",3057,505,16.519463526
+"Bloodstream","Escherichia coli","Cefotaxime","POL","Poland","European Region",2923,551,18.850496066
+"Bloodstream","Escherichia coli","Ceftazidime","POL","Poland","European Region",2761,468,16.950380297
+"Bloodstream","Escherichia coli","Ceftriaxone","POL","Poland","European Region",1372,246,17.930029155
+"Bloodstream","Escherichia coli","Ciprofloxacin","POL","Poland","European Region",3598,1033,28.710394664
+"Bloodstream","Escherichia coli","Colistin","POL","Poland","European Region",784,7,0.892857143
+"Bloodstream","Escherichia coli","Ertapenem","POL","Poland","European Region",1480,7,0.472972973
+"Bloodstream","Escherichia coli","Imipenem","POL","Poland","European Region",3052,5,0.163826999
+"Bloodstream","Escherichia coli","Levofloxacin","POL","Poland","European Region",1039,240,23.099133782
+"Bloodstream","Escherichia coli","Meropenem","POL","Poland","European Region",3498,5,0.142938822
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","POL","Poland","European Region",2923,551,18.850496066
+"Bloodstream","Escherichia coli","Cefepime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",46,9,19.565217391
+"Bloodstream","Escherichia coli","Cefotaxime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",356,144,40.449438202
+"Bloodstream","Escherichia coli","Ceftazidime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",372,160,43.010752688
+"Bloodstream","Escherichia coli","Ceftriaxone","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",387,161,41.602067183
+"Bloodstream","Escherichia coli","Ciprofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",317,120,37.85488959
+"Bloodstream","Escherichia coli","Co-trimoxazole","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",299,145,48.494983278
+"Bloodstream","Escherichia coli","Colistin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",63,0,0
+"Bloodstream","Escherichia coli","Ertapenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",393,18,4.580152672
+"Bloodstream","Escherichia coli","Imipenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",227,2,0.881057269
+"Bloodstream","Escherichia coli","Levofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",181,63,34.806629834
+"Bloodstream","Escherichia coli","Meropenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",408,11,2.696078431
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",372,160,43.010752688
+"Bloodstream","Escherichia coli","Cefepime","QAT","Qatar","Eastern Mediterranean Region",583,258,44.253859348
+"Bloodstream","Escherichia coli","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",12,7,58.333333333
+"Bloodstream","Escherichia coli","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",582,272,46.735395189
+"Bloodstream","Escherichia coli","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",583,296,50.77186964
+"Bloodstream","Escherichia coli","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",261,242,92.720306513
+"Bloodstream","Escherichia coli","Co-trimoxazole","QAT","Qatar","Eastern Mediterranean Region",584,276,47.260273973
+"Bloodstream","Escherichia coli","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",573,23,4.013961606
+"Bloodstream","Escherichia coli","Imipenem","QAT","Qatar","Eastern Mediterranean Region",582,20,3.436426117
+"Bloodstream","Escherichia coli","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",228,222,97.368421053
+"Bloodstream","Escherichia coli","Meropenem","QAT","Qatar","Eastern Mediterranean Region",580,16,2.75862069
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","QAT","Qatar","Eastern Mediterranean Region",12,7,58.333333333
+"Bloodstream","Escherichia coli","Cefotaxime","RUS","Russian Federation","European Region",240,158,65.833333333
+"Bloodstream","Escherichia coli","Ceftazidime","RUS","Russian Federation","European Region",127,60,47.244094488
+"Bloodstream","Escherichia coli","Ceftriaxone","RUS","Russian Federation","European Region",79,49,62.025316456
+"Bloodstream","Escherichia coli","Ciprofloxacin","RUS","Russian Federation","European Region",246,128,52.032520325
+"Bloodstream","Escherichia coli","Colistin","RUS","Russian Federation","European Region",176,5,2.840909091
+"Bloodstream","Escherichia coli","Ertapenem","RUS","Russian Federation","European Region",277,18,6.498194946
+"Bloodstream","Escherichia coli","Imipenem","RUS","Russian Federation","European Region",183,8,4.371584699
+"Bloodstream","Escherichia coli","Levofloxacin","RUS","Russian Federation","European Region",138,64,46.376811594
+"Bloodstream","Escherichia coli","Meropenem","RUS","Russian Federation","European Region",336,11,3.273809524
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","RUS","Russian Federation","European Region",240,158,65.833333333
+"Bloodstream","Escherichia coli","Cefotaxime","RWA","Rwanda","African Region",34,29,85.294117647
+"Bloodstream","Escherichia coli","Ceftriaxone","RWA","Rwanda","African Region",19,13,68.421052632
+"Bloodstream","Escherichia coli","Ciprofloxacin","RWA","Rwanda","African Region",71,36,50.704225352
+"Bloodstream","Escherichia coli","Imipenem","RWA","Rwanda","African Region",45,2,4.444444444
+"Bloodstream","Escherichia coli","Levofloxacin","RWA","Rwanda","African Region",13,5,38.461538462
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","RWA","Rwanda","African Region",34,29,85.294117647
+"Bloodstream","Escherichia coli","Cefepime","SAU","Saudi Arabia","Eastern Mediterranean Region",396,208,52.525252525
+"Bloodstream","Escherichia coli","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",403,215,53.349875931
+"Bloodstream","Escherichia coli","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",451,221,49.002217295
+"Bloodstream","Escherichia coli","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",263,135,51.330798479
+"Bloodstream","Escherichia coli","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",508,244,48.031496063
+"Bloodstream","Escherichia coli","Co-trimoxazole","SAU","Saudi Arabia","Eastern Mediterranean Region",409,196,47.921760391
+"Bloodstream","Escherichia coli","Colistin","SAU","Saudi Arabia","Eastern Mediterranean Region",134,7,5.223880597
+"Bloodstream","Escherichia coli","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",393,22,5.597964377
+"Bloodstream","Escherichia coli","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",479,24,5.010438413
+"Bloodstream","Escherichia coli","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",271,140,51.660516605
+"Bloodstream","Escherichia coli","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",490,41,8.367346939
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SAU","Saudi Arabia","Eastern Mediterranean Region",403,215,53.349875931
+"Bloodstream","Escherichia coli","Cefepime","SEN","Senegal","African Region",232,102,43.965517241
+"Bloodstream","Escherichia coli","Cefotaxime","SEN","Senegal","African Region",232,121,52.155172414
+"Bloodstream","Escherichia coli","Ceftazidime","SEN","Senegal","African Region",232,115,49.568965517
+"Bloodstream","Escherichia coli","Ceftriaxone","SEN","Senegal","African Region",230,121,52.608695652
+"Bloodstream","Escherichia coli","Ciprofloxacin","SEN","Senegal","African Region",232,122,52.586206897
+"Bloodstream","Escherichia coli","Co-trimoxazole","SEN","Senegal","African Region",231,129,55.844155844
+"Bloodstream","Escherichia coli","Colistin","SEN","Senegal","African Region",232,6,2.586206897
+"Bloodstream","Escherichia coli","Doripenem","SEN","Senegal","African Region",220,15,6.818181818
+"Bloodstream","Escherichia coli","Ertapenem","SEN","Senegal","African Region",232,18,7.75862069
+"Bloodstream","Escherichia coli","Imipenem","SEN","Senegal","African Region",232,11,4.74137931
+"Bloodstream","Escherichia coli","Levofloxacin","SEN","Senegal","African Region",232,120,51.724137931
+"Bloodstream","Escherichia coli","Meropenem","SEN","Senegal","African Region",230,12,5.217391304
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SEN","Senegal","African Region",230,121,52.608695652
+"Bloodstream","Escherichia coli","Cefepime","SGP","Singapore","Western Pacific Region",1331,223,16.75432006
+"Bloodstream","Escherichia coli","Cefotaxime","SGP","Singapore","Western Pacific Region",1024,273,26.66015625
+"Bloodstream","Escherichia coli","Ceftazidime","SGP","Singapore","Western Pacific Region",778,151,19.40874036
+"Bloodstream","Escherichia coli","Ceftriaxone","SGP","Singapore","Western Pacific Region",778,174,22.36503856
+"Bloodstream","Escherichia coli","Ciprofloxacin","SGP","Singapore","Western Pacific Region",1333,432,32.408102026
+"Bloodstream","Escherichia coli","Co-trimoxazole","SGP","Singapore","Western Pacific Region",1333,460,34.508627157
+"Bloodstream","Escherichia coli","Ertapenem","SGP","Singapore","Western Pacific Region",778,5,0.642673522
+"Bloodstream","Escherichia coli","Meropenem","SGP","Singapore","Western Pacific Region",1332,8,0.600600601
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SGP","Singapore","Western Pacific Region",1024,273,26.66015625
+"Bloodstream","Escherichia coli","Cefepime","SLE","Sierra Leone","African Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Cefotaxime","SLE","Sierra Leone","African Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Ceftazidime","SLE","Sierra Leone","African Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Ciprofloxacin","SLE","Sierra Leone","African Region",27,13,48.148148148
+"Bloodstream","Escherichia coli","Co-trimoxazole","SLE","Sierra Leone","African Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Meropenem","SLE","Sierra Leone","African Region",27,4,14.814814815
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SLE","Sierra Leone","African Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Cefotaxime","SWE","Sweden","European Region",10502,964,9.179203961
+"Bloodstream","Escherichia coli","Ceftazidime","SWE","Sweden","European Region",10498,843,8.030100972
+"Bloodstream","Escherichia coli","Ciprofloxacin","SWE","Sweden","European Region",10438,1625,15.568116497
+"Bloodstream","Escherichia coli","Imipenem","SWE","Sweden","European Region",6867,6,0.087374399
+"Bloodstream","Escherichia coli","Meropenem","SWE","Sweden","European Region",10497,5,0.047632657
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SWE","Sweden","European Region",10502,964,9.179203961
+"Bloodstream","Escherichia coli","Cefepime","SWZ","Eswatini","African Region",10,1,10
+"Bloodstream","Escherichia coli","Ciprofloxacin","SWZ","Eswatini","African Region",14,7,50
+"Bloodstream","Escherichia coli","Co-trimoxazole","SWZ","Eswatini","African Region",12,10,83.333333333
+"Bloodstream","Escherichia coli","Imipenem","SWZ","Eswatini","African Region",14,1,7.142857143
+"Bloodstream","Escherichia coli","Meropenem","SWZ","Eswatini","African Region",10,0,0
+"Bloodstream","Escherichia coli","Cefepime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",21,13,61.904761905
+"Bloodstream","Escherichia coli","Cefotaxime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",27,21,77.777777778
+"Bloodstream","Escherichia coli","Ceftazidime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",27,16,59.259259259
+"Bloodstream","Escherichia coli","Ceftriaxone","SYR","Syrian Arab Republic","Eastern Mediterranean Region",25,21,84
+"Bloodstream","Escherichia coli","Ciprofloxacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",27,17,62.962962963
+"Bloodstream","Escherichia coli","Co-trimoxazole","SYR","Syrian Arab Republic","Eastern Mediterranean Region",15,13,86.666666667
+"Bloodstream","Escherichia coli","Colistin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",23,1,4.347826087
+"Bloodstream","Escherichia coli","Imipenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",17,11,64.705882353
+"Bloodstream","Escherichia coli","Levofloxacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",27,18,66.666666667
+"Bloodstream","Escherichia coli","Meropenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",13,5,38.461538462
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","SYR","Syrian Arab Republic","Eastern Mediterranean Region",25,21,84
+"Bloodstream","Escherichia coli","Cefepime","THA","Thailand","South-East Asia Region",7423,1511,20.355651354
+"Bloodstream","Escherichia coli","Cefotaxime","THA","Thailand","South-East Asia Region",4287,1460,34.056449732
+"Bloodstream","Escherichia coli","Ceftazidime","THA","Thailand","South-East Asia Region",9406,1705,18.126727621
+"Bloodstream","Escherichia coli","Ceftriaxone","THA","Thailand","South-East Asia Region",9246,3317,35.874972961
+"Bloodstream","Escherichia coli","Ciprofloxacin","THA","Thailand","South-East Asia Region",10754,4804,44.671750046
+"Bloodstream","Escherichia coli","Co-trimoxazole","THA","Thailand","South-East Asia Region",9034,4611,51.040513615
+"Bloodstream","Escherichia coli","Colistin","THA","Thailand","South-East Asia Region",6444,69,1.070763501
+"Bloodstream","Escherichia coli","Doripenem","THA","Thailand","South-East Asia Region",3501,76,2.17080834
+"Bloodstream","Escherichia coli","Ertapenem","THA","Thailand","South-East Asia Region",10864,341,3.138807069
+"Bloodstream","Escherichia coli","Imipenem","THA","Thailand","South-East Asia Region",10386,299,2.878875409
+"Bloodstream","Escherichia coli","Levofloxacin","THA","Thailand","South-East Asia Region",4946,2111,42.680954307
+"Bloodstream","Escherichia coli","Meropenem","THA","Thailand","South-East Asia Region",11061,307,2.775517584
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","THA","Thailand","South-East Asia Region",9246,3317,35.874972961
+"Bloodstream","Escherichia coli","Co-trimoxazole","TLS","Timor-Leste","South-East Asia Region",65,43,66.153846154
+"Bloodstream","Escherichia coli","Meropenem","TLS","Timor-Leste","South-East Asia Region",43,13,30.23255814
+"Bloodstream","Escherichia coli","Ceftazidime","TTO","Trinidad and Tobago","Region of the Americas",10,5,50
+"Bloodstream","Escherichia coli","Ceftriaxone","TTO","Trinidad and Tobago","Region of the Americas",10,6,60
+"Bloodstream","Escherichia coli","Meropenem","TTO","Trinidad and Tobago","Region of the Americas",10,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","TTO","Trinidad and Tobago","Region of the Americas",10,6,60
+"Bloodstream","Escherichia coli","Cefepime","TUN","Tunisia","Eastern Mediterranean Region",165,50,30.303030303
+"Bloodstream","Escherichia coli","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",195,64,32.820512821
+"Bloodstream","Escherichia coli","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",200,56,28
+"Bloodstream","Escherichia coli","Ciprofloxacin","TUN","Tunisia","Eastern Mediterranean Region",183,58,31.693989071
+"Bloodstream","Escherichia coli","Co-trimoxazole","TUN","Tunisia","Eastern Mediterranean Region",154,71,46.103896104
+"Bloodstream","Escherichia coli","Colistin","TUN","Tunisia","Eastern Mediterranean Region",36,3,8.333333333
+"Bloodstream","Escherichia coli","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",193,8,4.14507772
+"Bloodstream","Escherichia coli","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",196,5,2.551020408
+"Bloodstream","Escherichia coli","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",148,44,29.72972973
+"Bloodstream","Escherichia coli","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",54,1,1.851851852
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","TUN","Tunisia","Eastern Mediterranean Region",195,64,32.820512821
+"Bloodstream","Escherichia coli","Cefotaxime","TUR","Türkiye","European Region",374,229,61.229946524
+"Bloodstream","Escherichia coli","Ceftazidime","TUR","Türkiye","European Region",5818,3119,53.609487796
+"Bloodstream","Escherichia coli","Ceftriaxone","TUR","Türkiye","European Region",5450,3131,57.449541284
+"Bloodstream","Escherichia coli","Ciprofloxacin","TUR","Türkiye","European Region",5265,2737,51.984805318
+"Bloodstream","Escherichia coli","Colistin","TUR","Türkiye","European Region",1047,21,2.005730659
+"Bloodstream","Escherichia coli","Ertapenem","TUR","Türkiye","European Region",5636,491,8.711852378
+"Bloodstream","Escherichia coli","Imipenem","TUR","Türkiye","European Region",5133,170,3.31190337
+"Bloodstream","Escherichia coli","Levofloxacin","TUR","Türkiye","European Region",2341,1151,49.16702264
+"Bloodstream","Escherichia coli","Meropenem","TUR","Türkiye","European Region",5731,155,2.704589077
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","TUR","Türkiye","European Region",374,229,61.229946524
+"Bloodstream","Escherichia coli","Cefepime","TZA","United Republic of Tanzania","African Region",245,152,62.040816327
+"Bloodstream","Escherichia coli","Cefotaxime","TZA","United Republic of Tanzania","African Region",129,99,76.744186047
+"Bloodstream","Escherichia coli","Ceftazidime","TZA","United Republic of Tanzania","African Region",289,202,69.896193772
+"Bloodstream","Escherichia coli","Ceftriaxone","TZA","United Republic of Tanzania","African Region",271,205,75.645756458
+"Bloodstream","Escherichia coli","Ciprofloxacin","TZA","United Republic of Tanzania","African Region",249,173,69.477911647
+"Bloodstream","Escherichia coli","Co-trimoxazole","TZA","United Republic of Tanzania","African Region",243,203,83.53909465
+"Bloodstream","Escherichia coli","Imipenem","TZA","United Republic of Tanzania","African Region",35,6,17.142857143
+"Bloodstream","Escherichia coli","Meropenem","TZA","United Republic of Tanzania","African Region",283,29,10.247349823
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","TZA","United Republic of Tanzania","African Region",129,99,76.744186047
+"Bloodstream","Escherichia coli","Cefotaxime","UKR","Ukraine","European Region",362,165,45.580110497
+"Bloodstream","Escherichia coli","Ceftazidime","UKR","Ukraine","European Region",386,149,38.601036269
+"Bloodstream","Escherichia coli","Ceftriaxone","UKR","Ukraine","European Region",225,100,44.444444444
+"Bloodstream","Escherichia coli","Ciprofloxacin","UKR","Ukraine","European Region",353,143,40.509915014
+"Bloodstream","Escherichia coli","Colistin","UKR","Ukraine","European Region",170,9,5.294117647
+"Bloodstream","Escherichia coli","Ertapenem","UKR","Ukraine","European Region",108,16,14.814814815
+"Bloodstream","Escherichia coli","Imipenem","UKR","Ukraine","European Region",329,24,7.294832827
+"Bloodstream","Escherichia coli","Levofloxacin","UKR","Ukraine","European Region",233,94,40.343347639
+"Bloodstream","Escherichia coli","Meropenem","UKR","Ukraine","European Region",394,29,7.360406091
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","UKR","Ukraine","European Region",362,165,45.580110497
+"Bloodstream","Escherichia coli","Cefepime","VNM","Viet Nam","Western Pacific Region",3227,1146,35.512860242
+"Bloodstream","Escherichia coli","Cefotaxime","VNM","Viet Nam","Western Pacific Region",2524,1553,61.529318542
+"Bloodstream","Escherichia coli","Ceftazidime","VNM","Viet Nam","Western Pacific Region",3559,1416,39.78645687
+"Bloodstream","Escherichia coli","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",2855,1773,62.101576182
+"Bloodstream","Escherichia coli","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",3980,2666,66.984924623
+"Bloodstream","Escherichia coli","Co-trimoxazole","VNM","Viet Nam","Western Pacific Region",3956,2622,66.279069767
+"Bloodstream","Escherichia coli","Colistin","VNM","Viet Nam","Western Pacific Region",280,5,1.785714286
+"Bloodstream","Escherichia coli","Ertapenem","VNM","Viet Nam","Western Pacific Region",3217,218,6.776499845
+"Bloodstream","Escherichia coli","Imipenem","VNM","Viet Nam","Western Pacific Region",3975,184,4.628930818
+"Bloodstream","Escherichia coli","Levofloxacin","VNM","Viet Nam","Western Pacific Region",2511,1702,67.781760255
+"Bloodstream","Escherichia coli","Meropenem","VNM","Viet Nam","Western Pacific Region",3521,137,3.890940074
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","VNM","Viet Nam","Western Pacific Region",2855,1773,62.101576182
+"Bloodstream","Escherichia coli","Cefotaxime","XKX","Kosovo","European Region",25,16,64
+"Bloodstream","Escherichia coli","Ceftazidime","XKX","Kosovo","European Region",25,12,48
+"Bloodstream","Escherichia coli","Ciprofloxacin","XKX","Kosovo","European Region",25,12,48
+"Bloodstream","Escherichia coli","Colistin","XKX","Kosovo","European Region",25,0,0
+"Bloodstream","Escherichia coli","Ertapenem","XKX","Kosovo","European Region",25,0,0
+"Bloodstream","Escherichia coli","Imipenem","XKX","Kosovo","European Region",25,0,0
+"Bloodstream","Escherichia coli","Levofloxacin","XKX","Kosovo","European Region",25,12,48
+"Bloodstream","Escherichia coli","Meropenem","XKX","Kosovo","European Region",25,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","XKX","Kosovo","European Region",25,16,64
+"Bloodstream","Escherichia coli","Cefepime","YEM","Yemen","Eastern Mediterranean Region",49,40,81.632653061
+"Bloodstream","Escherichia coli","Cefotaxime","YEM","Yemen","Eastern Mediterranean Region",30,29,96.666666667
+"Bloodstream","Escherichia coli","Ceftazidime","YEM","Yemen","Eastern Mediterranean Region",69,59,85.507246377
+"Bloodstream","Escherichia coli","Ceftriaxone","YEM","Yemen","Eastern Mediterranean Region",73,66,90.410958904
+"Bloodstream","Escherichia coli","Ciprofloxacin","YEM","Yemen","Eastern Mediterranean Region",57,43,75.438596491
+"Bloodstream","Escherichia coli","Co-trimoxazole","YEM","Yemen","Eastern Mediterranean Region",17,13,76.470588235
+"Bloodstream","Escherichia coli","Colistin","YEM","Yemen","Eastern Mediterranean Region",11,1,9.090909091
+"Bloodstream","Escherichia coli","Imipenem","YEM","Yemen","Eastern Mediterranean Region",55,5,9.090909091
+"Bloodstream","Escherichia coli","Levofloxacin","YEM","Yemen","Eastern Mediterranean Region",52,36,69.230769231
+"Bloodstream","Escherichia coli","Meropenem","YEM","Yemen","Eastern Mediterranean Region",23,12,52.173913043
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","YEM","Yemen","Eastern Mediterranean Region",30,29,96.666666667
+"Bloodstream","Escherichia coli","Cefepime","ZAF","South Africa","African Region",3112,832,26.735218509
+"Bloodstream","Escherichia coli","Cefotaxime","ZAF","South Africa","African Region",3161,1120,35.431825372
+"Bloodstream","Escherichia coli","Ceftazidime","ZAF","South Africa","African Region",3122,936,29.98078155
+"Bloodstream","Escherichia coli","Ciprofloxacin","ZAF","South Africa","African Region",3151,1054,33.449698508
+"Bloodstream","Escherichia coli","Co-trimoxazole","ZAF","South Africa","African Region",3162,2096,66.287160025
+"Bloodstream","Escherichia coli","Ertapenem","ZAF","South Africa","African Region",3087,90,2.915451895
+"Bloodstream","Escherichia coli","Imipenem","ZAF","South Africa","African Region",3166,52,1.642451042
+"Bloodstream","Escherichia coli","Meropenem","ZAF","South Africa","African Region",3152,65,2.062182741
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ZAF","South Africa","African Region",3161,1120,35.431825372
+"Bloodstream","Escherichia coli","Cefepime","ZMB","Zambia","African Region",16,8,50
+"Bloodstream","Escherichia coli","Cefotaxime","ZMB","Zambia","African Region",54,42,77.777777778
+"Bloodstream","Escherichia coli","Ceftazidime","ZMB","Zambia","African Region",72,43,59.722222222
+"Bloodstream","Escherichia coli","Ceftriaxone","ZMB","Zambia","African Region",81,55,67.901234568
+"Bloodstream","Escherichia coli","Ciprofloxacin","ZMB","Zambia","African Region",71,43,60.563380282
+"Bloodstream","Escherichia coli","Co-trimoxazole","ZMB","Zambia","African Region",58,53,91.379310345
+"Bloodstream","Escherichia coli","Ertapenem","ZMB","Zambia","African Region",43,4,9.302325581
+"Bloodstream","Escherichia coli","Imipenem","ZMB","Zambia","African Region",27,1,3.703703704
+"Bloodstream","Escherichia coli","Levofloxacin","ZMB","Zambia","African Region",11,4,36.363636364
+"Bloodstream","Escherichia coli","Meropenem","ZMB","Zambia","African Region",83,6,7.228915663
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ZMB","Zambia","African Region",54,42,77.777777778
+"Bloodstream","Escherichia coli","Cefepime","ZWE","Zimbabwe","African Region",78,36,46.153846154
+"Bloodstream","Escherichia coli","Cefotaxime","ZWE","Zimbabwe","African Region",82,40,48.780487805
+"Bloodstream","Escherichia coli","Ceftriaxone","ZWE","Zimbabwe","African Region",27,12,44.444444444
+"Bloodstream","Escherichia coli","Ciprofloxacin","ZWE","Zimbabwe","African Region",46,17,36.956521739
+"Bloodstream","Escherichia coli","Ertapenem","ZWE","Zimbabwe","African Region",78,0,0
+"Bloodstream","Escherichia coli","Imipenem","ZWE","Zimbabwe","African Region",16,0,0
+"Bloodstream","Escherichia coli","Levofloxacin","ZWE","Zimbabwe","African Region",78,32,41.025641026
+"Bloodstream","Escherichia coli","Meropenem","ZWE","Zimbabwe","African Region",76,0,0
+"Bloodstream","Escherichia coli","Third generation cephalosporins resistance","ZWE","Zimbabwe","African Region",82,40,48.780487805

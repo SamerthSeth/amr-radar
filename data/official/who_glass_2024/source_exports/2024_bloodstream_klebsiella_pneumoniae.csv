@@ -1,0 +1,872 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Klebsiella pneumoniae","Cefepime",5.321354527,24.125593282,49.237604212,75.399471224,100,72,115980
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime",4.87804878,33.08421881,66.974595843,83.377896613,100,79,107510
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime",6.057945566,25.493371836,59.521771386,77.229425251,100,86,148375
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone",2.857142857,29.887938544,67.973439535,83.399053628,100,84,92119
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin",0,26.096204311,50.916097135,66.037170264,92.307692308,96,146429
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole",14.087301587,34.675840029,59.032229813,75.9004884,94.736842105,62,53978
+"Bloodstream","Klebsiella pneumoniae","Colistin",0,4.318609153,9.638554217,17.778128951,60.869565217,47,24524
+"Bloodstream","Klebsiella pneumoniae","Doripenem",15.4296875,47.71484375,80,81.666666667,83.333333333,3,1558
+"Bloodstream","Klebsiella pneumoniae","Ertapenem",0,4.494382022,19.806451613,47.826086957,85.714285714,73,90991
+"Bloodstream","Klebsiella pneumoniae","Imipenem",0,3.03030303,20.984455959,39.603481625,80.088495575,81,122953
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin",0,20.373381512,50,66.188630491,93.617021277,59,73945
+"Bloodstream","Klebsiella pneumoniae","Meropenem",0,1.643124355,12,39.942447459,73.24120603,91,157481
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Klebsiella pneumoniae","Cefepime",5.882183162,14.348925411,25.660163757,49.129966516,68.35443038,18,67923
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime",4.87804878,9.966811088,21.458690346,47.284519701,83.422459893,20,63846
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime",6.057945566,10.027483136,23.010204082,50.821713029,81.818181818,22,85068
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone",4.87804878,10.274963821,42.1875,57.291666667,83.957219251,21,47292
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin",5.320671884,13.027935616,29.427796435,51.546610169,81.016042781,24,70339
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole",14.087301587,22.604610224,29.147873676,47.9736733,71.801035503,16,22534
+"Bloodstream","Klebsiella pneumoniae","Colistin",1.265822785,5.678580278,14.714204867,20.647383158,51.875,12,7009
+"Bloodstream","Klebsiella pneumoniae","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Bloodstream","Klebsiella pneumoniae","Ertapenem",1.513374003,2.844529055,5.915022526,22.758667957,60.04350979,18,47117
+"Bloodstream","Klebsiella pneumoniae","Imipenem",0.067716269,1.534785733,8.619248118,30.616958735,61.684610513,20,66642
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin",3.559842428,10.114555877,18.354101765,58.803418803,75,15,56487
+"Bloodstream","Klebsiella pneumoniae","Meropenem",0.127742294,1.06987044,2.164804469,16.152274943,59.699624531,23,86104
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ARE","United Arab Emirates","Eastern Mediterranean Region",991,270,27.245206862
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",454,131,28.854625551
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",1043,339,32.502396932
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",745,295,39.597315436
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",1061,330,31.10273327
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ARE","United Arab Emirates","Eastern Mediterranean Region",1035,272,26.280193237
+"Bloodstream","Klebsiella pneumoniae","Colistin","ARE","United Arab Emirates","Eastern Mediterranean Region",23,3,13.043478261
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",990,92,9.292929293
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",936,82,8.760683761
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",184,57,30.97826087
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",1057,83,7.852412488
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ARG","Argentina","Region of the Americas",1840,878,47.717391304
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ARG","Argentina","Region of the Americas",1345,767,57.026022305
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ARG","Argentina","Region of the Americas",1952,982,50.307377049
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ARG","Argentina","Region of the Americas",1962,1035,52.752293578
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ARG","Argentina","Region of the Americas",1626,891,54.79704797
+"Bloodstream","Klebsiella pneumoniae","Colistin","ARG","Argentina","Region of the Americas",479,40,8.350730689
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ARG","Argentina","Region of the Americas",1496,528,35.294117647
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ARG","Argentina","Region of the Americas",1916,684,35.699373695
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ARG","Argentina","Region of the Americas",1934,663,34.281282316
+"Bloodstream","Klebsiella pneumoniae","Cefepime","AUS","Australia","Western Pacific Region",1447,77,5.321354527
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","AUS","Australia","Western Pacific Region",1446,132,9.128630705
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","AUS","Australia","Western Pacific Region",1447,150,10.366275052
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","AUS","Australia","Western Pacific Region",1446,124,8.57538036
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","AUS","Australia","Western Pacific Region",1430,239,16.713286713
+"Bloodstream","Klebsiella pneumoniae","Colistin","AUS","Australia","Western Pacific Region",156,0,0
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","AUS","Australia","Western Pacific Region",578,5,0.865051903
+"Bloodstream","Klebsiella pneumoniae","Imipenem","AUS","Australia","Western Pacific Region",156,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","AUS","Australia","Western Pacific Region",1447,7,0.483759502
+"Bloodstream","Klebsiella pneumoniae","Cefepime","AUT","Austria","European Region",1473,182,12.355736592
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","AUT","Austria","European Region",1591,199,12.507856694
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","AUT","Austria","European Region",1288,204,15.838509317
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","AUT","Austria","European Region",317,47,14.826498423
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","AUT","Austria","European Region",1598,198,12.39048811
+"Bloodstream","Klebsiella pneumoniae","Colistin","AUT","Austria","European Region",155,6,3.870967742
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","AUT","Austria","European Region",632,24,3.797468354
+"Bloodstream","Klebsiella pneumoniae","Imipenem","AUT","Austria","European Region",777,11,1.415701416
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","AUT","Austria","European Region",407,51,12.530712531
+"Bloodstream","Klebsiella pneumoniae","Meropenem","AUT","Austria","European Region",1619,23,1.420630019
+"Bloodstream","Klebsiella pneumoniae","Cefepime","BEL","Belgium","European Region",1003,184,18.344965105
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","BEL","Belgium","European Region",726,159,21.900826446
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BEL","Belgium","European Region",1183,238,20.118343195
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BEL","Belgium","European Region",576,74,12.847222222
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BEL","Belgium","European Region",1103,264,23.934723481
+"Bloodstream","Klebsiella pneumoniae","Colistin","BEL","Belgium","European Region",185,7,3.783783784
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BEL","Belgium","European Region",635,36,5.669291339
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BEL","Belgium","European Region",138,0,0
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BEL","Belgium","European Region",405,86,21.234567901
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BEL","Belgium","European Region",1131,22,1.945181256
+"Bloodstream","Klebsiella pneumoniae","Cefepime","BEN","Benin","African Region",291,258,88.659793814
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","BEN","Benin","African Region",289,256,88.581314879
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BEN","Benin","African Region",291,258,88.659793814
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BEN","Benin","African Region",291,258,88.659793814
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BEN","Benin","African Region",291,223,76.632302405
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BEN","Benin","African Region",282,249,88.29787234
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BEN","Benin","African Region",291,41,14.089347079
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BEN","Benin","African Region",292,21,7.191780822
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BEN","Benin","African Region",268,222,82.835820896
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BEN","Benin","African Region",292,28,9.589041096
+"Bloodstream","Klebsiella pneumoniae","Cefepime","BFA","Burkina Faso","African Region",59,49,83.050847458
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","BFA","Burkina Faso","African Region",13,9,69.230769231
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BFA","Burkina Faso","African Region",44,38,86.363636364
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BFA","Burkina Faso","African Region",80,64,80
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BFA","Burkina Faso","African Region",64,41,64.0625
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BFA","Burkina Faso","African Region",59,51,86.440677966
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BFA","Burkina Faso","African Region",66,2,3.03030303
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BFA","Burkina Faso","African Region",18,9,50
+"Bloodstream","Klebsiella pneumoniae","Cefepime","BHR","Bahrain","Eastern Mediterranean Region",151,92,60.927152318
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BHR","Bahrain","Eastern Mediterranean Region",84,47,55.952380952
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",235,129,54.893617021
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",236,115,48.728813559
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BHR","Bahrain","Eastern Mediterranean Region",134,64,47.76119403
+"Bloodstream","Klebsiella pneumoniae","Colistin","BHR","Bahrain","Eastern Mediterranean Region",51,20,39.215686275
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BHR","Bahrain","Eastern Mediterranean Region",147,74,50.340136054
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",151,68,45.033112583
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",117,62,52.991452991
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",236,67,28.389830508
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","BIH","Bosnia and Herzegovina","European Region",374,312,83.422459893
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BIH","Bosnia and Herzegovina","European Region",374,306,81.818181818
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BIH","Bosnia and Herzegovina","European Region",374,314,83.957219251
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BIH","Bosnia and Herzegovina","European Region",374,303,81.016042781
+"Bloodstream","Klebsiella pneumoniae","Colistin","BIH","Bosnia and Herzegovina","European Region",160,83,51.875
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BIH","Bosnia and Herzegovina","European Region",280,145,51.785714286
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BIH","Bosnia and Herzegovina","European Region",374,163,43.582887701
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BIH","Bosnia and Herzegovina","European Region",367,274,74.659400545
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BIH","Bosnia and Herzegovina","European Region",374,190,50.802139037
+"Bloodstream","Klebsiella pneumoniae","Cefepime","BRA","Brazil","Region of the Americas",1095,743,67.853881279
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","BRA","Brazil","Region of the Americas",179,162,90.502793296
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BRA","Brazil","Region of the Americas",919,639,69.532100109
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BRA","Brazil","Region of the Americas",890,603,67.752808989
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BRA","Brazil","Region of the Americas",863,545,63.15179606
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BRA","Brazil","Region of the Americas",465,300,64.516129032
+"Bloodstream","Klebsiella pneumoniae","Colistin","BRA","Brazil","Region of the Americas",33,0,0
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BRA","Brazil","Region of the Americas",922,477,51.735357918
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BRA","Brazil","Region of the Americas",226,181,80.088495575
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BRA","Brazil","Region of the Americas",102,63,61.764705882
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BRA","Brazil","Region of the Americas",1140,540,47.368421053
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","BRN","Brunei Darussalam","Western Pacific Region",259,43,16.602316602
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BRN","Brunei Darussalam","Western Pacific Region",259,48,18.532818533
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BRN","Brunei Darussalam","Western Pacific Region",256,50,19.53125
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BRN","Brunei Darussalam","Western Pacific Region",259,39,15.057915058
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","BRN","Brunei Darussalam","Western Pacific Region",82,5,6.097560976
+"Bloodstream","Klebsiella pneumoniae","Imipenem","BRN","Brunei Darussalam","Western Pacific Region",255,7,2.745098039
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","BRN","Brunei Darussalam","Western Pacific Region",31,3,9.677419355
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BRN","Brunei Darussalam","Western Pacific Region",259,7,2.702702703
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","BTN","Bhutan","South-East Asia Region",35,19,54.285714286
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","BTN","Bhutan","South-East Asia Region",35,17,48.571428571
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","BTN","Bhutan","South-East Asia Region",35,16,45.714285714
+"Bloodstream","Klebsiella pneumoniae","Meropenem","BTN","Bhutan","South-East Asia Region",13,7,53.846153846
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","CAN","Canada","Region of the Americas",1157,95,8.210890233
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","CAN","Canada","Region of the Americas",1170,143,12.222222222
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CAN","Canada","Region of the Americas",3477,451,12.97095197
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","CAN","Canada","Region of the Americas",3302,536,16.232586311
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","CAN","Canada","Region of the Americas",1158,6,0.518134715
+"Bloodstream","Klebsiella pneumoniae","Imipenem","CAN","Canada","Region of the Americas",33,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CAN","Canada","Region of the Americas",1160,4,0.344827586
+"Bloodstream","Klebsiella pneumoniae","Cefepime","CHE","Switzerland","European Region",1573,117,7.438016529
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","CHE","Switzerland","European Region",1583,156,9.854706254
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","CHE","Switzerland","European Region",1585,153,9.652996845
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CHE","Switzerland","European Region",1591,168,10.559396606
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","CHE","Switzerland","European Region",1512,213,14.087301587
+"Bloodstream","Klebsiella pneumoniae","Colistin","CHE","Switzerland","European Region",162,6,3.703703704
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","CHE","Switzerland","European Region",1389,24,1.727861771
+"Bloodstream","Klebsiella pneumoniae","Imipenem","CHE","Switzerland","European Region",1424,15,1.053370787
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","CHE","Switzerland","European Region",478,47,9.832635983
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CHE","Switzerland","European Region",1487,19,1.277740417
+"Bloodstream","Klebsiella pneumoniae","Cefepime","CIV","Côte d’Ivoire","African Region",11,10,90.909090909
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","CIV","Côte d’Ivoire","African Region",11,10,90.909090909
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","CIV","Côte d’Ivoire","African Region",10,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CIV","Côte d’Ivoire","African Region",10,0,0
+"Bloodstream","Klebsiella pneumoniae","Cefepime","CMR","Cameroon","African Region",72,56,77.777777778
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","CMR","Cameroon","African Region",71,57,80.281690141
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","CMR","Cameroon","African Region",86,77,89.534883721
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","CMR","Cameroon","African Region",80,66,82.5
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CMR","Cameroon","African Region",89,40,44.943820225
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","CMR","Cameroon","African Region",70,58,82.857142857
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","CMR","Cameroon","African Region",49,15,30.612244898
+"Bloodstream","Klebsiella pneumoniae","Imipenem","CMR","Cameroon","African Region",53,14,26.41509434
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","CMR","Cameroon","African Region",73,16,21.917808219
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CMR","Cameroon","African Region",42,6,14.285714286
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","COD","Democratic Republic of the Congo","African Region",137,127,92.700729927
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","COD","Democratic Republic of the Congo","African Region",127,103,81.102362205
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","COD","Democratic Republic of the Congo","African Region",129,113,87.596899225
+"Bloodstream","Klebsiella pneumoniae","Meropenem","COD","Democratic Republic of the Congo","African Region",87,6,6.896551724
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","CPV","Cabo Verde","African Region",10,8,80
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CPV","Cabo Verde","African Region",10,5,50
+"Bloodstream","Klebsiella pneumoniae","Imipenem","CPV","Cabo Verde","African Region",10,2,20
+"Bloodstream","Klebsiella pneumoniae","Cefepime","CYP","Cyprus","European Region",152,101,66.447368421
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","CYP","Cyprus","European Region",257,168,65.369649805
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","CYP","Cyprus","European Region",325,208,64
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CYP","Cyprus","European Region",325,228,70.153846154
+"Bloodstream","Klebsiella pneumoniae","Colistin","CYP","Cyprus","European Region",113,20,17.699115044
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","CYP","Cyprus","European Region",187,93,49.732620321
+"Bloodstream","Klebsiella pneumoniae","Imipenem","CYP","Cyprus","European Region",171,72,42.105263158
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","CYP","Cyprus","European Region",130,84,64.615384615
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CYP","Cyprus","European Region",322,155,48.136645963
+"Bloodstream","Klebsiella pneumoniae","Cefepime","CZE","Czechia","European Region",1351,557,41.228719467
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","CZE","Czechia","European Region",1762,761,43.189557321
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","CZE","Czechia","European Region",1761,768,43.611584327
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","CZE","Czechia","European Region",1762,619,35.130533485
+"Bloodstream","Klebsiella pneumoniae","Colistin","CZE","Czechia","European Region",1440,21,1.458333333
+"Bloodstream","Klebsiella pneumoniae","Meropenem","CZE","Czechia","European Region",1432,31,2.164804469
+"Bloodstream","Klebsiella pneumoniae","Cefepime","DEU","Germany","European Region",3147,303,9.62821735
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","DEU","Germany","European Region",11503,1192,10.362514127
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","DEU","Germany","European Region",12147,1281,10.545813781
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","DEU","Germany","European Region",6552,640,9.768009768
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","DEU","Germany","European Region",12235,1337,10.92766653
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","DEU","Germany","European Region",8524,129,1.513374003
+"Bloodstream","Klebsiella pneumoniae","Imipenem","DEU","Germany","European Region",11275,130,1.152993348
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","DEU","Germany","European Region",4717,512,10.854356583
+"Bloodstream","Klebsiella pneumoniae","Meropenem","DEU","Germany","European Region",12244,138,1.127082653
+"Bloodstream","Klebsiella pneumoniae","Cefepime","DNK","Denmark","European Region",142,8,5.633802817
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","DNK","Denmark","European Region",682,41,6.011730205
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","DNK","Denmark","European Region",1139,69,6.057945566
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","DNK","Denmark","European Region",536,34,6.343283582
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","DNK","Denmark","European Region",1407,115,8.173418621
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","DNK","Denmark","European Region",153,7,4.575163399
+"Bloodstream","Klebsiella pneumoniae","Meropenem","DNK","Denmark","European Region",1359,6,0.441501104
+"Bloodstream","Klebsiella pneumoniae","Cefepime","DZA","Algeria","African Region",20,16,80
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","DZA","Algeria","African Region",117,97,82.905982906
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","DZA","Algeria","African Region",10,7,70
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","DZA","Algeria","African Region",107,74,69.158878505
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","DZA","Algeria","African Region",108,82,75.925925926
+"Bloodstream","Klebsiella pneumoniae","Colistin","DZA","Algeria","African Region",70,6,8.571428571
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","DZA","Algeria","African Region",92,44,47.826086957
+"Bloodstream","Klebsiella pneumoniae","Imipenem","DZA","Algeria","African Region",105,53,50.476190476
+"Bloodstream","Klebsiella pneumoniae","Cefepime","EGY","Egypt","Eastern Mediterranean Region",390,318,81.538461538
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","EGY","Egypt","Eastern Mediterranean Region",446,337,75.560538117
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","EGY","Egypt","Eastern Mediterranean Region",546,414,75.824175824
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","EGY","Egypt","Eastern Mediterranean Region",362,275,75.966850829
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","EGY","Egypt","Eastern Mediterranean Region",573,410,71.553228621
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","EGY","Egypt","Eastern Mediterranean Region",205,171,83.414634146
+"Bloodstream","Klebsiella pneumoniae","Colistin","EGY","Egypt","Eastern Mediterranean Region",37,13,35.135135135
+"Bloodstream","Klebsiella pneumoniae","Doripenem","EGY","Egypt","Eastern Mediterranean Region",12,10,83.333333333
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","EGY","Egypt","Eastern Mediterranean Region",211,160,75.829383886
+"Bloodstream","Klebsiella pneumoniae","Imipenem","EGY","Egypt","Eastern Mediterranean Region",361,255,70.637119114
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","EGY","Egypt","Eastern Mediterranean Region",451,278,61.640798226
+"Bloodstream","Klebsiella pneumoniae","Meropenem","EGY","Egypt","Eastern Mediterranean Region",536,345,64.365671642
+"Bloodstream","Klebsiella pneumoniae","Cefepime","EST","Estonia","European Region",210,30,14.285714286
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","EST","Estonia","European Region",282,35,12.411347518
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","EST","Estonia","European Region",148,23,15.540540541
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","EST","Estonia","European Region",287,38,13.240418118
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","EST","Estonia","European Region",226,9,3.982300885
+"Bloodstream","Klebsiella pneumoniae","Imipenem","EST","Estonia","European Region",71,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","EST","Estonia","European Region",200,4,2
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ETH","Ethiopia","African Region",360,295,81.944444444
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ETH","Ethiopia","African Region",190,181,95.263157895
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ETH","Ethiopia","African Region",508,427,84.05511811
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ETH","Ethiopia","African Region",405,358,88.395061728
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ETH","Ethiopia","African Region",566,387,68.374558304
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ETH","Ethiopia","African Region",612,485,79.248366013
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ETH","Ethiopia","African Region",215,103,47.906976744
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ETH","Ethiopia","African Region",93,24,25.806451613
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","ETH","Ethiopia","African Region",16,3,18.75
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ETH","Ethiopia","African Region",616,264,42.857142857
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","FIN","Finland","European Region",690,75,10.869565217
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","FIN","Finland","European Region",691,71,10.274963821
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","FIN","Finland","European Region",484,43,8.884297521
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","FIN","Finland","European Region",635,131,20.62992126
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","FIN","Finland","European Region",414,5,1.207729469
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","FIN","Finland","European Region",237,13,5.485232068
+"Bloodstream","Klebsiella pneumoniae","Meropenem","FIN","Finland","European Region",690,2,0.289855072
+"Bloodstream","Klebsiella pneumoniae","Cefepime","FRA","France","European Region",5173,1225,23.680649526
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","FRA","France","European Region",5623,1439,25.591321359
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","FRA","France","European Region",6138,1554,25.31769306
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","FRA","France","European Region",1603,399,24.890829694
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","FRA","France","European Region",5657,1166,20.611631607
+"Bloodstream","Klebsiella pneumoniae","Colistin","FRA","France","European Region",322,18,5.590062112
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","FRA","France","European Region",5929,166,2.799797605
+"Bloodstream","Klebsiella pneumoniae","Imipenem","FRA","France","European Region",5831,66,1.131881324
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","FRA","France","European Region",3852,707,18.354101765
+"Bloodstream","Klebsiella pneumoniae","Meropenem","FRA","France","European Region",2862,38,1.327742837
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","GAB","Gabon","African Region",17,7,41.176470588
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",4825,734,15.212435233
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",6654,1107,16.636609558
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2631,457,17.369821361
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",8141,1415,17.381157106
+"Bloodstream","Klebsiella pneumoniae","Colistin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",484,32,6.611570248
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",7397,172,2.325267
+"Bloodstream","Klebsiella pneumoniae","Imipenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1103,15,1.359927471
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1200,225,18.75
+"Bloodstream","Klebsiella pneumoniae","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",8213,89,1.083647875
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","GEO","Georgia","European Region",82,70,85.365853659
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","GEO","Georgia","European Region",179,145,81.005586592
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","GEO","Georgia","European Region",184,151,82.065217391
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","GEO","Georgia","European Region",176,120,68.181818182
+"Bloodstream","Klebsiella pneumoniae","Colistin","GEO","Georgia","European Region",114,17,14.912280702
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","GEO","Georgia","European Region",109,79,72.47706422
+"Bloodstream","Klebsiella pneumoniae","Imipenem","GEO","Georgia","European Region",131,76,58.015267176
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","GEO","Georgia","European Region",149,103,69.127516779
+"Bloodstream","Klebsiella pneumoniae","Meropenem","GEO","Georgia","European Region",190,119,62.631578947
+"Bloodstream","Klebsiella pneumoniae","Cefepime","GHA","Ghana","African Region",27,22,81.481481481
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","GHA","Ghana","African Region",57,49,85.964912281
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","GHA","Ghana","African Region",48,33,68.75
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","GHA","Ghana","African Region",89,75,84.269662921
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","GHA","Ghana","African Region",90,56,62.222222222
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","GHA","Ghana","African Region",91,69,75.824175824
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","GHA","Ghana","African Region",93,33,35.483870968
+"Bloodstream","Klebsiella pneumoniae","Meropenem","GHA","Ghana","African Region",55,11,20
+"Bloodstream","Klebsiella pneumoniae","Cefepime","GRC","Greece","European Region",1659,1134,68.35443038
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","GRC","Greece","European Region",1245,882,70.843373494
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","GRC","Greece","European Region",1631,1136,69.650521153
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","GRC","Greece","European Region",1138,816,71.704745167
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","GRC","Greece","European Region",1632,1140,69.852941176
+"Bloodstream","Klebsiella pneumoniae","Colistin","GRC","Greece","European Region",1536,453,29.4921875
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","GRC","Greece","European Region",1379,828,60.04350979
+"Bloodstream","Klebsiella pneumoniae","Imipenem","GRC","Greece","European Region",1579,974,61.684610513
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","GRC","Greece","European Region",1548,1043,67.377260982
+"Bloodstream","Klebsiella pneumoniae","Meropenem","GRC","Greece","European Region",1598,954,59.699624531
+"Bloodstream","Klebsiella pneumoniae","Cefepime","HKG","China, Hong Kong SAR","Western Pacific Region",2230,204,9.147982063
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",1965,322,16.386768448
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","HKG","China, Hong Kong SAR","Western Pacific Region",1759,136,7.731665719
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",1174,191,16.269165247
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",343,74,21.574344023
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","HKG","China, Hong Kong SAR","Western Pacific Region",1512,395,26.124338624
+"Bloodstream","Klebsiella pneumoniae","Colistin","HKG","China, Hong Kong SAR","Western Pacific Region",30,0,0
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",2094,38,1.814708691
+"Bloodstream","Klebsiella pneumoniae","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",1083,18,1.662049861
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",2270,236,10.396475771
+"Bloodstream","Klebsiella pneumoniae","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",1632,25,1.531862745
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","HRV","Croatia","European Region",494,299,60.526315789
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","HRV","Croatia","European Region",496,303,61.088709677
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","HRV","Croatia","European Region",494,308,62.348178138
+"Bloodstream","Klebsiella pneumoniae","Colistin","HRV","Croatia","European Region",124,18,14.516129032
+"Bloodstream","Klebsiella pneumoniae","Imipenem","HRV","Croatia","European Region",490,127,25.918367347
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","HRV","Croatia","European Region",31,18,58.064516129
+"Bloodstream","Klebsiella pneumoniae","Meropenem","HRV","Croatia","European Region",495,152,30.707070707
+"Bloodstream","Klebsiella pneumoniae","Cefepime","IDN","Indonesia","Western Pacific Region",2385,1170,49.056603774
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","IDN","Indonesia","Western Pacific Region",1078,741,68.738404453
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","IDN","Indonesia","Western Pacific Region",2296,1434,62.456445993
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","IDN","Indonesia","Western Pacific Region",2244,1594,71.033868093
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",2309,1419,61.455175401
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","IDN","Indonesia","Western Pacific Region",2116,1036,48.960302457
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","IDN","Indonesia","Western Pacific Region",1550,307,19.806451613
+"Bloodstream","Klebsiella pneumoniae","Imipenem","IDN","Indonesia","Western Pacific Region",831,193,23.225030084
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","IDN","Indonesia","Western Pacific Region",1238,599,48.384491115
+"Bloodstream","Klebsiella pneumoniae","Meropenem","IDN","Indonesia","Western Pacific Region",2501,493,19.712115154
+"Bloodstream","Klebsiella pneumoniae","Cefepime","IND","India","South-East Asia Region",7773,5844,75.183326901
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","IND","India","South-East Asia Region",6377,5247,82.280068998
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","IND","India","South-East Asia Region",3718,2898,77.945131791
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","IND","India","South-East Asia Region",7602,6200,81.557484872
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","IND","India","South-East Asia Region",10335,7416,71.75616836
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","IND","India","South-East Asia Region",7425,4410,59.393939394
+"Bloodstream","Klebsiella pneumoniae","Colistin","IND","India","South-East Asia Region",7438,115,1.546114547
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","IND","India","South-East Asia Region",6472,4337,67.011742892
+"Bloodstream","Klebsiella pneumoniae","Imipenem","IND","India","South-East Asia Region",10436,6253,59.917592947
+"Bloodstream","Klebsiella pneumoniae","Meropenem","IND","India","South-East Asia Region",9888,6088,61.569579288
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","IRL","Ireland","European Region",372,50,13.440860215
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","IRL","Ireland","European Region",403,56,13.895781638
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","IRL","Ireland","European Region",151,19,12.582781457
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","IRL","Ireland","European Region",483,46,9.523809524
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","IRL","Ireland","European Region",354,6,1.694915254
+"Bloodstream","Klebsiella pneumoniae","Imipenem","IRL","Ireland","European Region",34,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","IRL","Ireland","European Region",491,1,0.203665988
+"Bloodstream","Klebsiella pneumoniae","Cefepime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",485,385,79.381443299
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",412,359,87.13592233
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",529,437,82.608695652
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",348,291,83.620689655
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",471,379,80.467091295
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",550,406,73.818181818
+"Bloodstream","Klebsiella pneumoniae","Colistin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",122,20,16.393442623
+"Bloodstream","Klebsiella pneumoniae","Imipenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",482,352,73.029045643
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",174,145,83.333333333
+"Bloodstream","Klebsiella pneumoniae","Meropenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",349,238,68.194842407
+"Bloodstream","Klebsiella pneumoniae","Cefepime","IRQ","Iraq","Eastern Mediterranean Region",516,395,76.550387597
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",154,139,90.25974026
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","IRQ","Iraq","Eastern Mediterranean Region",513,431,84.015594542
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",281,262,93.238434164
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",505,382,75.643564356
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","IRQ","Iraq","Eastern Mediterranean Region",524,439,83.778625954
+"Bloodstream","Klebsiella pneumoniae","Colistin","IRQ","Iraq","Eastern Mediterranean Region",76,6,7.894736842
+"Bloodstream","Klebsiella pneumoniae","Doripenem","IRQ","Iraq","Eastern Mediterranean Region",10,8,80
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","IRQ","Iraq","Eastern Mediterranean Region",83,31,37.34939759
+"Bloodstream","Klebsiella pneumoniae","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",504,328,65.079365079
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","IRQ","Iraq","Eastern Mediterranean Region",284,193,67.957746479
+"Bloodstream","Klebsiella pneumoniae","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",340,198,58.235294118
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ISL","Iceland","European Region",41,2,4.87804878
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ISL","Iceland","European Region",41,2,4.87804878
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ISL","Iceland","European Region",41,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ISL","Iceland","European Region",41,0,0
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ITA","Italy","European Region",14891,7187,48.264052112
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ITA","Italy","European Region",9385,4530,48.268513586
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ITA","Italy","European Region",14889,7739,51.977970314
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ITA","Italy","European Region",4522,2715,60.039805396
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ITA","Italy","European Region",14870,7051,47.417619368
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ITA","Italy","European Region",10459,2569,24.562577684
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ITA","Italy","European Region",8881,2379,26.787523927
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","ITA","Italy","European Region",7587,3455,45.538420983
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ITA","Italy","European Region",15050,3404,22.617940199
+"Bloodstream","Klebsiella pneumoniae","Cefepime","JOR","Jordan","Eastern Mediterranean Region",310,187,60.322580645
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",153,101,66.013071895
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","JOR","Jordan","Eastern Mediterranean Region",351,206,58.689458689
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",371,253,68.194070081
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","JOR","Jordan","Eastern Mediterranean Region",328,194,59.146341463
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","JOR","Jordan","Eastern Mediterranean Region",349,151,43.266475645
+"Bloodstream","Klebsiella pneumoniae","Colistin","JOR","Jordan","Eastern Mediterranean Region",96,16,16.666666667
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","JOR","Jordan","Eastern Mediterranean Region",266,115,43.233082707
+"Bloodstream","Klebsiella pneumoniae","Imipenem","JOR","Jordan","Eastern Mediterranean Region",416,162,38.942307692
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","JOR","Jordan","Eastern Mediterranean Region",117,58,49.572649573
+"Bloodstream","Klebsiella pneumoniae","Meropenem","JOR","Jordan","Eastern Mediterranean Region",349,138,39.541547278
+"Bloodstream","Klebsiella pneumoniae","Cefepime","JPN","Japan","Western Pacific Region",34647,2038,5.882183162
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","JPN","Japan","Western Pacific Region",23337,2035,8.720058277
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","JPN","Japan","Western Pacific Region",34831,2262,6.494214923
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","JPN","Japan","Western Pacific Region",27140,2594,9.557848195
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","JPN","Japan","Western Pacific Region",20956,1115,5.320671884
+"Bloodstream","Klebsiella pneumoniae","Imipenem","JPN","Japan","Western Pacific Region",29535,20,0.067716269
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","JPN","Japan","Western Pacific Region",34524,1229,3.559842428
+"Bloodstream","Klebsiella pneumoniae","Meropenem","JPN","Japan","Western Pacific Region",36010,46,0.127742294
+"Bloodstream","Klebsiella pneumoniae","Cefepime","KEN","Kenya","African Region",226,126,55.752212389
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","KEN","Kenya","African Region",229,177,77.292576419
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","KEN","Kenya","African Region",224,150,66.964285714
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","KEN","Kenya","African Region",245,197,80.408163265
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","KEN","Kenya","African Region",232,134,57.75862069
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","KEN","Kenya","African Region",224,172,76.785714286
+"Bloodstream","Klebsiella pneumoniae","Meropenem","KEN","Kenya","African Region",240,87,36.25
+"Bloodstream","Klebsiella pneumoniae","Cefepime","KHM","Cambodia","Western Pacific Region",217,103,47.465437788
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","KHM","Cambodia","Western Pacific Region",362,178,49.171270718
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","KHM","Cambodia","Western Pacific Region",381,211,55.380577428
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","KHM","Cambodia","Western Pacific Region",305,165,54.098360656
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","KHM","Cambodia","Western Pacific Region",346,203,58.670520231
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","KHM","Cambodia","Western Pacific Region",146,15,10.273972603
+"Bloodstream","Klebsiella pneumoniae","Imipenem","KHM","Cambodia","Western Pacific Region",359,48,13.370473538
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","KHM","Cambodia","Western Pacific Region",96,34,35.416666667
+"Bloodstream","Klebsiella pneumoniae","Meropenem","KHM","Cambodia","Western Pacific Region",375,45,12
+"Bloodstream","Klebsiella pneumoniae","Cefepime","KOR","Republic of Korea","Western Pacific Region",2490,592,23.775100402
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",1980,562,28.383838384
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",2493,588,23.586040915
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",2493,730,29.281989571
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","KOR","Republic of Korea","Western Pacific Region",2493,547,21.941436021
+"Bloodstream","Klebsiella pneumoniae","Colistin","KOR","Republic of Korea","Western Pacific Region",1061,3,0.282752121
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","KOR","Republic of Korea","Western Pacific Region",2493,184,7.380665864
+"Bloodstream","Klebsiella pneumoniae","Imipenem","KOR","Republic of Korea","Western Pacific Region",2493,156,6.257521059
+"Bloodstream","Klebsiella pneumoniae","Meropenem","KOR","Republic of Korea","Western Pacific Region",2493,171,6.859205776
+"Bloodstream","Klebsiella pneumoniae","Cefepime","KWT","Kuwait","Eastern Mediterranean Region",210,95,45.238095238
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",303,186,61.386138614
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","KWT","Kuwait","Eastern Mediterranean Region",329,147,44.680851064
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",384,220,57.291666667
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",441,228,51.700680272
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","KWT","Kuwait","Eastern Mediterranean Region",338,128,37.869822485
+"Bloodstream","Klebsiella pneumoniae","Colistin","KWT","Kuwait","Eastern Mediterranean Region",119,10,8.403361345
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","KWT","Kuwait","Eastern Mediterranean Region",141,18,12.765957447
+"Bloodstream","Klebsiella pneumoniae","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",386,81,20.984455959
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","KWT","Kuwait","Eastern Mediterranean Region",16,10,62.5
+"Bloodstream","Klebsiella pneumoniae","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",445,91,20.449438202
+"Bloodstream","Klebsiella pneumoniae","Cefepime","LAO","Lao People's Democratic Republic","Western Pacific Region",37,8,21.621621622
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","LAO","Lao People's Democratic Republic","Western Pacific Region",107,27,25.23364486
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",106,30,28.301886792
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",107,25,23.364485981
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","LAO","Lao People's Democratic Republic","Western Pacific Region",106,30,28.301886792
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","LAO","Lao People's Democratic Republic","Western Pacific Region",57,2,3.50877193
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",37,1,2.702702703
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",107,1,0.934579439
+"Bloodstream","Klebsiella pneumoniae","Cefepime","LBN","Lebanon","Eastern Mediterranean Region",81,59,72.839506173
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LBN","Lebanon","Eastern Mediterranean Region",28,16,57.142857143
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","LBN","Lebanon","Eastern Mediterranean Region",36,17,47.222222222
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LBN","Lebanon","Eastern Mediterranean Region",73,62,84.931506849
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LBN","Lebanon","Eastern Mediterranean Region",85,36,42.352941176
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","LBN","Lebanon","Eastern Mediterranean Region",85,36,42.352941176
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","LBN","Lebanon","Eastern Mediterranean Region",81,20,24.691358025
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",86,9,10.465116279
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","LBN","Lebanon","Eastern Mediterranean Region",74,21,28.378378378
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",34,5,14.705882353
+"Bloodstream","Klebsiella pneumoniae","Cefepime","LBR","Liberia","African Region",13,13,100
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LBR","Liberia","African Region",13,13,100
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LBR","Liberia","African Region",13,13,100
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LBR","Liberia","African Region",13,12,92.307692308
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","LBR","Liberia","African Region",13,12,92.307692308
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LBR","Liberia","African Region",13,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LBR","Liberia","African Region",13,0,0
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",374,264,70.588235294
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",99,76,76.767676768
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",364,278,76.373626374
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LKA","Sri Lanka","South-East Asia Region",222,123,55.405405405
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LKA","Sri Lanka","South-East Asia Region",336,165,49.107142857
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LTU","Lithuania","European Region",453,204,45.033112583
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","LTU","Lithuania","European Region",718,319,44.428969359
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LTU","Lithuania","European Region",320,135,42.1875
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LTU","Lithuania","European Region",720,320,44.444444444
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LTU","Lithuania","European Region",585,66,11.282051282
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LTU","Lithuania","European Region",715,51,7.132867133
+"Bloodstream","Klebsiella pneumoniae","Cefepime","LUX","Luxembourg","European Region",134,20,14.925373134
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LUX","Luxembourg","European Region",89,11,12.359550562
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","LUX","Luxembourg","European Region",135,27,20
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LUX","Luxembourg","European Region",45,13,28.888888889
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LUX","Luxembourg","European Region",135,21,15.555555556
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","LUX","Luxembourg","European Region",16,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LUX","Luxembourg","European Region",136,1,0.735294118
+"Bloodstream","Klebsiella pneumoniae","Cefepime","LVA","Latvia","European Region",172,85,49.418604651
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","LVA","Latvia","European Region",345,162,46.956521739
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","LVA","Latvia","European Region",340,161,47.352941176
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","LVA","Latvia","European Region",187,92,49.197860963
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","LVA","Latvia","European Region",350,159,45.428571429
+"Bloodstream","Klebsiella pneumoniae","Colistin","LVA","Latvia","European Region",28,5,17.857142857
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","LVA","Latvia","European Region",157,9,5.732484076
+"Bloodstream","Klebsiella pneumoniae","Imipenem","LVA","Latvia","European Region",293,31,10.580204778
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","LVA","Latvia","European Region",198,70,35.353535354
+"Bloodstream","Klebsiella pneumoniae","Meropenem","LVA","Latvia","European Region",351,34,9.686609687
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MAR","Morocco","Eastern Mediterranean Region",507,388,76.528599606
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",143,114,79.72027972
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MAR","Morocco","Eastern Mediterranean Region",513,412,80.311890838
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",573,461,80.453752182
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MAR","Morocco","Eastern Mediterranean Region",592,443,74.831081081
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MAR","Morocco","Eastern Mediterranean Region",565,378,66.902654867
+"Bloodstream","Klebsiella pneumoniae","Colistin","MAR","Morocco","Eastern Mediterranean Region",407,51,12.530712531
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MAR","Morocco","Eastern Mediterranean Region",575,242,42.086956522
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MAR","Morocco","Eastern Mediterranean Region",593,226,38.111298482
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MAR","Morocco","Eastern Mediterranean Region",585,438,74.871794872
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MAR","Morocco","Eastern Mediterranean Region",388,139,35.824742268
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MDA","Republic of Moldova","European Region",129,114,88.372093023
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MDA","Republic of Moldova","European Region",130,111,85.384615385
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MDA","Republic of Moldova","European Region",129,115,89.147286822
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MDA","Republic of Moldova","European Region",130,111,85.384615385
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MDA","Republic of Moldova","European Region",129,99,76.744186047
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MDA","Republic of Moldova","European Region",130,83,63.846153846
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MDA","Republic of Moldova","European Region",127,109,85.826771654
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MDA","Republic of Moldova","European Region",130,89,68.461538462
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MDG","Madagascar","African Region",14,13,92.857142857
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MDG","Madagascar","African Region",13,13,100
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MDG","Madagascar","African Region",15,15,100
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MDG","Madagascar","African Region",35,35,100
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MDG","Madagascar","African Region",15,5,33.333333333
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MDG","Madagascar","African Region",15,14,93.333333333
+"Bloodstream","Klebsiella pneumoniae","Colistin","MDG","Madagascar","African Region",12,0,0
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MDG","Madagascar","African Region",19,5,26.315789474
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MDG","Madagascar","African Region",15,0,0
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MDG","Madagascar","African Region",13,2,15.384615385
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MDV","Maldives","South-East Asia Region",66,42,63.636363636
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MDV","Maldives","South-East Asia Region",21,18,85.714285714
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MDV","Maldives","South-East Asia Region",56,29,51.785714286
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MDV","Maldives","South-East Asia Region",75,45,60
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MDV","Maldives","South-East Asia Region",72,35,48.611111111
+"Bloodstream","Klebsiella pneumoniae","Colistin","MDV","Maldives","South-East Asia Region",37,6,16.216216216
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MDV","Maldives","South-East Asia Region",31,17,54.838709677
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MDV","Maldives","South-East Asia Region",56,26,46.428571429
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MDV","Maldives","South-East Asia Region",24,18,75
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MDV","Maldives","South-East Asia Region",66,33,50
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MKD","North Macedonia","European Region",13,12,92.307692308
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MKD","North Macedonia","European Region",45,40,88.888888889
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MKD","North Macedonia","European Region",32,27,84.375
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MKD","North Macedonia","European Region",43,28,65.11627907
+"Bloodstream","Klebsiella pneumoniae","Colistin","MKD","North Macedonia","European Region",27,8,29.62962963
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MKD","North Macedonia","European Region",33,20,60.606060606
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MKD","North Macedonia","European Region",41,15,36.585365854
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MKD","North Macedonia","European Region",13,11,84.615384615
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MKD","North Macedonia","European Region",42,20,47.619047619
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MLI","Mali","African Region",12,5,41.666666667
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MLI","Mali","African Region",12,5,41.666666667
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MLI","Mali","African Region",12,5,41.666666667
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MLI","Mali","African Region",12,3,25
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MLI","Mali","African Region",12,4,33.333333333
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MLI","Mali","African Region",12,0,0
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MLT","Malta","European Region",196,29,14.795918367
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MLT","Malta","European Region",196,52,26.530612245
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MLT","Malta","European Region",196,51,26.020408163
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MLT","Malta","European Region",196,64,32.653061224
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MLT","Malta","European Region",196,63,32.142857143
+"Bloodstream","Klebsiella pneumoniae","Colistin","MLT","Malta","European Region",79,1,1.265822785
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MLT","Malta","European Region",196,34,17.346938776
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MLT","Malta","European Region",196,7,3.571428571
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MLT","Malta","European Region",196,6,3.06122449
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MMR","Myanmar","South-East Asia Region",23,20,86.956521739
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MMR","Myanmar","South-East Asia Region",14,13,92.857142857
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MMR","Myanmar","South-East Asia Region",16,13,81.25
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MMR","Myanmar","South-East Asia Region",13,12,92.307692308
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MMR","Myanmar","South-East Asia Region",20,16,80
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MMR","Myanmar","South-East Asia Region",19,14,73.684210526
+"Bloodstream","Klebsiella pneumoniae","Colistin","MMR","Myanmar","South-East Asia Region",23,14,60.869565217
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MMR","Myanmar","South-East Asia Region",23,16,69.565217391
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MMR","Myanmar","South-East Asia Region",23,14,60.869565217
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","MMR","Myanmar","South-East Asia Region",18,11,61.111111111
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MMR","Myanmar","South-East Asia Region",37,24,64.864864865
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MOZ","Mozambique","African Region",10,8,80
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MOZ","Mozambique","African Region",10,3,30
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MOZ","Mozambique","African Region",10,7,70
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MOZ","Mozambique","African Region",10,1,10
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MOZ","Mozambique","African Region",10,1,10
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MUS","Mauritius","African Region",281,213,75.800711744
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MUS","Mauritius","African Region",279,207,74.193548387
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MUS","Mauritius","African Region",280,211,75.357142857
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MUS","Mauritius","African Region",278,183,65.827338129
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MUS","Mauritius","African Region",281,191,67.971530249
+"Bloodstream","Klebsiella pneumoniae","Colistin","MUS","Mauritius","African Region",280,18,6.428571429
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MUS","Mauritius","African Region",280,75,26.785714286
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MUS","Mauritius","African Region",280,85,30.357142857
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MWI","Malawi","African Region",14,9,64.285714286
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MWI","Malawi","African Region",35,28,80
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MWI","Malawi","African Region",51,43,84.31372549
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MWI","Malawi","African Region",57,34,59.649122807
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MWI","Malawi","African Region",35,29,82.857142857
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MWI","Malawi","African Region",57,1,1.754385965
+"Bloodstream","Klebsiella pneumoniae","Cefepime","MYS","Malaysia","Western Pacific Region",6906,1870,27.077903273
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","MYS","Malaysia","Western Pacific Region",6715,2238,33.328369322
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","MYS","Malaysia","Western Pacific Region",6913,2118,30.63792854
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","MYS","Malaysia","Western Pacific Region",1403,424,30.220955096
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",6401,1650,25.777222309
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","MYS","Malaysia","Western Pacific Region",6172,1976,32.015554115
+"Bloodstream","Klebsiella pneumoniae","Colistin","MYS","Malaysia","Western Pacific Region",191,75,39.267015707
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","MYS","Malaysia","Western Pacific Region",6883,579,8.412029638
+"Bloodstream","Klebsiella pneumoniae","Imipenem","MYS","Malaysia","Western Pacific Region",6368,424,6.658291457
+"Bloodstream","Klebsiella pneumoniae","Meropenem","MYS","Malaysia","Western Pacific Region",6309,453,7.180218735
+"Bloodstream","Klebsiella pneumoniae","Cefepime","NAM","Namibia","African Region",79,15,18.987341772
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","NAM","Namibia","African Region",62,43,69.35483871
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","NAM","Namibia","African Region",80,30,37.5
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","NAM","Namibia","African Region",21,17,80.952380952
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","NAM","Namibia","African Region",89,25,28.08988764
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","NAM","Namibia","African Region",89,4,4.494382022
+"Bloodstream","Klebsiella pneumoniae","Imipenem","NAM","Namibia","African Region",98,1,1.020408163
+"Bloodstream","Klebsiella pneumoniae","Meropenem","NAM","Namibia","African Region",99,3,3.03030303
+"Bloodstream","Klebsiella pneumoniae","Cefepime","NLD","Netherlands (Kingdom of the)","European Region",193,39,20.207253886
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","NLD","Netherlands (Kingdom of the)","European Region",1443,170,11.781011781
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","NLD","Netherlands (Kingdom of the)","European Region",1782,222,12.457912458
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","NLD","Netherlands (Kingdom of the)","European Region",1142,147,12.872154116
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","NLD","Netherlands (Kingdom of the)","European Region",1794,261,14.548494983
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","NLD","Netherlands (Kingdom of the)","European Region",185,4,2.162162162
+"Bloodstream","Klebsiella pneumoniae","Imipenem","NLD","Netherlands (Kingdom of the)","European Region",1658,13,0.784077201
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","NLD","Netherlands (Kingdom of the)","European Region",123,24,19.512195122
+"Bloodstream","Klebsiella pneumoniae","Meropenem","NLD","Netherlands (Kingdom of the)","European Region",1682,13,0.772889417
+"Bloodstream","Klebsiella pneumoniae","Cefepime","NOR","Norway","European Region",335,23,6.865671642
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","NOR","Norway","European Region",860,58,6.744186047
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","NOR","Norway","European Region",835,51,6.107784431
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","NOR","Norway","European Region",105,3,2.857142857
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","NOR","Norway","European Region",899,102,11.345939933
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","NOR","Norway","European Region",16,1,6.25
+"Bloodstream","Klebsiella pneumoniae","Imipenem","NOR","Norway","European Region",29,1,3.448275862
+"Bloodstream","Klebsiella pneumoniae","Meropenem","NOR","Norway","European Region",901,7,0.776914539
+"Bloodstream","Klebsiella pneumoniae","Cefepime","NPL","Nepal","South-East Asia Region",444,385,86.711711712
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","NPL","Nepal","South-East Asia Region",251,222,88.446215139
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","NPL","Nepal","South-East Asia Region",252,219,86.904761905
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","NPL","Nepal","South-East Asia Region",363,287,79.063360882
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","NPL","Nepal","South-East Asia Region",575,354,61.565217391
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","NPL","Nepal","South-East Asia Region",354,236,66.666666667
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","NPL","Nepal","South-East Asia Region",14,12,85.714285714
+"Bloodstream","Klebsiella pneumoniae","Imipenem","NPL","Nepal","South-East Asia Region",314,178,56.687898089
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","NPL","Nepal","South-East Asia Region",279,178,63.799283154
+"Bloodstream","Klebsiella pneumoniae","Meropenem","NPL","Nepal","South-East Asia Region",492,194,39.430894309
+"Bloodstream","Klebsiella pneumoniae","Cefepime","OMN","Oman","Eastern Mediterranean Region",428,222,51.869158879
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","OMN","Oman","Eastern Mediterranean Region",254,154,60.62992126
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","OMN","Oman","Eastern Mediterranean Region",541,300,55.452865065
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",521,281,53.934740883
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","OMN","Oman","Eastern Mediterranean Region",529,268,50.661625709
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","OMN","Oman","Eastern Mediterranean Region",559,279,49.910554562
+"Bloodstream","Klebsiella pneumoniae","Colistin","OMN","Oman","Eastern Mediterranean Region",84,18,21.428571429
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","OMN","Oman","Eastern Mediterranean Region",381,134,35.170603675
+"Bloodstream","Klebsiella pneumoniae","Imipenem","OMN","Oman","Eastern Mediterranean Region",442,135,30.542986425
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","OMN","Oman","Eastern Mediterranean Region",88,65,73.863636364
+"Bloodstream","Klebsiella pneumoniae","Meropenem","OMN","Oman","Eastern Mediterranean Region",544,170,31.25
+"Bloodstream","Klebsiella pneumoniae","Cefepime","PAK","Pakistan","Eastern Mediterranean Region",386,298,77.202072539
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","PAK","Pakistan","Eastern Mediterranean Region",150,125,83.333333333
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","PAK","Pakistan","Eastern Mediterranean Region",297,237,79.797979798
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",1179,1022,86.683630195
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",852,587,68.896713615
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","PAK","Pakistan","Eastern Mediterranean Region",1145,862,75.283842795
+"Bloodstream","Klebsiella pneumoniae","Colistin","PAK","Pakistan","Eastern Mediterranean Region",608,64,10.526315789
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","PAK","Pakistan","Eastern Mediterranean Region",954,598,62.683438155
+"Bloodstream","Klebsiella pneumoniae","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",1166,717,61.492281304
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","PAK","Pakistan","Eastern Mediterranean Region",764,417,54.581151832
+"Bloodstream","Klebsiella pneumoniae","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",1092,698,63.919413919
+"Bloodstream","Klebsiella pneumoniae","Cefepime","PER","Peru","Region of the Americas",406,225,55.418719212
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","PER","Peru","Region of the Americas",244,131,53.68852459
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","PER","Peru","Region of the Americas",70,50,71.428571429
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","PER","Peru","Region of the Americas",407,243,59.705159705
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","PER","Peru","Region of the Americas",10,2,20
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","PER","Peru","Region of the Americas",405,124,30.617283951
+"Bloodstream","Klebsiella pneumoniae","Imipenem","PER","Peru","Region of the Americas",403,117,29.032258065
+"Bloodstream","Klebsiella pneumoniae","Meropenem","PER","Peru","Region of the Americas",406,119,29.310344828
+"Bloodstream","Klebsiella pneumoniae","Cefepime","PHL","Philippines","Western Pacific Region",2070,736,35.555555556
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","PHL","Philippines","Western Pacific Region",996,529,53.112449799
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","PHL","Philippines","Western Pacific Region",2075,1037,49.975903614
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","PHL","Philippines","Western Pacific Region",2116,1154,54.536862004
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","PHL","Philippines","Western Pacific Region",2093,1071,51.170568562
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","PHL","Philippines","Western Pacific Region",2109,1075,50.972024656
+"Bloodstream","Klebsiella pneumoniae","Colistin","PHL","Philippines","Western Pacific Region",214,10,4.672897196
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","PHL","Philippines","Western Pacific Region",1936,493,25.464876033
+"Bloodstream","Klebsiella pneumoniae","Imipenem","PHL","Philippines","Western Pacific Region",2107,552,26.198386331
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","PHL","Philippines","Western Pacific Region",1158,363,31.347150259
+"Bloodstream","Klebsiella pneumoniae","Meropenem","PHL","Philippines","Western Pacific Region",2097,541,25.798760134
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","PNG","Papua New Guinea","Western Pacific Region",33,32,96.96969697
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","PNG","Papua New Guinea","Western Pacific Region",41,39,95.12195122
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","PNG","Papua New Guinea","Western Pacific Region",41,7,17.073170732
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","PNG","Papua New Guinea","Western Pacific Region",35,33,94.285714286
+"Bloodstream","Klebsiella pneumoniae","Meropenem","PNG","Papua New Guinea","Western Pacific Region",40,6,15
+"Bloodstream","Klebsiella pneumoniae","Cefepime","POL","Poland","European Region",1789,1059,59.195081051
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","POL","Poland","European Region",1609,984,61.155997514
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","POL","Poland","European Region",1624,973,59.913793103
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","POL","Poland","European Region",769,472,61.378413524
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","POL","Poland","European Region",2006,1153,57.477567298
+"Bloodstream","Klebsiella pneumoniae","Colistin","POL","Poland","European Region",685,72,10.510948905
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","POL","Poland","European Region",844,174,20.616113744
+"Bloodstream","Klebsiella pneumoniae","Imipenem","POL","Poland","European Region",1764,346,19.614512472
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","POL","Poland","European Region",575,302,52.52173913
+"Bloodstream","Klebsiella pneumoniae","Meropenem","POL","Poland","European Region",1987,336,16.909914444
+"Bloodstream","Klebsiella pneumoniae","Cefepime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",31,14,45.161290323
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",205,152,74.146341463
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",235,173,73.617021277
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",242,180,74.380165289
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",206,103,50
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",182,112,61.538461538
+"Bloodstream","Klebsiella pneumoniae","Colistin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",83,8,9.638554217
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",243,104,42.798353909
+"Bloodstream","Klebsiella pneumoniae","Imipenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",135,42,31.111111111
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",99,41,41.414141414
+"Bloodstream","Klebsiella pneumoniae","Meropenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",250,103,41.2
+"Bloodstream","Klebsiella pneumoniae","Cefepime","QAT","Qatar","Eastern Mediterranean Region",330,80,24.242424242
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",331,99,29.909365559
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",331,91,27.49244713
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",79,67,84.810126582
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","QAT","Qatar","Eastern Mediterranean Region",331,77,23.262839879
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",328,17,5.182926829
+"Bloodstream","Klebsiella pneumoniae","Imipenem","QAT","Qatar","Eastern Mediterranean Region",327,14,4.281345566
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",47,44,93.617021277
+"Bloodstream","Klebsiella pneumoniae","Meropenem","QAT","Qatar","Eastern Mediterranean Region",330,10,3.03030303
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","RUS","Russian Federation","European Region",535,470,87.85046729
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","RUS","Russian Federation","European Region",268,223,83.208955224
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","RUS","Russian Federation","European Region",176,148,84.090909091
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","RUS","Russian Federation","European Region",567,482,85.008818342
+"Bloodstream","Klebsiella pneumoniae","Colistin","RUS","Russian Federation","European Region",441,23,5.215419501
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","RUS","Russian Federation","European Region",661,519,78.517397882
+"Bloodstream","Klebsiella pneumoniae","Imipenem","RUS","Russian Federation","European Region",402,286,71.144278607
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","RUS","Russian Federation","European Region",330,275,83.333333333
+"Bloodstream","Klebsiella pneumoniae","Meropenem","RUS","Russian Federation","European Region",796,583,73.24120603
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","RWA","Rwanda","African Region",44,39,88.636363636
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","RWA","Rwanda","African Region",43,41,95.348837209
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","RWA","Rwanda","African Region",108,73,67.592592593
+"Bloodstream","Klebsiella pneumoniae","Imipenem","RWA","Rwanda","African Region",83,21,25.301204819
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","RWA","Rwanda","African Region",32,19,59.375
+"Bloodstream","Klebsiella pneumoniae","Cefepime","SAU","Saudi Arabia","Eastern Mediterranean Region",564,365,64.716312057
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",510,314,61.568627451
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",649,388,59.784283513
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",370,178,48.108108108
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",715,376,52.587412587
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","SAU","Saudi Arabia","Eastern Mediterranean Region",576,312,54.166666667
+"Bloodstream","Klebsiella pneumoniae","Colistin","SAU","Saudi Arabia","Eastern Mediterranean Region",227,47,20.704845815
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",503,212,42.147117296
+"Bloodstream","Klebsiella pneumoniae","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",678,249,36.725663717
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",380,201,52.894736842
+"Bloodstream","Klebsiella pneumoniae","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",699,282,40.343347639
+"Bloodstream","Klebsiella pneumoniae","Cefepime","SGP","Singapore","Western Pacific Region",791,115,14.538558786
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SGP","Singapore","Western Pacific Region",589,119,20.203735144
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","SGP","Singapore","Western Pacific Region",470,104,22.127659574
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","SGP","Singapore","Western Pacific Region",470,94,20
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","SGP","Singapore","Western Pacific Region",790,207,26.202531646
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","SGP","Singapore","Western Pacific Region",788,204,25.888324873
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","SGP","Singapore","Western Pacific Region",470,14,2.978723404
+"Bloodstream","Klebsiella pneumoniae","Meropenem","SGP","Singapore","Western Pacific Region",790,8,1.012658228
+"Bloodstream","Klebsiella pneumoniae","Cefepime","SLE","Sierra Leone","African Region",13,4,30.769230769
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SLE","Sierra Leone","African Region",13,7,53.846153846
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","SLE","Sierra Leone","African Region",13,9,69.230769231
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","SLE","Sierra Leone","African Region",13,8,61.538461538
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","SLE","Sierra Leone","African Region",13,9,69.230769231
+"Bloodstream","Klebsiella pneumoniae","Meropenem","SLE","Sierra Leone","African Region",13,1,7.692307692
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SWE","Sweden","European Region",2483,218,8.779701973
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","SWE","Sweden","European Region",2482,231,9.307010475
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","SWE","Sweden","European Region",2472,335,13.551779935
+"Bloodstream","Klebsiella pneumoniae","Imipenem","SWE","Sweden","European Region",1661,11,0.662251656
+"Bloodstream","Klebsiella pneumoniae","Meropenem","SWE","Sweden","European Region",2483,11,0.443012485
+"Bloodstream","Klebsiella pneumoniae","Cefepime","SWZ","Eswatini","African Region",19,8,42.105263158
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SWZ","Eswatini","African Region",23,21,91.304347826
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","SWZ","Eswatini","African Region",17,12,70.588235294
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","SWZ","Eswatini","African Region",12,12,100
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","SWZ","Eswatini","African Region",20,7,35
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","SWZ","Eswatini","African Region",19,18,94.736842105
+"Bloodstream","Klebsiella pneumoniae","Imipenem","SWZ","Eswatini","African Region",23,1,4.347826087
+"Bloodstream","Klebsiella pneumoniae","Meropenem","SWZ","Eswatini","African Region",21,1,4.761904762
+"Bloodstream","Klebsiella pneumoniae","Cefepime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",10,7,70
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",10,7,70
+"Bloodstream","Klebsiella pneumoniae","Cefepime","THA","Thailand","South-East Asia Region",3226,847,26.255424675
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","THA","Thailand","South-East Asia Region",1757,577,32.840068298
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","THA","Thailand","South-East Asia Region",4174,1299,31.121226641
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","THA","Thailand","South-East Asia Region",4134,1539,37.227866473
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","THA","Thailand","South-East Asia Region",4703,1726,36.699978737
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","THA","Thailand","South-East Asia Region",4079,1371,33.611179211
+"Bloodstream","Klebsiella pneumoniae","Colistin","THA","Thailand","South-East Asia Region",3027,120,3.96432111
+"Bloodstream","Klebsiella pneumoniae","Doripenem","THA","Thailand","South-East Asia Region",1536,237,15.4296875
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","THA","Thailand","South-East Asia Region",4762,778,16.337673247
+"Bloodstream","Klebsiella pneumoniae","Imipenem","THA","Thailand","South-East Asia Region",4592,533,11.607142857
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","THA","Thailand","South-East Asia Region",2250,614,27.288888889
+"Bloodstream","Klebsiella pneumoniae","Meropenem","THA","Thailand","South-East Asia Region",4870,643,13.203285421
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","TLS","Timor-Leste","South-East Asia Region",83,59,71.084337349
+"Bloodstream","Klebsiella pneumoniae","Meropenem","TLS","Timor-Leste","South-East Asia Region",66,1,1.515151515
+"Bloodstream","Klebsiella pneumoniae","Cefepime","TTO","Trinidad and Tobago","Region of the Americas",13,4,30.769230769
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","TTO","Trinidad and Tobago","Region of the Americas",27,16,59.259259259
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","TTO","Trinidad and Tobago","Region of the Americas",28,17,60.714285714
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","TTO","Trinidad and Tobago","Region of the Americas",27,12,44.444444444
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","TTO","Trinidad and Tobago","Region of the Americas",28,2,7.142857143
+"Bloodstream","Klebsiella pneumoniae","Meropenem","TTO","Trinidad and Tobago","Region of the Americas",28,1,3.571428571
+"Bloodstream","Klebsiella pneumoniae","Cefepime","TUN","Tunisia","Eastern Mediterranean Region",363,221,60.8815427
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",433,290,66.974595843
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",419,269,64.200477327
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","TUN","Tunisia","Eastern Mediterranean Region",386,212,54.922279793
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","TUN","Tunisia","Eastern Mediterranean Region",358,201,56.145251397
+"Bloodstream","Klebsiella pneumoniae","Colistin","TUN","Tunisia","Eastern Mediterranean Region",116,26,22.413793103
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",413,158,38.256658596
+"Bloodstream","Klebsiella pneumoniae","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",407,109,26.781326781
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",331,184,55.589123867
+"Bloodstream","Klebsiella pneumoniae","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",206,64,31.067961165
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","TUR","Türkiye","European Region",652,541,82.975460123
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","TUR","Türkiye","European Region",6431,5099,79.2878246
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","TUR","Türkiye","European Region",6138,4867,79.292929293
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","TUR","Türkiye","European Region",5926,4291,72.409719879
+"Bloodstream","Klebsiella pneumoniae","Colistin","TUR","Türkiye","European Region",2410,825,34.232365145
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","TUR","Türkiye","European Region",6193,3954,63.846278056
+"Bloodstream","Klebsiella pneumoniae","Imipenem","TUR","Türkiye","European Region",5812,3167,54.490708878
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","TUR","Türkiye","European Region",3135,2127,67.846889952
+"Bloodstream","Klebsiella pneumoniae","Meropenem","TUR","Türkiye","European Region",6225,3605,57.911646586
+"Bloodstream","Klebsiella pneumoniae","Cefepime","TZA","United Republic of Tanzania","African Region",334,254,76.047904192
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","TZA","United Republic of Tanzania","African Region",141,111,78.723404255
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","TZA","United Republic of Tanzania","African Region",404,300,74.257425743
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","TZA","United Republic of Tanzania","African Region",354,283,79.943502825
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","TZA","United Republic of Tanzania","African Region",301,176,58.471760797
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","TZA","United Republic of Tanzania","African Region",291,212,72.852233677
+"Bloodstream","Klebsiella pneumoniae","Imipenem","TZA","United Republic of Tanzania","African Region",46,11,23.913043478
+"Bloodstream","Klebsiella pneumoniae","Meropenem","TZA","United Republic of Tanzania","African Region",377,41,10.875331565
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","UKR","Ukraine","European Region",881,704,79.909194098
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","UKR","Ukraine","European Region",973,756,77.697841727
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","UKR","Ukraine","European Region",634,530,83.596214511
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","UKR","Ukraine","European Region",874,678,77.574370709
+"Bloodstream","Klebsiella pneumoniae","Colistin","UKR","Ukraine","European Region",471,34,7.218683652
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","UKR","Ukraine","European Region",357,256,71.708683473
+"Bloodstream","Klebsiella pneumoniae","Imipenem","UKR","Ukraine","European Region",798,535,67.042606516
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","UKR","Ukraine","European Region",696,551,79.166666667
+"Bloodstream","Klebsiella pneumoniae","Meropenem","UKR","Ukraine","European Region",1004,649,64.641434263
+"Bloodstream","Klebsiella pneumoniae","Cefepime","VNM","Viet Nam","Western Pacific Region",1608,713,44.34079602
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","VNM","Viet Nam","Western Pacific Region",1317,671,50.949126803
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","VNM","Viet Nam","Western Pacific Region",1903,935,49.132947977
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",1450,764,52.689655172
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",2085,1172,56.211031175
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","VNM","Viet Nam","Western Pacific Region",2045,987,48.26405868
+"Bloodstream","Klebsiella pneumoniae","Colistin","VNM","Viet Nam","Western Pacific Region",440,63,14.318181818
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","VNM","Viet Nam","Western Pacific Region",1629,688,42.234499693
+"Bloodstream","Klebsiella pneumoniae","Imipenem","VNM","Viet Nam","Western Pacific Region",2068,819,39.603481625
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","VNM","Viet Nam","Western Pacific Region",1269,634,49.960598897
+"Bloodstream","Klebsiella pneumoniae","Meropenem","VNM","Viet Nam","Western Pacific Region",1923,798,41.497659906
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","XKX","Kosovo","European Region",48,44,91.666666667
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","XKX","Kosovo","European Region",48,32,66.666666667
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","XKX","Kosovo","European Region",48,15,31.25
+"Bloodstream","Klebsiella pneumoniae","Colistin","XKX","Kosovo","European Region",48,3,6.25
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","XKX","Kosovo","European Region",48,6,12.5
+"Bloodstream","Klebsiella pneumoniae","Imipenem","XKX","Kosovo","European Region",48,4,8.333333333
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","XKX","Kosovo","European Region",47,7,14.893617021
+"Bloodstream","Klebsiella pneumoniae","Meropenem","XKX","Kosovo","European Region",48,5,10.416666667
+"Bloodstream","Klebsiella pneumoniae","Cefepime","YEM","Yemen","Eastern Mediterranean Region",12,9,75
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","YEM","Yemen","Eastern Mediterranean Region",22,16,72.727272727
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","YEM","Yemen","Eastern Mediterranean Region",21,18,85.714285714
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","YEM","Yemen","Eastern Mediterranean Region",21,14,66.666666667
+"Bloodstream","Klebsiella pneumoniae","Imipenem","YEM","Yemen","Eastern Mediterranean Region",22,3,13.636363636
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","YEM","Yemen","Eastern Mediterranean Region",20,13,65
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ZAF","South Africa","African Region",5259,2923,55.580908918
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ZAF","South Africa","African Region",5371,3908,72.761124558
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ZAF","South Africa","African Region",5342,3720,69.636840135
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ZAF","South Africa","African Region",5404,2672,49.444855662
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ZAF","South Africa","African Region",5408,3883,71.801035503
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ZAF","South Africa","African Region",4653,1299,27.917472598
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ZAF","South Africa","African Region",5363,1392,25.955621853
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ZAF","South Africa","African Region",5344,1484,27.769461078
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ZMB","Zambia","African Region",27,22,81.481481481
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ZMB","Zambia","African Region",59,52,88.13559322
+"Bloodstream","Klebsiella pneumoniae","Ceftazidime","ZMB","Zambia","African Region",81,58,71.604938272
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ZMB","Zambia","African Region",78,65,83.333333333
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ZMB","Zambia","African Region",94,51,54.255319149
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ZMB","Zambia","African Region",57,49,85.964912281
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ZMB","Zambia","African Region",42,7,16.666666667
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ZMB","Zambia","African Region",30,2,6.666666667
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","ZMB","Zambia","African Region",18,3,16.666666667
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ZMB","Zambia","African Region",85,7,8.235294118
+"Bloodstream","Klebsiella pneumoniae","Cefepime","ZWE","Zimbabwe","African Region",72,25,34.722222222
+"Bloodstream","Klebsiella pneumoniae","Cefotaxime","ZWE","Zimbabwe","African Region",72,25,34.722222222
+"Bloodstream","Klebsiella pneumoniae","Ceftriaxone","ZWE","Zimbabwe","African Region",72,25,34.722222222
+"Bloodstream","Klebsiella pneumoniae","Ciprofloxacin","ZWE","Zimbabwe","African Region",71,22,30.985915493
+"Bloodstream","Klebsiella pneumoniae","Co-trimoxazole","ZWE","Zimbabwe","African Region",72,56,77.777777778
+"Bloodstream","Klebsiella pneumoniae","Ertapenem","ZWE","Zimbabwe","African Region",72,0,0
+"Bloodstream","Klebsiella pneumoniae","Imipenem","ZWE","Zimbabwe","African Region",72,0,0
+"Bloodstream","Klebsiella pneumoniae","Levofloxacin","ZWE","Zimbabwe","African Region",72,0,0
+"Bloodstream","Klebsiella pneumoniae","Meropenem","ZWE","Zimbabwe","African Region",72,0,0

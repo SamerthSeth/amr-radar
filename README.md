@@ -2,7 +2,7 @@
 
 **Open-source global antimicrobial resistance surveillance intelligence.** AMR Radar is designed to help researchers and public-health analysts explore reported AMR observations, surveillance coverage, and data-quality limitations in one transparent workspace.
 
-> **SYNTHETIC DEMO DATA — NOT OFFICIAL WHO SURVEILLANCE DATA.** The bundled fixture is fictional and exists to exercise the application. It must not be cited as real-world evidence.
+> **WHO GLASS data included:** 4,637 country-level observations across 115 countries and areas, 7 pathogen groups, 22 antibiotics, and 4 infection types. The dashboard was refreshed on 30 November 2026; the latest observations in this release are from **2024**. No 2025 or 2026 resistance observations are presented as if they existed.
 
 ## Why this project
 
@@ -12,7 +12,7 @@ AMR Radar adds an explicit analytical layer to surveillance data. It distinguish
 
 ## MVP features
 
-- Overview cards computed from the active dataset and an interactive coverage map. Demo marker locations are explicitly illustrative because country identifiers are fictional.
+- Overview cards computed from the active dataset and a map showing where the 2024 source reports data.
 - Global explorer with country, pathogen, antibiotic, infection-type, year-range, and minimum-sample filters; trend summaries, country comparison, pathogen–antibiotic matrix, record table, and filtered CSV export.
 - Pathogen explorer, searchable country profiles, and up-to-five country coverage comparison.
 - Candidate signal monitor with eligibility, threshold, historical baseline, sample count, algorithm version, and suggested follow-up.
@@ -21,7 +21,7 @@ AMR Radar adds an explicit analytical layer to surveillance data. It distinguish
 - CSV/XLSX profiling, suggested schema mappings, validation reports, and CLI import/export tools.
 - FastAPI REST API, SQLAlchemy 2 models, Alembic migration, SQLite local default, PostgreSQL Compose setup, and frontend/backend CI workflows.
 
-The UI starts from the bundled synthetic fixture if the API is unavailable. In that mode, every page and export keeps a persistent synthetic-data label. When connected, it reads the active dataset and import metadata from the FastAPI API. If signal retrieval fails, the frontend calculates fallback signals from the currently loaded active dataset rather than mixing in the bundled fixture.
+The UI starts from the bundled WHO GLASS 2024 observations if the API is unavailable. When connected, it reads the active dataset and import metadata from the FastAPI API. The fictional synthetic fixture remains in the repository for tests and development only; it is not mixed with WHO observations. If signal retrieval fails, the frontend calculates fallback signals from the currently loaded dataset.
 
 ## Screenshots
 
@@ -32,7 +32,7 @@ The frontend has been smoke-tested in a browser against the bundled fixture, inc
 ```mermaid
 flowchart LR
   Browser[React + TypeScript + Vite] -->|REST / JSON| API[FastAPI]
-  Browser -->|API unavailable| Demo[Bundled synthetic fixture]
+  Browser -->|API unavailable| Bundle[Bundled WHO GLASS 2024 observations]
   API --> ORM[SQLAlchemy 2]
   ORM --> DB[(SQLite local / PostgreSQL Compose)]
   WHO[Manual WHO GLASS export] --> Inspect[CSV/XLSX inspection + mapping]
@@ -53,7 +53,7 @@ flowchart LR
 
 ### Run from GitHub
 
-[Launch AMR Radar in GitHub Codespaces](https://codespaces.new/SamerthSeth/amr-radar?quickstart=1), or open the repository and choose **Code → Codespaces → Create codespace on main**. The Codespaces setup installs the frontend and starts the demo; GitHub opens the preview on port 5173. It uses the clearly labelled fictional sample data and does not need the API.
+[Launch AMR Radar in GitHub Codespaces](https://codespaces.new/SamerthSeth/amr-radar?quickstart=1), or open the repository and choose **Code → Codespaces → Create codespace on main**. The preview uses the bundled WHO GLASS observations and does not need the API.
 
 ### Run on Windows
 
@@ -61,7 +61,7 @@ Install Node.js 22 or newer, then double-click `run-demo.bat`. A terminal opens 
 
 ### Frontend-only preview
 
-Requires Node.js 22 or newer. This runs the interface against the clearly labelled bundled fixture.
+Requires Node.js 22 or newer. This runs the interface against the bundled WHO GLASS observations.
 
 ```powershell
 cd frontend
@@ -83,7 +83,17 @@ cd backend
 uvicorn app.main:app --reload
 ```
 
-The API creates its local SQLite tables and seeds the demo fixture on first start. Browse `http://localhost:8000/docs` for OpenAPI docs and `http://localhost:8000/api/v1/health` for health status. Start the frontend in another terminal with `npm run dev`; it will prefer the API and fall back to the same bundled fixture if the API is unreachable.
+By default, a local API run creates its SQLite tables and seeds the fictional fixture. To seed the official snapshot instead, set the bundle path and dataset kind before starting it:
+
+```powershell
+$env:SEED_DATA_KIND = "official"
+$env:SEED_DATA_PATH = "frontend/public/glass_amr_2024.json"
+$env:SEED_DATA_RETRIEVED_AT = "2026-12-06"
+cd backend
+uvicorn app.main:app --reload
+```
+
+Browse `http://localhost:8000/docs` for OpenAPI docs and `http://localhost:8000/api/v1/health` for health status. Start the frontend in another terminal with `npm run dev`; it prefers the API and uses the same official bundle if the API is unreachable.
 
 ### Docker Compose with PostgreSQL
 
@@ -93,7 +103,7 @@ Requires Docker Desktop / Docker Engine and Compose.
 docker compose up --build
 ```
 
-Open `http://localhost:8080`; the API is exposed at `http://localhost:8000`. For any shared deployment, set a unique `POSTGRES_PASSWORD` and review CORS, secrets, backups, and TLS configuration first.
+Open `http://localhost:8080`; the API is exposed at `http://localhost:8000`. The backend seeds the WHO GLASS snapshot on first startup and updates a database previously seeded with the synthetic fixture. For any shared deployment, set a unique `POSTGRES_PASSWORD` and review CORS, secrets, backups, and TLS configuration first.
 
 ## Environment
 
@@ -101,7 +111,15 @@ Copy `.env.example` to `.env` for local configuration. `DATABASE_URL` defaults t
 
 ## Data import workflow
 
-AMR Radar does not assume an undocumented WHO API and does not scrape private dashboard endpoints. Download a file using the official dashboard's available export function, review the applicable reuse terms, then inspect it:
+AMR Radar does not assume an undocumented WHO API and does not scrape private dashboard endpoints. The repository contains ten original WHO GLASS chart exports for the latest reported year and the parser that makes the app bundle:
+
+```powershell
+python scripts/import_who_glass_exports.py
+```
+
+This extracts country-level rows from the official `Data for boxplots` section, checks that the source counts and percentages agree, and writes the app bundle and a source manifest. The downloaded exports remain unchanged under `data/official/who_glass_2024/source_exports/`. For a new WHO release, download its official chart exports and update the parser's release metadata only after checking the new observation year and terms.
+
+For other files, AMR Radar does not assume an undocumented WHO API. Download a file using the official dashboard's available export function, review the applicable reuse terms, then inspect it:
 
 ```powershell
 python scripts/inspect_dataset.py --input data/raw/glass_amr.xlsx
@@ -110,7 +128,7 @@ python scripts/validate_dataset.py --input data/raw/glass_amr.xlsx
 python scripts/export_dataset.py --input data/processed/import-report.json --output data/processed/normalized.csv
 ```
 
-For ambiguous exports, provide an explicit JSON field mapping to `ingest_glass.py` or `validate_dataset.py`. Review the report first; add `--commit` to `ingest_glass.py` only when you want the valid rows written to the configured database. The file checksum prevents exact-file reimports. The importer has not been tested against an actual WHO export because no source file was supplied. See [DATA_SOURCES.md](DATA_SOURCES.md) for source context and limits.
+For ambiguous exports, provide an explicit JSON field mapping to `ingest_glass.py` or `validate_dataset.py`. Review the report first; add `--commit` to `ingest_glass.py` only when you want the valid rows written to the configured database. The file checksum prevents exact-file reimports. The dedicated GLASS dashboard export parser is documented in [DATA_SOURCES.md](DATA_SOURCES.md).
 
 ## API overview
 
@@ -129,7 +147,7 @@ The local CLI import workflow is used instead of a public unauthenticated upload
 
 ## Data and methods
 
-The supplied project brief describes a WHO GLASS release updated 30 November 2026 covering 2016–2024. That context is documented in [DATA_SOURCES.md](DATA_SOURCES.md) as user-provided and is not represented as repository data. The WHO AMR dashboard provides unadjusted reported data; modelled estimates are separately published and are not combined here.
+The bundled WHO GLASS dashboard export was refreshed 30 November 2026 and contains unadjusted country-reported observations for 2024. That refresh date is not an observation year. WHO modelled estimates are a separate evidence product and are not combined with the reported rows.
 
 Trend lines are arithmetic means of available reported percentages, not pooled estimates. Missing data are not zero-filled or interpolated. The default candidate signal requires four valid years and a latest sample count of at least 30, then checks a 15 percentage-point final step and a two-MAD-scaled deviation. These are AMR Radar defaults, not WHO methodology. See [METHODOLOGY.md](METHODOLOGY.md), [MODEL_CARD.md](MODEL_CARD.md), and [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 
@@ -147,8 +165,9 @@ The backend tests include analytics and CSV/XLSX mapping/validation cases. The f
 
 ## Limitations and ethics
 
-- The current dataset is synthetic; the application does not include real WHO observations.
-- Synthetic country locations and identifiers are illustrative only.
+- The committed WHO snapshot covers one observation year (2024), so it cannot establish multi-year trends or generate historical candidate signals by itself.
+- Only combinations offered by the dashboard's selected-year filters are included; this is not every observation held by GLASS.
+- Country comparisons depend on reporting coverage, definitions, and sample sizes.
 - No WHO logo or endorsement is implied.
 - Surveillance observations are affected by sampling, case mix, laboratory methods, and reporting continuity.
 - Candidate signals do not prove outbreaks, mutation, transmission, causation, or clinical relevance.

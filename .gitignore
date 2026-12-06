@@ -20,6 +20,7 @@ data/processed/*
 *.csv
 !data/sample/*.csv
 !data/sample/*.json
+!data/official/who_glass_2024/source_exports/*.csv
 !.github/ISSUE_TEMPLATE/*.yml
 .DS_Store
 Thumbs.db

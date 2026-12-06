@@ -1,4 +1,4 @@
-"""Load the clearly labelled, fictional demo fixture into an empty local database."""
+"""Load the configured bundled dataset into an empty local database."""
 
 import json
 import os
@@ -11,29 +11,81 @@ from sqlalchemy.orm import Session
 from .models import AMRObservation, Antibiotic, Country, DataSource, ImportBatch, InfectionType, Pathogen
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-DEMO_PATH = Path(os.getenv("DEMO_DATA_PATH", REPO_ROOT / "data/sample/synthetic_demo.json"))
+DEFAULT_DATA_PATH = REPO_ROOT / "data/sample/synthetic_demo.json"
+SEED_DATA_KIND = os.getenv("SEED_DATA_KIND", "synthetic_demo")
+SEED_DATA_PATH = Path(os.getenv("SEED_DATA_PATH", os.getenv("DEMO_DATA_PATH", DEFAULT_DATA_PATH)))
+if not SEED_DATA_PATH.is_absolute():
+    SEED_DATA_PATH = REPO_ROOT / SEED_DATA_PATH
+
+OFFICIAL_SOURCE_NAME = "WHO GLASS AMR (2024 observations; 2026 dashboard refresh)"
+OFFICIAL_SOURCE_URL = "https://worldhealthorg.shinyapps.io/glass-dashboard/"
+OFFICIAL_ATTRIBUTION = (
+    "World Health Organization (WHO), Global Antimicrobial Resistance and Use Surveillance System "
+    "(GLASS), country-reported unadjusted observations for 2024; dashboard refreshed 30 November 2026. "
+    "Retrieved 6 December 2026. Credit WHO and reporting countries; no WHO endorsement is implied. "
+    "Reuse is subject to the WHO data policy and terms and conditions."
+)
 
 
 def seed_if_empty(db: Session) -> None:
-    if db.scalar(select(func.count()).select_from(AMRObservation)):
-        return
-    records = json.loads(DEMO_PATH.read_text(encoding="utf-8"))
-    countries = {}
+    if SEED_DATA_KIND not in {"synthetic_demo", "official"}:
+        raise ValueError("SEED_DATA_KIND must be 'synthetic_demo' or 'official'.")
+
+    existing_count = db.scalar(select(func.count()).select_from(AMRObservation)) or 0
+    if existing_count:
+        active_batch = db.scalar(select(ImportBatch).where(ImportBatch.is_active.is_(True)).order_by(ImportBatch.id.desc()))
+        # Upgrade a database seeded by an earlier demo build while preserving its
+        # rows as an inactive batch. Never replace a manually imported dataset.
+        if SEED_DATA_KIND != "official" or active_batch is None or active_batch.dataset_kind != "synthetic_demo":
+            return
+        active_batch.is_active = False
+        db.flush()
+
+    records = json.loads(SEED_DATA_PATH.read_text(encoding="utf-8"))
+    if not isinstance(records, list) or not records:
+        raise ValueError(f"Seed dataset must be a non-empty JSON array: {SEED_DATA_PATH}")
+    is_official = SEED_DATA_KIND == "official"
+    source_name = OFFICIAL_SOURCE_NAME if is_official else "Synthetic demonstration fixture"
+    source_url = OFFICIAL_SOURCE_URL if is_official else None
+    attribution = OFFICIAL_ATTRIBUTION if is_official else "Generated fictional aggregate data; not WHO data."
+    dataset_version = os.getenv("SEED_DATASET_VERSION", "Dashboard refresh 2026-11-30; latest AMR observation year 2024" if is_official else "demo-1.0")
+    original_filename = os.getenv("SEED_ORIGINAL_FILENAME", "WHO GLASS 2024 dashboard export bundle (10 files)" if is_official else SEED_DATA_PATH.name)
+    retrieved_at_text = os.getenv("SEED_DATA_RETRIEVED_AT", "2026-12-06" if is_official else "")
+    retrieved_at = date.fromisoformat(retrieved_at_text) if retrieved_at_text else None
+
+    countries: dict[str, dict[str, str | None]] = {}
     for row in records:
-        countries[row["country_code"]] = row["country_name"]
-    for code, name in countries.items():
-        db.merge(Country(code=code, name=name, who_region=None))
+        country = {"name": row["country_name"], "who_region": row.get("who_region")}
+        if row["country_code"] in countries and countries[row["country_code"]] != country:
+            raise ValueError(f"Conflicting country metadata for {row['country_code']} in {SEED_DATA_PATH}")
+        countries[row["country_code"]] = country
+    for code, values in countries.items():
+        db.merge(Country(code=code, name=values["name"], who_region=values["who_region"]))
     for name in sorted({r["pathogen"] for r in records}):
         db.merge(Pathogen(name=name))
     for name in sorted({r["antibiotic"] for r in records}):
         db.merge(Antibiotic(name=name))
     for name in sorted({r["infection_type"] for r in records}):
         db.merge(InfectionType(name=name))
-    source = DataSource(name="Synthetic demonstration fixture", url=None, license_attribution="Generated fictional aggregate data; not WHO data.")
+    source = DataSource(name=source_name, url=source_url, license_attribution=attribution)
     db.add(source)
     db.flush()
     years = [r["reporting_year"] for r in records]
-    batch = ImportBatch(source_id=source.id, original_filename=DEMO_PATH.name, dataset_version="demo-1.0", data_period_start=min(years), data_period_end=max(years), retrieved_at=None, row_count=len(records), valid_count=len(records), rejected_count=0, dataset_kind="synthetic_demo", is_active=True, validation_report={"mode": "synthetic_demo"})
+    source_exports = sorted({row.get("source_export") for row in records if row.get("source_export")})
+    batch = ImportBatch(
+        source_id=source.id,
+        original_filename=original_filename,
+        dataset_version=dataset_version,
+        data_period_start=min(years),
+        data_period_end=max(years),
+        retrieved_at=retrieved_at,
+        row_count=len(records),
+        valid_count=len(records),
+        rejected_count=0,
+        dataset_kind=SEED_DATA_KIND,
+        is_active=True,
+        validation_report={"mode": SEED_DATA_KIND, "source_exports": source_exports},
+    )
     db.add(batch)
     db.flush()
     for index, row in enumerate(records, start=1):
@@ -42,8 +94,14 @@ def seed_if_empty(db: Session) -> None:
             antibiotic=row["antibiotic"], infection_type=row["infection_type"], tested_count=row.get("tested_count"),
             resistant_count=row.get("resistant_count"), intermediate_count=row.get("intermediate_count"),
             susceptible_count=row.get("susceptible_count"), denominator=row.get("denominator"),
-            resistance_percentage=row.get("resistance_percentage"), observation_type="synthetic_demo",
-            original_source_measure=str(row.get("resistance_percentage")) if row.get("resistance_percentage") is not None else None,
-            source_id=source.id, import_batch_id=batch.id, source_row_id=str(index), metadata_json={"synthetic": True},
+            resistance_percentage=row.get("resistance_percentage"), observation_type=row.get("observation_type", "synthetic_demo"),
+            original_source_measure=row.get("original_source_measure", str(row.get("resistance_percentage")) if row.get("resistance_percentage") is not None else None),
+            source_id=source.id, import_batch_id=batch.id,
+            source_row_id=str(row.get("source_row_id") or index),
+            metadata_json={
+                "synthetic": not is_official,
+                "who_region": row.get("who_region"),
+                "source_export": row.get("source_export"),
+            },
         ))
     db.commit()

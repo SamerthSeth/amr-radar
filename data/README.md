@@ -1,7 +1,8 @@
 # Data directory
 
-- `raw/` is for locally downloaded source files and is ignored by Git.
-- `processed/` is for locally generated reports and is ignored by Git.
-- `sample/synthetic_demo.json` is deterministic, fictional demo data committed for development. It is not WHO surveillance data.
+- `official/who_glass_2024/source_exports/` contains the unchanged WHO GLASS chart exports used in the bundled release.
+- The dashboard export rows are transformed into AMR Radar's app format by `scripts/import_who_glass_exports.py`; the source files remain unchanged.
+- `sample/synthetic_demo.json` is a deterministic fictional fixture for tests and development only.
+- `raw/` and `processed/` remain ignored by Git for local import work.
 
-Download official data manually from the source described in [DATA_SOURCES.md](../DATA_SOURCES.md), review its terms, then inspect and map it before import. Do not commit raw WHO files unless their applicable license permits redistribution.
+See [DATA_SOURCES.md](../DATA_SOURCES.md) for the observation year, attribution, reuse terms, and the limits of this snapshot.

@@ -1,0 +1,446 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Acinetobacter spp.","Amikacin",0,13.541666667,41.598360656,70.540793267,100,82,41003
+"Bloodstream","Acinetobacter spp.","Colistin",0,0.96479648,3.533966034,8.168095748,93.75,52,19102
+"Bloodstream","Acinetobacter spp.","Doripenem",64.944013781,67.458010336,69.972006891,72.486003445,75,2,1173
+"Bloodstream","Acinetobacter spp.","Gentamicin",0,16.666666667,54.545454545,72.5,100,85,43176
+"Bloodstream","Acinetobacter spp.","Imipenem",0,13.333333333,61.111111111,79.674796748,100,77,43097
+"Bloodstream","Acinetobacter spp.","Meropenem",0,14.261968085,52.762958544,77.58099277,100,86,47455
+"Bloodstream","Acinetobacter spp.","Minocycline",0.568900126,5.760869565,20.53266161,40.972222222,54.545454545,18,12770
+"Bloodstream","Acinetobacter spp.","Tigecycline",0,2.702702703,7.5,10,86.666666667,13,5271
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Bloodstream","Acinetobacter spp.","Amikacin",6.666666667,37.168141593,60,75.694444444,92.946859903,21,15155
+"Bloodstream","Acinetobacter spp.","Colistin",0,2.272727273,3.496503497,24.418604651,60.344827586,13,6285
+"Bloodstream","Acinetobacter spp.","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Bloodstream","Acinetobacter spp.","Gentamicin",0,44.808743169,64.252621312,76.388888889,92.820512821,21,15334
+"Bloodstream","Acinetobacter spp.","Imipenem",0,61.698412698,78.527607362,90.142871722,94.976076555,19,17358
+"Bloodstream","Acinetobacter spp.","Meropenem",6.666666667,53.555574661,71.953144214,83.774217586,93.846153846,22,19435
+"Bloodstream","Acinetobacter spp.","Minocycline",0.568900126,1.973684211,17.5,21.643835616,25.449871465,5,2528
+"Bloodstream","Acinetobacter spp.","Tigecycline",NA,NA,NA,NA,NA,NA,NA
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Bloodstream","Acinetobacter spp.","Amikacin","ARE","United Arab Emirates","Eastern Mediterranean Region",128,3,2.34375
+"Bloodstream","Acinetobacter spp.","Colistin","ARE","United Arab Emirates","Eastern Mediterranean Region",20,1,5
+"Bloodstream","Acinetobacter spp.","Gentamicin","ARE","United Arab Emirates","Eastern Mediterranean Region",146,6,4.109589041
+"Bloodstream","Acinetobacter spp.","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",128,9,7.03125
+"Bloodstream","Acinetobacter spp.","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",145,9,6.206896552
+"Bloodstream","Acinetobacter spp.","Amikacin","ARG","Argentina","Region of the Americas",512,218,42.578125
+"Bloodstream","Acinetobacter spp.","Colistin","ARG","Argentina","Region of the Americas",101,4,3.96039604
+"Bloodstream","Acinetobacter spp.","Gentamicin","ARG","Argentina","Region of the Americas",473,288,60.88794926
+"Bloodstream","Acinetobacter spp.","Imipenem","ARG","Argentina","Region of the Americas",518,357,68.918918919
+"Bloodstream","Acinetobacter spp.","Meropenem","ARG","Argentina","Region of the Americas",515,356,69.126213592
+"Bloodstream","Acinetobacter spp.","Minocycline","ARG","Argentina","Region of the Americas",389,99,25.449871465
+"Bloodstream","Acinetobacter spp.","Amikacin","AUS","Australia","Western Pacific Region",125,3,2.4
+"Bloodstream","Acinetobacter spp.","Colistin","AUS","Australia","Western Pacific Region",15,1,6.666666667
+"Bloodstream","Acinetobacter spp.","Gentamicin","AUS","Australia","Western Pacific Region",138,0,0
+"Bloodstream","Acinetobacter spp.","Imipenem","AUS","Australia","Western Pacific Region",15,2,13.333333333
+"Bloodstream","Acinetobacter spp.","Meropenem","AUS","Australia","Western Pacific Region",138,1,0.724637681
+"Bloodstream","Acinetobacter spp.","Amikacin","AUT","Austria","European Region",76,2,2.631578947
+"Bloodstream","Acinetobacter spp.","Colistin","AUT","Austria","European Region",11,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","AUT","Austria","European Region",51,2,3.921568627
+"Bloodstream","Acinetobacter spp.","Imipenem","AUT","Austria","European Region",49,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","AUT","Austria","European Region",89,1,1.123595506
+"Bloodstream","Acinetobacter spp.","Amikacin","BEL","Belgium","European Region",143,3,2.097902098
+"Bloodstream","Acinetobacter spp.","Colistin","BEL","Belgium","European Region",49,3,6.12244898
+"Bloodstream","Acinetobacter spp.","Gentamicin","BEL","Belgium","European Region",92,1,1.086956522
+"Bloodstream","Acinetobacter spp.","Imipenem","BEL","Belgium","European Region",54,2,3.703703704
+"Bloodstream","Acinetobacter spp.","Meropenem","BEL","Belgium","European Region",167,3,1.796407186
+"Bloodstream","Acinetobacter spp.","Amikacin","BEN","Benin","African Region",137,27,19.708029197
+"Bloodstream","Acinetobacter spp.","Gentamicin","BEN","Benin","African Region",144,75,52.083333333
+"Bloodstream","Acinetobacter spp.","Imipenem","BEN","Benin","African Region",144,51,35.416666667
+"Bloodstream","Acinetobacter spp.","Meropenem","BEN","Benin","African Region",137,53,38.686131387
+"Bloodstream","Acinetobacter spp.","Amikacin","BFA","Burkina Faso","African Region",12,2,16.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","BGD","Bangladesh","South-East Asia Region",106,40,37.735849057
+"Bloodstream","Acinetobacter spp.","Gentamicin","BGD","Bangladesh","South-East Asia Region",101,68,67.326732673
+"Bloodstream","Acinetobacter spp.","Imipenem","BGD","Bangladesh","South-East Asia Region",106,71,66.981132075
+"Bloodstream","Acinetobacter spp.","Meropenem","BGD","Bangladesh","South-East Asia Region",105,71,67.619047619
+"Bloodstream","Acinetobacter spp.","Amikacin","BHR","Bahrain","Eastern Mediterranean Region",123,79,64.227642276
+"Bloodstream","Acinetobacter spp.","Colistin","BHR","Bahrain","Eastern Mediterranean Region",86,21,24.418604651
+"Bloodstream","Acinetobacter spp.","Gentamicin","BHR","Bahrain","Eastern Mediterranean Region",123,80,65.040650407
+"Bloodstream","Acinetobacter spp.","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",123,98,79.674796748
+"Bloodstream","Acinetobacter spp.","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",124,98,79.032258065
+"Bloodstream","Acinetobacter spp.","Minocycline","BHR","Bahrain","Eastern Mediterranean Region",40,7,17.5
+"Bloodstream","Acinetobacter spp.","Tigecycline","BHR","Bahrain","Eastern Mediterranean Region",84,1,1.19047619
+"Bloodstream","Acinetobacter spp.","Amikacin","BIH","Bosnia and Herzegovina","European Region",195,181,92.820512821
+"Bloodstream","Acinetobacter spp.","Colistin","BIH","Bosnia and Herzegovina","European Region",143,5,3.496503497
+"Bloodstream","Acinetobacter spp.","Gentamicin","BIH","Bosnia and Herzegovina","European Region",195,181,92.820512821
+"Bloodstream","Acinetobacter spp.","Imipenem","BIH","Bosnia and Herzegovina","European Region",195,183,93.846153846
+"Bloodstream","Acinetobacter spp.","Meropenem","BIH","Bosnia and Herzegovina","European Region",195,183,93.846153846
+"Bloodstream","Acinetobacter spp.","Amikacin","BRA","Brazil","Region of the Americas",271,171,63.099630996
+"Bloodstream","Acinetobacter spp.","Gentamicin","BRA","Brazil","Region of the Americas",275,158,57.454545455
+"Bloodstream","Acinetobacter spp.","Imipenem","BRA","Brazil","Region of the Americas",150,96,64
+"Bloodstream","Acinetobacter spp.","Meropenem","BRA","Brazil","Region of the Americas",289,186,64.359861592
+"Bloodstream","Acinetobacter spp.","Amikacin","BRN","Brunei Darussalam","Western Pacific Region",176,77,43.75
+"Bloodstream","Acinetobacter spp.","Colistin","BRN","Brunei Darussalam","Western Pacific Region",107,15,14.018691589
+"Bloodstream","Acinetobacter spp.","Gentamicin","BRN","Brunei Darussalam","Western Pacific Region",178,91,51.123595506
+"Bloodstream","Acinetobacter spp.","Imipenem","BRN","Brunei Darussalam","Western Pacific Region",175,144,82.285714286
+"Bloodstream","Acinetobacter spp.","Meropenem","BRN","Brunei Darussalam","Western Pacific Region",176,144,81.818181818
+"Bloodstream","Acinetobacter spp.","Amikacin","BTN","Bhutan","South-East Asia Region",17,16,94.117647059
+"Bloodstream","Acinetobacter spp.","Gentamicin","BTN","Bhutan","South-East Asia Region",32,18,56.25
+"Bloodstream","Acinetobacter spp.","Meropenem","BTN","Bhutan","South-East Asia Region",18,17,94.444444444
+"Bloodstream","Acinetobacter spp.","Gentamicin","CAN","Canada","Region of the Americas",195,3,1.538461538
+"Bloodstream","Acinetobacter spp.","Imipenem","CAN","Canada","Region of the Americas",41,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","CAN","Canada","Region of the Americas",97,1,1.030927835
+"Bloodstream","Acinetobacter spp.","Amikacin","CHE","Switzerland","European Region",76,5,6.578947368
+"Bloodstream","Acinetobacter spp.","Colistin","CHE","Switzerland","European Region",16,1,6.25
+"Bloodstream","Acinetobacter spp.","Gentamicin","CHE","Switzerland","European Region",87,6,6.896551724
+"Bloodstream","Acinetobacter spp.","Imipenem","CHE","Switzerland","European Region",95,6,6.315789474
+"Bloodstream","Acinetobacter spp.","Meropenem","CHE","Switzerland","European Region",97,5,5.154639175
+"Bloodstream","Acinetobacter spp.","Amikacin","CMR","Cameroon","African Region",10,3,30
+"Bloodstream","Acinetobacter spp.","Gentamicin","CMR","Cameroon","African Region",13,3,23.076923077
+"Bloodstream","Acinetobacter spp.","Amikacin","CYP","Cyprus","European Region",62,45,72.580645161
+"Bloodstream","Acinetobacter spp.","Colistin","CYP","Cyprus","European Region",58,35,60.344827586
+"Bloodstream","Acinetobacter spp.","Gentamicin","CYP","Cyprus","European Region",118,96,81.355932203
+"Bloodstream","Acinetobacter spp.","Imipenem","CYP","Cyprus","European Region",80,68,85
+"Bloodstream","Acinetobacter spp.","Meropenem","CYP","Cyprus","European Region",122,103,84.426229508
+"Bloodstream","Acinetobacter spp.","Amikacin","CZE","Czechia","European Region",101,23,22.772277228
+"Bloodstream","Acinetobacter spp.","Colistin","CZE","Czechia","European Region",101,1,0.99009901
+"Bloodstream","Acinetobacter spp.","Gentamicin","CZE","Czechia","European Region",101,18,17.821782178
+"Bloodstream","Acinetobacter spp.","Imipenem","CZE","Czechia","European Region",101,25,24.752475248
+"Bloodstream","Acinetobacter spp.","Meropenem","CZE","Czechia","European Region",101,25,24.752475248
+"Bloodstream","Acinetobacter spp.","Amikacin","DEU","Germany","European Region",399,11,2.756892231
+"Bloodstream","Acinetobacter spp.","Gentamicin","DEU","Germany","European Region",963,33,3.426791277
+"Bloodstream","Acinetobacter spp.","Imipenem","DEU","Germany","European Region",1068,25,2.34082397
+"Bloodstream","Acinetobacter spp.","Meropenem","DEU","Germany","European Region",1185,22,1.856540084
+"Bloodstream","Acinetobacter spp.","Gentamicin","DNK","Denmark","European Region",96,5,5.208333333
+"Bloodstream","Acinetobacter spp.","Meropenem","DNK","Denmark","European Region",97,4,4.12371134
+"Bloodstream","Acinetobacter spp.","Amikacin","DZA","Algeria","African Region",46,30,65.217391304
+"Bloodstream","Acinetobacter spp.","Colistin","DZA","Algeria","African Region",23,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","DZA","Algeria","African Region",40,29,72.5
+"Bloodstream","Acinetobacter spp.","Imipenem","DZA","Algeria","African Region",46,31,67.391304348
+"Bloodstream","Acinetobacter spp.","Meropenem","DZA","Algeria","African Region",15,5,33.333333333
+"Bloodstream","Acinetobacter spp.","Amikacin","EGY","Egypt","Eastern Mediterranean Region",210,157,74.761904762
+"Bloodstream","Acinetobacter spp.","Colistin","EGY","Egypt","Eastern Mediterranean Region",67,1,1.492537313
+"Bloodstream","Acinetobacter spp.","Gentamicin","EGY","Egypt","Eastern Mediterranean Region",236,172,72.881355932
+"Bloodstream","Acinetobacter spp.","Imipenem","EGY","Egypt","Eastern Mediterranean Region",234,188,80.341880342
+"Bloodstream","Acinetobacter spp.","Meropenem","EGY","Egypt","Eastern Mediterranean Region",239,197,82.426778243
+"Bloodstream","Acinetobacter spp.","Minocycline","EGY","Egypt","Eastern Mediterranean Region",67,13,19.402985075
+"Bloodstream","Acinetobacter spp.","Tigecycline","EGY","Egypt","Eastern Mediterranean Region",10,1,10
+"Bloodstream","Acinetobacter spp.","Amikacin","EST","Estonia","European Region",20,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","EST","Estonia","European Region",15,2,13.333333333
+"Bloodstream","Acinetobacter spp.","Imipenem","EST","Estonia","European Region",20,2,10
+"Bloodstream","Acinetobacter spp.","Meropenem","EST","Estonia","European Region",20,2,10
+"Bloodstream","Acinetobacter spp.","Amikacin","ETH","Ethiopia","African Region",245,64,26.12244898
+"Bloodstream","Acinetobacter spp.","Gentamicin","ETH","Ethiopia","African Region",357,200,56.022408964
+"Bloodstream","Acinetobacter spp.","Imipenem","ETH","Ethiopia","African Region",67,21,31.343283582
+"Bloodstream","Acinetobacter spp.","Meropenem","ETH","Ethiopia","African Region",358,168,46.927374302
+"Bloodstream","Acinetobacter spp.","Meropenem","FIN","Finland","European Region",30,0,0
+"Bloodstream","Acinetobacter spp.","Amikacin","FRA","France","European Region",1117,42,3.76007162
+"Bloodstream","Acinetobacter spp.","Colistin","FRA","France","European Region",84,6,7.142857143
+"Bloodstream","Acinetobacter spp.","Gentamicin","FRA","France","European Region",818,29,3.545232274
+"Bloodstream","Acinetobacter spp.","Imipenem","FRA","France","European Region",1171,40,3.41588386
+"Bloodstream","Acinetobacter spp.","Meropenem","FRA","France","European Region",908,32,3.524229075
+"Bloodstream","Acinetobacter spp.","Amikacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",650,17,2.615384615
+"Bloodstream","Acinetobacter spp.","Colistin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",39,5,12.820512821
+"Bloodstream","Acinetobacter spp.","Gentamicin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1062,47,4.425612053
+"Bloodstream","Acinetobacter spp.","Imipenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",239,7,2.928870293
+"Bloodstream","Acinetobacter spp.","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1083,23,2.123730379
+"Bloodstream","Acinetobacter spp.","Amikacin","GEO","Georgia","European Region",47,38,80.85106383
+"Bloodstream","Acinetobacter spp.","Colistin","GEO","Georgia","European Region",36,2,5.555555556
+"Bloodstream","Acinetobacter spp.","Gentamicin","GEO","Georgia","European Region",45,36,80
+"Bloodstream","Acinetobacter spp.","Imipenem","GEO","Georgia","European Region",41,35,85.365853659
+"Bloodstream","Acinetobacter spp.","Meropenem","GEO","Georgia","European Region",47,40,85.106382979
+"Bloodstream","Acinetobacter spp.","Meropenem","GHA","Ghana","African Region",64,21,32.8125
+"Bloodstream","Acinetobacter spp.","Amikacin","GRC","Greece","European Region",1035,962,92.946859903
+"Bloodstream","Acinetobacter spp.","Colistin","GRC","Greece","European Region",1008,549,54.464285714
+"Bloodstream","Acinetobacter spp.","Gentamicin","GRC","Greece","European Region",964,844,87.55186722
+"Bloodstream","Acinetobacter spp.","Imipenem","GRC","Greece","European Region",836,794,94.976076555
+"Bloodstream","Acinetobacter spp.","Meropenem","GRC","Greece","European Region",991,925,93.340060545
+"Bloodstream","Acinetobacter spp.","Amikacin","HKG","China, Hong Kong SAR","Western Pacific Region",191,23,12.041884817
+"Bloodstream","Acinetobacter spp.","Colistin","HKG","China, Hong Kong SAR","Western Pacific Region",38,1,2.631578947
+"Bloodstream","Acinetobacter spp.","Gentamicin","HKG","China, Hong Kong SAR","Western Pacific Region",191,30,15.706806283
+"Bloodstream","Acinetobacter spp.","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",184,92,50
+"Bloodstream","Acinetobacter spp.","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",151,79,52.317880795
+"Bloodstream","Acinetobacter spp.","Minocycline","HKG","China, Hong Kong SAR","Western Pacific Region",152,3,1.973684211
+"Bloodstream","Acinetobacter spp.","Tigecycline","HKG","China, Hong Kong SAR","Western Pacific Region",27,2,7.407407407
+"Bloodstream","Acinetobacter spp.","Amikacin","HRV","Croatia","European Region",210,186,88.571428571
+"Bloodstream","Acinetobacter spp.","Colistin","HRV","Croatia","European Region",180,5,2.777777778
+"Bloodstream","Acinetobacter spp.","Gentamicin","HRV","Croatia","European Region",210,188,89.523809524
+"Bloodstream","Acinetobacter spp.","Imipenem","HRV","Croatia","European Region",209,194,92.822966507
+"Bloodstream","Acinetobacter spp.","Meropenem","HRV","Croatia","European Region",210,195,92.857142857
+"Bloodstream","Acinetobacter spp.","Amikacin","IDN","Indonesia","Western Pacific Region",1542,511,33.138780804
+"Bloodstream","Acinetobacter spp.","Gentamicin","IDN","Indonesia","Western Pacific Region",1530,849,55.490196078
+"Bloodstream","Acinetobacter spp.","Imipenem","IDN","Indonesia","Western Pacific Region",525,273,52
+"Bloodstream","Acinetobacter spp.","Meropenem","IDN","Indonesia","Western Pacific Region",1543,821,53.208036293
+"Bloodstream","Acinetobacter spp.","Tigecycline","IDN","Indonesia","Western Pacific Region",1117,92,8.236347359
+"Bloodstream","Acinetobacter spp.","Amikacin","IND","India","South-East Asia Region",10510,6654,63.311132255
+"Bloodstream","Acinetobacter spp.","Colistin","IND","India","South-East Asia Region",6706,18,0.268416344
+"Bloodstream","Acinetobacter spp.","Gentamicin","IND","India","South-East Asia Region",8432,5130,60.839658444
+"Bloodstream","Acinetobacter spp.","Imipenem","IND","India","South-East Asia Region",10115,7483,73.979238754
+"Bloodstream","Acinetobacter spp.","Meropenem","IND","India","South-East Asia Region",8969,6289,70.11929981
+"Bloodstream","Acinetobacter spp.","Minocycline","IND","India","South-East Asia Region",8080,3781,46.794554455
+"Bloodstream","Acinetobacter spp.","Amikacin","IRL","Ireland","European Region",18,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","IRL","Ireland","European Region",57,1,1.754385965
+"Bloodstream","Acinetobacter spp.","Meropenem","IRL","Ireland","European Region",56,0,0
+"Bloodstream","Acinetobacter spp.","Amikacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",369,279,75.609756098
+"Bloodstream","Acinetobacter spp.","Colistin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",84,3,3.571428571
+"Bloodstream","Acinetobacter spp.","Gentamicin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",377,276,73.209549072
+"Bloodstream","Acinetobacter spp.","Imipenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",317,267,84.227129338
+"Bloodstream","Acinetobacter spp.","Meropenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",238,204,85.714285714
+"Bloodstream","Acinetobacter spp.","Minocycline","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",242,47,19.421487603
+"Bloodstream","Acinetobacter spp.","Amikacin","IRQ","Iraq","Eastern Mediterranean Region",313,219,69.968051118
+"Bloodstream","Acinetobacter spp.","Colistin","IRQ","Iraq","Eastern Mediterranean Region",342,9,2.631578947
+"Bloodstream","Acinetobacter spp.","Doripenem","IRQ","Iraq","Eastern Mediterranean Region",12,9,75
+"Bloodstream","Acinetobacter spp.","Gentamicin","IRQ","Iraq","Eastern Mediterranean Region",712,531,74.578651685
+"Bloodstream","Acinetobacter spp.","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",674,549,81.454005935
+"Bloodstream","Acinetobacter spp.","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",659,534,81.031866464
+"Bloodstream","Acinetobacter spp.","Minocycline","IRQ","Iraq","Eastern Mediterranean Region",365,79,21.643835616
+"Bloodstream","Acinetobacter spp.","Amikacin","ITA","Italy","European Region",3156,2142,67.870722433
+"Bloodstream","Acinetobacter spp.","Colistin","ITA","Italy","European Region",1940,293,15.103092784
+"Bloodstream","Acinetobacter spp.","Gentamicin","ITA","Italy","European Region",2619,1823,69.606720122
+"Bloodstream","Acinetobacter spp.","Imipenem","ITA","Italy","European Region",2051,1520,74.110190151
+"Bloodstream","Acinetobacter spp.","Meropenem","ITA","Italy","European Region",3207,2349,73.246024322
+"Bloodstream","Acinetobacter spp.","Amikacin","JOR","Jordan","Eastern Mediterranean Region",369,261,70.731707317
+"Bloodstream","Acinetobacter spp.","Colistin","JOR","Jordan","Eastern Mediterranean Region",225,2,0.888888889
+"Bloodstream","Acinetobacter spp.","Gentamicin","JOR","Jordan","Eastern Mediterranean Region",311,233,74.919614148
+"Bloodstream","Acinetobacter spp.","Imipenem","JOR","Jordan","Eastern Mediterranean Region",326,256,78.527607362
+"Bloodstream","Acinetobacter spp.","Meropenem","JOR","Jordan","Eastern Mediterranean Region",248,194,78.225806452
+"Bloodstream","Acinetobacter spp.","Minocycline","JOR","Jordan","Eastern Mediterranean Region",13,6,46.153846154
+"Bloodstream","Acinetobacter spp.","Tigecycline","JOR","Jordan","Eastern Mediterranean Region",37,1,2.702702703
+"Bloodstream","Acinetobacter spp.","Amikacin","JPN","Japan","Western Pacific Region",1709,15,0.877706261
+"Bloodstream","Acinetobacter spp.","Gentamicin","JPN","Japan","Western Pacific Region",1497,63,4.208416834
+"Bloodstream","Acinetobacter spp.","Imipenem","JPN","Japan","Western Pacific Region",1528,7,0.458115183
+"Bloodstream","Acinetobacter spp.","Meropenem","JPN","Japan","Western Pacific Region",1729,10,0.578368999
+"Bloodstream","Acinetobacter spp.","Minocycline","JPN","Japan","Western Pacific Region",1582,9,0.568900126
+"Bloodstream","Acinetobacter spp.","Amikacin","KEN","Kenya","African Region",60,16,26.666666667
+"Bloodstream","Acinetobacter spp.","Colistin","KEN","Kenya","African Region",11,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","KEN","Kenya","African Region",92,59,64.130434783
+"Bloodstream","Acinetobacter spp.","Meropenem","KEN","Kenya","African Region",94,62,65.957446809
+"Bloodstream","Acinetobacter spp.","Minocycline","KEN","Kenya","African Region",12,5,41.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","KHM","Cambodia","Western Pacific Region",386,129,33.419689119
+"Bloodstream","Acinetobacter spp.","Colistin","KHM","Cambodia","Western Pacific Region",21,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","KHM","Cambodia","Western Pacific Region",395,180,45.569620253
+"Bloodstream","Acinetobacter spp.","Imipenem","KHM","Cambodia","Western Pacific Region",192,94,48.958333333
+"Bloodstream","Acinetobacter spp.","Meropenem","KHM","Cambodia","Western Pacific Region",396,161,40.656565657
+"Bloodstream","Acinetobacter spp.","Amikacin","KOR","Republic of Korea","Western Pacific Region",307,182,59.283387622
+"Bloodstream","Acinetobacter spp.","Gentamicin","KOR","Republic of Korea","Western Pacific Region",382,252,65.968586387
+"Bloodstream","Acinetobacter spp.","Imipenem","KOR","Republic of Korea","Western Pacific Region",368,286,77.717391304
+"Bloodstream","Acinetobacter spp.","Meropenem","KOR","Republic of Korea","Western Pacific Region",382,284,74.345549738
+"Bloodstream","Acinetobacter spp.","Minocycline","KOR","Republic of Korea","Western Pacific Region",380,6,1.578947368
+"Bloodstream","Acinetobacter spp.","Tigecycline","KOR","Republic of Korea","Western Pacific Region",183,14,7.650273224
+"Bloodstream","Acinetobacter spp.","Amikacin","KWT","Kuwait","Eastern Mediterranean Region",113,42,37.168141593
+"Bloodstream","Acinetobacter spp.","Colistin","KWT","Kuwait","Eastern Mediterranean Region",57,3,5.263157895
+"Bloodstream","Acinetobacter spp.","Gentamicin","KWT","Kuwait","Eastern Mediterranean Region",113,43,38.053097345
+"Bloodstream","Acinetobacter spp.","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",105,54,51.428571429
+"Bloodstream","Acinetobacter spp.","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",113,56,49.557522124
+"Bloodstream","Acinetobacter spp.","Amikacin","LAO","Lao People's Democratic Republic","Western Pacific Region",48,6,12.5
+"Bloodstream","Acinetobacter spp.","Gentamicin","LAO","Lao People's Democratic Republic","Western Pacific Region",48,8,16.666666667
+"Bloodstream","Acinetobacter spp.","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",11,1,9.090909091
+"Bloodstream","Acinetobacter spp.","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",47,6,12.765957447
+"Bloodstream","Acinetobacter spp.","Amikacin","LBN","Lebanon","Eastern Mediterranean Region",34,26,76.470588235
+"Bloodstream","Acinetobacter spp.","Colistin","LBN","Lebanon","Eastern Mediterranean Region",17,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","LBN","Lebanon","Eastern Mediterranean Region",34,27,79.411764706
+"Bloodstream","Acinetobacter spp.","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",33,24,72.727272727
+"Bloodstream","Acinetobacter spp.","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",33,26,78.787878788
+"Bloodstream","Acinetobacter spp.","Minocycline","LBN","Lebanon","Eastern Mediterranean Region",22,12,54.545454545
+"Bloodstream","Acinetobacter spp.","Amikacin","LBY","Libya","Eastern Mediterranean Region",30,20,66.666666667
+"Bloodstream","Acinetobacter spp.","Gentamicin","LBY","Libya","Eastern Mediterranean Region",34,25,73.529411765
+"Bloodstream","Acinetobacter spp.","Imipenem","LBY","Libya","Eastern Mediterranean Region",36,24,66.666666667
+"Bloodstream","Acinetobacter spp.","Meropenem","LBY","Libya","Eastern Mediterranean Region",35,23,65.714285714
+"Bloodstream","Acinetobacter spp.","Imipenem","LKA","Sri Lanka","South-East Asia Region",319,235,73.667711599
+"Bloodstream","Acinetobacter spp.","Meropenem","LKA","Sri Lanka","South-East Asia Region",565,394,69.734513274
+"Bloodstream","Acinetobacter spp.","Amikacin","LTU","Lithuania","European Region",144,109,75.694444444
+"Bloodstream","Acinetobacter spp.","Colistin","LTU","Lithuania","European Region",122,38,31.147540984
+"Bloodstream","Acinetobacter spp.","Gentamicin","LTU","Lithuania","European Region",144,110,76.388888889
+"Bloodstream","Acinetobacter spp.","Imipenem","LTU","Lithuania","European Region",123,114,92.682926829
+"Bloodstream","Acinetobacter spp.","Meropenem","LTU","Lithuania","European Region",145,117,80.689655172
+"Bloodstream","Acinetobacter spp.","Gentamicin","LUX","Luxembourg","European Region",12,0,0
+"Bloodstream","Acinetobacter spp.","Imipenem","LUX","Luxembourg","European Region",11,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","LUX","Luxembourg","European Region",12,0,0
+"Bloodstream","Acinetobacter spp.","Amikacin","LVA","Latvia","European Region",55,33,60
+"Bloodstream","Acinetobacter spp.","Colistin","LVA","Latvia","European Region",43,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","LVA","Latvia","European Region",56,36,64.285714286
+"Bloodstream","Acinetobacter spp.","Imipenem","LVA","Latvia","European Region",49,33,67.346938776
+"Bloodstream","Acinetobacter spp.","Meropenem","LVA","Latvia","European Region",55,36,65.454545455
+"Bloodstream","Acinetobacter spp.","Amikacin","MAR","Morocco","Eastern Mediterranean Region",284,212,74.647887324
+"Bloodstream","Acinetobacter spp.","Colistin","MAR","Morocco","Eastern Mediterranean Region",237,9,3.797468354
+"Bloodstream","Acinetobacter spp.","Gentamicin","MAR","Morocco","Eastern Mediterranean Region",288,247,85.763888889
+"Bloodstream","Acinetobacter spp.","Imipenem","MAR","Morocco","Eastern Mediterranean Region",276,239,86.594202899
+"Bloodstream","Acinetobacter spp.","Meropenem","MAR","Morocco","Eastern Mediterranean Region",152,132,86.842105263
+"Bloodstream","Acinetobacter spp.","Minocycline","MAR","Morocco","Eastern Mediterranean Region",15,8,53.333333333
+"Bloodstream","Acinetobacter spp.","Tigecycline","MAR","Morocco","Eastern Mediterranean Region",75,65,86.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","MDA","Republic of Moldova","European Region",48,43,89.583333333
+"Bloodstream","Acinetobacter spp.","Gentamicin","MDA","Republic of Moldova","European Region",48,37,77.083333333
+"Bloodstream","Acinetobacter spp.","Imipenem","MDA","Republic of Moldova","European Region",48,42,87.5
+"Bloodstream","Acinetobacter spp.","Meropenem","MDA","Republic of Moldova","European Region",48,42,87.5
+"Bloodstream","Acinetobacter spp.","Amikacin","MDV","Maldives","South-East Asia Region",21,7,33.333333333
+"Bloodstream","Acinetobacter spp.","Colistin","MDV","Maldives","South-East Asia Region",13,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","MDV","Maldives","South-East Asia Region",23,10,43.47826087
+"Bloodstream","Acinetobacter spp.","Imipenem","MDV","Maldives","South-East Asia Region",18,11,61.111111111
+"Bloodstream","Acinetobacter spp.","Meropenem","MDV","Maldives","South-East Asia Region",20,10,50
+"Bloodstream","Acinetobacter spp.","Amikacin","MKD","North Macedonia","European Region",21,19,90.476190476
+"Bloodstream","Acinetobacter spp.","Colistin","MKD","North Macedonia","European Region",17,2,11.764705882
+"Bloodstream","Acinetobacter spp.","Gentamicin","MKD","North Macedonia","European Region",18,15,83.333333333
+"Bloodstream","Acinetobacter spp.","Imipenem","MKD","North Macedonia","European Region",21,21,100
+"Bloodstream","Acinetobacter spp.","Meropenem","MKD","North Macedonia","European Region",19,19,100
+"Bloodstream","Acinetobacter spp.","Amikacin","MLI","Mali","African Region",10,1,10
+"Bloodstream","Acinetobacter spp.","Gentamicin","MLI","Mali","African Region",10,2,20
+"Bloodstream","Acinetobacter spp.","Amikacin","MLT","Malta","European Region",15,1,6.666666667
+"Bloodstream","Acinetobacter spp.","Colistin","MLT","Malta","European Region",13,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","MLT","Malta","European Region",15,0,0
+"Bloodstream","Acinetobacter spp.","Imipenem","MLT","Malta","European Region",15,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","MLT","Malta","European Region",15,1,6.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","MMR","Myanmar","South-East Asia Region",22,11,50
+"Bloodstream","Acinetobacter spp.","Colistin","MMR","Myanmar","South-East Asia Region",11,6,54.545454545
+"Bloodstream","Acinetobacter spp.","Gentamicin","MMR","Myanmar","South-East Asia Region",22,12,54.545454545
+"Bloodstream","Acinetobacter spp.","Imipenem","MMR","Myanmar","South-East Asia Region",24,13,54.166666667
+"Bloodstream","Acinetobacter spp.","Meropenem","MMR","Myanmar","South-East Asia Region",22,7,31.818181818
+"Bloodstream","Acinetobacter spp.","Amikacin","MUS","Mauritius","African Region",176,91,51.704545455
+"Bloodstream","Acinetobacter spp.","Colistin","MUS","Mauritius","African Region",176,4,2.272727273
+"Bloodstream","Acinetobacter spp.","Gentamicin","MUS","Mauritius","African Region",177,113,63.84180791
+"Bloodstream","Acinetobacter spp.","Imipenem","MUS","Mauritius","African Region",175,109,62.285714286
+"Bloodstream","Acinetobacter spp.","Meropenem","MUS","Mauritius","African Region",176,115,65.340909091
+"Bloodstream","Acinetobacter spp.","Amikacin","MWI","Malawi","African Region",32,2,6.25
+"Bloodstream","Acinetobacter spp.","Gentamicin","MWI","Malawi","African Region",28,16,57.142857143
+"Bloodstream","Acinetobacter spp.","Meropenem","MWI","Malawi","African Region",35,10,28.571428571
+"Bloodstream","Acinetobacter spp.","Amikacin","MYS","Malaysia","Western Pacific Region",2415,815,33.747412008
+"Bloodstream","Acinetobacter spp.","Colistin","MYS","Malaysia","Western Pacific Region",174,22,12.643678161
+"Bloodstream","Acinetobacter spp.","Gentamicin","MYS","Malaysia","Western Pacific Region",2421,962,39.735646427
+"Bloodstream","Acinetobacter spp.","Imipenem","MYS","Malaysia","Western Pacific Region",2417,1225,50.68266446
+"Bloodstream","Acinetobacter spp.","Meropenem","MYS","Malaysia","Western Pacific Region",2395,1235,51.565762004
+"Bloodstream","Acinetobacter spp.","Amikacin","NAM","Namibia","African Region",20,8,40
+"Bloodstream","Acinetobacter spp.","Gentamicin","NAM","Namibia","African Region",21,8,38.095238095
+"Bloodstream","Acinetobacter spp.","Imipenem","NAM","Namibia","African Region",27,6,22.222222222
+"Bloodstream","Acinetobacter spp.","Meropenem","NAM","Namibia","African Region",27,8,29.62962963
+"Bloodstream","Acinetobacter spp.","Tigecycline","NAM","Namibia","African Region",21,1,4.761904762
+"Bloodstream","Acinetobacter spp.","Amikacin","NGA","Nigeria","African Region",12,5,41.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","NLD","Netherlands (Kingdom of the)","European Region",28,1,3.571428571
+"Bloodstream","Acinetobacter spp.","Gentamicin","NLD","Netherlands (Kingdom of the)","European Region",194,6,3.092783505
+"Bloodstream","Acinetobacter spp.","Imipenem","NLD","Netherlands (Kingdom of the)","European Region",138,2,1.449275362
+"Bloodstream","Acinetobacter spp.","Meropenem","NLD","Netherlands (Kingdom of the)","European Region",200,2,1
+"Bloodstream","Acinetobacter spp.","Gentamicin","NOR","Norway","European Region",54,1,1.851851852
+"Bloodstream","Acinetobacter spp.","Imipenem","NOR","Norway","European Region",15,1,6.666666667
+"Bloodstream","Acinetobacter spp.","Meropenem","NOR","Norway","European Region",60,1,1.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","NPL","Nepal","South-East Asia Region",451,139,30.820399113
+"Bloodstream","Acinetobacter spp.","Gentamicin","NPL","Nepal","South-East Asia Region",424,133,31.367924528
+"Bloodstream","Acinetobacter spp.","Imipenem","NPL","Nepal","South-East Asia Region",232,111,47.844827586
+"Bloodstream","Acinetobacter spp.","Meropenem","NPL","Nepal","South-East Asia Region",400,149,37.25
+"Bloodstream","Acinetobacter spp.","Tigecycline","NPL","Nepal","South-East Asia Region",124,14,11.290322581
+"Bloodstream","Acinetobacter spp.","Amikacin","OMN","Oman","Eastern Mediterranean Region",172,78,45.348837209
+"Bloodstream","Acinetobacter spp.","Colistin","OMN","Oman","Eastern Mediterranean Region",34,1,2.941176471
+"Bloodstream","Acinetobacter spp.","Gentamicin","OMN","Oman","Eastern Mediterranean Region",183,82,44.808743169
+"Bloodstream","Acinetobacter spp.","Imipenem","OMN","Oman","Eastern Mediterranean Region",124,59,47.580645161
+"Bloodstream","Acinetobacter spp.","Meropenem","OMN","Oman","Eastern Mediterranean Region",182,87,47.802197802
+"Bloodstream","Acinetobacter spp.","Amikacin","PAK","Pakistan","Eastern Mediterranean Region",1975,1021,51.696202532
+"Bloodstream","Acinetobacter spp.","Colistin","PAK","Pakistan","Eastern Mediterranean Region",1292,28,2.167182663
+"Bloodstream","Acinetobacter spp.","Gentamicin","PAK","Pakistan","Eastern Mediterranean Region",2069,992,47.945867569
+"Bloodstream","Acinetobacter spp.","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",2098,1480,70.543374643
+"Bloodstream","Acinetobacter spp.","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",2079,1471,70.755170755
+"Bloodstream","Acinetobacter spp.","Minocycline","PAK","Pakistan","Eastern Mediterranean Region",621,27,4.347826087
+"Bloodstream","Acinetobacter spp.","Amikacin","PER","Peru","Region of the Americas",183,76,41.530054645
+"Bloodstream","Acinetobacter spp.","Gentamicin","PER","Peru","Region of the Americas",59,23,38.983050847
+"Bloodstream","Acinetobacter spp.","Imipenem","PER","Peru","Region of the Americas",180,121,67.222222222
+"Bloodstream","Acinetobacter spp.","Meropenem","PER","Peru","Region of the Americas",184,122,66.304347826
+"Bloodstream","Acinetobacter spp.","Amikacin","PHL","Philippines","Western Pacific Region",753,222,29.482071713
+"Bloodstream","Acinetobacter spp.","Colistin","PHL","Philippines","Western Pacific Region",339,10,2.949852507
+"Bloodstream","Acinetobacter spp.","Gentamicin","PHL","Philippines","Western Pacific Region",1397,440,31.496062992
+"Bloodstream","Acinetobacter spp.","Imipenem","PHL","Philippines","Western Pacific Region",1400,508,36.285714286
+"Bloodstream","Acinetobacter spp.","Meropenem","PHL","Philippines","Western Pacific Region",1393,492,35.319454415
+"Bloodstream","Acinetobacter spp.","Minocycline","PHL","Philippines","Western Pacific Region",728,24,3.296703297
+"Bloodstream","Acinetobacter spp.","Amikacin","PNG","Papua New Guinea","Western Pacific Region",11,1,9.090909091
+"Bloodstream","Acinetobacter spp.","Gentamicin","PNG","Papua New Guinea","Western Pacific Region",11,8,72.727272727
+"Bloodstream","Acinetobacter spp.","Meropenem","PNG","Papua New Guinea","Western Pacific Region",11,3,27.272727273
+"Bloodstream","Acinetobacter spp.","Amikacin","POL","Poland","European Region",448,263,58.705357143
+"Bloodstream","Acinetobacter spp.","Colistin","POL","Poland","European Region",326,11,3.374233129
+"Bloodstream","Acinetobacter spp.","Gentamicin","POL","Poland","European Region",445,179,40.224719101
+"Bloodstream","Acinetobacter spp.","Imipenem","POL","Poland","European Region",449,341,75.946547884
+"Bloodstream","Acinetobacter spp.","Meropenem","POL","Poland","European Region",464,351,75.646551724
+"Bloodstream","Acinetobacter spp.","Amikacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",100,72,72
+"Bloodstream","Acinetobacter spp.","Colistin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",76,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",120,81,67.5
+"Bloodstream","Acinetobacter spp.","Imipenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",93,71,76.344086022
+"Bloodstream","Acinetobacter spp.","Meropenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",133,99,74.436090226
+"Bloodstream","Acinetobacter spp.","Minocycline","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",10,1,10
+"Bloodstream","Acinetobacter spp.","Amikacin","QAT","Qatar","Eastern Mediterranean Region",50,1,2
+"Bloodstream","Acinetobacter spp.","Colistin","QAT","Qatar","Eastern Mediterranean Region",16,15,93.75
+"Bloodstream","Acinetobacter spp.","Gentamicin","QAT","Qatar","Eastern Mediterranean Region",49,2,4.081632653
+"Bloodstream","Acinetobacter spp.","Imipenem","QAT","Qatar","Eastern Mediterranean Region",45,2,4.444444444
+"Bloodstream","Acinetobacter spp.","Meropenem","QAT","Qatar","Eastern Mediterranean Region",50,2,4
+"Bloodstream","Acinetobacter spp.","Tigecycline","QAT","Qatar","Eastern Mediterranean Region",40,3,7.5
+"Bloodstream","Acinetobacter spp.","Amikacin","RUS","Russian Federation","European Region",305,265,86.885245902
+"Bloodstream","Acinetobacter spp.","Colistin","RUS","Russian Federation","European Region",178,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","RUS","Russian Federation","European Region",126,89,70.634920635
+"Bloodstream","Acinetobacter spp.","Imipenem","RUS","Russian Federation","European Region",298,257,86.241610738
+"Bloodstream","Acinetobacter spp.","Meropenem","RUS","Russian Federation","European Region",301,263,87.375415282
+"Bloodstream","Acinetobacter spp.","Amikacin","SAU","Saudi Arabia","Eastern Mediterranean Region",169,85,50.295857988
+"Bloodstream","Acinetobacter spp.","Colistin","SAU","Saudi Arabia","Eastern Mediterranean Region",81,6,7.407407407
+"Bloodstream","Acinetobacter spp.","Gentamicin","SAU","Saudi Arabia","Eastern Mediterranean Region",188,83,44.14893617
+"Bloodstream","Acinetobacter spp.","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",179,143,79.888268156
+"Bloodstream","Acinetobacter spp.","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",198,143,72.222222222
+"Bloodstream","Acinetobacter spp.","Minocycline","SAU","Saudi Arabia","Eastern Mediterranean Region",16,6,37.5
+"Bloodstream","Acinetobacter spp.","Tigecycline","SAU","Saudi Arabia","Eastern Mediterranean Region",72,12,16.666666667
+"Bloodstream","Acinetobacter spp.","Amikacin","SGP","Singapore","Western Pacific Region",48,8,16.666666667
+"Bloodstream","Acinetobacter spp.","Gentamicin","SGP","Singapore","Western Pacific Region",48,8,16.666666667
+"Bloodstream","Acinetobacter spp.","Imipenem","SGP","Singapore","Western Pacific Region",15,2,13.333333333
+"Bloodstream","Acinetobacter spp.","Meropenem","SGP","Singapore","Western Pacific Region",48,9,18.75
+"Bloodstream","Acinetobacter spp.","Amikacin","SWE","Sweden","European Region",81,4,4.938271605
+"Bloodstream","Acinetobacter spp.","Gentamicin","SWE","Sweden","European Region",77,4,5.194805195
+"Bloodstream","Acinetobacter spp.","Imipenem","SWE","Sweden","European Region",120,2,1.666666667
+"Bloodstream","Acinetobacter spp.","Meropenem","SWE","Sweden","European Region",172,3,1.744186047
+"Bloodstream","Acinetobacter spp.","Amikacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",12,12,100
+"Bloodstream","Acinetobacter spp.","Gentamicin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",10,10,100
+"Bloodstream","Acinetobacter spp.","Amikacin","THA","Thailand","South-East Asia Region",3613,1615,44.699695544
+"Bloodstream","Acinetobacter spp.","Colistin","THA","Thailand","South-East Asia Region",2398,74,3.085904921
+"Bloodstream","Acinetobacter spp.","Doripenem","THA","Thailand","South-East Asia Region",1161,754,64.944013781
+"Bloodstream","Acinetobacter spp.","Gentamicin","THA","Thailand","South-East Asia Region",3119,1626,52.13209362
+"Bloodstream","Acinetobacter spp.","Imipenem","THA","Thailand","South-East Asia Region",3775,2272,60.185430464
+"Bloodstream","Acinetobacter spp.","Meropenem","THA","Thailand","South-East Asia Region",3958,2356,59.525012633
+"Bloodstream","Acinetobacter spp.","Tigecycline","THA","Thailand","South-East Asia Region",203,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","TLS","Timor-Leste","South-East Asia Region",37,15,40.540540541
+"Bloodstream","Acinetobacter spp.","Amikacin","TUN","Tunisia","Eastern Mediterranean Region",206,166,80.582524272
+"Bloodstream","Acinetobacter spp.","Colistin","TUN","Tunisia","Eastern Mediterranean Region",58,8,13.793103448
+"Bloodstream","Acinetobacter spp.","Gentamicin","TUN","Tunisia","Eastern Mediterranean Region",207,171,82.608695652
+"Bloodstream","Acinetobacter spp.","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",217,181,83.410138249
+"Bloodstream","Acinetobacter spp.","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",161,135,83.850931677
+"Bloodstream","Acinetobacter spp.","Amikacin","TUR","Türkiye","European Region",2487,2100,84.439083233
+"Bloodstream","Acinetobacter spp.","Colistin","TUR","Türkiye","European Region",1244,130,10.450160772
+"Bloodstream","Acinetobacter spp.","Gentamicin","TUR","Türkiye","European Region",1384,1113,80.419075145
+"Bloodstream","Acinetobacter spp.","Imipenem","TUR","Türkiye","European Region",2390,2152,90.041841004
+"Bloodstream","Acinetobacter spp.","Meropenem","TUR","Türkiye","European Region",2410,2159,89.585062241
+"Bloodstream","Acinetobacter spp.","Amikacin","TZA","United Republic of Tanzania","African Region",246,75,30.487804878
+"Bloodstream","Acinetobacter spp.","Gentamicin","TZA","United Republic of Tanzania","African Region",234,135,57.692307692
+"Bloodstream","Acinetobacter spp.","Imipenem","TZA","United Republic of Tanzania","African Region",42,20,47.619047619
+"Bloodstream","Acinetobacter spp.","Meropenem","TZA","United Republic of Tanzania","African Region",261,100,38.314176245
+"Bloodstream","Acinetobacter spp.","Amikacin","UKR","Ukraine","European Region",333,264,79.279279279
+"Bloodstream","Acinetobacter spp.","Colistin","UKR","Ukraine","European Region",167,8,4.790419162
+"Bloodstream","Acinetobacter spp.","Gentamicin","UKR","Ukraine","European Region",325,233,71.692307692
+"Bloodstream","Acinetobacter spp.","Imipenem","UKR","Ukraine","European Region",318,258,81.132075472
+"Bloodstream","Acinetobacter spp.","Meropenem","UKR","Ukraine","European Region",334,250,74.850299401
+"Bloodstream","Acinetobacter spp.","Amikacin","VNM","Viet Nam","Western Pacific Region",508,209,41.141732283
+"Bloodstream","Acinetobacter spp.","Colistin","VNM","Viet Nam","Western Pacific Region",427,5,1.170960187
+"Bloodstream","Acinetobacter spp.","Gentamicin","VNM","Viet Nam","Western Pacific Region",812,478,58.866995074
+"Bloodstream","Acinetobacter spp.","Imipenem","VNM","Viet Nam","Western Pacific Region",787,458,58.195679797
+"Bloodstream","Acinetobacter spp.","Meropenem","VNM","Viet Nam","Western Pacific Region",760,454,59.736842105
+"Bloodstream","Acinetobacter spp.","Amikacin","XKX","Kosovo","European Region",41,34,82.926829268
+"Bloodstream","Acinetobacter spp.","Colistin","XKX","Kosovo","European Region",41,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","XKX","Kosovo","European Region",41,37,90.243902439
+"Bloodstream","Acinetobacter spp.","Imipenem","XKX","Kosovo","European Region",41,37,90.243902439
+"Bloodstream","Acinetobacter spp.","Meropenem","XKX","Kosovo","European Region",41,37,90.243902439
+"Bloodstream","Acinetobacter spp.","Amikacin","YEM","Yemen","Eastern Mediterranean Region",54,36,66.666666667
+"Bloodstream","Acinetobacter spp.","Colistin","YEM","Yemen","Eastern Mediterranean Region",34,2,5.882352941
+"Bloodstream","Acinetobacter spp.","Gentamicin","YEM","Yemen","Eastern Mediterranean Region",42,35,83.333333333
+"Bloodstream","Acinetobacter spp.","Imipenem","YEM","Yemen","Eastern Mediterranean Region",28,10,35.714285714
+"Bloodstream","Acinetobacter spp.","Meropenem","YEM","Yemen","Eastern Mediterranean Region",29,27,93.103448276
+"Bloodstream","Acinetobacter spp.","Gentamicin","ZAF","South Africa","African Region",4101,2635,64.252621312
+"Bloodstream","Acinetobacter spp.","Imipenem","ZAF","South Africa","African Region",4176,2868,68.67816092
+"Bloodstream","Acinetobacter spp.","Meropenem","ZAF","South Africa","African Region",4165,2943,70.660264106
+"Bloodstream","Acinetobacter spp.","Minocycline","ZAF","South Africa","African Region",36,14,38.888888889
+"Bloodstream","Acinetobacter spp.","Tigecycline","ZAF","South Africa","African Region",3278,46,1.403294692
+"Bloodstream","Acinetobacter spp.","Amikacin","ZMB","Zambia","African Region",29,8,27.586206897
+"Bloodstream","Acinetobacter spp.","Gentamicin","ZMB","Zambia","African Region",61,27,44.262295082
+"Bloodstream","Acinetobacter spp.","Imipenem","ZMB","Zambia","African Region",23,10,43.47826087
+"Bloodstream","Acinetobacter spp.","Meropenem","ZMB","Zambia","African Region",55,15,27.272727273
+"Bloodstream","Acinetobacter spp.","Amikacin","ZWE","Zimbabwe","African Region",21,0,0
+"Bloodstream","Acinetobacter spp.","Gentamicin","ZWE","Zimbabwe","African Region",21,0,0
+"Bloodstream","Acinetobacter spp.","Imipenem","ZWE","Zimbabwe","African Region",21,0,0
+"Bloodstream","Acinetobacter spp.","Meropenem","ZWE","Zimbabwe","African Region",21,0,0

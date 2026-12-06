@@ -18,4 +18,4 @@ Requires at least four non-missing years and a latest tested count of at least 3
 
 ## Evaluation and limitations
 
-Unit tests use deterministic synthetic series with known changes. No real WHO dataset is bundled or evaluated, so no sensitivity, specificity, predictive validity, or clinical performance is claimed. Small counts, varying AST methods, changing case mix, selective reporting, and missingness can all affect apparent changes. Expert review is required.
+The app includes a 2024 WHO GLASS country-reported snapshot for exploratory use, but the signal rule has not been validated against WHO modelled estimates, confirmed outbreaks, or prospective outcomes. The bundled snapshot covers one observation year, so it cannot establish a historical baseline or independently generate longitudinal change signals. Unit tests use deterministic synthetic series only; no sensitivity, specificity, predictive validity, or clinical performance is claimed. Small counts, varying AST methods, changing case mix, selective reporting, and missingness can all affect apparent changes. Expert review is required.

@@ -1,0 +1,145 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gastrointestinal","Shigella spp.","Azithromycin",0,9.653904665,18.833333333,41.806526807,72.727272727,14,3031
+"Gastrointestinal","Shigella spp.","Cefotaxime",0,24.702380952,42.958042147,63.920454545,100,20,1996
+"Gastrointestinal","Shigella spp.","Ceftazidime",0,4.945645855,8.012820513,12.708333333,33.620689655,16,1832
+"Gastrointestinal","Shigella spp.","Ceftriaxone",0,6.25,38.280166436,54.545454545,100,25,2714
+"Gastrointestinal","Shigella spp.","Ciprofloxacin",0,12.225205571,32,55.594328127,90,35,6967
+"Gastrointestinal","Shigella spp.","Levofloxacin",8.536585366,40.892857143,50.852272727,59.702797203,68.421052632,8,248
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Gastrointestinal","Shigella spp.","Azithromycin",2.774566474,13.193641618,27.649006623,39.113370074,40.559440559,4,2368
+"Gastrointestinal","Shigella spp.","Cefotaxime",0,1.495726496,27.659574468,30.672268908,42.662116041,5,1360
+"Gastrointestinal","Shigella spp.","Ceftazidime",0,3.989361702,5.689877498,11.977886978,29.72972973,4,458
+"Gastrointestinal","Shigella spp.","Ceftriaxone",3.333333333,38.662354126,41.904458599,46.795454545,62.068965517,6,1267
+"Gastrointestinal","Shigella spp.","Ciprofloxacin",3.278688525,13.559322034,38.709677419,44.651162791,62.765957447,9,3942
+"Gastrointestinal","Shigella spp.","Levofloxacin",NA,NA,NA,NA,NA,NA,NA
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Gastrointestinal","Shigella spp.","Azithromycin","ARE","United Arab Emirates","Eastern Mediterranean Region",23,3,13.043478261
+"Gastrointestinal","Shigella spp.","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",22,15,68.181818182
+"Gastrointestinal","Shigella spp.","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",26,2,7.692307692
+"Gastrointestinal","Shigella spp.","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",27,16,59.259259259
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",49,12,24.489795918
+"Gastrointestinal","Shigella spp.","Azithromycin","ARG","Argentina","Region of the Americas",1730,48,2.774566474
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","ARG","Argentina","Region of the Americas",2071,69,3.331723805
+"Gastrointestinal","Shigella spp.","Azithromycin","AUS","Australia","Western Pacific Region",143,58,40.559440559
+"Gastrointestinal","Shigella spp.","Cefotaxime","AUS","Australia","Western Pacific Region",16,7,43.75
+"Gastrointestinal","Shigella spp.","Ceftazidime","AUS","Australia","Western Pacific Region",183,7,3.825136612
+"Gastrointestinal","Shigella spp.","Ceftriaxone","AUS","Australia","Western Pacific Region",210,67,31.904761905
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","AUS","Australia","Western Pacific Region",215,96,44.651162791
+"Gastrointestinal","Shigella spp.","Cefotaxime","BEL","Belgium","European Region",293,125,42.662116041
+"Gastrointestinal","Shigella spp.","Ceftazidime","BEL","Belgium","European Region",297,18,6.060606061
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","BEL","Belgium","European Region",266,107,40.22556391
+"Gastrointestinal","Shigella spp.","Ceftazidime","BFA","Burkina Faso","African Region",15,1,6.666666667
+"Gastrointestinal","Shigella spp.","Ceftriaxone","BFA","Burkina Faso","African Region",14,0,0
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","BFA","Burkina Faso","African Region",19,1,5.263157895
+"Gastrointestinal","Shigella spp.","Azithromycin","BHR","Bahrain","Eastern Mediterranean Region",42,7,16.666666667
+"Gastrointestinal","Shigella spp.","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",58,36,62.068965517
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",59,8,13.559322034
+"Gastrointestinal","Shigella spp.","Ceftriaxone","CAN","Canada","Region of the Americas",314,125,39.808917197
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","CAN","Canada","Region of the Americas",314,124,39.49044586
+"Gastrointestinal","Shigella spp.","Azithromycin","CHE","Switzerland","European Region",40,19,47.5
+"Gastrointestinal","Shigella spp.","Ceftazidime","CHE","Switzerland","European Region",75,10,13.333333333
+"Gastrointestinal","Shigella spp.","Ceftriaxone","CHE","Switzerland","European Region",100,44,44
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","CHE","Switzerland","European Region",142,45,31.690140845
+"Gastrointestinal","Shigella spp.","Levofloxacin","CHE","Switzerland","European Region",21,6,28.571428571
+"Gastrointestinal","Shigella spp.","Cefotaxime","COL","Colombia","Region of the Americas",12,2,16.666666667
+"Gastrointestinal","Shigella spp.","Ceftriaxone","COL","Colombia","Region of the Americas",363,12,3.305785124
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","COL","Colombia","Region of the Americas",381,38,9.973753281
+"Gastrointestinal","Shigella spp.","Levofloxacin","COL","Colombia","Region of the Americas",82,7,8.536585366
+"Gastrointestinal","Shigella spp.","Azithromycin","DEU","Germany","European Region",90,38,42.222222222
+"Gastrointestinal","Shigella spp.","Cefotaxime","DEU","Germany","European Region",252,109,43.253968254
+"Gastrointestinal","Shigella spp.","Ceftazidime","DEU","Germany","European Region",232,78,33.620689655
+"Gastrointestinal","Shigella spp.","Ceftriaxone","DEU","Germany","European Region",176,70,39.772727273
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","DEU","Germany","European Region",302,144,47.682119205
+"Gastrointestinal","Shigella spp.","Levofloxacin","DEU","Germany","European Region",66,39,59.090909091
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","ETH","Ethiopia","African Region",18,10,55.555555556
+"Gastrointestinal","Shigella spp.","Cefotaxime","FRA","France","European Region",476,146,30.672268908
+"Gastrointestinal","Shigella spp.","Ceftazidime","FRA","France","European Region",385,40,10.38961039
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","FRA","France","European Region",477,143,29.979035639
+"Gastrointestinal","Shigella spp.","Azithromycin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",453,175,38.631346578
+"Gastrointestinal","Shigella spp.","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",721,276,38.280166436
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",1003,558,55.633100698
+"Gastrointestinal","Shigella spp.","Azithromycin","HKG","China, Hong Kong SAR","Western Pacific Region",14,1,7.142857143
+"Gastrointestinal","Shigella spp.","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",22,7,31.818181818
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",24,2,8.333333333
+"Gastrointestinal","Shigella spp.","Ceftazidime","IDN","Indonesia","Western Pacific Region",12,1,8.333333333
+"Gastrointestinal","Shigella spp.","Ceftriaxone","IDN","Indonesia","Western Pacific Region",13,3,23.076923077
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",13,2,15.384615385
+"Gastrointestinal","Shigella spp.","Azithromycin","IND","India","South-East Asia Region",200,42,21
+"Gastrointestinal","Shigella spp.","Cefotaxime","IND","India","South-East Asia Region",84,23,27.380952381
+"Gastrointestinal","Shigella spp.","Ceftriaxone","IND","India","South-East Asia Region",197,68,34.517766497
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","IND","India","South-East Asia Region",332,289,87.048192771
+"Gastrointestinal","Shigella spp.","Azithromycin","IRQ","Iraq","Eastern Mediterranean Region",11,8,72.727272727
+"Gastrointestinal","Shigella spp.","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",14,11,78.571428571
+"Gastrointestinal","Shigella spp.","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",21,17,80.952380952
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",22,8,36.363636364
+"Gastrointestinal","Shigella spp.","Levofloxacin","IRQ","Iraq","Eastern Mediterranean Region",11,5,45.454545455
+"Gastrointestinal","Shigella spp.","Cefotaxime","JPN","Japan","Western Pacific Region",48,16,33.333333333
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","JPN","Japan","Western Pacific Region",48,28,58.333333333
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",10,2,20
+"Gastrointestinal","Shigella spp.","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",16,1,6.25
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",10,9,90
+"Gastrointestinal","Shigella spp.","Cefotaxime","LTU","Lithuania","European Region",11,6,54.545454545
+"Gastrointestinal","Shigella spp.","Ceftazidime","LTU","Lithuania","European Region",11,3,27.272727273
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","LTU","Lithuania","European Region",10,8,80
+"Gastrointestinal","Shigella spp.","Cefotaxime","MDA","Republic of Moldova","European Region",16,15,93.75
+"Gastrointestinal","Shigella spp.","Ceftazidime","MDA","Republic of Moldova","European Region",16,2,12.5
+"Gastrointestinal","Shigella spp.","Ceftriaxone","MDA","Republic of Moldova","European Region",16,16,100
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","MDA","Republic of Moldova","European Region",16,13,81.25
+"Gastrointestinal","Shigella spp.","Levofloxacin","MDA","Republic of Moldova","European Region",16,9,56.25
+"Gastrointestinal","Shigella spp.","Ceftriaxone","MYS","Malaysia","Western Pacific Region",28,4,14.285714286
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",25,8,32
+"Gastrointestinal","Shigella spp.","Cefotaxime","NAM","Namibia","African Region",29,0,0
+"Gastrointestinal","Shigella spp.","Ceftazidime","NAM","Namibia","African Region",30,0,0
+"Gastrointestinal","Shigella spp.","Ceftriaxone","NAM","Namibia","African Region",30,1,3.333333333
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","NAM","Namibia","African Region",61,2,3.278688525
+"Gastrointestinal","Shigella spp.","Cefotaxime","NOR","Norway","European Region",94,26,27.659574468
+"Gastrointestinal","Shigella spp.","Ceftazidime","NOR","Norway","European Region",94,5,5.319148936
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","NOR","Norway","European Region",94,59,62.765957447
+"Gastrointestinal","Shigella spp.","Azithromycin","NPL","Nepal","South-East Asia Region",44,26,59.090909091
+"Gastrointestinal","Shigella spp.","Cefotaxime","NPL","Nepal","South-East Asia Region",19,15,78.947368421
+"Gastrointestinal","Shigella spp.","Ceftriaxone","NPL","Nepal","South-East Asia Region",10,6,60
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","NPL","Nepal","South-East Asia Region",49,38,77.551020408
+"Gastrointestinal","Shigella spp.","Levofloxacin","NPL","Nepal","South-East Asia Region",19,13,68.421052632
+"Gastrointestinal","Shigella spp.","Azithromycin","PAK","Pakistan","Eastern Mediterranean Region",136,15,11.029411765
+"Gastrointestinal","Shigella spp.","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",146,78,53.424657534
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",146,37,25.342465753
+"Gastrointestinal","Shigella spp.","Ceftazidime","PER","Peru","Region of the Americas",37,1,2.702702703
+"Gastrointestinal","Shigella spp.","Ceftriaxone","PER","Peru","Region of the Americas",70,3,4.285714286
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","PER","Peru","Region of the Americas",101,2,1.98019802
+"Gastrointestinal","Shigella spp.","Azithromycin","PHL","Philippines","Western Pacific Region",18,0,0
+"Gastrointestinal","Shigella spp.","Cefotaxime","PHL","Philippines","Western Pacific Region",19,0,0
+"Gastrointestinal","Shigella spp.","Ceftriaxone","PHL","Philippines","Western Pacific Region",19,0,0
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","PHL","Philippines","Western Pacific Region",19,0,0
+"Gastrointestinal","Shigella spp.","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",13,8,61.538461538
+"Gastrointestinal","Shigella spp.","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",37,11,29.72972973
+"Gastrointestinal","Shigella spp.","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",44,21,47.727272727
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",31,12,38.709677419
+"Gastrointestinal","Shigella spp.","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",20,9,45
+"Gastrointestinal","Shigella spp.","Cefotaxime","THA","Thailand","South-East Asia Region",13,13,100
+"Gastrointestinal","Shigella spp.","Ceftriaxone","THA","Thailand","South-East Asia Region",20,15,75
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","THA","Thailand","South-East Asia Region",35,19,54.285714286
+"Gastrointestinal","Shigella spp.","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",24,15,62.5
+"Gastrointestinal","Shigella spp.","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",23,2,8.695652174
+"Gastrointestinal","Shigella spp.","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",13,8,61.538461538
+"Gastrointestinal","Shigella spp.","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",11,6,54.545454545
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",12,9,75
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","YEM","Yemen","Eastern Mediterranean Region",12,3,25
+"Gastrointestinal","Shigella spp.","Cefotaxime","ZAF","South Africa","African Region",468,7,1.495726496
+"Gastrointestinal","Shigella spp.","Ceftazidime","ZAF","South Africa","African Region",359,3,0.835654596
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","ZAF","South Africa","African Region",480,2,0.416666667
+"Gastrointestinal","Shigella spp.","Azithromycin","ZMB","Zambia","African Region",87,8,9.195402299
+"Gastrointestinal","Shigella spp.","Cefotaxime","ZMB","Zambia","African Region",73,5,6.849315068
+"Gastrointestinal","Shigella spp.","Ceftriaxone","ZMB","Zambia","African Region",68,4,5.882352941
+"Gastrointestinal","Shigella spp.","Ciprofloxacin","ZMB","Zambia","African Region",101,11,10.891089109

@@ -1,0 +1,710 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+
+Summary values with at least 10 BCIs with AST results
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Urinary tract","Klebsiella pneumoniae","Cefepime",3.599543949,30.769230769,43.874643875,54.633471646,82.681564246,65,337007
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime",5.821474774,30.953658973,48.193548387,58.516689373,89.873417722,62,335308
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime",4.743399951,27.852347281,46.746841167,60.329512894,86.206896552,68,466856
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone",5.928802589,33.436245099,50.018161744,62.116637191,97.391304348,62,333597
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin",5.562626338,30.927835052,42.954419122,57.135250266,87.628865979,73,600025
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole",8.839809224,32.527835361,51.283800955,65.956900199,93.75,66,446962
+"Urinary tract","Klebsiella pneumoniae","Colistin",0.86148876,3.479064039,9.883855981,14.872408293,50,34,30292
+"Urinary tract","Klebsiella pneumoniae","Doripenem",10.15625,14.627855564,18.367346939,32.868975904,48.888888889,7,3015
+"Urinary tract","Klebsiella pneumoniae","Ertapenem",0,6.135670732,13.577783495,21.648556862,80.327868852,54,296360
+"Urinary tract","Klebsiella pneumoniae","Imipenem",0,3.356214483,11.428571429,23.195084485,63.744427935,63,265621
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin",4.991381311,25.996895481,37.230098276,52.95646661,92.571428571,48,207697
+"Urinary tract","Klebsiella pneumoniae","Meropenem",0,2.312599681,9.787928222,22.727272727,61.166007905,69,500453
+
+
+Summary values that consider CTAs with testing coverage above the 75th percentile
+"Specimen","PathogenName","AntibioticName","Min","Q1","Median","Q3","Max","CTAsCount","TotalBCIsWithAST"
+"Urinary tract","Klebsiella pneumoniae","Cefepime",3.599543949,8.416246811,16.944163459,27.201067825,46.987951807,16,264077
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime",7.080610022,12.583911506,24.584178808,46.864832525,69.522091975,16,277123
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime",4.743399951,7.970822281,13.268286867,27.978953884,41.957104558,17,390217
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone",5.928802589,9.76350758,21.573584687,36.018912102,46.944444444,16,259708
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin",5.562626338,8.63046209,19.016818538,35.559894226,56.744604317,18,493879
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole",8.839809224,16.287481041,23.695652174,32.335718933,51.337227175,17,336632
+"Urinary tract","Klebsiella pneumoniae","Colistin",1.030927835,2.421307506,4.545454545,10.243902439,37.254901961,9,10650
+"Urinary tract","Klebsiella pneumoniae","Doripenem",NA,NA,NA,NA,NA,NA,NA
+"Urinary tract","Klebsiella pneumoniae","Ertapenem",0.266187941,1.308390751,2.279003258,11.483642262,20.905739863,14,219217
+"Urinary tract","Klebsiella pneumoniae","Imipenem",0.08760839,2.563742333,4.619706542,10.038935087,36.45320197,16,184219
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin",4.991381311,11.394077136,18.562041465,30.583442116,62.68861454,12,186180
+"Urinary tract","Klebsiella pneumoniae","Meropenem",0.116026106,0.352587369,1.180857676,2.611611082,32.720588235,17,398755
+
+
+Data for boxplots
+"Specimen","PathogenName","AntibioticName","Iso3","CountryTerritoryArea","WHORegionName","InterpretableAST","Resistant","ResistancePercentage"
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ARE","United Arab Emirates","Eastern Mediterranean Region",10911,1991,18.247639996
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ARE","United Arab Emirates","Eastern Mediterranean Region",4230,998,23.593380615
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","ARE","United Arab Emirates","Eastern Mediterranean Region",10220,2413,23.610567515
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","ARE","United Arab Emirates","Eastern Mediterranean Region",8624,2304,26.716141002
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",11953,2686,22.471346106
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ARE","United Arab Emirates","Eastern Mediterranean Region",11904,2650,22.261424731
+"Urinary tract","Klebsiella pneumoniae","Colistin","ARE","United Arab Emirates","Eastern Mediterranean Region",114,16,14.035087719
+"Urinary tract","Klebsiella pneumoniae","Doripenem","ARE","United Arab Emirates","Eastern Mediterranean Region",45,22,48.888888889
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","ARE","United Arab Emirates","Eastern Mediterranean Region",10220,324,3.170254403
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ARE","United Arab Emirates","Eastern Mediterranean Region",10156,319,3.141000394
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","ARE","United Arab Emirates","Eastern Mediterranean Region",1355,372,27.453874539
+"Urinary tract","Klebsiella pneumoniae","Meropenem","ARE","United Arab Emirates","Eastern Mediterranean Region",11334,296,2.611611082
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ARG","Argentina","Region of the Americas",5265,2310,43.874643875
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ARG","Argentina","Region of the Americas",2569,1512,58.855585831
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","ARG","Argentina","Region of the Americas",5612,2614,46.5787598
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ARG","Argentina","Region of the Americas",6561,3035,46.258192349
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ARG","Argentina","Region of the Americas",6186,2822,45.619139994
+"Urinary tract","Klebsiella pneumoniae","Colistin","ARG","Argentina","Region of the Americas",923,96,10.400866739
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ARG","Argentina","Region of the Americas",4382,1461,33.34094021
+"Urinary tract","Klebsiella pneumoniae","Meropenem","ARG","Argentina","Region of the Americas",4433,1460,32.934807128
+"Urinary tract","Klebsiella pneumoniae","Cefepime","AUS","Australia","Western Pacific Region",16090,898,5.581106277
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","AUS","Australia","Western Pacific Region",1622,154,9.494451295
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","AUS","Australia","Western Pacific Region",15080,1202,7.970822281
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","AUS","Australia","Western Pacific Region",18167,1357,7.469587714
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","AUS","Australia","Western Pacific Region",15773,1269,8.045394028
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","AUS","Australia","Western Pacific Region",15509,2061,13.289057966
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","AUS","Australia","Western Pacific Region",1161,80,6.890611542
+"Urinary tract","Klebsiella pneumoniae","Meropenem","AUS","Australia","Western Pacific Region",16386,45,0.27462468
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","BDI","Burundi","African Region",180,123,68.333333333
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BDI","Burundi","African Region",153,105,68.62745098
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","BDI","Burundi","African Region",230,133,57.826086957
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","BDI","Burundi","African Region",90,75,83.333333333
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BDI","Burundi","African Region",71,0,0
+"Urinary tract","Klebsiella pneumoniae","Cefepime","BEL","Belgium","European Region",18626,1567,8.412971116
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","BEL","Belgium","European Region",16008,1429,8.926786607
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","BEL","Belgium","European Region",18607,1774,9.534046327
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BEL","Belgium","European Region",4541,440,9.689495706
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","BEL","Belgium","European Region",19136,2978,15.56229097
+"Urinary tract","Klebsiella pneumoniae","Colistin","BEL","Belgium","European Region",1815,34,1.873278237
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","BEL","Belgium","European Region",15441,189,1.224013989
+"Urinary tract","Klebsiella pneumoniae","Imipenem","BEL","Belgium","European Region",1359,6,0.441501104
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","BEL","Belgium","European Region",3661,512,13.985249932
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BEL","Belgium","European Region",19286,68,0.352587369
+"Urinary tract","Klebsiella pneumoniae","Cefepime","BFA","Burkina Faso","African Region",260,140,53.846153846
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","BFA","Burkina Faso","African Region",64,33,51.5625
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","BFA","Burkina Faso","African Region",201,110,54.726368159
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BFA","Burkina Faso","African Region",389,199,51.156812339
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","BFA","Burkina Faso","African Region",389,154,39.588688946
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","BFA","Burkina Faso","African Region",317,182,57.413249211
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","BFA","Burkina Faso","African Region",34,3,8.823529412
+"Urinary tract","Klebsiella pneumoniae","Imipenem","BFA","Burkina Faso","African Region",378,10,2.645502646
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","BFA","Burkina Faso","African Region",77,24,31.168831169
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BFA","Burkina Faso","African Region",31,1,3.225806452
+"Urinary tract","Klebsiella pneumoniae","Cefepime","BHR","Bahrain","Eastern Mediterranean Region",484,210,43.388429752
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","BHR","Bahrain","Eastern Mediterranean Region",221,64,28.959276018
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","BHR","Bahrain","Eastern Mediterranean Region",996,404,40.562248996
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BHR","Bahrain","Eastern Mediterranean Region",2164,751,34.704251386
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","BHR","Bahrain","Eastern Mediterranean Region",2159,518,23.992589162
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","BHR","Bahrain","Eastern Mediterranean Region",1334,405,30.35982009
+"Urinary tract","Klebsiella pneumoniae","Colistin","BHR","Bahrain","Eastern Mediterranean Region",51,19,37.254901961
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","BHR","Bahrain","Eastern Mediterranean Region",938,116,12.36673774
+"Urinary tract","Klebsiella pneumoniae","Imipenem","BHR","Bahrain","Eastern Mediterranean Region",1297,111,8.558211257
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","BHR","Bahrain","Eastern Mediterranean Region",994,230,23.138832998
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BHR","Bahrain","Eastern Mediterranean Region",1494,110,7.362784471
+"Urinary tract","Klebsiella pneumoniae","Cefepime","BRA","Brazil","Region of the Americas",2027,1136,56.043413912
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","BRA","Brazil","Region of the Americas",299,211,70.568561873
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","BRA","Brazil","Region of the Americas",919,564,61.371055495
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BRA","Brazil","Region of the Americas",1898,932,49.104320337
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","BRA","Brazil","Region of the Americas",1874,967,51.600853789
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","BRA","Brazil","Region of the Americas",1686,757,44.899169632
+"Urinary tract","Klebsiella pneumoniae","Colistin","BRA","Brazil","Region of the Americas",29,2,6.896551724
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","BRA","Brazil","Region of the Americas",1556,446,28.663239075
+"Urinary tract","Klebsiella pneumoniae","Imipenem","BRA","Brazil","Region of the Americas",451,250,55.432372506
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","BRA","Brazil","Region of the Americas",234,104,44.444444444
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BRA","Brazil","Region of the Americas",1984,620,31.25
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","BTN","Bhutan","South-East Asia Region",360,169,46.944444444
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","BTN","Bhutan","South-East Asia Region",472,186,39.406779661
+"Urinary tract","Klebsiella pneumoniae","Meropenem","BTN","Bhutan","South-East Asia Region",46,20,43.47826087
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","CAN","Canada","Region of the Americas",16212,769,4.743399951
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","CAN","Canada","Region of the Americas",23597,1737,7.361105225
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","CAN","Canada","Region of the Americas",86129,7159,8.311950679
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","CAN","Canada","Region of the Americas",91416,8081,8.839809224
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","CAN","Canada","Region of the Americas",16154,43,0.266187941
+"Urinary tract","Klebsiella pneumoniae","Imipenem","CAN","Canada","Region of the Americas",467,0,0
+"Urinary tract","Klebsiella pneumoniae","Meropenem","CAN","Canada","Region of the Americas",16155,33,0.204271123
+"Urinary tract","Klebsiella pneumoniae","Cefepime","CHE","Switzerland","European Region",18419,663,3.599543949
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","CHE","Switzerland","European Region",19303,1176,6.092317256
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","CHE","Switzerland","European Region",23175,1374,5.928802589
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","CHE","Switzerland","European Region",25404,1870,7.361045505
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","CHE","Switzerland","European Region",25324,2652,10.472279261
+"Urinary tract","Klebsiella pneumoniae","Colistin","CHE","Switzerland","European Region",48,11,22.916666667
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","CHE","Switzerland","European Region",16864,115,0.681925996
+"Urinary tract","Klebsiella pneumoniae","Imipenem","CHE","Switzerland","European Region",16305,46,0.282122048
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","CHE","Switzerland","European Region",6003,539,8.978843911
+"Urinary tract","Klebsiella pneumoniae","Meropenem","CHE","Switzerland","European Region",17304,58,0.335182617
+"Urinary tract","Klebsiella pneumoniae","Cefepime","CIV","Côte d’Ivoire","African Region",41,23,56.097560976
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","CIV","Côte d’Ivoire","African Region",44,24,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","CIV","Côte d’Ivoire","African Region",14,9,64.285714286
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","CIV","Côte d’Ivoire","African Region",21,12,57.142857143
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","CIV","Côte d’Ivoire","African Region",26,11,42.307692308
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","CIV","Côte d’Ivoire","African Region",32,2,6.25
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","CIV","Côte d’Ivoire","African Region",25,8,32
+"Urinary tract","Klebsiella pneumoniae","Meropenem","CIV","Côte d’Ivoire","African Region",35,1,2.857142857
+"Urinary tract","Klebsiella pneumoniae","Cefepime","CMR","Cameroon","African Region",209,127,60.765550239
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","CMR","Cameroon","African Region",203,112,55.172413793
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","CMR","Cameroon","African Region",262,151,57.633587786
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","CMR","Cameroon","African Region",247,149,60.32388664
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","CMR","Cameroon","African Region",277,111,40.072202166
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","CMR","Cameroon","African Region",157,116,73.885350318
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","CMR","Cameroon","African Region",98,16,16.326530612
+"Urinary tract","Klebsiella pneumoniae","Imipenem","CMR","Cameroon","African Region",144,15,10.416666667
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","CMR","Cameroon","African Region",225,70,31.111111111
+"Urinary tract","Klebsiella pneumoniae","Meropenem","CMR","Cameroon","African Region",96,10,10.416666667
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","CPV","Cabo Verde","African Region",40,17,42.5
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","CPV","Cabo Verde","African Region",39,15,38.461538462
+"Urinary tract","Klebsiella pneumoniae","Imipenem","CPV","Cabo Verde","African Region",20,0,0
+"Urinary tract","Klebsiella pneumoniae","Cefepime","DEU","Germany","European Region",47571,3963,8.330705682
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","DEU","Germany","European Region",117016,10822,9.248307924
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","DEU","Germany","European Region",118712,11434,9.631713727
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","DEU","Germany","European Region",62647,6132,9.788178205
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","DEU","Germany","European Region",130023,12464,9.585996324
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","DEU","Germany","European Region",129806,13272,10.224488853
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","DEU","Germany","European Region",81324,642,0.789434853
+"Urinary tract","Klebsiella pneumoniae","Imipenem","DEU","Germany","European Region",29418,294,0.99938813
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","DEU","Germany","European Region",37565,3230,8.598429389
+"Urinary tract","Klebsiella pneumoniae","Meropenem","DEU","Germany","European Region",122598,465,0.379288406
+"Urinary tract","Klebsiella pneumoniae","Cefepime","DZA","Algeria","African Region",23,11,47.826086957
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","DZA","Algeria","African Region",455,191,41.978021978
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","DZA","Algeria","African Region",44,24,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","DZA","Algeria","African Region",395,135,34.17721519
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","DZA","Algeria","African Region",433,208,48.036951501
+"Urinary tract","Klebsiella pneumoniae","Colistin","DZA","Algeria","African Region",325,3,0.923076923
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","DZA","Algeria","African Region",397,55,13.853904282
+"Urinary tract","Klebsiella pneumoniae","Imipenem","DZA","Algeria","African Region",412,56,13.59223301
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","DZA","Algeria","African Region",19,6,31.578947368
+"Urinary tract","Klebsiella pneumoniae","Meropenem","DZA","Algeria","African Region",33,4,12.121212121
+"Urinary tract","Klebsiella pneumoniae","Cefepime","EGY","Egypt","Eastern Mediterranean Region",441,324,73.469387755
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","EGY","Egypt","Eastern Mediterranean Region",406,337,83.004926108
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","EGY","Egypt","Eastern Mediterranean Region",496,395,79.637096774
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","EGY","Egypt","Eastern Mediterranean Region",362,305,84.254143646
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","EGY","Egypt","Eastern Mediterranean Region",515,375,72.815533981
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","EGY","Egypt","Eastern Mediterranean Region",224,173,77.232142857
+"Urinary tract","Klebsiella pneumoniae","Colistin","EGY","Egypt","Eastern Mediterranean Region",33,5,15.151515152
+"Urinary tract","Klebsiella pneumoniae","Doripenem","EGY","Egypt","Eastern Mediterranean Region",32,15,46.875
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","EGY","Egypt","Eastern Mediterranean Region",169,75,44.378698225
+"Urinary tract","Klebsiella pneumoniae","Imipenem","EGY","Egypt","Eastern Mediterranean Region",329,153,46.504559271
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","EGY","Egypt","Eastern Mediterranean Region",433,262,60.508083141
+"Urinary tract","Klebsiella pneumoniae","Meropenem","EGY","Egypt","Eastern Mediterranean Region",462,219,47.402597403
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ETH","Ethiopia","African Region",179,148,82.681564246
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ETH","Ethiopia","African Region",79,71,89.873417722
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","ETH","Ethiopia","African Region",255,209,81.960784314
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","ETH","Ethiopia","African Region",266,231,86.842105263
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ETH","Ethiopia","African Region",303,224,73.927392739
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ETH","Ethiopia","African Region",312,246,78.846153846
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","ETH","Ethiopia","African Region",99,55,55.555555556
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ETH","Ethiopia","African Region",71,18,25.352112676
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","ETH","Ethiopia","African Region",21,9,42.857142857
+"Urinary tract","Klebsiella pneumoniae","Meropenem","ETH","Ethiopia","African Region",327,145,44.342507645
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","FIN","Finland","European Region",4397,758,17.239026609
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","FIN","Finland","European Region",4449,794,17.846707125
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","FIN","Finland","European Region",13357,743,5.562626338
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","FIN","Finland","European Region",8571,1396,16.287481041
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","FIN","Finland","European Region",3443,64,1.858844031
+"Urinary tract","Klebsiella pneumoniae","Imipenem","FIN","Finland","European Region",21,5,23.80952381
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","FIN","Finland","European Region",223,59,26.457399103
+"Urinary tract","Klebsiella pneumoniae","Meropenem","FIN","Finland","European Region",4191,11,0.262467192
+"Urinary tract","Klebsiella pneumoniae","Cefepime","GAB","Gabon","African Region",87,34,39.08045977
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","GAB","Gabon","African Region",67,38,56.71641791
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","GAB","Gabon","African Region",70,39,55.714285714
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","GAB","Gabon","African Region",17,8,47.058823529
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","GAB","Gabon","African Region",97,30,30.927835052
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","GAB","Gabon","African Region",71,47,66.197183099
+"Urinary tract","Klebsiella pneumoniae","Imipenem","GAB","Gabon","African Region",83,8,9.638554217
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","GAB","Gabon","African Region",49,13,26.530612245
+"Urinary tract","Klebsiella pneumoniae","Meropenem","GAB","Gabon","African Region",19,10,52.631578947
+"Urinary tract","Klebsiella pneumoniae","Cefepime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",15140,2368,15.640686922
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",40347,5118,12.684957989
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",50323,6677,13.268286867
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",11641,1518,13.040116828
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",82196,12311,14.977614482
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",16571,4179,25.218755657
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",62247,972,1.561521037
+"Urinary tract","Klebsiella pneumoniae","Imipenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",5188,40,0.771010023
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",8321,1026,12.330248768
+"Urinary tract","Klebsiella pneumoniae","Meropenem","GBR","United Kingdom of Great Britain and Northern Ireland","European Region",56461,413,0.731478366
+"Urinary tract","Klebsiella pneumoniae","Cefepime","GIN","Guinea","African Region",11,6,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","GIN","Guinea","African Region",72,38,52.777777778
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","GIN","Guinea","African Region",80,47,58.75
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","GIN","Guinea","African Region",82,52,63.414634146
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","GIN","Guinea","African Region",77,42,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","GIN","Guinea","African Region",75,5,6.666666667
+"Urinary tract","Klebsiella pneumoniae","Imipenem","GIN","Guinea","African Region",81,1,1.234567901
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","GIN","Guinea","African Region",29,4,13.793103448
+"Urinary tract","Klebsiella pneumoniae","Cefepime","HKG","China, Hong Kong SAR","Western Pacific Region",1984,167,8.41733871
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","HKG","China, Hong Kong SAR","Western Pacific Region",4336,724,16.697416974
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","HKG","China, Hong Kong SAR","Western Pacific Region",4087,287,7.022265721
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","HKG","China, Hong Kong SAR","Western Pacific Region",3404,556,16.333725029
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",1448,341,23.549723757
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","HKG","China, Hong Kong SAR","Western Pacific Region",6873,1627,23.672341045
+"Urinary tract","Klebsiella pneumoniae","Colistin","HKG","China, Hong Kong SAR","Western Pacific Region",34,1,2.941176471
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","HKG","China, Hong Kong SAR","Western Pacific Region",4228,84,1.986754967
+"Urinary tract","Klebsiella pneumoniae","Imipenem","HKG","China, Hong Kong SAR","Western Pacific Region",1232,44,3.571428571
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","HKG","China, Hong Kong SAR","Western Pacific Region",5443,664,12.199154878
+"Urinary tract","Klebsiella pneumoniae","Meropenem","HKG","China, Hong Kong SAR","Western Pacific Region",4827,57,1.180857676
+"Urinary tract","Klebsiella pneumoniae","Cefepime","IDN","Indonesia","Western Pacific Region",2802,1389,49.571734475
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","IDN","Indonesia","Western Pacific Region",1566,1004,64.11238825
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","IDN","Indonesia","Western Pacific Region",2792,1712,61.318051576
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","IDN","Indonesia","Western Pacific Region",2752,1820,66.13372093
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","IDN","Indonesia","Western Pacific Region",2691,1824,67.781493868
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","IDN","Indonesia","Western Pacific Region",2624,1402,53.429878049
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","IDN","Indonesia","Western Pacific Region",1720,316,18.372093023
+"Urinary tract","Klebsiella pneumoniae","Imipenem","IDN","Indonesia","Western Pacific Region",1103,219,19.85494107
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","IDN","Indonesia","Western Pacific Region",1393,887,63.675520459
+"Urinary tract","Klebsiella pneumoniae","Meropenem","IDN","Indonesia","Western Pacific Region",2955,496,16.785109983
+"Urinary tract","Klebsiella pneumoniae","Cefepime","IND","India","South-East Asia Region",17613,10441,59.280077216
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","IND","India","South-East Asia Region",17377,11835,68.107268228
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","IND","India","South-East Asia Region",7724,5072,65.665458312
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","IND","India","South-East Asia Region",20688,13814,66.773008507
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","IND","India","South-East Asia Region",27131,16734,61.678522723
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","IND","India","South-East Asia Region",22229,11388,51.230374736
+"Urinary tract","Klebsiella pneumoniae","Colistin","IND","India","South-East Asia Region",14858,128,0.86148876
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","IND","India","South-East Asia Region",17003,7609,44.750926307
+"Urinary tract","Klebsiella pneumoniae","Imipenem","IND","India","South-East Asia Region",22370,8934,39.937416182
+"Urinary tract","Klebsiella pneumoniae","Meropenem","IND","India","South-East Asia Region",21757,8511,39.118444639
+"Urinary tract","Klebsiella pneumoniae","Cefepime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1327,913,68.801808591
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1119,784,70.062555853
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1506,1117,74.16998672
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",954,655,68.658280922
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1698,1233,72.614840989
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1809,1207,66.721945826
+"Urinary tract","Klebsiella pneumoniae","Colistin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",209,24,11.483253589
+"Urinary tract","Klebsiella pneumoniae","Imipenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1346,858,63.744427935
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",177,111,62.711864407
+"Urinary tract","Klebsiella pneumoniae","Meropenem","IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",1012,619,61.166007905
+"Urinary tract","Klebsiella pneumoniae","Cefepime","IRQ","Iraq","Eastern Mediterranean Region",1661,813,48.946417821
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","IRQ","Iraq","Eastern Mediterranean Region",740,522,70.540540541
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","IRQ","Iraq","Eastern Mediterranean Region",1718,1081,62.922002328
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","IRQ","Iraq","Eastern Mediterranean Region",1009,684,67.789890981
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","IRQ","Iraq","Eastern Mediterranean Region",1649,932,56.519102486
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","IRQ","Iraq","Eastern Mediterranean Region",1665,1197,71.891891892
+"Urinary tract","Klebsiella pneumoniae","Colistin","IRQ","Iraq","Eastern Mediterranean Region",240,19,7.916666667
+"Urinary tract","Klebsiella pneumoniae","Doripenem","IRQ","Iraq","Eastern Mediterranean Region",49,9,18.367346939
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","IRQ","Iraq","Eastern Mediterranean Region",443,97,21.896162528
+"Urinary tract","Klebsiella pneumoniae","Imipenem","IRQ","Iraq","Eastern Mediterranean Region",1665,491,29.489489489
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","IRQ","Iraq","Eastern Mediterranean Region",937,401,42.796157951
+"Urinary tract","Klebsiella pneumoniae","Meropenem","IRQ","Iraq","Eastern Mediterranean Region",1357,366,26.971260133
+"Urinary tract","Klebsiella pneumoniae","Cefepime","JOR","Jordan","Eastern Mediterranean Region",1800,620,34.444444444
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","JOR","Jordan","Eastern Mediterranean Region",1180,520,44.06779661
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","JOR","Jordan","Eastern Mediterranean Region",2735,967,35.356489945
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","JOR","Jordan","Eastern Mediterranean Region",3678,1688,45.894507885
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","JOR","Jordan","Eastern Mediterranean Region",3570,1441,40.364145658
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","JOR","Jordan","Eastern Mediterranean Region",3253,1670,51.337227175
+"Urinary tract","Klebsiella pneumoniae","Colistin","JOR","Jordan","Eastern Mediterranean Region",167,22,13.173652695
+"Urinary tract","Klebsiella pneumoniae","Doripenem","JOR","Jordan","Eastern Mediterranean Region",46,8,17.391304348
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","JOR","Jordan","Eastern Mediterranean Region",2109,260,12.328117591
+"Urinary tract","Klebsiella pneumoniae","Imipenem","JOR","Jordan","Eastern Mediterranean Region",3184,316,9.924623116
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","JOR","Jordan","Eastern Mediterranean Region",1183,395,33.389687236
+"Urinary tract","Klebsiella pneumoniae","Meropenem","JOR","Jordan","Eastern Mediterranean Region",2452,240,9.787928222
+"Urinary tract","Klebsiella pneumoniae","Cefepime","JPN","Japan","Western Pacific Region",115976,10047,8.662999241
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","JPN","Japan","Western Pacific Region",74865,9194,12.280772056
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","JPN","Japan","Western Pacific Region",117620,10849,9.223771467
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","JPN","Japan","Western Pacific Region",95294,13650,14.324091758
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","JPN","Japan","Western Pacific Region",64234,4610,7.176884516
+"Urinary tract","Klebsiella pneumoniae","Imipenem","JPN","Japan","Western Pacific Region",100447,88,0.08760839
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","JPN","Japan","Western Pacific Region",120668,6023,4.991381311
+"Urinary tract","Klebsiella pneumoniae","Meropenem","JPN","Japan","Western Pacific Region",124110,144,0.116026106
+"Urinary tract","Klebsiella pneumoniae","Cefepime","KEN","Kenya","African Region",414,205,49.516908213
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","KEN","Kenya","African Region",396,293,73.98989899
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","KEN","Kenya","African Region",397,254,63.979848866
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","KEN","Kenya","African Region",409,309,75.550122249
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","KEN","Kenya","African Region",413,263,63.680387409
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","KEN","Kenya","African Region",395,269,68.101265823
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","KEN","Kenya","African Region",28,22,78.571428571
+"Urinary tract","Klebsiella pneumoniae","Meropenem","KEN","Kenya","African Region",415,167,40.240963855
+"Urinary tract","Klebsiella pneumoniae","Cefepime","KOR","Republic of Korea","Western Pacific Region",7152,2399,33.543064877
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","KOR","Republic of Korea","Western Pacific Region",5343,2058,38.517686693
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","KOR","Republic of Korea","Western Pacific Region",7196,2467,34.282934964
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","KOR","Republic of Korea","Western Pacific Region",7196,3091,42.954419122
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","KOR","Republic of Korea","Western Pacific Region",7196,2327,32.337409672
+"Urinary tract","Klebsiella pneumoniae","Colistin","KOR","Republic of Korea","Western Pacific Region",373,7,1.876675603
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","KOR","Republic of Korea","Western Pacific Region",7196,703,9.769316287
+"Urinary tract","Klebsiella pneumoniae","Imipenem","KOR","Republic of Korea","Western Pacific Region",7195,647,8.992355803
+"Urinary tract","Klebsiella pneumoniae","Meropenem","KOR","Republic of Korea","Western Pacific Region",7196,653,9.074485825
+"Urinary tract","Klebsiella pneumoniae","Cefepime","KWT","Kuwait","Eastern Mediterranean Region",1062,428,40.301318267
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","KWT","Kuwait","Eastern Mediterranean Region",1477,702,47.528774543
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","KWT","Kuwait","Eastern Mediterranean Region",2238,939,41.957104558
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","KWT","Kuwait","Eastern Mediterranean Region",2876,1187,41.272600834
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","KWT","Kuwait","Eastern Mediterranean Region",3139,1122,35.743867474
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","KWT","Kuwait","Eastern Mediterranean Region",3108,1080,34.749034749
+"Urinary tract","Klebsiella pneumoniae","Colistin","KWT","Kuwait","Eastern Mediterranean Region",826,20,2.421307506
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","KWT","Kuwait","Eastern Mediterranean Region",1630,144,8.834355828
+"Urinary tract","Klebsiella pneumoniae","Imipenem","KWT","Kuwait","Eastern Mediterranean Region",2685,271,10.09310987
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","KWT","Kuwait","Eastern Mediterranean Region",585,144,24.615384615
+"Urinary tract","Klebsiella pneumoniae","Meropenem","KWT","Kuwait","Eastern Mediterranean Region",2985,262,8.77721943
+"Urinary tract","Klebsiella pneumoniae","Cefepime","LAO","Lao People's Democratic Republic","Western Pacific Region",38,14,36.842105263
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","LAO","Lao People's Democratic Republic","Western Pacific Region",38,10,26.315789474
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","LAO","Lao People's Democratic Republic","Western Pacific Region",87,41,47.126436782
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LAO","Lao People's Democratic Republic","Western Pacific Region",86,38,44.186046512
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","LAO","Lao People's Democratic Republic","Western Pacific Region",87,47,54.022988506
+"Urinary tract","Klebsiella pneumoniae","Imipenem","LAO","Lao People's Democratic Republic","Western Pacific Region",38,0,0
+"Urinary tract","Klebsiella pneumoniae","Meropenem","LAO","Lao People's Democratic Republic","Western Pacific Region",87,0,0
+"Urinary tract","Klebsiella pneumoniae","Cefepime","LBN","Lebanon","Eastern Mediterranean Region",440,162,36.818181818
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","LBN","Lebanon","Eastern Mediterranean Region",348,164,47.126436782
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","LBN","Lebanon","Eastern Mediterranean Region",442,201,45.475113122
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","LBN","Lebanon","Eastern Mediterranean Region",232,111,47.844827586
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LBN","Lebanon","Eastern Mediterranean Region",494,183,37.044534413
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","LBN","Lebanon","Eastern Mediterranean Region",499,233,46.693386774
+"Urinary tract","Klebsiella pneumoniae","Colistin","LBN","Lebanon","Eastern Mediterranean Region",148,16,10.810810811
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","LBN","Lebanon","Eastern Mediterranean Region",421,56,13.301662708
+"Urinary tract","Klebsiella pneumoniae","Imipenem","LBN","Lebanon","Eastern Mediterranean Region",497,37,7.444668008
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","LBN","Lebanon","Eastern Mediterranean Region",281,108,38.434163701
+"Urinary tract","Klebsiella pneumoniae","Meropenem","LBN","Lebanon","Eastern Mediterranean Region",341,33,9.677419355
+"Urinary tract","Klebsiella pneumoniae","Cefepime","LBY","Libya","Eastern Mediterranean Region",63,16,25.396825397
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","LBY","Libya","Eastern Mediterranean Region",71,33,46.478873239
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","LBY","Libya","Eastern Mediterranean Region",65,26,40
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","LBY","Libya","Eastern Mediterranean Region",98,41,41.836734694
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LBY","Libya","Eastern Mediterranean Region",88,32,36.363636364
+"Urinary tract","Klebsiella pneumoniae","Imipenem","LBY","Libya","Eastern Mediterranean Region",150,14,9.333333333
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","LBY","Libya","Eastern Mediterranean Region",58,10,17.24137931
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","LKA","Sri Lanka","South-East Asia Region",889,485,54.55568054
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","LKA","Sri Lanka","South-East Asia Region",517,243,47.001934236
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LKA","Sri Lanka","South-East Asia Region",794,414,52.141057935
+"Urinary tract","Klebsiella pneumoniae","Imipenem","LKA","Sri Lanka","South-East Asia Region",113,52,46.017699115
+"Urinary tract","Klebsiella pneumoniae","Meropenem","LKA","Sri Lanka","South-East Asia Region",640,139,21.71875
+"Urinary tract","Klebsiella pneumoniae","Cefepime","LTU","Lithuania","European Region",42,20,47.619047619
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LTU","Lithuania","European Region",74,51,68.918918919
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","LTU","Lithuania","European Region",75,48,64
+"Urinary tract","Klebsiella pneumoniae","Meropenem","LTU","Lithuania","European Region",42,3,7.142857143
+"Urinary tract","Klebsiella pneumoniae","Cefepime","LVA","Latvia","European Region",52,16,30.769230769
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","LVA","Latvia","European Region",521,256,49.136276392
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","LVA","Latvia","European Region",523,264,50.478011472
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","LVA","Latvia","European Region",523,244,46.653919694
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","LVA","Latvia","European Region",466,304,65.236051502
+"Urinary tract","Klebsiella pneumoniae","Colistin","LVA","Latvia","European Region",40,3,7.5
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","LVA","Latvia","European Region",512,94,18.359375
+"Urinary tract","Klebsiella pneumoniae","Imipenem","LVA","Latvia","European Region",479,48,10.020876827
+"Urinary tract","Klebsiella pneumoniae","Meropenem","LVA","Latvia","European Region",519,59,11.368015414
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MAR","Morocco","Eastern Mediterranean Region",1446,790,54.633471646
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MAR","Morocco","Eastern Mediterranean Region",681,295,43.318649046
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MAR","Morocco","Eastern Mediterranean Region",1683,918,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MAR","Morocco","Eastern Mediterranean Region",1886,992,52.598091198
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MAR","Morocco","Eastern Mediterranean Region",1878,1073,57.135250266
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MAR","Morocco","Eastern Mediterranean Region",1787,963,53.889199776
+"Urinary tract","Klebsiella pneumoniae","Colistin","MAR","Morocco","Eastern Mediterranean Region",1249,66,5.284227382
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MAR","Morocco","Eastern Mediterranean Region",1852,525,28.347732181
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MAR","Morocco","Eastern Mediterranean Region",1813,446,24.600110314
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","MAR","Morocco","Eastern Mediterranean Region",1790,1013,56.592178771
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MAR","Morocco","Eastern Mediterranean Region",1278,348,27.230046948
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MDA","Republic of Moldova","European Region",830,390,46.987951807
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MDA","Republic of Moldova","European Region",854,452,52.927400468
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MDA","Republic of Moldova","European Region",867,427,49.250288351
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MDA","Republic of Moldova","European Region",717,446,62.20362622
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MDA","Republic of Moldova","European Region",858,509,59.324009324
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MDA","Republic of Moldova","European Region",631,236,37.400950872
+"Urinary tract","Klebsiella pneumoniae","Doripenem","MDA","Republic of Moldova","European Region",128,13,10.15625
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MDA","Republic of Moldova","European Region",845,312,36.923076923
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MDA","Republic of Moldova","European Region",850,225,26.470588235
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","MDA","Republic of Moldova","European Region",729,457,62.68861454
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MDA","Republic of Moldova","European Region",864,258,29.861111111
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MDG","Madagascar","African Region",31,13,41.935483871
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MDG","Madagascar","African Region",12,4,33.333333333
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MDG","Madagascar","African Region",18,7,38.888888889
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MDG","Madagascar","African Region",115,112,97.391304348
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MDG","Madagascar","African Region",33,12,36.363636364
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MDG","Madagascar","African Region",33,19,57.575757576
+"Urinary tract","Klebsiella pneumoniae","Colistin","MDG","Madagascar","African Region",21,2,9.523809524
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MDG","Madagascar","African Region",41,20,48.780487805
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MDG","Madagascar","African Region",31,0,0
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","MDG","Madagascar","African Region",26,12,46.153846154
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MDV","Maldives","South-East Asia Region",319,120,37.617554859
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MDV","Maldives","South-East Asia Region",202,29,14.356435644
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MDV","Maldives","South-East Asia Region",491,182,37.067209776
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MDV","Maldives","South-East Asia Region",792,262,33.080808081
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MDV","Maldives","South-East Asia Region",969,288,29.721362229
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MDV","Maldives","South-East Asia Region",920,218,23.695652174
+"Urinary tract","Klebsiella pneumoniae","Colistin","MDV","Maldives","South-East Asia Region",205,21,10.243902439
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MDV","Maldives","South-East Asia Region",347,72,20.749279539
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MDV","Maldives","South-East Asia Region",203,74,36.45320197
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","MDV","Maldives","South-East Asia Region",138,67,48.550724638
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MDV","Maldives","South-East Asia Region",272,89,32.720588235
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MLI","Mali","African Region",22,13,59.090909091
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MLI","Mali","African Region",40,23,57.5
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MLI","Mali","African Region",32,16,50
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MLI","Mali","African Region",12,7,58.333333333
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MLI","Mali","African Region",49,30,61.224489796
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MLI","Mali","African Region",48,29,60.416666667
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MLI","Mali","African Region",42,9,21.428571429
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MLT","Malta","European Region",1252,171,13.658146965
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MLT","Malta","European Region",1087,278,25.574977001
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MLT","Malta","European Region",1254,306,24.401913876
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MLT","Malta","European Region",33,9,27.272727273
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MLT","Malta","European Region",1254,439,35.007974482
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MLT","Malta","European Region",1254,349,27.830940989
+"Urinary tract","Klebsiella pneumoniae","Colistin","MLT","Malta","European Region",388,4,1.030927835
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MLT","Malta","European Region",1254,162,12.918660287
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MLT","Malta","European Region",1254,37,2.950558214
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MLT","Malta","European Region",1254,29,2.312599681
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MMR","Myanmar","South-East Asia Region",220,164,74.545454545
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MMR","Myanmar","South-East Asia Region",201,177,88.059701493
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MMR","Myanmar","South-East Asia Region",217,181,83.410138249
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MMR","Myanmar","South-East Asia Region",151,127,84.105960265
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MMR","Myanmar","South-East Asia Region",194,170,87.628865979
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MMR","Myanmar","South-East Asia Region",184,143,77.717391304
+"Urinary tract","Klebsiella pneumoniae","Colistin","MMR","Myanmar","South-East Asia Region",122,61,50
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MMR","Myanmar","South-East Asia Region",122,77,63.114754098
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MMR","Myanmar","South-East Asia Region",217,114,52.534562212
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","MMR","Myanmar","South-East Asia Region",209,158,75.598086124
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MMR","Myanmar","South-East Asia Region",249,135,54.21686747
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MWI","Malawi","African Region",11,6,54.545454545
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MWI","Malawi","African Region",40,28,70
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MWI","Malawi","African Region",66,42,63.636363636
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MWI","Malawi","African Region",108,87,80.555555556
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MWI","Malawi","African Region",116,75,64.655172414
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MWI","Malawi","African Region",48,45,93.75
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MWI","Malawi","African Region",21,2,9.523809524
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MWI","Malawi","African Region",118,9,7.627118644
+"Urinary tract","Klebsiella pneumoniae","Cefepime","MYS","Malaysia","Western Pacific Region",8366,1987,23.750896486
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","MYS","Malaysia","Western Pacific Region",8342,2528,30.304483337
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","MYS","Malaysia","Western Pacific Region",8645,2375,27.472527473
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","MYS","Malaysia","Western Pacific Region",1343,448,33.358153388
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","MYS","Malaysia","Western Pacific Region",8270,2248,27.182587666
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","MYS","Malaysia","Western Pacific Region",7628,2415,31.659674882
+"Urinary tract","Klebsiella pneumoniae","Colistin","MYS","Malaysia","Western Pacific Region",17,4,23.529411765
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","MYS","Malaysia","Western Pacific Region",8472,561,6.621813031
+"Urinary tract","Klebsiella pneumoniae","Imipenem","MYS","Malaysia","Western Pacific Region",8097,442,5.458811906
+"Urinary tract","Klebsiella pneumoniae","Meropenem","MYS","Malaysia","Western Pacific Region",8018,450,5.612372163
+"Urinary tract","Klebsiella pneumoniae","Cefepime","NAM","Namibia","African Region",114,21,18.421052632
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","NAM","Namibia","African Region",66,32,48.484848485
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","NAM","Namibia","African Region",114,29,25.438596491
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","NAM","Namibia","African Region",155,55,35.483870968
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","NAM","Namibia","African Region",287,66,22.996515679
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","NAM","Namibia","African Region",48,25,52.083333333
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","NAM","Namibia","African Region",110,1,0.909090909
+"Urinary tract","Klebsiella pneumoniae","Imipenem","NAM","Namibia","African Region",147,1,0.680272109
+"Urinary tract","Klebsiella pneumoniae","Meropenem","NAM","Namibia","African Region",147,9,6.12244898
+"Urinary tract","Klebsiella pneumoniae","Cefepime","NER","Niger","African Region",47,21,44.680851064
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","NER","Niger","African Region",21,11,52.380952381
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","NER","Niger","African Region",39,17,43.58974359
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","NER","Niger","African Region",37,20,54.054054054
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","NER","Niger","African Region",31,14,45.161290323
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","NER","Niger","African Region",14,0,0
+"Urinary tract","Klebsiella pneumoniae","Imipenem","NER","Niger","African Region",54,2,3.703703704
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","NER","Niger","African Region",43,16,37.209302326
+"Urinary tract","Klebsiella pneumoniae","Meropenem","NER","Niger","African Region",25,1,4
+"Urinary tract","Klebsiella pneumoniae","Cefepime","NOR","Norway","European Region",773,39,5.045278137
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","NOR","Norway","European Region",773,45,5.821474774
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","NOR","Norway","European Region",773,41,5.304010349
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","NOR","Norway","European Region",773,57,7.373868047
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","NOR","Norway","European Region",773,124,16.041397154
+"Urinary tract","Klebsiella pneumoniae","Meropenem","NOR","Norway","European Region",773,0,0
+"Urinary tract","Klebsiella pneumoniae","Cefepime","NPL","Nepal","South-East Asia Region",1315,764,58.098859316
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","NPL","Nepal","South-East Asia Region",1240,600,48.387096774
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","NPL","Nepal","South-East Asia Region",717,576,80.334728033
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","NPL","Nepal","South-East Asia Region",1878,1031,54.898828541
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","NPL","Nepal","South-East Asia Region",2640,1292,48.939393939
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","NPL","Nepal","South-East Asia Region",2599,1068,41.092727972
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","NPL","Nepal","South-East Asia Region",61,49,80.327868852
+"Urinary tract","Klebsiella pneumoniae","Imipenem","NPL","Nepal","South-East Asia Region",1145,445,38.864628821
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","NPL","Nepal","South-East Asia Region",1033,572,55.372700871
+"Urinary tract","Klebsiella pneumoniae","Meropenem","NPL","Nepal","South-East Asia Region",1978,578,29.221435794
+"Urinary tract","Klebsiella pneumoniae","Cefepime","OMN","Oman","Eastern Mediterranean Region",2181,819,37.551581843
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","OMN","Oman","Eastern Mediterranean Region",864,403,46.643518519
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","OMN","Oman","Eastern Mediterranean Region",2855,1172,41.050788091
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","OMN","Oman","Eastern Mediterranean Region",2695,1077,39.962894249
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","OMN","Oman","Eastern Mediterranean Region",2938,1124,38.257317903
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","OMN","Oman","Eastern Mediterranean Region",3074,994,32.335718933
+"Urinary tract","Klebsiella pneumoniae","Colistin","OMN","Oman","Eastern Mediterranean Region",135,39,28.888888889
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","OMN","Oman","Eastern Mediterranean Region",1899,397,20.905739863
+"Urinary tract","Klebsiella pneumoniae","Imipenem","OMN","Oman","Eastern Mediterranean Region",2107,433,20.5505458
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","OMN","Oman","Eastern Mediterranean Region",175,162,92.571428571
+"Urinary tract","Klebsiella pneumoniae","Meropenem","OMN","Oman","Eastern Mediterranean Region",2810,501,17.829181495
+"Urinary tract","Klebsiella pneumoniae","Cefepime","PAK","Pakistan","Eastern Mediterranean Region",1257,594,47.255369928
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","PAK","Pakistan","Eastern Mediterranean Region",1096,543,49.54379562
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","PAK","Pakistan","Eastern Mediterranean Region",830,365,43.975903614
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","PAK","Pakistan","Eastern Mediterranean Region",4728,2605,55.097292724
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","PAK","Pakistan","Eastern Mediterranean Region",4670,2241,47.987152034
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","PAK","Pakistan","Eastern Mediterranean Region",4653,2284,49.086610789
+"Urinary tract","Klebsiella pneumoniae","Colistin","PAK","Pakistan","Eastern Mediterranean Region",554,73,13.176895307
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","PAK","Pakistan","Eastern Mediterranean Region",4018,642,15.978098556
+"Urinary tract","Klebsiella pneumoniae","Imipenem","PAK","Pakistan","Eastern Mediterranean Region",2775,601,21.657657658
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","PAK","Pakistan","Eastern Mediterranean Region",1521,810,53.25443787
+"Urinary tract","Klebsiella pneumoniae","Meropenem","PAK","Pakistan","Eastern Mediterranean Region",3155,661,20.950871632
+"Urinary tract","Klebsiella pneumoniae","Cefepime","PER","Peru","Region of the Americas",1818,985,54.180418042
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","PER","Peru","Region of the Americas",1356,694,51.179941003
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","PER","Peru","Region of the Americas",1523,873,57.321076822
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","PER","Peru","Region of the Americas",1847,1107,59.935029778
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","PER","Peru","Region of the Americas",1483,779,52.528658125
+"Urinary tract","Klebsiella pneumoniae","Colistin","PER","Peru","Region of the Americas",116,4,3.448275862
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","PER","Peru","Region of the Americas",1790,253,14.134078212
+"Urinary tract","Klebsiella pneumoniae","Imipenem","PER","Peru","Region of the Americas",493,71,14.401622718
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","PER","Peru","Region of the Americas",140,74,52.857142857
+"Urinary tract","Klebsiella pneumoniae","Meropenem","PER","Peru","Region of the Americas",1817,235,12.933406714
+"Urinary tract","Klebsiella pneumoniae","Cefepime","PHL","Philippines","Western Pacific Region",3687,1209,32.7908869
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","PHL","Philippines","Western Pacific Region",1670,917,54.910179641
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","PHL","Philippines","Western Pacific Region",3679,1726,46.914922533
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","PHL","Philippines","Western Pacific Region",3809,1940,50.93200315
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","PHL","Philippines","Western Pacific Region",3770,1956,51.883289125
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","PHL","Philippines","Western Pacific Region",3750,1975,52.666666667
+"Urinary tract","Klebsiella pneumoniae","Colistin","PHL","Philippines","Western Pacific Region",236,9,3.813559322
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","PHL","Philippines","Western Pacific Region",3589,682,19.002507662
+"Urinary tract","Klebsiella pneumoniae","Imipenem","PHL","Philippines","Western Pacific Region",3794,740,19.504480759
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","PHL","Philippines","Western Pacific Region",1957,729,37.250894226
+"Urinary tract","Klebsiella pneumoniae","Meropenem","PHL","Philippines","Western Pacific Region",3775,728,19.284768212
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","PNG","Papua New Guinea","Western Pacific Region",29,25,86.206896552
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","PNG","Papua New Guinea","Western Pacific Region",36,29,80.555555556
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","PNG","Papua New Guinea","Western Pacific Region",34,20,58.823529412
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","PNG","Papua New Guinea","Western Pacific Region",35,29,82.857142857
+"Urinary tract","Klebsiella pneumoniae","Meropenem","PNG","Papua New Guinea","Western Pacific Region",29,1,3.448275862
+"Urinary tract","Klebsiella pneumoniae","Cefepime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",187,61,32.620320856
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1109,771,69.522091975
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1288,825,64.052795031
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1326,879,66.28959276
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1229,546,44.426362897
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1188,708,59.595959596
+"Urinary tract","Klebsiella pneumoniae","Colistin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",278,8,2.877697842
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1267,260,20.520915549
+"Urinary tract","Klebsiella pneumoniae","Imipenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",744,123,16.532258065
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",497,237,47.6861167
+"Urinary tract","Klebsiella pneumoniae","Meropenem","PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",1357,251,18.496683861
+"Urinary tract","Klebsiella pneumoniae","Cefepime","QAT","Qatar","Eastern Mediterranean Region",3226,728,22.566646001
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","QAT","Qatar","Eastern Mediterranean Region",486,158,32.510288066
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","QAT","Qatar","Eastern Mediterranean Region",3231,904,27.978953884
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","QAT","Qatar","Eastern Mediterranean Region",3245,821,25.30046225
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","QAT","Qatar","Eastern Mediterranean Region",1112,631,56.744604317
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","QAT","Qatar","Eastern Mediterranean Region",3247,797,24.545734524
+"Urinary tract","Klebsiella pneumoniae","Colistin","QAT","Qatar","Eastern Mediterranean Region",28,1,3.571428571
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","QAT","Qatar","Eastern Mediterranean Region",3228,83,2.571251549
+"Urinary tract","Klebsiella pneumoniae","Imipenem","QAT","Qatar","Eastern Mediterranean Region",3227,122,3.780601178
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","QAT","Qatar","Eastern Mediterranean Region",718,287,39.972144847
+"Urinary tract","Klebsiella pneumoniae","Meropenem","QAT","Qatar","Eastern Mediterranean Region",3233,58,1.793999381
+"Urinary tract","Klebsiella pneumoniae","Cefepime","SAU","Saudi Arabia","Eastern Mediterranean Region",1963,923,47.01986755
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SAU","Saudi Arabia","Eastern Mediterranean Region",1912,822,42.991631799
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SAU","Saudi Arabia","Eastern Mediterranean Region",2190,979,44.703196347
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","SAU","Saudi Arabia","Eastern Mediterranean Region",2076,699,33.670520231
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",3168,1084,34.217171717
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SAU","Saudi Arabia","Eastern Mediterranean Region",2823,993,35.175345377
+"Urinary tract","Klebsiella pneumoniae","Colistin","SAU","Saudi Arabia","Eastern Mediterranean Region",407,70,17.199017199
+"Urinary tract","Klebsiella pneumoniae","Doripenem","SAU","Saudi Arabia","Eastern Mediterranean Region",59,7,11.86440678
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","SAU","Saudi Arabia","Eastern Mediterranean Region",1958,446,22.77834525
+"Urinary tract","Klebsiella pneumoniae","Imipenem","SAU","Saudi Arabia","Eastern Mediterranean Region",2634,453,17.198177677
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","SAU","Saudi Arabia","Eastern Mediterranean Region",1525,528,34.62295082
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SAU","Saudi Arabia","Eastern Mediterranean Region",2674,526,19.670905011
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SDN","Sudan","Eastern Mediterranean Region",18,8,44.444444444
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SDN","Sudan","Eastern Mediterranean Region",11,8,72.727272727
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","SDN","Sudan","Eastern Mediterranean Region",32,21,65.625
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SDN","Sudan","Eastern Mediterranean Region",29,10,34.482758621
+"Urinary tract","Klebsiella pneumoniae","Imipenem","SDN","Sudan","Eastern Mediterranean Region",35,4,11.428571429
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","SDN","Sudan","Eastern Mediterranean Region",14,7,50
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SDN","Sudan","Eastern Mediterranean Region",13,6,46.153846154
+"Urinary tract","Klebsiella pneumoniae","Cefepime","SGP","Singapore","Western Pacific Region",2702,531,19.652109548
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SGP","Singapore","Western Pacific Region",1275,339,26.588235294
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SGP","Singapore","Western Pacific Region",1445,503,34.809688581
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","SGP","Singapore","Western Pacific Region",1445,455,31.487889273
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SGP","Singapore","Western Pacific Region",2704,1016,37.573964497
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SGP","Singapore","Western Pacific Region",2704,895,33.099112426
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","SGP","Singapore","Western Pacific Region",1445,82,5.674740484
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SGP","Singapore","Western Pacific Region",2703,43,1.590825009
+"Urinary tract","Klebsiella pneumoniae","Cefepime","SLE","Sierra Leone","African Region",25,14,56
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SLE","Sierra Leone","African Region",25,12,48
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SLE","Sierra Leone","African Region",25,15,60
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SLE","Sierra Leone","African Region",25,14,56
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SLE","Sierra Leone","African Region",25,13,52
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SLE","Sierra Leone","African Region",25,4,16
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SWE","Sweden","European Region",4590,325,7.080610022
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SWE","Sweden","European Region",4591,336,7.318666957
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SWE","Sweden","European Region",27829,3045,10.941823278
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SWE","Sweden","European Region",27863,5417,19.441553314
+"Urinary tract","Klebsiella pneumoniae","Imipenem","SWE","Sweden","European Region",3278,46,1.403294692
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SWE","Sweden","European Region",7507,64,0.852537632
+"Urinary tract","Klebsiella pneumoniae","Cefepime","SWZ","Eswatini","African Region",36,17,47.222222222
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","SWZ","Eswatini","African Region",23,7,30.434782609
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SWZ","Eswatini","African Region",42,22,52.380952381
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","SWZ","Eswatini","African Region",24,14,58.333333333
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SWZ","Eswatini","African Region",51,22,43.137254902
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SWZ","Eswatini","African Region",48,31,64.583333333
+"Urinary tract","Klebsiella pneumoniae","Colistin","SWZ","Eswatini","African Region",19,3,15.789473684
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","SWZ","Eswatini","African Region",38,7,18.421052632
+"Urinary tract","Klebsiella pneumoniae","Imipenem","SWZ","Eswatini","African Region",43,5,11.627906977
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","SWZ","Eswatini","African Region",17,4,23.529411765
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SWZ","Eswatini","African Region",41,6,14.634146341
+"Urinary tract","Klebsiella pneumoniae","Cefepime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",12,7,58.333333333
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","SYR","Syrian Arab Republic","Eastern Mediterranean Region",12,8,66.666666667
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","SYR","Syrian Arab Republic","Eastern Mediterranean Region",16,9,56.25
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","SYR","Syrian Arab Republic","Eastern Mediterranean Region",12,4,33.333333333
+"Urinary tract","Klebsiella pneumoniae","Imipenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",16,4,25
+"Urinary tract","Klebsiella pneumoniae","Meropenem","SYR","Syrian Arab Republic","Eastern Mediterranean Region",15,1,6.666666667
+"Urinary tract","Klebsiella pneumoniae","Imipenem","TGO","Togo","African Region",10,2,20
+"Urinary tract","Klebsiella pneumoniae","Cefepime","THA","Thailand","South-East Asia Region",6239,2665,42.715178715
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","THA","Thailand","South-East Asia Region",3883,2108,54.28792171
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","THA","Thailand","South-East Asia Region",7924,3757,47.412922766
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","THA","Thailand","South-East Asia Region",7549,4087,54.139621142
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","THA","Thailand","South-East Asia Region",8874,5095,57.414919991
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","THA","Thailand","South-East Asia Region",7897,4035,51.095352666
+"Urinary tract","Klebsiella pneumoniae","Colistin","THA","Thailand","South-East Asia Region",5390,245,4.545454545
+"Urinary tract","Klebsiella pneumoniae","Doripenem","THA","Thailand","South-East Asia Region",2656,501,18.862951807
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","THA","Thailand","South-East Asia Region",8832,2117,23.969655797
+"Urinary tract","Klebsiella pneumoniae","Imipenem","THA","Thailand","South-East Asia Region",8511,1436,16.872282928
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","THA","Thailand","South-East Asia Region",4097,1881,45.911642665
+"Urinary tract","Klebsiella pneumoniae","Meropenem","THA","Thailand","South-East Asia Region",9061,1709,18.861052864
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","TLS","Timor-Leste","South-East Asia Region",14,11,78.571428571
+"Urinary tract","Klebsiella pneumoniae","Meropenem","TLS","Timor-Leste","South-East Asia Region",11,0,0
+"Urinary tract","Klebsiella pneumoniae","Cefepime","TTO","Trinidad and Tobago","Region of the Americas",15,11,73.333333333
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","TTO","Trinidad and Tobago","Region of the Americas",109,28,25.688073394
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","TTO","Trinidad and Tobago","Region of the Americas",109,33,30.275229358
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","TTO","Trinidad and Tobago","Region of the Americas",105,27,25.714285714
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","TTO","Trinidad and Tobago","Region of the Americas",22,7,31.818181818
+"Urinary tract","Klebsiella pneumoniae","Meropenem","TTO","Trinidad and Tobago","Region of the Americas",22,5,22.727272727
+"Urinary tract","Klebsiella pneumoniae","Cefepime","TUN","Tunisia","Eastern Mediterranean Region",1330,487,36.616541353
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","TUN","Tunisia","Eastern Mediterranean Region",1691,665,39.325842697
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","TUN","Tunisia","Eastern Mediterranean Region",1692,633,37.411347518
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","TUN","Tunisia","Eastern Mediterranean Region",1597,544,34.063869756
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","TUN","Tunisia","Eastern Mediterranean Region",1249,467,37.38991193
+"Urinary tract","Klebsiella pneumoniae","Colistin","TUN","Tunisia","Eastern Mediterranean Region",448,46,10.267857143
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","TUN","Tunisia","Eastern Mediterranean Region",1606,300,18.679950187
+"Urinary tract","Klebsiella pneumoniae","Imipenem","TUN","Tunisia","Eastern Mediterranean Region",1605,203,12.647975078
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","TUN","Tunisia","Eastern Mediterranean Region",1203,389,32.335827099
+"Urinary tract","Klebsiella pneumoniae","Meropenem","TUN","Tunisia","Eastern Mediterranean Region",427,79,18.50117096
+"Urinary tract","Klebsiella pneumoniae","Cefepime","TZA","United Republic of Tanzania","African Region",551,314,56.987295826
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","TZA","United Republic of Tanzania","African Region",207,134,64.734299517
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","TZA","United Republic of Tanzania","African Region",635,373,58.74015748
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","TZA","United Republic of Tanzania","African Region",599,368,61.43572621
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","TZA","United Republic of Tanzania","African Region",510,280,54.901960784
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","TZA","United Republic of Tanzania","African Region",503,359,71.371769384
+"Urinary tract","Klebsiella pneumoniae","Imipenem","TZA","United Republic of Tanzania","African Region",62,14,22.580645161
+"Urinary tract","Klebsiella pneumoniae","Meropenem","TZA","United Republic of Tanzania","African Region",614,49,7.980456026
+"Urinary tract","Klebsiella pneumoniae","Cefepime","UGA","Uganda","African Region",29,17,58.620689655
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","UGA","Uganda","African Region",21,12,57.142857143
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","UGA","Uganda","African Region",33,20,60.606060606
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","UGA","Uganda","African Region",32,26,81.25
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","UGA","Uganda","African Region",35,28,80
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","UGA","Uganda","African Region",30,5,16.666666667
+"Urinary tract","Klebsiella pneumoniae","Imipenem","UGA","Uganda","African Region",30,4,13.333333333
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","UGA","Uganda","African Region",12,10,83.333333333
+"Urinary tract","Klebsiella pneumoniae","Meropenem","UGA","Uganda","African Region",32,5,15.625
+"Urinary tract","Klebsiella pneumoniae","Cefepime","VNM","Viet Nam","Western Pacific Region",2209,1396,63.196016297
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","VNM","Viet Nam","Western Pacific Region",1948,1422,72.997946612
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","VNM","Viet Nam","Western Pacific Region",2407,1726,71.707519734
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","VNM","Viet Nam","Western Pacific Region",2163,1586,73.324086916
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","VNM","Viet Nam","Western Pacific Region",2917,2313,79.293794995
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","VNM","Viet Nam","Western Pacific Region",2737,1831,66.898063573
+"Urinary tract","Klebsiella pneumoniae","Colistin","VNM","Viet Nam","Western Pacific Region",446,79,17.713004484
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","VNM","Viet Nam","Western Pacific Region",1793,1012,56.441717791
+"Urinary tract","Klebsiella pneumoniae","Imipenem","VNM","Viet Nam","Western Pacific Region",2627,1422,54.130186525
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","VNM","Viet Nam","Western Pacific Region",1768,1332,75.339366516
+"Urinary tract","Klebsiella pneumoniae","Meropenem","VNM","Viet Nam","Western Pacific Region",2469,1330,53.867962738
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ZAF","South Africa","African Region",6455,1723,26.692486445
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ZAF","South Africa","African Region",6678,2680,40.131775981
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","ZAF","South Africa","African Region",6531,2417,37.008115143
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ZAF","South Africa","African Region",6777,1869,27.578574591
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ZAF","South Africa","African Region",6738,3073,45.607005046
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","ZAF","South Africa","African Region",6082,484,7.957908583
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ZAF","South Africa","African Region",6575,678,10.311787072
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ZMB","Zambia","African Region",101,54,53.465346535
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ZMB","Zambia","African Region",136,81,59.558823529
+"Urinary tract","Klebsiella pneumoniae","Ceftazidime","ZMB","Zambia","African Region",153,85,55.555555556
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","ZMB","Zambia","African Region",194,120,61.855670103
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ZMB","Zambia","African Region",265,128,48.301886792
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ZMB","Zambia","African Region",164,123,75
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","ZMB","Zambia","African Region",82,5,6.097560976
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ZMB","Zambia","African Region",108,4,3.703703704
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","ZMB","Zambia","African Region",70,20,28.571428571
+"Urinary tract","Klebsiella pneumoniae","Meropenem","ZMB","Zambia","African Region",218,12,5.504587156
+"Urinary tract","Klebsiella pneumoniae","Cefepime","ZWE","Zimbabwe","African Region",28,9,32.142857143
+"Urinary tract","Klebsiella pneumoniae","Cefotaxime","ZWE","Zimbabwe","African Region",28,8,28.571428571
+"Urinary tract","Klebsiella pneumoniae","Ceftriaxone","ZWE","Zimbabwe","African Region",28,11,39.285714286
+"Urinary tract","Klebsiella pneumoniae","Ciprofloxacin","ZWE","Zimbabwe","African Region",28,11,39.285714286
+"Urinary tract","Klebsiella pneumoniae","Co-trimoxazole","ZWE","Zimbabwe","African Region",28,25,89.285714286
+"Urinary tract","Klebsiella pneumoniae","Ertapenem","ZWE","Zimbabwe","African Region",28,0,0
+"Urinary tract","Klebsiella pneumoniae","Imipenem","ZWE","Zimbabwe","African Region",28,0,0
+"Urinary tract","Klebsiella pneumoniae","Levofloxacin","ZWE","Zimbabwe","African Region",28,3,10.714285714
+"Urinary tract","Klebsiella pneumoniae","Meropenem","ZWE","Zimbabwe","African Region",28,0,0

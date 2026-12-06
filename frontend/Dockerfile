@@ -3,7 +3,6 @@ WORKDIR /app
 COPY frontend/package*.json ./
 RUN npm install
 COPY frontend/ ./
-COPY data/sample/synthetic_demo.json /data/sample/synthetic_demo.json
 RUN npm run build
 
 FROM nginx:1.27-alpine
