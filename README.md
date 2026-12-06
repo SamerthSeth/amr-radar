@@ -2,6 +2,8 @@
 
 **Open-source global antimicrobial resistance surveillance intelligence.** AMR Radar is designed to help researchers and public-health analysts explore reported AMR observations, surveillance coverage, and data-quality limitations in one transparent workspace.
 
+[![Open AMR Radar in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/SamerthSeth/amr-radar?quickstart=1)
+
 > **WHO GLASS data included:** 19,706 country-level observations across 115 countries and areas, 7 pathogen groups, 23 antibiotics, and 4 infection types. This comparable trend bundle covers **2018–2024**; its latest observation year is 2024. WHO refreshed its dashboard on 30 November 2026, but that does not make 2025 or 2026 AMR observations available.
 
 ## Why this project
@@ -51,9 +53,9 @@ flowchart LR
 
 ## Quick start
 
-### Run from GitHub
+### Run from GitHub (no terminal commands)
 
-[Launch AMR Radar in GitHub Codespaces](https://codespaces.new/SamerthSeth/amr-radar?quickstart=1), or open the repository and choose **Code → Codespaces → Create codespace on main**. The preview uses the bundled WHO GLASS observations and does not need the API.
+Click the **Open AMR Radar in GitHub Codespaces** button above and create a Codespace when GitHub prompts you. Wait for setup to finish: it installs the app, starts it, and opens the preview automatically. You do not need to type commands or install anything on your computer. The preview uses the bundled WHO GLASS observations and does not need the API. A GitHub account is required, and Codespaces use is subject to GitHub's monthly usage allowance.
 
 ### Run on Windows
 
