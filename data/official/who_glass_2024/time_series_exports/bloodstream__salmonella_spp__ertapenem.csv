@@ -1,0 +1,94 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,1.240239348,20
+2019,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0,1.25
+2020,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0,1.785714286
+2021,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0,4.545454545
+2022,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0,0.581395349
+2023,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0.907925408,3.125
+2024,"BLOOD","Salmonella spp.","Ertapenem",0,0,0,0.042444822,2.727272727
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ertapenem",11313,64,0,0
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ertapenem",1381,50,10,20
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ertapenem",26268,137,2,1.459854015
+"MLI","Mali","African Region",2018,"BLOOD","Salmonella spp.","Ertapenem",422,172,1,0.581395349
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Ertapenem",6477,11,0,0
+"ZAF","South Africa","African Region",2018,"BLOOD","Salmonella spp.","Ertapenem",20691,545,0,0
+"CHE","Switzerland","European Region",2018,"BLOOD","Salmonella spp.","Ertapenem",19539,93,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ertapenem",2629,53,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ertapenem",1660,21,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ertapenem",2452,55,1,1.818181818
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ertapenem",11456,41,0,0
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Ertapenem",41630,104,0,0
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ertapenem",2314,80,1,1.25
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ertapenem",25194,64,0,0
+"MLI","Mali","African Region",2019,"BLOOD","Salmonella spp.","Ertapenem",387,195,0,0
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Ertapenem",6404,11,0,0
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Ertapenem",20489,711,0,0
+"CHE","Switzerland","European Region",2019,"BLOOD","Salmonella spp.","Ertapenem",10424,34,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ertapenem",5463,93,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ertapenem",932,21,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ertapenem",2464,71,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ertapenem",10894,46,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Ertapenem",48396,116,0,0
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ertapenem",1676,44,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ertapenem",20249,55,0,0
+"MLI","Mali","African Region",2020,"BLOOD","Salmonella spp.","Ertapenem",297,94,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ertapenem",1116,99,0,0
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Ertapenem",23840,804,0,0
+"CHE","Switzerland","European Region",2020,"BLOOD","Salmonella spp.","Ertapenem",10256,36,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ertapenem",6159,105,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ertapenem",2925,56,1,1.785714286
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ertapenem",11056,30,0,0
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Ertapenem",52195,148,0,0
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ertapenem",3070,44,2,4.545454545
+"MLI","Mali","African Region",2021,"BLOOD","Salmonella spp.","Ertapenem",280,76,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ertapenem",742,46,0,0
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Ertapenem",23334,908,4,0.440528634
+"CHE","Switzerland","European Region",2021,"BLOOD","Salmonella spp.","Ertapenem",10322,64,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ertapenem",6559,92,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ertapenem",854,11,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ertapenem",3989,93,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ertapenem",10173,29,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Ertapenem",58337,156,0,0
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ertapenem",5596,52,0,0
+"MLI","Mali","African Region",2022,"BLOOD","Salmonella spp.","Ertapenem",286,64,0,0
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Ertapenem",6631,11,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ertapenem",1010,28,0,0
+"ZAF","South Africa","African Region",2022,"BLOOD","Salmonella spp.","Ertapenem",24658,704,0,0
+"CHE","Switzerland","European Region",2022,"BLOOD","Salmonella spp.","Ertapenem",11308,63,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ertapenem",9544,172,1,0.581395349
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ertapenem",858,18,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ertapenem",4194,89,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Ertapenem",68742,231,0,0
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ertapenem",9180,100,1,1
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ertapenem",27407,64,2,3.125
+"MLI","Mali","African Region",2023,"BLOOD","Salmonella spp.","Ertapenem",275,63,1,1.587301587
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Ertapenem",7385,19,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ertapenem",1274,40,0,0
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Ertapenem",26026,858,7,0.815850816
+"CHE","Switzerland","European Region",2023,"BLOOD","Salmonella spp.","Ertapenem",12511,71,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ertapenem",14722,360,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ertapenem",1332,17,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ertapenem",3959,85,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ertapenem",11345,50,0,0
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Ertapenem",97443,310,0,0
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ertapenem",9692,110,3,2.727272727
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ertapenem",27538,69,0,0
+"MLI","Mali","African Region",2024,"BLOOD","Salmonella spp.","Ertapenem",135,13,0,0
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Ertapenem",8713,23,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ertapenem",1283,41,0,0
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Ertapenem",26226,587,1,0.170357751
+"CHE","Switzerland","European Region",2024,"BLOOD","Salmonella spp.","Ertapenem",11759,96,0,0
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ertapenem",29787,589,1,0.169779287
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ertapenem",1421,27,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ertapenem",4539,103,0,0

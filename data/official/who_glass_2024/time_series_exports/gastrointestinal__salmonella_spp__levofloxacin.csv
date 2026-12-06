@@ -1,0 +1,55 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Levofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Levofloxacin",3.448275862,9.081247048,11.248682824,28.098290598,77.777777778
+2019,"STOOL","Salmonella spp.","Levofloxacin",3.125,4.018660072,4.722375945,12.937062937,36.363636364
+2020,"STOOL","Salmonella spp.","Levofloxacin",3.75,5.416032471,9.153824201,20.364583333,30
+2021,"STOOL","Salmonella spp.","Levofloxacin",6.666666667,7.462686567,7.508532423,8.540925267,20
+2022,"STOOL","Salmonella spp.","Levofloxacin",7.228915663,14.285714286,25.925925926,26.666666667,28
+2023,"STOOL","Salmonella spp.","Levofloxacin",9.523809524,12.873925813,16.157334385,21.024133663,57.142857143
+2024,"STOOL","Salmonella spp.","Levofloxacin",2.702702703,5.425200933,9.793271862,21.418803419,27.659574468
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Levofloxacin",115,18,14,77.777777778
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Levofloxacin",166,116,4,3.448275862
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Levofloxacin",592,130,15,11.538461538
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Levofloxacin",818,73,8,10.95890411
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Levofloxacin",72,33,12,36.363636364
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Levofloxacin",235,128,4,3.125
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Levofloxacin",640,78,4,5.128205128
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Levofloxacin",1005,139,6,4.316546763
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Levofloxacin",56,10,3,30
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Levofloxacin",415,90,21,23.333333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Levofloxacin",103,80,3,3.75
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Levofloxacin",482,81,4,4.938271605
+"THA","Thailand","South-East Asia Region",2020,"STOOL","Salmonella spp.","Levofloxacin",748,96,11,11.458333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Levofloxacin",1068,146,10,6.849315068
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Levofloxacin",34,15,3,20
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Levofloxacin",322,293,22,7.508532423
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Levofloxacin",97,67,5,7.462686567
+"THA","Thailand","South-East Asia Region",2021,"STOOL","Salmonella spp.","Levofloxacin",503,30,2,6.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Levofloxacin",1289,281,24,8.540925267
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Levofloxacin",63,25,7,28
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Levofloxacin",446,81,21,25.925925926
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Levofloxacin",92,60,16,26.666666667
+"THA","Thailand","South-East Asia Region",2022,"STOOL","Salmonella spp.","Levofloxacin",712,83,6,7.228915663
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Levofloxacin",1509,280,40,14.285714286
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Levofloxacin",18,14,8,57.142857143
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Levofloxacin",594,101,22,21.782178218
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Levofloxacin",206,64,12,18.75
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Levofloxacin",836,105,10,9.523809524
+"THA","Thailand","South-East Asia Region",2023,"STOOL","Salmonella spp.","Levofloxacin",1243,174,22,12.643678161
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Levofloxacin",1777,317,43,13.56466877
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Levofloxacin",41,25,6,24
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Levofloxacin",505,117,16,13.675213675
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Levofloxacin",133,47,13,27.659574468
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Levofloxacin",884,74,2,2.702702703
+"THA","Thailand","South-East Asia Region",2024,"STOOL","Salmonella spp.","Levofloxacin",2476,304,16,5.263157895
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Levofloxacin",1517,203,12,5.911330049

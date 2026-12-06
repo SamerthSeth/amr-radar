@@ -1,0 +1,160 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Cefotaxime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Cefotaxime",0,0.470588235,3.636363636,8.139534884,40
+2019,"BLOOD","Salmonella spp.","Cefotaxime",0,0.616122487,4.583333333,9.414184953,47.067137809
+2020,"BLOOD","Salmonella spp.","Cefotaxime",0,0.617283951,2.352941176,7.142857143,100
+2021,"BLOOD","Salmonella spp.","Cefotaxime",0,2.128274268,3.459621137,5.952380952,92.660550459
+2022,"BLOOD","Salmonella spp.","Cefotaxime",0,0.272232305,3.928299008,7.181372549,94.444444444
+2023,"BLOOD","Salmonella spp.","Cefotaxime",0,0.963061112,3.523284314,11.156862745,95.348837209
+2024,"BLOOD","Salmonella spp.","Cefotaxime",0,0.863486842,3.636363636,8.326048951,70
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Salmonella spp.","Cefotaxime",7385,28,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",11313,120,2,1.666666667
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",1381,10,4,40
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",126859,425,2,0.470588235
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",26268,218,8,3.669724771
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",7410,234,37,15.811965812
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",5595,150,5,3.333333333
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",6477,38,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",3519,55,2,3.636363636
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",2420,22,2,9.090909091
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",2629,86,7,8.139534884
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",1660,21,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Cefotaxime",2452,67,4,5.970149254
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Salmonella spp.","Cefotaxime",5783,139,1,0.71942446
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",11456,116,6,5.172413793
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",41630,148,5,3.378378378
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",2314,52,8,15.384615385
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",136246,475,7,1.473684211
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",25194,215,1,0.465116279
+"MLI","Mali","African Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",387,195,1,0.512820513
+"NOR","Norway","European Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",6599,62,1,1.612903226
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",8980,1415,666,47.067137809
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",6468,106,7,6.603773585
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",6404,55,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",3646,47,3,6.382978723
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",2528,29,2,6.896551724
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",1057,42,0,0
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",20489,720,33,4.583333333
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",1677,22,5,22.727272727
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",5463,176,21,11.931818182
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",932,19,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Cefotaxime",2464,93,15,16.129032258
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Salmonella spp.","Cefotaxime",7376,185,1,0.540540541
+"BEL","Belgium","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",7424,73,2,2.739726027
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",10894,97,0,0
+"FRA","France","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",33629,60,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",48396,162,1,0.617283951
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",1676,30,3,10
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",497,23,23,100
+"ITA","Italy","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",41249,51,1,1.960784314
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",142185,449,9,2.004454343
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",20249,161,3,1.863354037
+"MLI","Mali","African Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",297,96,2,2.083333333
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",12566,38,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",5774,52,2,3.846153846
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",4276,85,2,2.352941176
+"POL","Poland","European Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",4975,31,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",4095,37,3,8.108108108
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",2458,14,1,7.142857143
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",870,31,1,3.225806452
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",23840,823,25,3.037667072
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",6159,171,20,11.695906433
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Cefotaxime",2925,70,12,17.142857143
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Salmonella spp.","Cefotaxime",9243,59,1,1.694915254
+"BEL","Belgium","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",8120,59,2,3.389830508
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",11056,61,2,3.278688525
+"FRA","France","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",34356,64,0,0
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",52195,191,1,0.523560209
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",3070,36,2,5.555555556
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",1242,109,101,92.660550459
+"ITA","Italy","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",42929,40,2,5
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",148205,404,5,1.237623762
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",24658,152,5,3.289473684
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",11306,38,1,2.631578947
+"NOR","Norway","European Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",6126,28,2,7.142857143
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",10931,481,239,49.688149688
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",4850,85,3,3.529411765
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",4488,45,2,4.444444444
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",2011,22,1,4.545454545
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",23334,924,21,2.272727273
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",1628,11,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",6559,176,26,14.772727273
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Cefotaxime",3989,111,16,14.414414414
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Salmonella spp.","Cefotaxime",8366,62,3,4.838709677
+"BEL","Belgium","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",8179,95,3,3.157894737
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",10173,57,2,3.50877193
+"FRA","France","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",32868,54,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",58337,240,3,1.25
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",5596,96,8,8.333333333
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",1525,18,17,94.444444444
+"ITA","Italy","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",52853,69,3,4.347826087
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",158356,551,6,1.08892922
+"MLI","Mali","African Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",286,66,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",12954,82,2,2.43902439
+"NOR","Norway","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",58,58,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",16099,67,47,70.149253731
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",5937,68,5,7.352941176
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",6631,46,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",4484,49,6,12.244897959
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",1962,30,2,6.666666667
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",2732,29,0,0
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",2487,12,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",9544,139,21,15.107913669
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",858,17,1,5.882352941
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Cefotaxime",4194,66,3,4.545454545
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Salmonella spp.","Cefotaxime",9290,73,2,2.739726027
+"BEL","Belgium","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",8519,51,2,3.921568627
+"FRA","France","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",919,56,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",68742,319,3,0.940438871
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",9180,141,42,29.787234043
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",2164,86,82,95.348837209
+"ITA","Italy","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",60627,97,1,1.030927835
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",169604,633,8,1.263823065
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",27407,90,23,25.555555556
+"MLI","Mali","African Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",275,63,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",13712,118,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",6606,36,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",13338,52,32,61.538461538
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",7705,61,3,4.918032787
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",7385,67,0,0
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",5416,75,9,12
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",2967,23,1,4.347826087
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",26026,878,24,2.733485194
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",3208,32,1,3.125
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",14722,255,22,8.62745098
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",1332,25,4,16
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Cefotaxime",3959,60,3,5
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Salmonella spp.","Cefotaxime",8586,59,1,1.694915254
+"BEL","Belgium","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",9838,110,4,3.636363636
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",11345,49,0,0
+"FRA","France","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",38112,69,1,1.449275362
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",97443,411,5,1.216545012
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",9692,120,13,10.833333333
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",2841,30,21,70
+"ITA","Italy","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",66863,71,0,0
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",171754,631,9,1.426307448
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",27538,70,18,25.714285714
+"MLI","Mali","African Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",135,13,1,7.692307692
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",16067,87,0,0
+"NOR","Norway","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",6730,85,5,5.882352941
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",8461,47,29,61.70212766
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",7930,88,9,10.227272727
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",8713,55,0,0
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",11870,123,6,4.87804878
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",2185,28,3,10.714285714
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",2797,32,0,0
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",26226,608,7,1.151315789
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",3326,55,2,3.636363636
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",29787,345,14,4.057971014
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",1421,25,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Cefotaxime",4539,46,2,4.347826087

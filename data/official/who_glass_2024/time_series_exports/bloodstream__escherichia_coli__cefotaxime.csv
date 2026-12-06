@@ -1,0 +1,365 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Cefotaxime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Cefotaxime",9.653647752,29.83015819,44.805936073,64.198717949,91.379310345
+2019,"BLOOD","Escherichia coli","Cefotaxime",5.523809524,15.626403586,30.31532113,56.529166016,84.615384615
+2020,"BLOOD","Escherichia coli","Cefotaxime",5.330174711,12.704447244,30.178571429,57.053531432,89.189189189
+2021,"BLOOD","Escherichia coli","Cefotaxime",4.676258993,12.941176471,28.602305476,52.681388013,85.157699443
+2022,"BLOOD","Escherichia coli","Cefotaxime",6.666666667,14.172198439,31.361019325,60.073529412,90.384615385
+2023,"BLOOD","Escherichia coli","Cefotaxime",5.141100866,15.879598818,33.33472482,59.146698209,90.625
+2024,"BLOOD","Escherichia coli","Cefotaxime",6.48694187,19.876680835,38.028169014,62.146605722,84.263959391
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Escherichia coli","Cefotaxime",7385,1471,296,20.122365738
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",841,248,48,19.35483871
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",11313,5879,1672,28.44021092
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",967,58,53,91.379310345
+"GEO","Georgia","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",216,48,25,52.083333333
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Cefotaxime",14459,1954,1547,79.170931423
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",1381,71,62,87.323943662
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",1826,195,129,66.153846154
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",126859,54633,10741,19.660278586
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",345,16,12,75
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",164,12,7,58.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",330,48,20,41.666666667
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",26268,5736,1565,27.283821478
+"MLT","Malta","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",1116,352,60,17.045454545
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Escherichia coli","Cefotaxime",1202,22,8,36.363636364
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",176,23,19,82.608695652
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",631,84,45,53.571428571
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",7410,100,49,49
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",5595,602,245,40.697674419
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Cefotaxime",3519,1724,666,38.631090487
+"RUS","Russian Federation","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",427,81,54,66.666666667
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",2420,302,163,53.973509934
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Cefotaxime",19539,1357,131,9.653647752
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Cefotaxime",2629,994,366,36.820925553
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",1660,250,85,34
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Cefotaxime",2452,584,280,47.945205479
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Escherichia coli","Cefotaxime",5783,1212,230,18.97689769
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",10215,5748,521,9.064022269
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1020,290,59,20.344827586
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",11456,6002,1759,29.306897701
+"CYP","Cyprus","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",250,92,18,19.565217391
+"CZE","Czechia","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",7711,3554,546,15.3629713
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1114,53,43,81.132075472
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",9354,244,19,7.786885246
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",24352,12093,994,8.219631192
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",433,76,43,56.578947368
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",41630,22406,2557,11.412121753
+"GRC","Greece","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",5814,1491,296,19.852448021
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Cefotaxime",24223,3883,3138,80.81380376
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2314,221,143,64.705882353
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2277,401,282,70.324189526
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",5053,2596,314,12.095531587
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",37247,16458,4920,29.89427634
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",136246,59170,12290,20.770660808
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",627,27,18,66.666666667
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",151,17,7,41.176470588
+"LVA","Latvia","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1712,624,115,18.429487179
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",218,24,14,58.333333333
+"LTU","Lithuania","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2452,846,106,12.529550827
+"LUX","Luxembourg","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",852,345,35,10.144927536
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",25194,6293,1707,27.125377403
+"MLI","Mali","African Region",2019,"BLOOD","Escherichia coli","Cefotaxime",387,78,31,39.743589744
+"MLT","Malta","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",624,358,65,18.156424581
+"MMR","Myanmar","South-East Asia Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1201,37,28,75.675675676
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2380,156,114,73.076923077
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",12741,6734,486,7.217107217
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",276,28,18,64.285714286
+"NOR","Norway","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",6599,3675,203,5.523809524
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1007,203,111,54.679802956
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",8980,91,77,84.615384615
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",6468,750,293,39.066666667
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",6404,2467,405,16.416700446
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",3646,1939,719,37.080969572
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",91,16,8,50
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1173,115,67,58.260869565
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2528,337,190,56.379821958
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1057,488,140,28.68852459
+"ZAF","South Africa","African Region",2019,"BLOOD","Escherichia coli","Cefotaxime",20489,3979,1223,30.736365921
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1677,273,172,63.003663004
+"SWE","Sweden","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",18598,9417,718,7.624508867
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",10424,548,56,10.218978102
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Cefotaxime",5463,2010,749,37.263681592
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",932,108,39,36.111111111
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",2464,528,228,43.181818182
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Cefotaxime",39230,16845,1898,11.267438409
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Cefotaxime",1247,273,114,41.758241758
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Escherichia coli","Cefotaxime",7376,1254,266,21.212121212
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",8660,4933,465,9.426312589
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",7424,2701,279,10.32950759
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",954,179,42,23.463687151
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",10894,5738,1653,28.80794702
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",739,170,40,23.529411765
+"CZE","Czechia","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",6846,2995,392,13.088480801
+"DNK","Denmark","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",15267,4132,276,6.679574056
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",901,49,42,85.714285714
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",8809,279,16,5.734767025
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",33629,16322,1476,9.043009435
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",741,126,51,40.476190476
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",48396,26398,2690,10.190165922
+"GHA","Ghana","African Region",2020,"BLOOD","Escherichia coli","Cefotaxime",40,14,9,64.285714286
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",2415,505,108,21.386138614
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Cefotaxime",12371,2500,1999,79.96
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1676,160,121,75.625
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1854,325,225,69.230769231
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",497,37,33,89.189189189
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",3278,1823,194,10.641799232
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",41249,14991,3931,26.222400107
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",142185,64405,12953,20.111792563
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",446,93,60,64.516129032
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",161,10,3,30
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",351,80,40,50
+"LVA","Latvia","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",980,39,13,33.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",565,35,14,40
+"LTU","Lithuania","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",2507,832,136,16.346153846
+"LUX","Luxembourg","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",742,428,46,10.747663551
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",20249,4766,1229,25.786823332
+"MLI","Mali","African Region",2020,"BLOOD","Escherichia coli","Cefotaxime",297,74,45,60.810810811
+"MLT","Malta","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",530,277,32,11.55234657
+"MUS","Mauritius","African Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1353,368,182,49.456521739
+"MMR","Myanmar","South-East Asia Region",2020,"BLOOD","Escherichia coli","Cefotaxime",845,36,29,80.555555556
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1515,30,16,53.333333333
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",12566,6793,445,6.550861181
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",293,21,18,85.714285714
+"NOR","Norway","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",5774,3377,180,5.330174711
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",876,62,47,75.806451613
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",5623,153,123,80.392156863
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",4276,452,161,35.619469027
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",4975,1713,300,17.513134851
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",4095,2209,832,37.664101403
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1305,93,60,64.516129032
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",2458,362,202,55.801104972
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Escherichia coli","Cefotaxime",870,504,153,30.357142857
+"ZAF","South Africa","African Region",2020,"BLOOD","Escherichia coli","Cefotaxime",23840,4354,1228,28.20395039
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Escherichia coli","Cefotaxime",907,260,161,61.923076923
+"SWE","Sweden","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",19343,9852,757,7.683719042
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",10256,523,58,11.089866157
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Cefotaxime",6159,2089,823,39.396840594
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",917,80,24,30
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",292,40,17,42.5
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",2925,522,251,48.084291188
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Cefotaxime",40326,14362,1500,10.444227823
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Cefotaxime",1313,285,135,47.368421053
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Escherichia coli","Cefotaxime",9243,1422,281,19.760900141
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",8978,5121,418,8.162468268
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",8120,3228,269,8.333333333
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1457,201,58,28.855721393
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",11056,5552,1588,28.602305476
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",742,115,30,26.086956522
+"CZE","Czechia","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",7181,2929,419,14.305223626
+"DNK","Denmark","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",15439,4132,249,6.026137464
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",9416,278,13,4.676258993
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",34356,16153,1284,7.948987804
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",666,82,29,35.365853659
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",52195,27846,2494,8.956403074
+"GHA","Ghana","African Region",2021,"BLOOD","Escherichia coli","Cefotaxime",916,72,38,52.777777778
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",3973,591,126,21.319796954
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Cefotaxime",34056,3806,2953,77.588018917
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",3070,264,171,64.772727273
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",2037,309,213,68.932038835
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1242,55,39,70.909090909
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",4465,2069,182,8.796520058
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",42929,17115,3999,23.365468887
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",148205,65221,12732,19.52131982
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1611,48,29,60.416666667
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",213,10,6,60
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",515,95,34,35.789473684
+"LVA","Latvia","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1786,476,90,18.907563025
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",315,20,9,45
+"LTU","Lithuania","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",2871,765,99,12.941176471
+"LUX","Luxembourg","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",684,238,27,11.344537815
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",24658,5244,1257,23.970251716
+"MLI","Mali","African Region",2021,"BLOOD","Escherichia coli","Cefotaxime",280,69,32,46.376811594
+"MLT","Malta","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",569,299,39,13.043478261
+"MUS","Mauritius","African Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1400,317,167,52.681388013
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",11306,5859,388,6.622290493
+"NOR","Norway","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",6126,3451,177,5.128948131
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1621,97,62,63.917525773
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",10931,539,459,85.157699443
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",4850,511,225,44.031311155
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",6358,1891,356,18.82601798
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",4488,2165,793,36.62817552
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",200,11,9,81.818181818
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",2762,235,128,54.468085106
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1126,146,71,48.630136986
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Escherichia coli","Cefotaxime",2011,542,140,25.830258303
+"ZAF","South Africa","African Region",2021,"BLOOD","Escherichia coli","Cefotaxime",23334,3942,1092,27.701674277
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1628,449,256,57.0155902
+"SWE","Sweden","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",21163,10629,743,6.990309531
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",10322,445,36,8.08988764
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Cefotaxime",6559,1957,732,37.404190087
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",854,125,42,33.6
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",662,50,30,60
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",3989,894,403,45.078299776
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Cefotaxime",55018,18993,2029,10.682883167
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Cefotaxime",1236,260,119,45.769230769
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Escherichia coli","Cefotaxime",8366,1464,329,22.472677596
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",9738,5464,444,8.125915081
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",8179,3080,274,8.896103896
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1207,276,74,26.811594203
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",10173,4877,1412,28.952224728
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",837,118,29,24.576271186
+"CZE","Czechia","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",8099,3565,515,14.446002805
+"DNK","Denmark","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",9810,2801,205,7.318814709
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",383,24,21,87.5
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",8202,300,20,6.666666667
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",32868,15612,1244,7.968229567
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1007,155,72,46.451612903
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",58337,29998,2822,9.40729382
+"GHA","Ghana","African Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1218,52,47,90.384615385
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",5450,915,214,23.387978142
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Cefotaxime",43929,7037,5432,77.191985221
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",5596,671,462,68.852459016
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2263,398,277,69.59798995
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1525,119,100,84.033613445
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",4957,2236,235,10.509838998
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",52853,21055,5001,23.752077891
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",158356,65804,12971,19.711567686
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2027,161,85,52.795031056
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",189,13,5,38.461538462
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1853,356,162,45.505617978
+"LVA","Latvia","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",845,302,48,15.894039735
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1084,583,207,35.506003431
+"LTU","Lithuania","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2952,881,150,17.026106697
+"LUX","Luxembourg","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",883,329,34,10.334346505
+"MLI","Mali","African Region",2022,"BLOOD","Escherichia coli","Cefotaxime",286,68,41,60.294117647
+"MLT","Malta","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",706,382,51,13.35078534
+"MUS","Mauritius","African Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1305,326,197,60.429447853
+"MMR","Myanmar","South-East Asia Region",2022,"BLOOD","Escherichia coli","Cefotaxime",60,10,9,90
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",12954,6477,493,7.611548556
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",279,10,6,60
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2075,181,132,72.928176796
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",16099,672,540,80.357142857
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",5937,540,237,43.888888889
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",6631,1939,364,18.772563177
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",4484,2281,886,38.842612889
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",191,32,23,71.875
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",4369,540,349,64.62962963
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1962,292,137,46.917808219
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2732,1253,315,25.139664804
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Escherichia coli","Cefotaxime",2487,468,275,58.760683761
+"SWE","Sweden","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",21788,10561,772,7.309913834
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",11308,411,37,9.00243309
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Cefotaxime",9544,1451,490,33.769813921
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",858,96,19,19.791666667
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",1208,76,41,53.947368421
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Cefotaxime",4194,1005,500,49.751243781
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Cefotaxime",57886,19032,2171,11.407103825
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Escherichia coli","Cefotaxime",9290,1743,372,21.342512909
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",9268,5222,503,9.63232478
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",8519,1352,132,9.763313609
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1233,327,73,22.324159021
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",10749,5571,1681,30.174115958
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",939,197,62,31.472081218
+"CZE","Czechia","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",8388,3889,601,15.453844176
+"DNK","Denmark","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",9735,2710,176,6.494464945
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",919,85,76,89.411764706
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",5584,46,4,8.695652174
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",912,130,56,43.076923077
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",68742,35872,3474,9.684433541
+"GHA","Ghana","African Region",2023,"BLOOD","Escherichia coli","Cefotaxime",537,32,29,90.625
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",6577,1352,302,22.337278107
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Cefotaxime",41375,6564,5258,80.103595369
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",9180,1197,861,71.929824561
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",2925,660,476,72.121212121
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",2164,139,122,87.769784173
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",4975,2335,235,10.064239829
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",60627,22056,5792,26.260428001
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",169604,67259,13403,19.927444654
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",3297,261,175,67.049808429
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",146,22,9,40.909090909
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1731,338,179,52.958579882
+"LVA","Latvia","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1252,440,115,26.136363636
+"LTU","Lithuania","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",3116,1020,175,17.156862745
+"LUX","Luxembourg","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",805,330,32,9.696969697
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",27407,6841,1859,27.174389709
+"MLI","Mali","African Region",2023,"BLOOD","Escherichia coli","Cefotaxime",275,72,33,45.833333333
+"MLT","Malta","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",859,497,63,12.676056338
+"MUS","Mauritius","African Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1551,432,253,58.564814815
+"MMR","Myanmar","South-East Asia Region",2023,"BLOOD","Escherichia coli","Cefotaxime",130,16,13,81.25
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Escherichia coli","Cefotaxime",2740,89,53,59.550561798
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",13712,6602,517,7.830960315
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",267,14,8,57.142857143
+"NOR","Norway","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",6606,3579,184,5.141100866
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",2586,273,162,59.340659341
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",13338,627,531,84.688995215
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",7705,608,214,35.197368421
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",7385,2384,456,19.127516779
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",5416,2844,1107,38.924050633
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",380,65,40,61.538461538
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",9671,1230,803,65.284552846
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Escherichia coli","Cefotaxime",2967,1403,329,23.449750535
+"ZAF","South Africa","African Region",2023,"BLOOD","Escherichia coli","Cefotaxime",26026,4525,1603,35.425414365
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Escherichia coli","Cefotaxime",3208,719,435,60.50069541
+"SWE","Sweden","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",22276,10723,814,7.591159191
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",12511,659,59,8.952959029
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Cefotaxime",14722,2051,792,38.615309605
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1332,184,48,26.086956522
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1636,148,63,42.567567568
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",3959,804,391,48.631840796
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Cefotaxime",63207,20121,2519,12.519258486
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Cefotaxime",1066,295,134,45.423728814
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Escherichia coli","Cefotaxime",8586,1732,376,21.709006928
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",10288,5837,601,10.296385129
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",9838,3321,398,11.984342066
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1312,375,112,29.866666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",11345,5751,1702,29.594853069
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1095,317,124,39.116719243
+"CZE","Czechia","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",8898,4267,663,15.537848606
+"DNK","Denmark","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",9761,2759,181,6.560347952
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2815,216,177,81.944444444
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",38112,18747,1863,9.937590014
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",842,142,54,38.028169014
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",97443,49723,5299,10.657040002
+"GHA","Ghana","African Region",2024,"BLOOD","Escherichia coli","Cefotaxime",742,51,40,78.431372549
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",5168,1174,298,25.38330494
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Cefotaxime",44440,6221,4953,79.617424851
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",9692,1218,827,67.89819376
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2845,520,381,73.269230769
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2841,197,166,84.263959391
+"IRL","Ireland","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",4623,2248,263,11.699288256
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",66863,21396,5706,26.668536175
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",171754,64838,13553,20.902865604
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",3023,185,102,55.135135135
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",137,25,16,64
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1614,367,210,57.220708447
+"LVA","Latvia","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1581,606,172,28.382838284
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",303,54,31,57.407407407
+"LTU","Lithuania","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",3728,1208,221,18.294701987
+"LUX","Luxembourg","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",901,397,45,11.335012594
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",27538,7125,1999,28.056140351
+"MLI","Mali","African Region",2024,"BLOOD","Escherichia coli","Cefotaxime",135,54,32,59.259259259
+"MLT","Malta","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",978,603,212,35.157545605
+"MUS","Mauritius","African Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1383,358,228,63.687150838
+"MMR","Myanmar","South-East Asia Region",2024,"BLOOD","Escherichia coli","Cefotaxime",294,32,25,78.125
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2866,125,91,72.8
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",16067,7302,620,8.490824432
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",250,10,5,50
+"NOR","Norway","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",6730,3561,231,6.48694187
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2452,231,140,60.606060606
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",8461,271,228,84.132841328
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",7930,792,319,40.277777778
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",8713,2923,551,18.850496066
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",11870,5714,2414,42.247112356
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",362,97,65,67.010309278
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2175,240,158,65.833333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2185,403,215,53.349875931
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2797,1024,273,26.66015625
+"ZAF","South Africa","African Region",2024,"BLOOD","Escherichia coli","Cefotaxime",26226,3161,1120,35.431825372
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Escherichia coli","Cefotaxime",3326,601,399,66.389351082
+"SWE","Sweden","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",21888,10502,964,9.179203961
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Cefotaxime",29787,4287,1460,34.056449732
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1421,195,64,32.820512821
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",2769,362,165,45.580110497
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",4539,826,370,44.794188862
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Cefotaxime",66079,22267,2988,13.418960794
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Cefotaxime",1326,356,144,40.449438202

@@ -1,0 +1,129 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+Antibiotic filter: Oxacillin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",12.576687117,19.000892061,25.641025641,51.06466877,86.666666667
+2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",4.233576642,8.501594049,17.777777778,27.392739274,83.333333333
+2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",2.5,7.022407022,15.107913669,27.962962963,82.142857143
+2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",1.298701299,6.578947368,10.903426791,24.600938967,100
+2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",0,6.980519481,10.273972603,44.444444444,92.857142857
+2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",0,5.287342662,11.320754717,25.855421687,86.363636364
+2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",0,6.325647142,9.873976567,23.319327731,81.481481481
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",841,19,4,21.052631579
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",1826,15,13,86.666666667
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",26268,317,86,27.129337539
+"MLI","Mali","African Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",422,39,10,25.641025641
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",5595,59,10,16.949152542
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",3519,48,36,75
+"CHE","Switzerland","European Region",2018,"BLOOD","Streptococcus pneumoniae","Oxacillin",19539,326,41,12.576687117
+"AUT","Austria","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",10215,157,11,7.006369427
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",1020,44,15,34.090909091
+"HRV","Croatia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",2093,153,33,21.568627451
+"CZE","Czechia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",7711,387,18,4.651162791
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",2277,12,10,83.333333333
+"IRL","Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",5053,138,25,18.115942029
+"LVA","Latvia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",1712,108,12,11.111111111
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",25194,303,83,27.392739274
+"MLI","Mali","African Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",387,40,11,27.5
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",12741,685,29,4.233576642
+"NOR","Norway","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",6599,224,13,5.803571429
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",6468,43,4,9.302325581
+"POL","Poland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",6404,135,24,17.777777778
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",3646,36,28,77.777777778
+"SWE","Sweden","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",18598,941,80,8.501594049
+"CHE","Switzerland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",10424,201,24,11.940298507
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Streptococcus pneumoniae","Oxacillin",5463,120,30,25
+"AUT","Austria","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",8660,80,2,2.5
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",954,20,6,30
+"HRV","Croatia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",1800,54,14,25.925925926
+"CZE","Czechia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",6846,204,10,4.901960784
+"DNK","Denmark","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",15267,351,24,6.837606838
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",1854,12,6,50
+"IRL","Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",3278,43,8,18.604651163
+"LVA","Latvia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",980,41,7,17.073170732
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",20249,122,40,32.786885246
+"MLI","Mali","African Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",297,31,17,54.838709677
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",12566,432,25,5.787037037
+"NOR","Norway","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",5774,111,8,7.207207207
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",4276,15,2,13.333333333
+"POL","Poland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",4975,70,6,8.571428571
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",4095,28,23,82.142857143
+"RUS","Russian Federation","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",1305,10,1,10
+"SWE","Sweden","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",19343,139,21,15.107913669
+"CHE","Switzerland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",10256,118,7,5.93220339
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Streptococcus pneumoniae","Oxacillin",6159,71,13,18.309859155
+"AUT","Austria","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",8978,77,1,1.298701299
+"HRV","Croatia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",2164,71,16,22.535211268
+"CZE","Czechia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",7181,228,14,6.140350877
+"DNK","Denmark","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",15439,321,35,10.903426791
+"IRL","Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",4465,69,11,15.942028986
+"LVA","Latvia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",1786,57,4,7.01754386
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",24658,101,36,35.643564356
+"MLI","Mali","African Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",280,37,17,45.945945946
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",11306,319,19,5.956112853
+"NOR","Norway","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",6126,134,4,2.985074627
+"POL","Poland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",6358,83,13,15.662650602
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",4488,20,20,100
+"RUS","Russian Federation","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",2762,14,1,7.142857143
+"CHE","Switzerland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",10322,129,14,10.852713178
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Streptococcus pneumoniae","Oxacillin",6559,15,4,26.666666667
+"AUT","Austria","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",9738,103,7,6.796116505
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",1207,18,8,44.444444444
+"HRV","Croatia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",2333,80,17,21.25
+"CZE","Czechia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",8099,394,25,6.345177665
+"DNK","Denmark","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",9810,314,12,3.821656051
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",2263,27,16,59.259259259
+"IRL","Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",4957,79,23,29.113924051
+"LVA","Latvia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",845,56,5,8.928571429
+"MLI","Mali","African Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",286,59,32,54.237288136
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",12954,616,43,6.980519481
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",5937,12,0,0
+"POL","Poland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",6631,146,15,10.273972603
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",4484,28,26,92.857142857
+"RUS","Russian Federation","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",4369,21,4,19.047619048
+"SWE","Sweden","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",21788,981,82,8.358817533
+"CHE","Switzerland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",11308,253,19,7.509881423
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Streptococcus pneumoniae","Oxacillin",9544,21,10,47.619047619
+"AUT","Austria","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",9268,163,6,3.680981595
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",1233,21,8,38.095238095
+"HRV","Croatia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",3001,113,0,0
+"CZE","Czechia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",8388,438,18,4.109589041
+"DNK","Denmark","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",9735,347,20,5.763688761
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",2925,22,19,86.363636364
+"IRL","Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",4975,80,12,15
+"LVA","Latvia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",1252,53,6,11.320754717
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",27407,166,46,27.710843373
+"MLI","Mali","African Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",275,39,21,53.846153846
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",13712,606,43,7.095709571
+"NOR","Norway","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",6606,291,14,4.810996564
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",7705,42,1,2.380952381
+"POL","Poland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",7385,176,22,12.5
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",5416,27,19,70.37037037
+"RUS","Russian Federation","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",9671,33,7,21.212121212
+"SWE","Sweden","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",22276,1056,74,7.007575758
+"CHE","Switzerland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",12511,267,23,8.61423221
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Streptococcus pneumoniae","Oxacillin",14722,50,12,24
+"AUT","Austria","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",10288,182,7,3.846153846
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",1312,33,13,39.393939394
+"HRV","Croatia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",2485,119,27,22.68907563
+"CZE","Czechia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",8898,461,25,5.422993492
+"DNK","Denmark","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",9761,343,22,6.413994169
+"IRL","Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",4623,94,24,25.531914894
+"LVA","Latvia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",1581,41,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",27538,119,30,25.210084034
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",16067,892,64,7.174887892
+"NOR","Norway","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",6730,297,18,6.060606061
+"POL","Poland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",8713,217,30,13.824884793
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",11870,27,22,81.481481481
+"RUS","Russian Federation","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",2175,35,7,20
+"SWE","Sweden","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",21888,1049,103,9.818875119
+"CHE","Switzerland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",11759,317,25,7.886435331
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Streptococcus pneumoniae","Oxacillin",29787,141,14,9.929078014

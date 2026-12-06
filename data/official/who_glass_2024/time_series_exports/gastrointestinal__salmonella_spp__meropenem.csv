@@ -1,0 +1,152 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Meropenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,0.5
+2019,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,0.581395349
+2020,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,3.125
+2021,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,30
+2022,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,4.347826087
+2023,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,1.388888889
+2024,"STOOL","Salmonella spp.","Meropenem",0,0,0,0,5.617977528
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Salmonella spp.","Meropenem",3376,200,1,0.5
+"CAN","Canada","Region of the Americas",2018,"STOOL","Salmonella spp.","Meropenem",1952,1952,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Salmonella spp.","Meropenem",3065,88,0,0
+"FIN","Finland","European Region",2018,"STOOL","Salmonella spp.","Meropenem",873,162,0,0
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Salmonella spp.","Meropenem",317,161,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Meropenem",1999,140,0,0
+"MLT","Malta","European Region",2018,"STOOL","Salmonella spp.","Meropenem",106,102,0,0
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Meropenem",539,143,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Meropenem",166,148,0,0
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Meropenem",592,145,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Meropenem",818,446,0,0
+"USA","United States of America","Region of the Americas",2018,"STOOL","Salmonella spp.","Meropenem",2915,2457,0,0
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Salmonella spp.","Meropenem",2892,191,1,0.523560209
+"CAN","Canada","Region of the Americas",2019,"STOOL","Salmonella spp.","Meropenem",5116,5116,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Salmonella spp.","Meropenem",2758,232,0,0
+"FIN","Finland","European Region",2019,"STOOL","Salmonella spp.","Meropenem",927,137,0,0
+"DEU","Germany","European Region",2019,"STOOL","Salmonella spp.","Meropenem",1610,1131,0,0
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Salmonella spp.","Meropenem",306,215,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Meropenem",2165,208,0,0
+"MLT","Malta","European Region",2019,"STOOL","Salmonella spp.","Meropenem",115,110,0,0
+"NOR","Norway","European Region",2019,"STOOL","Salmonella spp.","Meropenem",438,330,0,0
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Meropenem",232,37,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Meropenem",235,163,0,0
+"SGP","Singapore","Western Pacific Region",2019,"STOOL","Salmonella spp.","Meropenem",181,172,1,0.581395349
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Meropenem",640,153,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Meropenem",1005,599,0,0
+"USA","United States of America","Region of the Americas",2019,"STOOL","Salmonella spp.","Meropenem",2355,1983,0,0
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Salmonella spp.","Meropenem",2201,155,0,0
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Meropenem",2818,2359,0,0
+"BEL","Belgium","European Region",2020,"STOOL","Salmonella spp.","Meropenem",648,648,0,0
+"CAN","Canada","Region of the Americas",2020,"STOOL","Salmonella spp.","Meropenem",3865,3865,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Salmonella spp.","Meropenem",2347,447,0,0
+"CYP","Cyprus","European Region",2020,"STOOL","Salmonella spp.","Meropenem",105,105,0,0
+"FIN","Finland","European Region",2020,"STOOL","Salmonella spp.","Meropenem",455,64,2,3.125
+"FRA","France","European Region",2020,"STOOL","Salmonella spp.","Meropenem",634,634,0,0
+"DEU","Germany","European Region",2020,"STOOL","Salmonella spp.","Meropenem",2065,1501,0,0
+"ITA","Italy","European Region",2020,"STOOL","Salmonella spp.","Meropenem",714,714,0,0
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Salmonella spp.","Meropenem",241,167,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Meropenem",29,10,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Meropenem",83,77,0,0
+"LUX","Luxembourg","European Region",2020,"STOOL","Salmonella spp.","Meropenem",86,86,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Meropenem",2083,121,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"STOOL","Salmonella spp.","Meropenem",439,439,0,0
+"NOR","Norway","European Region",2020,"STOOL","Salmonella spp.","Meropenem",314,276,0,0
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Meropenem",156,46,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Meropenem",103,91,0,0
+"SGP","Singapore","Western Pacific Region",2020,"STOOL","Salmonella spp.","Meropenem",163,159,0,0
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Meropenem",482,118,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Meropenem",1068,590,0,0
+"USA","United States of America","Region of the Americas",2020,"STOOL","Salmonella spp.","Meropenem",1783,1558,0,0
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Salmonella spp.","Meropenem",2270,144,0,0
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Meropenem",2711,2288,0,0
+"BEL","Belgium","European Region",2021,"STOOL","Salmonella spp.","Meropenem",873,684,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Salmonella spp.","Meropenem",2293,464,0,0
+"CYP","Cyprus","European Region",2021,"STOOL","Salmonella spp.","Meropenem",69,69,0,0
+"FRA","France","European Region",2021,"STOOL","Salmonella spp.","Meropenem",759,759,0,0
+"DEU","Germany","European Region",2021,"STOOL","Salmonella spp.","Meropenem",4257,3798,0,0
+"ITA","Italy","European Region",2021,"STOOL","Salmonella spp.","Meropenem",610,604,0,0
+"JPN","Japan","Western Pacific Region",2021,"STOOL","Salmonella spp.","Meropenem",103,103,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Meropenem",24,10,3,30
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Meropenem",41,12,0,0
+"LUX","Luxembourg","European Region",2021,"STOOL","Salmonella spp.","Meropenem",113,113,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Meropenem",1647,44,0,0
+"MLT","Malta","European Region",2021,"STOOL","Salmonella spp.","Meropenem",188,187,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"STOOL","Salmonella spp.","Meropenem",550,550,0,0
+"NOR","Norway","European Region",2021,"STOOL","Salmonella spp.","Meropenem",188,188,0,0
+"POL","Poland","European Region",2021,"STOOL","Salmonella spp.","Meropenem",260,81,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Meropenem",97,90,0,0
+"SGP","Singapore","Western Pacific Region",2021,"STOOL","Salmonella spp.","Meropenem",191,131,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Meropenem",1289,730,3,0.410958904
+"USA","United States of America","Region of the Americas",2021,"STOOL","Salmonella spp.","Meropenem",1815,1584,0,0
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Salmonella spp.","Meropenem",2265,188,1,0.531914894
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Meropenem",2171,1841,0,0
+"BEL","Belgium","European Region",2022,"STOOL","Salmonella spp.","Meropenem",1214,920,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"STOOL","Salmonella spp.","Meropenem",1883,363,0,0
+"CYP","Cyprus","European Region",2022,"STOOL","Salmonella spp.","Meropenem",89,89,0,0
+"FRA","France","European Region",2022,"STOOL","Salmonella spp.","Meropenem",1114,1114,0,0
+"DEU","Germany","European Region",2022,"STOOL","Salmonella spp.","Meropenem",2713,2622,0,0
+"ITA","Italy","European Region",2022,"STOOL","Salmonella spp.","Meropenem",926,918,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Meropenem",47,23,1,4.347826087
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Meropenem",203,152,0,0
+"LUX","Luxembourg","European Region",2022,"STOOL","Salmonella spp.","Meropenem",120,120,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"STOOL","Salmonella spp.","Meropenem",625,625,0,0
+"NOR","Norway","European Region",2022,"STOOL","Salmonella spp.","Meropenem",383,311,0,0
+"POL","Poland","European Region",2022,"STOOL","Salmonella spp.","Meropenem",293,51,0,0
+"SGP","Singapore","Western Pacific Region",2022,"STOOL","Salmonella spp.","Meropenem",138,130,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Meropenem",1509,971,1,0.102986612
+"USA","United States of America","Region of the Americas",2022,"STOOL","Salmonella spp.","Meropenem",2069,1794,0,0
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Salmonella spp.","Meropenem",3273,203,1,0.492610837
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Meropenem",2584,2103,0,0
+"BEL","Belgium","European Region",2023,"STOOL","Salmonella spp.","Meropenem",854,372,0,0
+"CAN","Canada","Region of the Americas",2023,"STOOL","Salmonella spp.","Meropenem",4578,4578,0,0
+"CYP","Cyprus","European Region",2023,"STOOL","Salmonella spp.","Meropenem",124,122,0,0
+"FIN","Finland","European Region",2023,"STOOL","Salmonella spp.","Meropenem",94,94,0,0
+"FRA","France","European Region",2023,"STOOL","Salmonella spp.","Meropenem",1191,1191,0,0
+"DEU","Germany","European Region",2023,"STOOL","Salmonella spp.","Meropenem",2858,2638,0,0
+"ITA","Italy","European Region",2023,"STOOL","Salmonella spp.","Meropenem",1478,1465,0,0
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Salmonella spp.","Meropenem",181,149,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Meropenem",98,18,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Meropenem",246,133,0,0
+"LUX","Luxembourg","European Region",2023,"STOOL","Salmonella spp.","Meropenem",189,149,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Meropenem",2818,72,1,1.388888889
+"MLT","Malta","European Region",2023,"STOOL","Salmonella spp.","Meropenem",138,114,1,0.877192982
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"STOOL","Salmonella spp.","Meropenem",1186,1186,0,0
+"NOR","Norway","European Region",2023,"STOOL","Salmonella spp.","Meropenem",455,341,0,0
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Meropenem",1052,741,8,1.079622132
+"SGP","Singapore","Western Pacific Region",2023,"STOOL","Salmonella spp.","Meropenem",238,153,0,0
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Meropenem",836,234,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Meropenem",1777,954,4,0.419287212
+"USA","United States of America","Region of the Americas",2023,"STOOL","Salmonella spp.","Meropenem",2256,1865,0,0
+"ARG","Argentina","Region of the Americas",2024,"STOOL","Salmonella spp.","Meropenem",2907,157,0,0
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Meropenem",2880,2386,0,0
+"BEL","Belgium","European Region",2024,"STOOL","Salmonella spp.","Meropenem",678,381,0,0
+"CAN","Canada","Region of the Americas",2024,"STOOL","Salmonella spp.","Meropenem",5431,5113,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Salmonella spp.","Meropenem",2329,520,9,1.730769231
+"CYP","Cyprus","European Region",2024,"STOOL","Salmonella spp.","Meropenem",152,147,0,0
+"FIN","Finland","European Region",2024,"STOOL","Salmonella spp.","Meropenem",67,67,0,0
+"FRA","France","European Region",2024,"STOOL","Salmonella spp.","Meropenem",1720,1243,0,0
+"DEU","Germany","European Region",2024,"STOOL","Salmonella spp.","Meropenem",2613,2303,0,0
+"ITA","Italy","European Region",2024,"STOOL","Salmonella spp.","Meropenem",1039,1035,0,0
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Salmonella spp.","Meropenem",151,103,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Meropenem",73,10,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Meropenem",346,223,1,0.448430493
+"LUX","Luxembourg","European Region",2024,"STOOL","Salmonella spp.","Meropenem",184,184,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Meropenem",3390,126,0,0
+"MLT","Malta","European Region",2024,"STOOL","Salmonella spp.","Meropenem",226,69,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"STOOL","Salmonella spp.","Meropenem",939,939,0,0
+"NOR","Norway","European Region",2024,"STOOL","Salmonella spp.","Meropenem",518,424,0,0
+"POL","Poland","European Region",2024,"STOOL","Salmonella spp.","Meropenem",650,649,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Meropenem",133,89,5,5.617977528
+"SGP","Singapore","Western Pacific Region",2024,"STOOL","Salmonella spp.","Meropenem",267,182,0,0
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Meropenem",884,272,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Meropenem",1517,758,0,0

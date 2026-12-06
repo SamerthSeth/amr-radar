@@ -1,0 +1,97 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Azithromycin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",0,0,6.060606061,10.062264172,28.378378378
+2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",0,3.734809909,6.742141594,16.682156553,29.807692308
+2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",0,1.162790698,2.692307692,10.083114611,14.424242424
+2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",0,0.836266483,4.109086096,9.679988451,14.049586777
+2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",0,1.933838051,5.369163952,8.568996531,18.421052632
+2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1.822730522,3.092783505,5.168475157,14.391143911,34.038800705
+2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",4.237288136,5.263157895,6,15.14084507,26.724137931
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"AUS","Australia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",9006,9006,561,6.229180546
+"CAN","Canada","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",22429,3124,214,6.850192061
+"JPN","Japan","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1167,1167,190,16.281062554
+"NOR","Norway","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",226,226,30,13.274336283
+"PHL","Philippines","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",103,48,0,0
+"ZAF","South Africa","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",167,163,0,0
+"CHE","Switzerland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",110,74,21,28.378378378
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",170,114,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",146,10,0,0
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",132,132,8,6.060606061
+"USA","United States of America","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",5160,5160,235,4.554263566
+"AUS","Australia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",5649,5649,237,4.19543282
+"JPN","Japan","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1023,1023,152,14.85826002
+"NOR","Norway","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",325,325,72,22.153846154
+"PHL","Philippines","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",140,85,2,2.352941176
+"SGP","Singapore","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",359,359,30,8.356545961
+"ZAF","South Africa","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",227,225,0,0
+"CHE","Switzerland","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",154,104,31,29.807692308
+"USA","United States of America","Region of the Americas",2019,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",5480,5480,281,5.127737226
+"AUS","Australia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",4420,4420,119,2.692307692
+"JPN","Japan","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",825,825,119,14.424242424
+"NOR","Norway","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",254,254,23,9.05511811
+"PHL","Philippines","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",44,32,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",119,114,3,2.631578947
+"SGP","Singapore","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",225,225,30,13.333333333
+"ZAF","South Africa","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",316,316,0,0
+"CHE","Switzerland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",154,81,9,11.111111111
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",42,22,0,0
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",129,129,3,2.325581395
+"USA","United States of America","Region of the Americas",2020,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3741,3741,218,5.827318899
+"AUS","Australia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3735,3734,36,0.964113551
+"CAN","Canada","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",16954,1807,134,7.415605977
+"JPN","Japan","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",698,698,81,11.604584527
+"NOR","Norway","European Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",115,115,12,10.434782609
+"QAT","Qatar","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",66,66,0,0
+"SGP","Singapore","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",121,121,17,14.049586777
+"ZAF","South Africa","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",510,504,4,0.793650794
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",70,63,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",269,83,3,3.614457831
+"USA","United States of America","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3823,3823,176,4.60371436
+"AUS","Australia","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",4643,4643,147,3.166056429
+"CAN","Canada","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",16661,1993,139,6.974410437
+"JPN","Japan","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",950,950,175,18.421052632
+"NOR","Norway","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",441,441,81,18.367346939
+"PHL","Philippines","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",42,18,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",99,98,2,2.040816327
+"SGP","Singapore","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",181,181,17,9.392265193
+"ZAF","South Africa","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",362,359,5,1.39275766
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",96,62,1,1.612903226
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",424,120,8,6.666666667
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3619,1290,107,8.294573643
+"USA","United States of America","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3684,3684,150,4.071661238
+"AUS","Australia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",6002,6002,247,4.115294902
+"CAN","Canada","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1738,1737,168,9.671848014
+"JPN","Japan","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1134,1134,386,34.038800705
+"NOR","Norway","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",815,815,162,19.877300613
+"PHL","Philippines","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",26,23,1,4.347826087
+"QAT","Qatar","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",102,97,3,3.092783505
+"SGP","Singapore","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",271,271,39,14.391143911
+"ZAF","South Africa","African Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",341,341,9,2.639296188
+"CHE","Switzerland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",229,105,27,25.714285714
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",264,173,4,2.312138728
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",377,199,20,10.050251256
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",4247,2798,51,1.822730522
+"USA","United States of America","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",3502,3502,181,5.168475157
+"AUS","Australia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",6180,6180,263,4.25566343
+"CAN","Canada","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",21715,1271,142,11.172305271
+"JPN","Japan","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",788,788,150,19.035532995
+"NOR","Norway","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",775,775,161,20.774193548
+"PHL","Philippines","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",135,114,6,5.263157895
+"QAT","Qatar","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",192,189,9,4.761904762
+"SGP","Singapore","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",284,284,43,15.14084507
+"ZAF","South Africa","African Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",236,236,10,4.237288136
+"CHE","Switzerland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",217,116,31,26.724137931
+"THA","Thailand","South-East Asia Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",394,218,13,5.963302752
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",239,109,9,8.256880734
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",2830,2050,123,6
+"USA","United States of America","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Azithromycin",1820,1820,96,5.274725275

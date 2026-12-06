@@ -1,0 +1,159 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Cefotaxime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Cefotaxime",0,3.131742399,5.412719892,9.136292554,12.5
+2019,"STOOL","Salmonella spp.","Cefotaxime",0,2.045960439,3.289076056,4.724243212,11.764705882
+2020,"STOOL","Salmonella spp.","Cefotaxime",0,0.858988589,2.136752137,4.233511586,8.974358974
+2021,"STOOL","Salmonella spp.","Cefotaxime",0,0,1.700800794,4.594669235,30
+2022,"STOOL","Salmonella spp.","Cefotaxime",0,1.087899461,2.647385984,5.916030534,21.428571429
+2023,"STOOL","Salmonella spp.","Cefotaxime",0.509683996,1.477540498,1.996472502,5.194749485,40.495867769
+2024,"STOOL","Salmonella spp.","Cefotaxime",0,1.041440491,2.027211815,9.597981204,62.5
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Salmonella spp.","Cefotaxime",3376,160,17,10.625
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Salmonella spp.","Cefotaxime",3065,739,40,5.412719892
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Salmonella spp.","Cefotaxime",317,161,5,3.105590062
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Cefotaxime",115,33,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Cefotaxime",1999,285,9,3.157894737
+"MLT","Malta","European Region",2018,"STOOL","Salmonella spp.","Cefotaxime",106,102,8,7.843137255
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Salmonella spp.","Cefotaxime",67,32,4,12.5
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Cefotaxime",539,289,1,0.346020761
+"KOR","Republic of Korea","Western Pacific Region",2018,"STOOL","Salmonella spp.","Cefotaxime",165,163,17,10.429447853
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Cefotaxime",166,99,6,6.060606061
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Cefotaxime",818,245,10,4.081632653
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Salmonella spp.","Cefotaxime",2892,139,5,3.597122302
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",2758,716,34,4.748603352
+"DEU","Germany","European Region",2019,"STOOL","Salmonella spp.","Cefotaxime",1610,1198,23,1.919866444
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",306,215,4,1.860465116
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Cefotaxime",72,26,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",2165,369,11,2.98102981
+"MLT","Malta","European Region",2019,"STOOL","Salmonella spp.","Cefotaxime",115,110,3,2.727272727
+"NOR","Norway","European Region",2019,"STOOL","Salmonella spp.","Cefotaxime",438,330,8,2.424242424
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",77,17,2,11.764705882
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Cefotaxime",232,155,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",140,140,15,10.714285714
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Cefotaxime",235,139,11,7.913669065
+"SGP","Singapore","Western Pacific Region",2019,"STOOL","Salmonella spp.","Cefotaxime",181,172,8,4.651162791
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Cefotaxime",1005,412,19,4.611650485
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Salmonella spp.","Cefotaxime",2201,116,10,8.620689655
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",2818,178,0,0
+"BEL","Belgium","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",648,648,5,0.771604938
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",2347,505,15,2.97029703
+"CYP","Cyprus","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",105,44,2,4.545454545
+"FRA","France","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",634,634,6,0.94637224
+"DEU","Germany","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",2065,1553,46,2.962009015
+"ITA","Italy","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",714,714,15,2.100840336
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",241,167,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Cefotaxime",83,76,5,6.578947368
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Cefotaxime",56,15,1,6.666666667
+"LUX","Luxembourg","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",86,86,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",2083,435,14,3.218390805
+"MUS","Mauritius","African Region",2020,"STOOL","Salmonella spp.","Cefotaxime",91,91,1,1.098901099
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",439,439,3,0.683371298
+"NOR","Norway","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",314,276,3,1.086956522
+"PHL","Philippines","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",43,18,1,5.555555556
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Cefotaxime",156,81,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Cefotaxime",415,72,2,2.777777778
+"KOR","Republic of Korea","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",102,102,4,3.921568627
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Cefotaxime",103,78,7,8.974358974
+"SGP","Singapore","Western Pacific Region",2020,"STOOL","Salmonella spp.","Cefotaxime",163,159,2,1.257861635
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Cefotaxime",1068,468,10,2.136752137
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Salmonella spp.","Cefotaxime",2270,108,3,2.777777778
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",2711,196,0,0
+"BEL","Belgium","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",873,684,3,0.438596491
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",2293,274,13,4.744525547
+"CYP","Cyprus","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",69,27,0,0
+"FRA","France","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",759,759,6,0.790513834
+"DEU","Germany","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",4257,3847,42,1.091759813
+"ITA","Italy","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",610,604,29,4.801324503
+"JPN","Japan","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",103,103,2,1.941747573
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Cefotaxime",41,10,3,30
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Cefotaxime",34,13,0,0
+"LUX","Luxembourg","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",113,113,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",1647,325,12,3.692307692
+"MLT","Malta","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",188,187,0,0
+"MUS","Mauritius","African Region",2021,"STOOL","Salmonella spp.","Cefotaxime",79,79,2,2.53164557
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",550,550,7,1.272727273
+"NOR","Norway","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",188,188,0,0
+"PHL","Philippines","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",46,26,4,15.384615385
+"POL","Poland","European Region",2021,"STOOL","Salmonella spp.","Cefotaxime",260,137,2,1.459854015
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Cefotaxime",322,31,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",157,157,11,7.006369427
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Cefotaxime",97,65,2,3.076923077
+"SGP","Singapore","Western Pacific Region",2021,"STOOL","Salmonella spp.","Cefotaxime",191,131,6,4.580152672
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Cefotaxime",1289,539,25,4.638218924
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Salmonella spp.","Cefotaxime",2265,147,11,7.482993197
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",2171,195,2,1.025641026
+"BEL","Belgium","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",1214,920,12,1.304347826
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",1883,195,17,8.717948718
+"CYP","Cyprus","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",89,31,1,3.225806452
+"FRA","France","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",1114,1114,12,1.077199282
+"DEU","Germany","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",2713,2624,35,1.333841463
+"ITA","Italy","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",926,919,39,4.243743199
+"JPN","Japan","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",187,173,3,1.734104046
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Cefotaxime",203,131,7,5.34351145
+"LUX","Luxembourg","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",120,120,0,0
+"MLT","Malta","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",174,152,5,3.289473684
+"MUS","Mauritius","African Region",2022,"STOOL","Salmonella spp.","Cefotaxime",55,55,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",625,625,7,1.12
+"NOR","Norway","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",383,311,3,0.964630225
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",70,42,9,21.428571429
+"POL","Poland","European Region",2022,"STOOL","Salmonella spp.","Cefotaxime",293,145,3,2.068965517
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Cefotaxime",446,58,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",171,170,20,11.764705882
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Cefotaxime",92,65,11,16.923076923
+"SGP","Singapore","Western Pacific Region",2022,"STOOL","Salmonella spp.","Cefotaxime",138,131,8,6.106870229
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Cefotaxime",1509,572,25,4.370629371
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Salmonella spp.","Cefotaxime",3273,188,11,5.85106383
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",2584,164,2,1.219512195
+"BEL","Belgium","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",854,372,12,3.225806452
+"CYP","Cyprus","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",124,48,1,2.083333333
+"FRA","France","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",1191,1191,18,1.511335013
+"DEU","Germany","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",2858,2646,45,1.700680272
+"ITA","Italy","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",1478,1465,29,1.979522184
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",181,149,3,2.013422819
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Cefotaxime",246,97,1,1.030927835
+"LUX","Luxembourg","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",189,149,2,1.342281879
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",2818,121,49,40.495867769
+"MLT","Malta","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",138,114,3,2.631578947
+"MUS","Mauritius","African Region",2023,"STOOL","Salmonella spp.","Cefotaxime",55,55,1,1.818181818
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",1186,1186,19,1.602023609
+"NOR","Norway","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",455,341,5,1.46627566
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",60,22,4,18.181818182
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Cefotaxime",1052,981,5,0.509683996
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Cefotaxime",594,82,1,1.219512195
+"KOR","Republic of Korea","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",194,194,30,15.463917526
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Cefotaxime",206,53,5,9.433962264
+"SGP","Singapore","Western Pacific Region",2023,"STOOL","Salmonella spp.","Cefotaxime",238,152,10,6.578947368
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Cefotaxime",1777,573,18,3.141361257
+"ARG","Argentina","Region of the Americas",2024,"STOOL","Salmonella spp.","Cefotaxime",2907,90,2,2.222222222
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",2880,142,3,2.112676056
+"BEL","Belgium","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",678,381,11,2.887139108
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",2329,204,24,11.764705882
+"CYP","Cyprus","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",152,103,0,0
+"FRA","France","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",1720,1243,10,0.804505229
+"DEU","Germany","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",2613,2308,42,1.819757366
+"ITA","Italy","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",1039,1036,18,1.737451737
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",151,103,1,0.970873786
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Cefotaxime",346,169,15,8.875739645
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Cefotaxime",41,17,2,11.764705882
+"LUX","Luxembourg","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",184,184,1,0.543478261
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",3390,64,40,62.5
+"MLT","Malta","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",226,68,0,0
+"MUS","Mauritius","African Region",2024,"STOOL","Salmonella spp.","Cefotaxime",77,77,1,1.298701299
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",939,939,10,1.064962726
+"NOR","Norway","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",518,424,6,1.41509434
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",105,55,16,29.090909091
+"POL","Poland","European Region",2024,"STOOL","Salmonella spp.","Cefotaxime",650,649,2,0.30816641
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Cefotaxime",505,103,2,1.941747573
+"KOR","Republic of Korea","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",519,88,11,12.5
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Cefotaxime",133,65,9,13.846153846
+"SGP","Singapore","Western Pacific Region",2024,"STOOL","Salmonella spp.","Cefotaxime",267,178,7,3.93258427
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Cefotaxime",1517,453,18,3.973509934

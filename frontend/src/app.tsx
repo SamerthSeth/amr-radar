@@ -22,7 +22,7 @@ export interface DatasetContextValue {
   dataPeriodEnd: number | null;
 }
 
-const initialDataset: DatasetContextValue = { rows: [], loading: true, error: null, source: 'bundled', dataMode: 'official', datasetName: 'WHO GLASS AMR (2024 observations; 2026 dashboard refresh)', importedAt: null, datasetVersion: 'Dashboard refresh 2026-11-30', originalFilename: 'WHO GLASS 2024 dashboard export bundle (10 files)', retrievedAt: '2026-12-06', sourceUrl: 'https://worldhealthorg.shinyapps.io/glass-dashboard/', licenseAttribution: 'World Health Organization (WHO), GLASS, country-reported unadjusted observations for 2024; dashboard refreshed 30 November 2026. Credit WHO and reporting countries; no WHO endorsement is implied. Reuse is subject to WHO data policy and terms.', dataPeriodStart: 2024, dataPeriodEnd: 2024 };
+const initialDataset: DatasetContextValue = { rows: [], loading: true, error: null, source: 'bundled', dataMode: 'official', datasetName: 'WHO GLASS AMR (2018–2024 observations; 2026 dashboard refresh)', importedAt: null, datasetVersion: 'Dashboard refresh 2026-11-30; comparable trend exports 2018–2024', originalFilename: 'WHO GLASS dashboard exports (103 files)', retrievedAt: '2026-12-06', sourceUrl: 'https://worldhealthorg.shinyapps.io/glass-dashboard/', licenseAttribution: 'World Health Organization (WHO), GLASS, country-reported unadjusted observations for 2018–2024; latest observation year 2024; dashboard refreshed 30 November 2026. Credit WHO and reporting countries; no WHO endorsement is implied. Reuse is subject to WHO data policy and terms.', dataPeriodStart: 2018, dataPeriodEnd: 2024 };
 export const DatasetContext = createContext<DatasetContextValue>(initialDataset);
 export const useDataset = () => useContext(DatasetContext);
 

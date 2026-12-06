@@ -1,0 +1,63 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Ceftazidime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Shigella spp.","Ceftazidime",0.270513977,1.307297916,2.159779614,3.666666667,6.666666667
+2019,"STOOL","Shigella spp.","Ceftazidime",0,0.8851018,1.925925926,4.666666667,15.254237288
+2020,"STOOL","Shigella spp.","Ceftazidime",0.31496063,4.287504475,5.718954248,7.738095238,24.137931034
+2021,"STOOL","Shigella spp.","Ceftazidime",0,0,0.286259542,2.018129771,26.666666667
+2022,"STOOL","Shigella spp.","Ceftazidime",0,0,2.173913043,20.785651408,43.421052632
+2023,"STOOL","Shigella spp.","Ceftazidime",1.754385965,6.844197138,10.489864865,29.142287234,36.923076923
+2024,"STOOL","Shigella spp.","Ceftazidime",0.835654596,4.572142774,7.692307692,21.531531532,33.620689655
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Shigella spp.","Ceftazidime",3376,1109,3,0.270513977
+"ZAF","South Africa","African Region",2018,"STOOL","Shigella spp.","Ceftazidime",1481,605,10,1.652892562
+"CHE","Switzerland","European Region",2018,"STOOL","Shigella spp.","Ceftazidime",592,90,6,6.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ceftazidime",818,75,2,2.666666667
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Shigella spp.","Ceftazidime",2892,996,0,0
+"DEU","Germany","European Region",2019,"STOOL","Shigella spp.","Ceftazidime",1610,59,9,15.254237288
+"NOR","Norway","European Region",2019,"STOOL","Shigella spp.","Ceftazidime",438,108,2,1.851851852
+"ZAF","South Africa","African Region",2019,"STOOL","Shigella spp.","Ceftazidime",1225,533,3,0.562851782
+"CHE","Switzerland","European Region",2019,"STOOL","Shigella spp.","Ceftazidime",640,72,4,5.555555556
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ceftazidime",1005,50,1,2
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Shigella spp.","Ceftazidime",2201,635,2,0.31496063
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Shigella spp.","Ceftazidime",2818,170,10,5.882352941
+"DEU","Germany","European Region",2020,"STOOL","Shigella spp.","Ceftazidime",2065,29,7,24.137931034
+"NOR","Norway","European Region",2020,"STOOL","Shigella spp.","Ceftazidime",314,38,2,5.263157895
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftazidime",415,21,2,9.523809524
+"ZAF","South Africa","African Region",2020,"STOOL","Shigella spp.","Ceftazidime",1138,441,6,1.360544218
+"CHE","Switzerland","European Region",2020,"STOOL","Shigella spp.","Ceftazidime",482,14,1,7.142857143
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftazidime",1068,18,1,5.555555556
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Shigella spp.","Ceftazidime",2270,524,3,0.572519084
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Shigella spp.","Ceftazidime",2711,80,2,2.5
+"DEU","Germany","European Region",2021,"STOOL","Shigella spp.","Ceftazidime",4257,30,8,26.666666667
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftazidime",322,29,0,0
+"ZAF","South Africa","African Region",2021,"STOOL","Shigella spp.","Ceftazidime",995,410,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftazidime",1289,34,0,0
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Shigella spp.","Ceftazidime",2265,575,0,0
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Shigella spp.","Ceftazidime",2171,92,2,2.173913043
+"DEU","Germany","European Region",2022,"STOOL","Shigella spp.","Ceftazidime",2713,76,33,43.421052632
+"NOR","Norway","European Region",2022,"STOOL","Shigella spp.","Ceftazidime",383,72,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftazidime",446,64,23,35.9375
+"ZAF","South Africa","African Region",2022,"STOOL","Shigella spp.","Ceftazidime",1107,503,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftazidime",1509,71,4,5.633802817
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Shigella spp.","Ceftazidime",2584,185,18,9.72972973
+"DEU","Germany","European Region",2023,"STOOL","Shigella spp.","Ceftazidime",2858,188,66,35.106382979
+"NOR","Norway","European Region",2023,"STOOL","Shigella spp.","Ceftazidime",455,114,2,1.754385965
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftazidime",594,65,24,36.923076923
+"CHE","Switzerland","European Region",2023,"STOOL","Shigella spp.","Ceftazidime",836,80,9,11.25
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftazidime",1777,17,1,5.882352941
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Shigella spp.","Ceftazidime",2880,183,7,3.825136612
+"DEU","Germany","European Region",2024,"STOOL","Shigella spp.","Ceftazidime",2613,232,78,33.620689655
+"NOR","Norway","European Region",2024,"STOOL","Shigella spp.","Ceftazidime",518,94,5,5.319148936
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftazidime",505,37,11,29.72972973
+"ZAF","South Africa","African Region",2024,"STOOL","Shigella spp.","Ceftazidime",1408,359,3,0.835654596
+"CHE","Switzerland","European Region",2024,"STOOL","Shigella spp.","Ceftazidime",884,75,10,13.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftazidime",1517,26,2,7.692307692

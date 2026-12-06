@@ -1,0 +1,313 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",0.788834951,9.247856586,16.153846154,36.904761905,96.551724138
+2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",0.752314815,2.737771739,17.144927536,36.961554954,95.081967213
+2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",0,3.349282297,12.47582205,50,93.548387097
+2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",0,2.663266752,18.817204301,38.939393939,85
+2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",0,3.863636364,20.436817473,51.574709922,85.714285714
+2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1.036806636,4.569999206,21.673168617,44.668477147,86.274509804
+2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",0,5.426109084,20.616113744,50.036378188,78.517397882
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",7385,1213,275,22.671063479
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",633,29,28,96.551724138
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",841,130,21,16.153846154
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",314,36,12,33.333333333
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",520,62,10,16.129032258
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",11313,1648,13,0.788834951
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",967,109,86,78.899082569
+"GEO","Georgia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",216,13,8,61.538461538
+"IND","India","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",14459,1306,750,57.427258806
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",1381,235,34,14.468085106
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",345,20,2,10
+"XKX","Kosovo","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",164,65,1,1.538461538
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",330,49,3,6.12244898
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",26268,5096,260,5.102040816
+"MLI","Mali","African Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",422,29,5,17.24137931
+"MLT","Malta","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",1116,142,42,29.577464789
+"MKD","North Macedonia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",176,21,5,23.80952381
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",631,42,17,40.476190476
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",5595,756,90,11.904761905
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",3519,701,15,2.139800285
+"RUS","Russian Federation","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",427,163,111,68.098159509
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",2420,559,281,50.268336315
+"ZAF","South Africa","African Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",20691,5132,436,8.495713172
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",19539,1426,23,1.612903226
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",2629,324,35,10.802469136
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",1660,474,125,26.371308017
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ertapenem",2452,262,31,11.832061069
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",5783,885,182,20.564971751
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",9533,134,2,1.492537313
+"AUT","Austria","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",10215,345,9,2.608695652
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",780,61,58,95.081967213
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1020,62,14,22.580645161
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",606,98,31,31.632653061
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",11456,1728,13,0.752314815
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1114,113,88,77.876106195
+"FIN","Finland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",9354,538,10,1.858736059
+"GEO","Georgia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",433,99,42,42.424242424
+"DEU","Germany","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",41630,3174,54,1.701323251
+"GRC","Greece","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",5814,956,514,53.765690377
+"IND","India","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",24223,2284,1316,57.61821366
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",2314,460,78,16.956521739
+"IRL","Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",5053,376,4,1.063829787
+"ITA","Italy","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",37247,6461,2244,34.731465717
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",627,55,14,25.454545455
+"XKX","Kosovo","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",151,55,1,1.818181818
+"LVA","Latvia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1712,150,26,17.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",218,44,10,22.727272727
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",25194,4783,245,5.122308175
+"MLI","Mali","African Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",387,18,7,38.888888889
+"MLT","Malta","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",624,137,28,20.437956204
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",12741,198,2,1.01010101
+"MKD","North Macedonia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",276,49,9,18.367346939
+"NOR","Norway","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",6599,96,3,3.125
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1007,183,69,37.704918033
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",8980,87,40,45.977011494
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",6468,1251,173,13.828936851
+"POL","Poland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",6404,400,51,12.75
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",3646,716,8,1.117318436
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",91,20,16,80
+"RUS","Russian Federation","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1173,196,120,61.224489796
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",2528,605,308,50.909090909
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1057,250,9,3.6
+"ZAF","South Africa","African Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",20489,5395,768,14.235403151
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",10424,766,9,1.174934726
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",5463,740,120,16.216216216
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",932,256,71,27.734375
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",2464,291,30,10.309278351
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",39230,4662,63,1.351351351
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ertapenem",1247,85,5,5.882352941
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",7376,1256,411,32.722929936
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",9316,139,3,2.158273381
+"AUT","Austria","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",8660,265,10,3.773584906
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",568,103,80,77.669902913
+"BEL","Belgium","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",7424,627,21,3.349282297
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",954,134,67,50
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",584,103,62,60.194174757
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",1191,50,4,8
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",10894,1697,12,0.70713023
+"CYP","Cyprus","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",739,34,6,17.647058824
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",901,46,38,82.608695652
+"FIN","Finland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",8809,540,5,0.925925926
+"GEO","Georgia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",741,168,113,67.261904762
+"DEU","Germany","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",48396,4143,34,0.820661357
+"GRC","Greece","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",2415,543,368,67.771639042
+"IND","India","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",12371,1969,1177,59.776536313
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",1676,258,47,18.217054264
+"IRL","Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",3278,226,8,3.539823009
+"ITA","Italy","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",41249,5750,1840,32
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",446,35,1,2.857142857
+"XKX","Kosovo","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",161,77,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",565,34,9,26.470588235
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",20249,4336,261,6.019372694
+"MLI","Mali","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",297,27,2,7.407407407
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",12566,184,1,0.543478261
+"MKD","North Macedonia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",293,112,10,8.928571429
+"NOR","Norway","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",5774,104,2,1.923076923
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",876,31,29,93.548387097
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",5623,49,20,40.816326531
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",4276,964,162,16.804979253
+"POL","Poland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",4975,339,40,11.799410029
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",1116,276,15,5.434782609
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",4095,870,35,4.022988506
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",154,75,60,80
+"RUS","Russian Federation","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",1305,206,129,62.621359223
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",2458,632,352,55.696202532
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",870,282,9,3.191489362
+"ZAF","South Africa","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",23840,6797,900,13.241135795
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",10256,931,14,1.503759398
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",6159,1034,129,12.47582205
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",917,150,45,30
+"UKR","Ukraine","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",292,41,21,51.219512195
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",2925,327,32,9.785932722
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",40326,4077,35,0.858474368
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ertapenem",1313,127,17,13.385826772
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",9243,1903,700,36.784025223
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",9783,160,3,1.875
+"AUT","Austria","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",8978,429,11,2.564102564
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",677,140,119,85
+"BEL","Belgium","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",8120,542,16,2.95202952
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1457,205,65,31.707317073
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",953,186,35,18.817204301
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",11056,1951,19,0.973859559
+"CYP","Cyprus","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",742,42,9,21.428571429
+"FIN","Finland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",9416,544,1,0.183823529
+"GEO","Georgia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",666,158,125,79.113924051
+"DEU","Germany","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",52195,4479,49,1.093994195
+"GRC","Greece","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",3973,1014,786,77.514792899
+"IND","India","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",34056,3378,2122,62.818235642
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",3070,429,123,28.671328671
+"IRL","Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",4465,394,9,2.284263959
+"ITA","Italy","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",42929,5144,1411,27.430015552
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1611,20,8,40
+"XKX","Kosovo","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",213,90,1,1.111111111
+"LVA","Latvia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1786,154,16,10.38961039
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",315,66,25,37.878787879
+"MLI","Mali","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",280,30,1,3.333333333
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",11306,187,2,1.069518717
+"MKD","North Macedonia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",284,88,6,6.818181818
+"NOR","Norway","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",6126,86,3,3.488372093
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1621,54,44,81.481481481
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",10931,575,366,63.652173913
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",4850,1116,162,14.516129032
+"POL","Poland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",6358,579,144,24.870466321
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",742,181,5,2.762430939
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",4488,957,65,6.792058516
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",200,107,82,76.635514019
+"RUS","Russian Federation","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",2762,595,444,74.621848739
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1126,308,181,58.766233766
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",2011,546,12,2.197802198
+"ZAF","South Africa","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",23334,6467,1454,22.483377146
+"CHE","Switzerland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",10322,1082,13,1.201478743
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",6559,1002,187,18.662674651
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",854,213,56,26.291079812
+"UKR","Ukraine","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",662,90,69,76.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",3989,637,109,17.111459969
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",55018,5969,0,0
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ertapenem",1236,135,35,25.925925926
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",8366,1532,575,37.532637076
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",10715,147,0,0
+"AUT","Austria","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",9738,493,9,1.825557809
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",582,68,54,79.411764706
+"BEL","Belgium","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",8179,433,24,5.542725173
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1207,286,136,47.552447552
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",776,163,95,58.282208589
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1086,29,18,62.068965517
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",10173,1867,24,1.285484735
+"CYP","Cyprus","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",837,60,26,43.333333333
+"FIN","Finland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",8202,537,3,0.558659218
+"GEO","Georgia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1007,93,56,60.215053763
+"DEU","Germany","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",58337,4735,65,1.372756072
+"GRC","Greece","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",5450,1396,1038,74.35530086
+"IND","India","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",43929,4087,2624,64.203572302
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",5596,641,131,20.436817473
+"IRL","Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",4957,343,5,1.457725948
+"ITA","Italy","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",52853,6665,1860,27.906976744
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",2027,228,81,35.526315789
+"XKX","Kosovo","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",189,111,0,0
+"LVA","Latvia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",845,147,25,17.006802721
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1084,47,8,17.021276596
+"MLI","Mali","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",286,27,5,18.518518519
+"MLT","Malta","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",706,145,20,13.793103448
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",12954,176,7,3.977272727
+"MKD","North Macedonia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",279,80,3,3.75
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",2075,112,96,85.714285714
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",16099,618,336,54.368932039
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",5937,1345,278,20.669144981
+"POL","Poland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",6631,548,127,23.175182482
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1010,242,12,4.958677686
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",4484,1003,67,6.67996012
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",191,76,51,67.105263158
+"RUS","Russian Federation","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",4369,1317,995,75.550493546
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1962,451,220,48.780487805
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",2732,399,10,2.506265664
+"ZAF","South Africa","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",24658,6703,1855,27.674175742
+"CHE","Switzerland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",11308,1185,17,1.434599156
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",9544,1639,244,14.887126297
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",858,221,59,26.696832579
+"UKR","Ukraine","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",1208,176,124,70.454545455
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",4194,722,132,18.282548476
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ertapenem",57886,6146,106,1.724698991
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",9290,1540,553,35.909090909
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",11075,340,4,1.176470588
+"AUT","Austria","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",9268,597,22,3.685092127
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",964,168,92,54.761904762
+"BEL","Belgium","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",8519,126,10,7.936507937
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1233,287,134,46.68989547
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",3041,624,321,51.442307692
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1186,94,10,10.638297872
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",10749,1929,20,1.036806636
+"CYP","Cyprus","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",939,68,29,42.647058824
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",919,51,44,86.274509804
+"FIN","Finland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",5584,538,6,1.115241636
+"GEO","Georgia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",912,99,63,63.636363636
+"DEU","Germany","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",68742,5956,97,1.628609805
+"GRC","Greece","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",6577,1710,1215,71.052631579
+"IND","India","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",41375,4870,3254,66.81724846
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",9180,1104,249,22.554347826
+"IRL","Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",4975,435,9,2.068965517
+"ITA","Italy","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",60627,7739,2224,28.737562993
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",3297,196,70,35.714285714
+"XKX","Kosovo","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",146,63,1,1.587301587
+"LVA","Latvia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1252,119,14,11.764705882
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",54,23,3,13.043478261
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",27407,6664,649,9.738895558
+"MLI","Mali","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",275,27,4,14.814814815
+"MLT","Malta","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",859,168,28,16.666666667
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",13712,242,8,3.305785124
+"MKD","North Macedonia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",267,74,21,28.378378378
+"NOR","Norway","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",6606,49,2,4.081632653
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",2586,290,106,36.551724138
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",13338,844,572,67.772511848
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",7705,1706,388,22.743259086
+"POL","Poland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",7385,722,184,25.484764543
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1274,257,13,5.058365759
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",5416,1244,89,7.154340836
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",380,178,142,79.775280899
+"RUS","Russian Federation","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",9671,2860,2215,77.447552448
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1927,363,186,51.239669421
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",2967,458,14,3.056768559
+"ZAF","South Africa","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",26026,6560,2046,31.18902439
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",12511,1371,33,2.407002188
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",14722,2307,500,21.673168617
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1332,332,122,36.746987952
+"UKR","Ukraine","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1636,176,144,81.818181818
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",3959,655,99,15.114503817
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",63207,6747,157,2.32696013
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ertapenem",1066,132,21,15.909090909
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",8586,1496,528,35.294117647
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",11676,578,5,0.865051903
+"AUT","Austria","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",10288,632,24,3.797468354
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1008,147,74,50.340136054
+"BEL","Belgium","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",9838,635,36,5.669291339
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1312,280,145,51.785714286
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",6911,922,477,51.735357918
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2184,146,15,10.273972603
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",11345,2094,38,1.814708691
+"CYP","Cyprus","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1095,187,93,49.732620321
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2815,211,160,75.829383886
+"FIN","Finland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",8463,414,5,1.207729469
+"GEO","Georgia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",842,109,79,72.47706422
+"DEU","Germany","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",97443,8524,129,1.513374003
+"GRC","Greece","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",5168,1379,828,60.04350979
+"IND","India","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",44440,6472,4337,67.011742892
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",9692,1550,307,19.806451613
+"IRL","Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",4623,354,6,1.694915254
+"ITA","Italy","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",66863,10459,2569,24.562577684
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",3023,266,115,43.233082707
+"XKX","Kosovo","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",137,48,6,12.5
+"LVA","Latvia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1581,157,9,5.732484076
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",303,81,20,24.691358025
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",27538,6883,579,8.412029638
+"MLI","Mali","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",135,12,0,0
+"MLT","Malta","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",978,196,34,17.346938776
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",16067,185,4,2.162162162
+"MKD","North Macedonia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",250,33,20,60.606060606
+"NOR","Norway","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",6730,16,1,6.25
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2452,381,134,35.170603675
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",8461,954,598,62.683438155
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",7930,1936,493,25.464876033
+"POL","Poland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",8713,844,174,20.616113744
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1283,328,17,5.182926829
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",11870,2493,184,7.380665864
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",362,129,99,76.744186047
+"RUS","Russian Federation","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2175,661,519,78.517397882
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2185,503,212,42.147117296
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2797,470,14,2.978723404
+"ZAF","South Africa","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",26226,4653,1299,27.917472598
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",11759,1389,24,1.727861771
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",29787,4762,778,16.337673247
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1421,413,158,38.256658596
+"UKR","Ukraine","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",2769,357,256,71.708683473
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",4539,990,92,9.292929293
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",66079,7397,172,2.325267
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ertapenem",1326,243,104,42.798353909

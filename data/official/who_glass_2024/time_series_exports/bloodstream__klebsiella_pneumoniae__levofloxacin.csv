@@ -1,0 +1,241 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Levofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2.02787282,15.384615385,29.310344828,48.979591837,57.627118644
+2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2.140805163,14.25389755,26.139088729,58.035714286,82.857142857
+2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",0,15.89270855,37.852941176,58.092656432,94.300518135
+2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2.272727273,12.815175296,37.46701847,68.516890374,90.654205607
+2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2.702702703,14.892765685,41.724283192,68.514009589,100
+2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3.239695926,20.673590311,50.67114094,72.173913043,93.181818182
+2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3.559842428,19.321646341,48.978570344,64.003308519,93.617021277
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",841,196,111,56.632653061
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11313,1854,174,9.385113269
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",967,273,152,55.677655678
+"GEO","Georgia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",216,59,34,57.627118644
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1381,132,34,25.757575758
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",126859,23966,486,2.02787282
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",345,58,17,29.310344828
+"XKX","Kosovo","European Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",164,64,3,4.6875
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",330,26,4,15.384615385
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1202,49,24,48.979591837
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",7410,33,10,30.303030303
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5595,576,119,20.659722222
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2420,679,372,54.786450663
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",19539,884,105,11.877828054
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2629,148,26,17.567567568
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1660,115,36,31.304347826
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2452,17,7,41.176470588
+"AUT","Austria","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10215,449,64,14.25389755
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1020,199,130,65.326633166
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",606,15,9,60
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11456,1922,195,10.145681582
+"CYP","Cyprus","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",250,10,4,40
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1114,362,224,61.878453039
+"FIN","Finland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9354,263,21,7.984790875
+"FRA","France","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",24352,1410,265,18.794326241
+"GEO","Georgia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",433,38,17,44.736842105
+"DEU","Germany","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",41630,3500,412,11.771428571
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2314,244,93,38.114754098
+"ITA","Italy","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",37247,1537,909,59.141184125
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",136246,25411,544,2.140805163
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",627,104,53,50.961538462
+"XKX","Kosovo","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",151,55,3,5.454545455
+"LVA","Latvia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1712,73,12,16.438356164
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2380,287,53,18.466898955
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",12741,243,36,14.814814815
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8980,35,29,82.857142857
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6468,673,172,25.557206538
+"POL","Poland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6404,267,153,57.303370787
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",91,17,14,82.352941176
+"RUS","Russian Federation","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1173,73,59,80.821917808
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2528,672,390,58.035714286
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10424,472,44,9.322033898
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5463,417,109,26.139088729
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",932,73,30,41.095890411
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2464,27,5,18.518518519
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Levofloxacin",39230,546,70,12.820512821
+"AUT","Austria","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8660,351,46,13.105413105
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",568,37,21,56.756756757
+"BEL","Belgium","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",7424,380,63,16.578947368
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",954,202,121,59.900990099
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",584,29,20,68.965517241
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10894,1872,187,9.989316239
+"CYP","Cyprus","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",739,56,28,50
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",901,188,124,65.957446809
+"FIN","Finland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8809,240,19,7.916666667
+"FRA","France","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",33629,1563,325,20.793346129
+"GEO","Georgia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",741,68,27,39.705882353
+"DEU","Germany","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",48396,4353,474,10.88904204
+"GRC","Greece","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2415,616,467,75.811688312
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1676,134,54,40.298507463
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",497,32,7,21.875
+"ITA","Italy","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",41249,1824,986,54.057017544
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",142185,27009,670,2.480654597
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",446,21,9,42.857142857
+"XKX","Kosovo","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",161,77,0,0
+"LVA","Latvia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",980,81,28,34.567901235
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",565,25,9,36
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1515,406,74,18.226600985
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",12566,232,32,13.793103448
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5623,50,38,76
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4276,380,96,25.263157895
+"POL","Poland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4975,247,142,57.489878543
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1116,74,40,54.054054054
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",154,77,62,80.519480519
+"RUS","Russian Federation","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1305,193,182,94.300518135
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2458,706,448,63.456090652
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10256,588,44,7.482993197
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6159,562,175,31.138790036
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",917,80,41,51.25
+"UKR","Ukraine","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",292,55,38,69.090909091
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2925,81,21,25.925925926
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Levofloxacin",40326,506,70,13.833992095
+"AUT","Austria","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8978,352,41,11.647727273
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",677,74,54,72.972972973
+"BEL","Belgium","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8120,320,47,14.6875
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1457,213,126,59.154929577
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",953,41,35,85.365853659
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11056,2153,217,10.078959591
+"CYP","Cyprus","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",742,70,35,50
+"FIN","Finland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9416,336,11,3.273809524
+"FRA","France","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",34356,1676,323,19.272076372
+"GEO","Georgia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",666,114,82,71.929824561
+"DEU","Germany","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",52195,4227,433,10.243671635
+"GRC","Greece","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3973,1208,993,82.201986755
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3070,221,125,56.561085973
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1242,43,21,48.837209302
+"ITA","Italy","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",42929,2051,1026,50.024378352
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",148205,28234,772,2.734291988
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1611,33,12,36.363636364
+"XKX","Kosovo","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",213,88,2,2.272727273
+"LVA","Latvia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1786,91,19,20.879120879
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",315,59,18,30.508474576
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1301,106,55,51.886792453
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11306,223,27,12.107623318
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10931,605,420,69.421487603
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4850,379,142,37.46701847
+"POL","Poland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6358,423,286,67.612293144
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",742,181,18,9.944751381
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",200,107,97,90.654205607
+"RUS","Russian Federation","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2762,460,409,88.913043478
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1126,341,239,70.08797654
+"CHE","Switzerland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10322,557,57,10.233393178
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6559,446,118,26.457399103
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",854,73,34,46.575342466
+"UKR","Ukraine","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",662,153,119,77.777777778
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3989,262,94,35.877862595
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Levofloxacin",55018,880,119,13.522727273
+"AUT","Austria","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9738,356,28,7.865168539
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",582,31,31,100
+"BEL","Belgium","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8179,213,31,14.55399061
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1207,284,197,69.366197183
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10173,2037,223,10.947471772
+"CYP","Cyprus","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",837,109,61,55.963302752
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",383,109,77,70.642201835
+"FIN","Finland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8202,323,12,3.715170279
+"FRA","France","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",32868,2033,332,16.330545991
+"GEO","Georgia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1007,71,51,71.830985915
+"DEU","Germany","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",58337,3442,380,11.040092969
+"GRC","Greece","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5450,1542,1232,79.896238651
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5596,719,320,44.506258693
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1525,83,48,57.831325301
+"ITA","Italy","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",52853,3282,1684,51.310176722
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",158356,30566,975,3.189818753
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2027,60,23,38.333333333
+"XKX","Kosovo","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",189,111,3,2.702702703
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1084,44,7,15.909090909
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2829,298,208,69.798657718
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",12954,226,31,13.716814159
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",16099,1373,746,54.333576111
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5937,342,95,27.777777778
+"POL","Poland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6631,387,213,55.03875969
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1010,47,31,65.957446809
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",191,76,62,81.578947368
+"RUS","Russian Federation","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4369,153,139,90.849673203
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1962,487,298,61.190965092
+"CHE","Switzerland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11308,609,62,10.180623974
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9544,838,225,26.849642005
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",858,44,11,25
+"UKR","Ukraine","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1208,394,299,75.888324873
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4194,208,81,38.942307692
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Levofloxacin",57886,994,164,16.498993964
+"AUT","Austria","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9268,372,63,16.935483871
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",964,162,82,50.617283951
+"BEL","Belgium","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8519,140,33,23.571428571
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1233,309,228,73.786407767
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3041,45,33,73.333333333
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10749,2082,237,11.383285303
+"CYP","Cyprus","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",939,96,52,54.166666667
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",919,223,166,74.439461883
+"FIN","Finland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5584,136,10,7.352941176
+"GEO","Georgia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",912,138,98,71.014492754
+"DEU","Germany","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",68742,3305,355,10.741301059
+"GRC","Greece","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6577,1929,1448,75.064800415
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9180,1111,554,49.864986499
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2164,221,123,55.656108597
+"ITA","Italy","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",60627,4285,2268,52.92882147
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",169604,33676,1091,3.239695926
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3297,60,16,26.666666667
+"XKX","Kosovo","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",146,63,5,7.936507937
+"LVA","Latvia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1252,35,18,51.428571429
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",54,23,17,73.913043478
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2740,316,158,50
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",13712,239,32,13.389121339
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",13338,1249,714,57.165732586
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",7705,734,279,38.010899183
+"POL","Poland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",7385,390,223,57.179487179
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1274,57,47,82.456140351
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",380,175,152,86.857142857
+"RUS","Russian Federation","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9671,352,328,93.181818182
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1927,410,232,56.585365854
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",12511,637,47,7.37833595
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",14722,1117,426,38.137869293
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1332,298,151,50.67114094
+"UKR","Ukraine","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1636,418,341,81.578947368
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3959,133,40,30.07518797
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Levofloxacin",63207,1097,195,17.775752051
+"AUT","Austria","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",10288,407,51,12.530712531
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1008,117,62,52.991452991
+"BEL","Belgium","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9838,405,86,21.234567901
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1312,367,274,74.659400545
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",6911,102,63,61.764705882
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11345,2270,236,10.396475771
+"CYP","Cyprus","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1095,130,84,64.615384615
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2815,451,278,61.640798226
+"FIN","Finland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8463,237,13,5.485232068
+"FRA","France","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",38112,3852,707,18.354101765
+"GEO","Georgia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",842,149,103,69.127516779
+"DEU","Germany","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",97443,4717,512,10.854356583
+"GRC","Greece","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",5168,1548,1043,67.377260982
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",9692,1238,599,48.384491115
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2841,284,193,67.957746479
+"ITA","Italy","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",66863,7587,3455,45.538420983
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",171754,34524,1229,3.559842428
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",3023,117,58,49.572649573
+"XKX","Kosovo","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",137,47,7,14.893617021
+"LVA","Latvia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1581,198,70,35.353535354
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",303,74,21,28.378378378
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2866,279,178,63.799283154
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",16067,123,24,19.512195122
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8461,764,417,54.581151832
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",7930,1158,363,31.347150259
+"POL","Poland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",8713,575,302,52.52173913
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1283,47,44,93.617021277
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",362,127,109,85.826771654
+"RUS","Russian Federation","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2175,330,275,83.333333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2185,380,201,52.894736842
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",11759,478,47,9.832635983
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",29787,2250,614,27.288888889
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",1421,331,184,55.589123867
+"UKR","Ukraine","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",2769,696,551,79.166666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",4539,184,57,30.97826087
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Levofloxacin",66079,1200,225,18.75

@@ -1,0 +1,458 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Ciprofloxacin",17.710619618,33.524190393,43.907216495,61.762048193,85.714285714
+2019,"BLOOD","Escherichia coli","Ciprofloxacin",11.258603736,25.097051737,39.554823167,49.128684947,81.63538874
+2020,"BLOOD","Escherichia coli","Ciprofloxacin",9.959839357,21.728971963,41.285649615,53.032258065,75
+2021,"BLOOD","Escherichia coli","Ciprofloxacin",9.52972861,21.880081301,37.861584212,50.834720145,75
+2022,"BLOOD","Escherichia coli","Ciprofloxacin",10.449701066,27.317943836,39.659367397,54.787321063,83.333333333
+2023,"BLOOD","Escherichia coli","Ciprofloxacin",10.123394611,28.673245614,39.413025931,61.18476431,90.604026846
+2024,"BLOOD","Escherichia coli","Ciprofloxacin",10,29.258442484,44.578313253,59.94897295,92.720306513
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Escherichia coli","Ciprofloxacin",7385,2107,702,33.317513052
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",633,199,60,30.150753769
+"BGD","Bangladesh","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",122,21,18,85.714285714
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",841,243,60,24.691358025
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Escherichia coli","Ciprofloxacin",314,100,42,42
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",520,251,185,73.705179283
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",11313,1070,317,29.626168224
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",967,61,45,73.770491803
+"ETH","Ethiopia","African Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",122,14,11,78.571428571
+"GEO","Georgia","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",216,49,24,48.979591837
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",14459,1841,1325,71.971754481
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",1381,332,207,62.34939759
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",1826,343,175,51.020408163
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",126859,37823,11161,29.508500119
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",345,45,27,60
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",164,12,7,58.333333333
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",275,110,39,35.454545455
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",330,188,85,45.212765957
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",26268,6004,1480,24.650233178
+"MLI","Mali","African Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",422,79,25,31.64556962
+"MLT","Malta","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",1116,352,152,43.181818182
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",1202,75,33,44
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",176,54,40,74.074074074
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",631,194,85,43.81443299
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",7410,983,639,65.00508647
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",5595,1151,393,34.144222415
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",3519,1724,736,42.691415313
+"RUS","Russian Federation","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",427,81,51,62.962962963
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",2420,562,248,44.128113879
+"ZAF","South Africa","African Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",20691,3628,1032,28.445424476
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",19539,11846,2098,17.710619618
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",2629,877,371,42.303306727
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",1660,241,84,34.854771784
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ciprofloxacin",2452,791,431,54.487989886
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Escherichia coli","Ciprofloxacin",5783,1704,523,30.692488263
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",9533,4882,779,15.956575174
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",10215,5939,1080,18.184879609
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",780,198,72,36.363636364
+"BGD","Bangladesh","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",170,31,22,70.967741935
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1020,289,86,29.757785467
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Escherichia coli","Ciprofloxacin",606,160,77,48.125
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",677,174,36,20.689655172
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",650,364,279,76.648351648
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",11456,1064,383,35.996240602
+"HRV","Croatia","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2093,1105,300,27.149321267
+"CYP","Cyprus","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",250,92,39,42.391304348
+"CZE","Czechia","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",7711,3554,819,23.04445695
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1114,45,28,62.222222222
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",9354,4462,542,12.147019274
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",24352,13076,1638,12.526766595
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",433,78,33,42.307692308
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",41630,23366,4078,17.452709064
+"GRC","Greece","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",5814,1872,597,31.891025641
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",24223,4321,3193,73.894931729
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2314,553,381,68.896925859
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2277,506,318,62.845849802
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",82,11,5,45.454545455
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",5053,3223,656,20.353707726
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",37247,18392,7476,40.648107873
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",136246,44133,13524,30.64373598
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",627,93,56,60.215053763
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",151,17,6,35.294117647
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",314,100,45,45
+"LVA","Latvia","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1712,640,165,25.78125
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",218,83,44,53.012048193
+"LTU","Lithuania","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2452,1129,203,17.980513729
+"LUX","Luxembourg","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",852,492,101,20.528455285
+"MWI","Malawi","African Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1467,356,215,60.393258427
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",25194,6299,1653,26.242260676
+"MLI","Mali","African Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",387,78,30,38.461538462
+"MLT","Malta","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",624,358,148,41.340782123
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2380,294,106,36.054421769
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",12741,7296,1059,14.514802632
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",276,80,46,57.5
+"NOR","Norway","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",6599,4068,458,11.258603736
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1007,486,208,42.798353909
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",8980,746,609,81.63538874
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",6468,1349,597,44.255003706
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",6404,2748,907,33.005822416
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",3646,1939,797,41.103661681
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",91,22,10,45.454545455
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1173,188,96,51.063829787
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2528,576,285,49.479166667
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1057,487,198,40.657084189
+"ZAF","South Africa","African Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",20489,3960,1135,28.661616162
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1677,379,231,60.949868074
+"SWE","Sweden","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",18598,9412,1492,15.852103697
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",10424,6035,989,16.387738194
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",5463,1727,784,45.396641575
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",932,107,30,28.037383178
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",2464,759,372,49.011857708
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",39230,27623,4953,17.930709916
+"ZMB","Zambia","African Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1377,135,69,51.111111111
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ciprofloxacin",1247,267,127,47.565543071
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Escherichia coli","Ciprofloxacin",7376,1953,660,33.794162826
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",9316,4866,783,16.091245376
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",8660,5269,908,17.232871513
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",568,127,56,44.094488189
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",7424,3927,724,18.436465495
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",954,179,35,19.553072626
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Escherichia coli","Ciprofloxacin",584,127,54,42.519685039
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",909,191,66,34.554973822
+"BFA","Burkina Faso","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",117,14,8,57.142857143
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1191,393,268,68.193384224
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",10894,1008,377,37.400793651
+"HRV","Croatia","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1800,826,245,29.661016949
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",739,228,110,48.245614035
+"CZE","Czechia","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",6846,2997,605,20.18685352
+"DNK","Denmark","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",15267,9365,1114,11.895355045
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",901,40,30,75
+"ETH","Ethiopia","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",431,41,22,53.658536585
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",8809,4618,501,10.848852317
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",33629,17874,2163,12.101376301
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",741,134,59,44.029850746
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",48396,27486,4511,16.411991559
+"GHA","Ghana","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",40,14,5,35.714285714
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",2415,562,185,32.918149466
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",12371,2330,1648,70.729613734
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1676,355,236,66.478873239
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1854,392,255,65.051020408
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",497,69,38,55.072463768
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",3278,2133,404,18.940459447
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",41249,18799,7062,37.56582797
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",142185,50945,15424,30.275787614
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",446,58,31,53.448275862
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",161,10,2,20
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",351,80,39,48.75
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",422,177,53,29.943502825
+"LVA","Latvia","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",980,377,104,27.586206897
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",565,128,67,52.34375
+"LTU","Lithuania","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",2507,1136,213,18.75
+"LUX","Luxembourg","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",742,428,93,21.728971963
+"MWI","Malawi","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1678,356,215,60.393258427
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",20249,5001,1264,25.274945011
+"MLI","Mali","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",297,72,32,44.444444444
+"MLT","Malta","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",530,277,98,35.379061372
+"MUS","Mauritius","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1353,368,171,46.467391304
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1515,173,79,45.664739884
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",12566,7489,998,13.326211777
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",293,49,34,69.387755102
+"NOR","Norway","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",5774,3735,372,9.959839357
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",876,180,90,50
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",5623,477,350,73.375262055
+"PER","Peru","Region of the Americas",2020,"BLOOD","Escherichia coli","Ciprofloxacin",793,169,96,56.804733728
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",4276,784,327,41.709183673
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",4975,2145,709,33.053613054
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1116,250,180,72
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",4095,2209,912,41.285649615
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1305,130,76,58.461538462
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",2458,467,225,48.17987152
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",870,504,194,38.492063492
+"ZAF","South Africa","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",23840,4317,1248,28.908964559
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",907,244,156,63.93442623
+"SWE","Sweden","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",19343,9798,1380,14.084507042
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",10256,5994,944,15.749082416
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",6159,2200,1032,46.909090909
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",917,80,26,32.5
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",292,42,18,42.857142857
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",2925,775,411,53.032258065
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",40326,23860,3914,16.40402347
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",378,17,9,52.941176471
+"ZMB","Zambia","African Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",132,21,12,57.142857143
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ciprofloxacin",1313,259,111,42.857142857
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Escherichia coli","Ciprofloxacin",9243,2035,619,30.417690418
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",9783,4910,606,12.342158859
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",8978,5350,810,15.140186916
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",677,128,51,39.84375
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",8120,4601,853,18.539447946
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1457,201,70,34.825870647
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Escherichia coli","Ciprofloxacin",953,137,53,38.686131387
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",729,159,35,22.012578616
+"BFA","Burkina Faso","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",135,26,19,73.076923077
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",11056,891,330,37.037037037
+"HRV","Croatia","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",2164,721,209,28.987517337
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",742,192,99,51.5625
+"CZE","Czechia","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",7181,2934,578,19.700068166
+"DNK","Denmark","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",15439,9474,988,10.428541271
+"ETH","Ethiopia","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",786,48,25,52.083333333
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",9416,4827,460,9.52972861
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",34356,17312,1897,10.95771719
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",666,82,18,21.951219512
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",52195,28984,4220,14.559757107
+"GHA","Ghana","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",916,130,74,56.923076923
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",3973,722,233,32.271468144
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",34056,6623,4962,74.920730787
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",3070,509,360,70.726915521
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",2037,466,287,61.587982833
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1242,125,60,48
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",4465,2896,462,15.953038674
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",42929,20518,6663,32.473925334
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",148205,54155,16103,29.73501985
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1611,59,35,59.322033898
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",213,10,4,40
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",515,128,51,39.84375
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",340,133,41,30.827067669
+"LVA","Latvia","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1786,480,104,21.666666667
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",315,81,39,48.148148148
+"LTU","Lithuania","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",2871,1139,201,17.647058824
+"LUX","Luxembourg","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",684,354,74,20.903954802
+"MWI","Malawi","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",114,15,6,40
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",24658,5111,1339,26.198395617
+"MLI","Mali","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",280,65,26,40
+"MLT","Malta","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",569,299,92,30.769230769
+"MUS","Mauritius","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1400,317,157,49.52681388
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1301,147,84,57.142857143
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",11306,6575,874,13.292775665
+"MKD","North Macedonia","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",284,46,27,58.695652174
+"NOR","Norway","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",6126,3827,378,9.877188398
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1621,275,111,40.363636364
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",10931,2605,1952,74.932821497
+"PER","Peru","Region of the Americas",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1363,237,149,62.869198312
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",4850,881,419,47.559591373
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",6358,2264,750,33.127208481
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",742,324,126,38.888888889
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",4488,2165,888,41.016166282
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",200,15,8,53.333333333
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",2762,296,152,51.351351351
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1126,211,104,49.289099526
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",2011,1071,382,35.667600373
+"ZAF","South Africa","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",23334,3940,1122,28.47715736
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1628,473,273,57.716701903
+"SWE","Sweden","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",21163,10570,1444,13.661305582
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",10322,5869,879,14.976997785
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",6559,2408,1091,45.30730897
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",854,133,48,36.090225564
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",662,73,27,36.98630137
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",3989,1283,650,50.662509743
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",55018,31831,5172,16.248311395
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1410,112,66,58.928571429
+"ZMB","Zambia","African Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",377,68,51,75
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ciprofloxacin",1236,254,106,41.732283465
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Escherichia coli","Ciprofloxacin",8366,2088,734,35.153256705
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",10715,5259,721,13.709830766
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",9738,5251,731,13.921157875
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",582,138,61,44.202898551
+"BGD","Bangladesh","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",129,41,30,73.170731707
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",8179,4387,764,17.415090039
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1207,274,91,33.211678832
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Escherichia coli","Ciprofloxacin",776,192,87,45.3125
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",466,110,29,26.363636364
+"BFA","Burkina Faso","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",148,30,22,73.333333333
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1086,582,485,83.333333333
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",10173,839,319,38.021454112
+"HRV","Croatia","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2333,975,295,30.256410256
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",837,216,101,46.759259259
+"CZE","Czechia","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",8099,3564,650,18.237934905
+"DNK","Denmark","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",9810,5892,631,10.709436524
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",383,31,24,77.419354839
+"ETH","Ethiopia","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1371,116,78,67.24137931
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",8202,3847,402,10.449701066
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",32868,16490,1777,10.776228017
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1007,202,73,36.138613861
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",58337,31625,4642,14.67826087
+"GHA","Ghana","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1218,79,48,60.759493671
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",5450,1236,441,35.67961165
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",43929,9059,6807,75.140744011
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",5596,1267,883,69.692186267
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2263,632,406,64.240506329
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1525,220,116,52.727272727
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",4957,2995,468,15.626043406
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",52853,25259,7947,31.46205313
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",158356,56444,16921,29.978385657
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2027,392,240,61.224489796
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",189,13,4,30.769230769
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1853,443,210,47.404063205
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",461,211,64,30.331753555
+"LVA","Latvia","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",845,303,76,25.082508251
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1084,822,326,39.659367397
+"LTU","Lithuania","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2952,1293,246,19.025522042
+"LUX","Luxembourg","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",883,469,79,16.84434968
+"MLI","Mali","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",286,69,37,53.623188406
+"MLT","Malta","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",706,382,108,28.272251309
+"MUS","Mauritius","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1305,326,179,54.90797546
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2829,271,135,49.815498155
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",12954,7213,948,13.142936365
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",279,63,41,65.079365079
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2075,459,217,47.276688453
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",16099,3443,2536,73.656694743
+"PER","Peru","Region of the Americas",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1005,289,202,69.896193772
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",5937,1223,571,46.688470973
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",6631,2390,735,30.753138075
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1010,214,175,81.775700935
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",4484,2281,942,41.297676458
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",191,37,20,54.054054054
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",4369,681,344,50.513950073
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1962,443,209,47.178329571
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2732,469,177,37.739872068
+"ZAF","South Africa","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",24658,4286,1306,30.471301913
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2487,886,517,58.35214447
+"SWE","Sweden","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",21788,10513,1453,13.820983544
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",11308,6221,910,14.627873332
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",9544,2630,1164,44.258555133
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",858,92,32,34.782608696
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",1208,124,47,37.903225806
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",4194,1535,782,50.944625407
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",57886,31866,5403,16.955375635
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",2072,300,164,54.666666667
+"ZMB","Zambia","African Region",2022,"BLOOD","Escherichia coli","Ciprofloxacin",244,50,37,74
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Escherichia coli","Ciprofloxacin",9290,2431,841,34.594816948
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",11075,5388,757,14.049740163
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",9268,5331,801,15.025323579
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",964,259,127,49.034749035
+"BGD","Bangladesh","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",298,45,32,71.111111111
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",8519,4178,750,17.95117281
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1233,334,116,34.730538922
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3041,748,313,41.844919786
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",703,264,78,29.545454545
+"BFA","Burkina Faso","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",273,20,16,80
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1186,502,371,73.90438247
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",10749,890,319,35.842696629
+"HRV","Croatia","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3001,1299,385,29.638183218
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",939,327,140,42.813455657
+"CZE","Czechia","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",8388,3888,668,17.181069959
+"DNK","Denmark","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",9735,5822,609,10.460322913
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",919,163,117,71.779141104
+"ETH","Ethiopia","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1761,220,135,61.363636364
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",5584,3395,346,10.191458027
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",912,207,73,35.265700483
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",68742,37236,6139,16.486733269
+"GHA","Ghana","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",537,71,44,61.971830986
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",6577,1837,654,35.601524224
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",41375,9177,6939,75.612945407
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",9180,1988,1365,68.661971831
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",2925,748,498,66.577540107
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",2164,384,259,67.447916667
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",4975,3061,489,15.975171513
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",60627,27908,9481,33.972337681
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",169604,59414,17752,29.87847982
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3297,456,304,66.666666667
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",146,22,10,45.454545455
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1731,576,305,52.951388889
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",605,251,90,35.856573705
+"LVA","Latvia","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1252,456,130,28.50877193
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",54,10,2,20
+"LTU","Lithuania","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3116,1454,299,20.563961486
+"LUX","Luxembourg","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",805,461,72,15.618221258
+"MWI","Malawi","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",368,66,44,66.666666667
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",27407,7113,2183,30.690285393
+"MLI","Mali","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",275,72,21,29.166666667
+"MLT","Malta","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",859,497,146,29.376257545
+"MUS","Mauritius","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1551,432,262,60.648148148
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",2740,399,228,57.142857143
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",13712,7821,1013,12.952307889
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",267,52,34,65.384615385
+"NOR","Norway","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",6606,3971,402,10.123394611
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",2586,657,295,44.901065449
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",13338,2797,2196,78.51269217
+"PER","Peru","Region of the Americas",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1623,234,153,65.384615385
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",7705,1432,600,41.899441341
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",7385,3031,975,32.167601452
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1274,298,270,90.604026846
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",5416,2844,1231,43.284106892
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",380,67,34,50.746268657
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",9671,1345,718,53.382899628
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1927,419,223,53.221957041
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",2967,1505,530,35.215946844
+"ZAF","South Africa","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",26026,4531,1567,34.583977047
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3208,743,450,60.565275908
+"SWE","Sweden","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",22276,10674,1574,14.746112048
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",12511,6846,1147,16.754309086
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",14722,4661,2195,47.09289852
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1332,175,49,28
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1636,172,76,44.186046512
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",3959,1419,742,52.290345314
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",63207,33107,6090,18.39490138
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1810,246,157,63.821138211
+"ZMB","Zambia","African Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",510,64,46,71.875
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ciprofloxacin",1066,265,98,36.981132075
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Escherichia coli","Ciprofloxacin",8586,2459,881,35.827572184
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",11676,5363,812,15.140779415
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",10288,5937,902,15.192858346
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1008,292,142,48.630136986
+"BGD","Bangladesh","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",341,54,34,62.962962963
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",9838,5046,1038,20.570749108
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1312,374,124,33.155080214
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Escherichia coli","Ciprofloxacin",6911,652,288,44.171779141
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1206,312,101,32.371794872
+"BFA","Burkina Faso","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",622,51,38,74.509803922
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2184,806,617,76.550868486
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",11345,1026,365,35.575048733
+"HRV","Croatia","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2485,1044,305,29.214559387
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1095,398,192,48.24120603
+"CZE","Czechia","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",8898,4267,819,19.193812983
+"DNK","Denmark","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",9761,5942,637,10.720296197
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2815,270,198,73.333333333
+"ETH","Ethiopia","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1794,240,135,56.25
+"FIN","Finland","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",8463,2213,227,10.257568911
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",38112,19571,2166,11.067395636
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",842,230,90,39.130434783
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",97443,52777,8785,16.64550846
+"GHA","Ghana","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",742,135,80,59.259259259
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",5168,1465,532,36.313993174
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",44440,9802,7483,76.341562946
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",9692,2243,1494,66.60722247
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2845,571,400,70.052539405
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2841,529,376,71.077504726
+"IRL","Ireland","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",4623,2870,432,15.052264808
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",66863,30782,10580,34.370736145
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",171754,58983,18164,30.795313904
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",3023,474,312,65.82278481
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",137,25,12,48
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1614,541,321,59.334565619
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",657,297,104,35.016835017
+"LVA","Latvia","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1581,630,191,30.317460317
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",303,83,37,44.578313253
+"LTU","Lithuania","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",3728,1721,345,20.046484602
+"LUX","Luxembourg","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",901,524,98,18.702290076
+"MWI","Malawi","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",232,56,32,57.142857143
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",27538,6665,1953,29.302325581
+"MLI","Mali","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",135,54,26,48.148148148
+"MLT","Malta","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",978,603,281,46.600331675
+"MUS","Mauritius","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1383,357,210,58.823529412
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2866,419,257,61.336515513
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",16067,8991,1230,13.680347014
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",250,79,53,67.088607595
+"NOR","Norway","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",6730,3960,396,10
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2452,645,303,46.976744186
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",8461,1512,1195,79.034391534
+"PER","Peru","Region of the Americas",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1611,598,381,63.712374582
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",7930,1599,724,45.278298937
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",8713,3598,1033,28.710394664
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1283,261,242,92.720306513
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",11870,7311,3612,49.405006155
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",362,102,62,60.784313725
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2175,246,128,52.032520325
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2185,508,244,48.031496063
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2797,1333,432,32.408102026
+"ZAF","South Africa","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",26226,3151,1054,33.449698508
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",3326,563,374,66.429840142
+"SWE","Sweden","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",21888,10438,1625,15.568116497
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",11759,6203,923,14.879896824
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",29787,10754,4804,44.671750046
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1421,183,58,31.693989071
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",2769,353,143,40.509915014
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",4539,1761,910,51.675184554
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",66079,36782,6800,18.487303572
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1805,249,173,69.477911647
+"ZMB","Zambia","African Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",595,71,43,60.563380282
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ciprofloxacin",1326,317,120,37.85488959

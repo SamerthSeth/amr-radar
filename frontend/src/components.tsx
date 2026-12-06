@@ -21,6 +21,7 @@ export function AppShell({ dataMode, datasetName }: { dataMode: 'synthetic_demo'
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const active = navigation.find((item) => item.end ? location.pathname === item.to : location.pathname.startsWith(item.to));
+  const breadcrumb = location.pathname.startsWith('/countries/') ? 'Country profile' : location.pathname === '/about' ? 'About this project' : location.pathname === '/methodology' ? 'How it works' : active?.label ?? 'AMR Radar';
   const synthetic = dataMode === 'synthetic_demo';
   const empty = dataMode === 'empty';
   return <div className="app-shell">
@@ -32,15 +33,15 @@ export function AppShell({ dataMode, datasetName }: { dataMode: 'synthetic_demo'
         {navigation.map(({ to, label, icon: Icon, end }) => <NavLink key={to} to={to} end={end} onClick={() => setOpen(false)} className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}><Icon size={17} strokeWidth={1.8} /><span>{label}</span>{label === 'Changes to review' && <span className="nav-indicator" />}</NavLink>)}
       </nav>
       <div className="side-label resources-label">LEARN MORE</div>
-      <nav className="side-nav"><NavLink to="/methodology" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`} onClick={() => setOpen(false)}><Activity size={17} /><span>How it works</span></NavLink><NavLink to="/about" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`} onClick={() => setOpen(false)}><Globe2 size={17} /><span>About AMR Radar</span></NavLink></nav>
+      <nav className="side-nav"><NavLink to="/methodology" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`} onClick={() => setOpen(false)}><Activity size={17} /><span>How it works</span></NavLink><NavLink to="/about" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`} onClick={() => setOpen(false)}><Globe2 size={17} /><span>About this project</span></NavLink></nav>
       <div className="sidebar-spacer" />
       <div className="sidebar-foot"><span className="status-dot" /> {synthetic ? 'Sample data' : empty ? 'No data loaded' : 'Imported data'}</div>
     </aside>
     <main className="main-shell">
-      <header className="topbar"><button className="icon-button mobile-menu" aria-label="Open navigation" onClick={() => setOpen(true)}><Menu size={19} /></button><div className="breadcrumb"><span>AMR Radar</span><span className="crumb-slash">/</span><strong>{active?.label ?? 'Country profile'}</strong></div></header>
+      <header className="topbar"><button className="icon-button mobile-menu" aria-label="Open navigation" onClick={() => setOpen(true)}><Menu size={19} /></button><div className="breadcrumb"><span>AMR Radar</span><span className="crumb-slash">/</span><strong>{breadcrumb}</strong></div></header>
       <div className={`demo-banner ${synthetic ? '' : 'official-banner'}`}><span className="demo-symbol">{synthetic ? 'i' : empty ? '!' : '✓'}</span><div><strong>{synthetic ? 'Sample data' : empty ? 'No data loaded' : 'Imported data'}</strong><span>{synthetic ? ' This demo uses made-up numbers, not real health data.' : empty ? ' Add a data file before exploring.' : ` Showing reports from ${datasetName}.`}</span></div><Link to={synthetic || empty ? '/about' : '/data-quality'}>{synthetic || empty ? 'About the data' : 'Data source'} <ArrowRight size={13} /></Link></div>
       <div className="page-content"><Outlet /></div>
-      <footer className="app-footer"><span>For learning and research only. Not medical advice.</span><Link to="/about">About AMR Radar</Link></footer>
+      <footer className="app-footer"><span>For learning and research only. Not medical advice.</span><Link to="/about">About this project</Link></footer>
     </main>
   </div>;
 }

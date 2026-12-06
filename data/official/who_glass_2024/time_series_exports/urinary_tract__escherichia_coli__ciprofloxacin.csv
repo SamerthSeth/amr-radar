@@ -1,0 +1,357 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Escherichia coli","Ciprofloxacin",8.413903316,24.172999588,39.353891336,61.111111111,92.886792453
+2019,"URINE","Escherichia coli","Ciprofloxacin",8.434777105,24.952764061,43.141391694,58.078796313,77.777777778
+2020,"URINE","Escherichia coli","Ciprofloxacin",8.055555556,31.236897275,42.370314275,61.887295765,75.324675325
+2021,"URINE","Escherichia coli","Ciprofloxacin",7.422324014,28.174062437,42.682534577,59.513053738,76.19047619
+2022,"URINE","Escherichia coli","Ciprofloxacin",7.217133806,28.142380423,45.480729667,60.387811634,78.651685393
+2023,"URINE","Escherichia coli","Ciprofloxacin",7.429018217,30.901527699,44.763347158,60.731745088,80.710659898
+2024,"URINE","Escherichia coli","Ciprofloxacin",6.922102991,33.628225223,48.500892248,61.293742896,85.714285714
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Escherichia coli","Ciprofloxacin",44553,37341,8334,22.318630995
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",3706,652,135,20.705521472
+"BGD","Bangladesh","South-East Asia Region",2018,"URINE","Escherichia coli","Ciprofloxacin",412,272,170,62.5
+"BRA","Brazil","Region of the Americas",2018,"URINE","Escherichia coli","Ciprofloxacin",2818,2420,571,23.595041322
+"CAN","Canada","Region of the Americas",2018,"URINE","Escherichia coli","Ciprofloxacin",26379,19731,3579,18.138969135
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",32579,6347,2343,36.91507799
+"EGY","Egypt","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",262,79,65,82.278481013
+"ETH","Ethiopia","African Region",2018,"URINE","Escherichia coli","Ciprofloxacin",388,258,174,67.441860465
+"FIN","Finland","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",159588,87605,7371,8.413903316
+"IND","India","South-East Asia Region",2018,"URINE","Escherichia coli","Ciprofloxacin",25203,10356,7985,77.105059869
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",2820,1751,1194,68.189605939
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",3640,2358,1362,57.760814249
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",177,139,107,76.978417266
+"JPN","Japan","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",423516,178044,65155,36.594886657
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",2676,1692,768,45.390070922
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",120,110,72,65.454545455
+"LVA","Latvia","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",1229,995,249,25.025125628
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",3964,3405,1340,39.353891336
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",19914,12338,3103,25.149943265
+"MLI","Mali","African Region",2018,"URINE","Escherichia coli","Ciprofloxacin",85,72,43,59.722222222
+"MLT","Malta","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",4168,3195,1035,32.394366197
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Escherichia coli","Ciprofloxacin",4866,2447,1159,47.36411933
+"NOR","Norway","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",2117,1423,141,9.90864371
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",3636,2909,857,29.460295634
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",14284,10600,9846,92.886792453
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",8074,4794,2182,45.515227368
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Escherichia coli","Ciprofloxacin",8554,7255,2954,40.716747071
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",5627,3853,1595,41.39631456
+"SDN","Sudan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",664,351,223,63.532763533
+"SWE","Sweden","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",115520,103196,12692,12.298926315
+"CHE","Switzerland","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",118114,97819,13684,13.989102322
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",115,36,23,63.888888889
+"THA","Thailand","South-East Asia Region",2018,"URINE","Escherichia coli","Ciprofloxacin",4301,1159,664,57.290767903
+"TTO","Trinidad and Tobago","Region of the Americas",2018,"URINE","Escherichia coli","Ciprofloxacin",21,18,4,22.222222222
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",12711,7830,1938,24.750957854
+"UGA","Uganda","African Region",2018,"URINE","Escherichia coli","Ciprofloxacin",70,61,29,47.540983607
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",22331,15063,5788,38.425280489
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Escherichia coli","Ciprofloxacin",863293,816875,89172,10.916235654
+"YEM","Yemen","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ciprofloxacin",24,20,7,35
+"ARG","Argentina","Region of the Americas",2019,"URINE","Escherichia coli","Ciprofloxacin",35830,30897,7132,23.083147231
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",4535,1250,273,21.84
+"BGD","Bangladesh","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",488,376,236,62.765957447
+"BRA","Brazil","Region of the Americas",2019,"URINE","Escherichia coli","Ciprofloxacin",4289,3429,877,25.57596967
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",34384,6026,2415,40.076335878
+"EGY","Egypt","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",86,27,21,77.777777778
+"FIN","Finland","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",159676,94798,7996,8.434777105
+"DEU","Germany","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",416849,356246,54861,15.399751857
+"IND","India","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",47746,31103,23078,74.198630357
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",3383,2008,1473,73.356573705
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",7065,4547,2616,57.532438971
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",859,638,381,59.717868339
+"JPN","Japan","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",453889,200811,74267,36.983531779
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",5265,3586,1579,44.03234802
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",175,147,89,60.544217687
+"LVA","Latvia","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",1477,1223,247,20.196238757
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",1363,1097,453,41.29443938
+"MWI","Malawi","African Region",2019,"URINE","Escherichia coli","Ciprofloxacin",983,501,237,47.305389222
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",19312,12224,3311,27.086060209
+"MLI","Mali","African Region",2019,"URINE","Escherichia coli","Ciprofloxacin",105,71,36,50.704225352
+"MLT","Malta","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",4623,3667,1166,31.797109354
+"MAR","Morocco","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",22,22,3,13.636363636
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",1841,400,311,77.75
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",9953,6573,2985,45.4130534
+"NOR","Norway","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",2187,1501,139,9.260493005
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",8941,7129,2064,28.952167204
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",15455,11384,7990,70.186226283
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",9132,5721,2874,50.235972732
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",8565,7270,3272,45.006877579
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",5587,3564,1427,40.039281706
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Escherichia coli","Ciprofloxacin",5180,3970,1622,40.856423174
+"LKA","Sri Lanka","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",4262,2390,1156,48.368200837
+"SDN","Sudan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",55,21,14,66.666666667
+"SWE","Sweden","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",229294,204382,22272,10.89724144
+"CHE","Switzerland","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",139721,115023,14728,12.804395643
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",74,13,7,53.846153846
+"THA","Thailand","South-East Asia Region",2019,"URINE","Escherichia coli","Ciprofloxacin",9011,3622,2283,63.031474324
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",5444,3244,709,21.855733662
+"UGA","Uganda","African Region",2019,"URINE","Escherichia coli","Ciprofloxacin",214,177,94,53.107344633
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",27055,17801,7521,42.250435369
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Escherichia coli","Ciprofloxacin",880701,822931,87265,10.60416973
+"YEM","Yemen","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",320,187,103,55.080213904
+"ZMB","Zambia","African Region",2019,"URINE","Escherichia coli","Ciprofloxacin",581,89,64,71.91011236
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ciprofloxacin",6931,4772,1521,31.873428332
+"ARG","Argentina","Region of the Americas",2020,"URINE","Escherichia coli","Ciprofloxacin",29170,24708,5883,23.810101991
+"AUS","Australia","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",87257,59316,7391,12.460381685
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",3517,2495,632,25.330661323
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",261,199,117,58.793969849
+"BRA","Brazil","Region of the Americas",2020,"URINE","Escherichia coli","Ciprofloxacin",2805,2083,509,24.435909746
+"BFA","Burkina Faso","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",755,525,358,68.19047619
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",30866,5282,2238,42.370314275
+"ETH","Ethiopia","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",576,304,222,73.026315789
+"FIN","Finland","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",146108,93235,7594,8.145009921
+"DEU","Germany","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",555313,474121,67631,14.2645021
+"IND","India","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",18235,10527,7414,70.428422153
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",1595,840,606,72.142857143
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",4235,2417,1595,65.990897807
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",1502,956,570,59.623430962
+"JPN","Japan","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",475584,220505,82150,37.255391034
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",5385,2558,883,34.51915559
+"KEN","Kenya","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",163,78,55,70.512820513
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",1235,954,298,31.236897275
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",253,170,78,45.882352941
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",3918,2188,827,37.797074954
+"MWI","Malawi","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",983,501,237,47.305389222
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",18124,11615,3189,27.455876022
+"MLI","Mali","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",339,232,158,68.103448276
+"MAR","Morocco","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",26,22,9,40.909090909
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",1185,231,174,75.324675325
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",5975,3235,1599,49.42812983
+"NOR","Norway","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",3219,2520,203,8.055555556
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",3343,2374,796,33.529907329
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",28695,5351,3791,70.846570734
+"PER","Peru","Region of the Americas",2020,"URINE","Escherichia coli","Ciprofloxacin",3930,2911,1802,61.903126074
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",4560,2862,1449,50.628930818
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",8236,2684,1875,69.858420268
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",8567,7293,3265,44.768956534
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",4464,2987,1135,37.997991296
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Escherichia coli","Ciprofloxacin",4844,3734,1551,41.537225495
+"LKA","Sri Lanka","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",2056,1039,572,55.052935515
+"SDN","Sudan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",235,100,69,69
+"SWE","Sweden","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",220828,198998,21260,10.683524458
+"CHE","Switzerland","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",153286,126546,15556,12.292763106
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",207,141,45,31.914893617
+"THA","Thailand","South-East Asia Region",2020,"URINE","Escherichia coli","Ciprofloxacin",11131,5998,3712,61.887295765
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",5309,2710,605,22.324723247
+"UGA","Uganda","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",452,307,146,47.557003257
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",29681,20156,6429,31.896209565
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Escherichia coli","Ciprofloxacin",651538,605515,66023,10.903610976
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",435,185,107,57.837837838
+"YEM","Yemen","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",348,27,10,37.037037037
+"ZMB","Zambia","African Region",2020,"URINE","Escherichia coli","Ciprofloxacin",541,129,63,48.837209302
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ciprofloxacin",5548,4076,1307,32.065750736
+"ARG","Argentina","Region of the Americas",2021,"URINE","Escherichia coli","Ciprofloxacin",37956,31931,7727,24.199054211
+"AUS","Australia","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",127745,69786,8916,12.77620153
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",4056,2964,707,23.852901484
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",241,206,129,62.621359223
+"BRA","Brazil","Region of the Americas",2021,"URINE","Escherichia coli","Ciprofloxacin",2972,2090,412,19.71291866
+"BFA","Burkina Faso","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",938,574,341,59.407665505
+"CAN","Canada","Region of the Americas",2021,"URINE","Escherichia coli","Ciprofloxacin",323541,254972,63561,24.928619613
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",36070,5848,2443,41.7749658
+"EGY","Egypt","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",72,46,28,60.869565217
+"ETH","Ethiopia","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",768,187,139,74.331550802
+"FIN","Finland","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",137778,115705,8588,7.422324014
+"DEU","Germany","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",599868,512219,65281,12.744743947
+"IND","India","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",64919,43390,30780,70.938004148
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",3900,1545,1132,73.268608414
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",4521,2718,1613,59.345106696
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",3797,2102,1117,53.139866794
+"JPN","Japan","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",498905,234369,85572,36.511654698
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",13316,3011,1299,43.141813351
+"KEN","Kenya","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",238,145,100,68.965517241
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",3165,2303,797,34.607034303
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",232,194,103,53.092783505
+"LVA","Latvia","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",1431,615,133,21.62601626
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",2927,1856,767,41.325431034
+"MWI","Malawi","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",167,135,91,67.407407407
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",16984,9911,2759,27.837756029
+"MLI","Mali","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",241,149,66,44.295302013
+"MAR","Morocco","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",1499,1106,450,40.68716094
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",161,105,80,76.19047619
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",7928,5404,2417,44.726128793
+"NOR","Norway","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",2069,1335,105,7.865168539
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",7380,5328,1603,30.086336336
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",47908,38777,27244,70.258142713
+"PER","Peru","Region of the Americas",2021,"URINE","Escherichia coli","Ciprofloxacin",7501,5963,3917,65.688411873
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",5654,3741,2005,53.595295376
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",8379,6317,1801,28.510368846
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",9408,7901,3587,45.399316542
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",2641,1736,670,38.594470046
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Escherichia coli","Ciprofloxacin",8314,6218,2654,42.682534577
+"LKA","Sri Lanka","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",2310,1258,750,59.618441971
+"SDN","Sudan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",184,121,66,54.545454545
+"SWE","Sweden","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",241241,217852,22153,10.168830215
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",154,132,49,37.121212121
+"THA","Thailand","South-East Asia Region",2021,"URINE","Escherichia coli","Ciprofloxacin",10402,6092,3643,59.79973736
+"TTO","Trinidad and Tobago","Region of the Americas",2021,"URINE","Escherichia coli","Ciprofloxacin",348,250,73,29.2
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",5334,3767,825,21.900716751
+"UGA","Uganda","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",269,171,106,61.988304094
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",49312,35595,10336,29.037786206
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Escherichia coli","Ciprofloxacin",725182,670704,66071,9.85099239
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",1384,903,534,59.136212625
+"ZMB","Zambia","African Region",2021,"URINE","Escherichia coli","Ciprofloxacin",975,111,59,53.153153153
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ciprofloxacin",5931,3963,1272,32.096896291
+"ARG","Argentina","Region of the Americas",2022,"URINE","Escherichia coli","Ciprofloxacin",40377,33855,9199,27.171761926
+"AUS","Australia","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",127640,71129,8337,11.720957697
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",4214,3054,789,25.83497053
+"BGD","Bangladesh","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",342,288,145,50.347222222
+"BRA","Brazil","Region of the Americas",2022,"URINE","Escherichia coli","Ciprofloxacin",3568,2697,759,28.142380423
+"BFA","Burkina Faso","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",2299,1374,898,65.356622999
+"CAN","Canada","Region of the Americas",2022,"URINE","Escherichia coli","Ciprofloxacin",26148,23976,5818,24.265932599
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",32976,5704,2402,42.110799439
+"EGY","Egypt","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",494,328,154,46.951219512
+"ETH","Ethiopia","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",1311,625,449,71.84
+"FIN","Finland","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",114665,101647,7336,7.217133806
+"DEU","Germany","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",609086,517642,64209,12.404132586
+"IND","India","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",96309,65638,45496,69.313507419
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",7106,4274,3059,71.572297613
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",6161,4338,2830,65.237436607
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",5960,3349,1687,50.373245745
+"JPN","Japan","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",535682,246179,89611,36.400749048
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",18196,10044,4645,46.246515333
+"KEN","Kenya","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",279,165,93,56.363636364
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",10907,6845,2392,34.945215486
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",443,336,168,50
+"LVA","Latvia","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",1972,1539,316,20.532813515
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",3672,3208,1405,43.796758105
+"MLI","Mali","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",487,331,173,52.265861027
+"MLT","Malta","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",4930,3799,1065,28.033693077
+"MAR","Morocco","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",4149,2835,975,34.391534392
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",428,267,210,78.651685393
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",12921,7291,3316,45.480729667
+"NOR","Norway","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",2030,1308,105,8.027522936
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",9426,6610,2097,31.724659607
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",79700,55713,38016,68.235420817
+"PER","Peru","Region of the Americas",2022,"URINE","Escherichia coli","Ciprofloxacin",8287,5276,3406,64.556482183
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",8324,5580,2859,51.23655914
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",9365,3021,2147,71.06918239
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",10028,8465,3883,45.871234495
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",6824,4599,1816,39.486844966
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Escherichia coli","Ciprofloxacin",8978,3412,1384,40.562719812
+"LKA","Sri Lanka","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",2927,1276,823,64.498432602
+"SWE","Sweden","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",248868,222706,23322,10.472102233
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",763,580,221,38.103448276
+"THA","Thailand","South-East Asia Region",2022,"URINE","Escherichia coli","Ciprofloxacin",6488,3528,1945,55.130385488
+"TTO","Trinidad and Tobago","Region of the Americas",2022,"URINE","Escherichia coli","Ciprofloxacin",678,293,107,36.518771331
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",5231,2845,503,17.680140598
+"UGA","Uganda","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",124,54,40,74.074074074
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",57098,42146,13611,32.294879704
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Escherichia coli","Ciprofloxacin",945966,750590,74764,9.960697585
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",2067,1333,832,62.415603901
+"YEM","Yemen","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ciprofloxacin",1980,1067,549,51.45267104
+"ZMB","Zambia","African Region",2022,"URINE","Escherichia coli","Ciprofloxacin",1508,361,218,60.387811634
+"ARG","Argentina","Region of the Americas",2023,"URINE","Escherichia coli","Ciprofloxacin",46185,38383,10923,28.457911054
+"AUS","Australia","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",136303,78199,10341,13.223954271
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",7827,5111,1565,30.620230875
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",591,430,231,53.720930233
+"BRA","Brazil","Region of the Americas",2023,"URINE","Escherichia coli","Ciprofloxacin",7866,5706,2124,37.223974763
+"BFA","Burkina Faso","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1827,982,607,61.812627291
+"CAN","Canada","Region of the Americas",2023,"URINE","Escherichia coli","Ciprofloxacin",337246,263318,53017,20.134210346
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",38197,6370,2646,41.538461538
+"EGY","Egypt","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1026,656,426,64.93902439
+"ETH","Ethiopia","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1402,847,644,76.033057851
+"FIN","Finland","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",96123,85691,6366,7.429018217
+"DEU","Germany","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",690728,586659,80890,13.788248369
+"IND","India","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",104947,72743,51692,71.06113303
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",11518,6943,4922,70.891545441
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",6797,4655,3126,67.153598281
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",8451,4836,2560,52.936311001
+"JPN","Japan","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",591596,261113,94751,36.287354517
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",25767,14959,6973,46.614078481
+"KEN","Kenya","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1261,750,507,67.6
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",14019,10724,4187,39.043267438
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",562,462,218,47.186147186
+"LVA","Latvia","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",2076,1569,334,21.287444232
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",619,560,276,49.285714286
+"MWI","Malawi","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",485,336,259,77.083333333
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",26434,17422,5400,30.995293307
+"MLI","Mali","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",67,55,27,49.090909091
+"MLT","Malta","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",5617,4324,1260,29.139685476
+"MAR","Morocco","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",6180,4355,1666,38.254879449
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",723,394,318,80.710659898
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",17372,10676,5615,52.594604721
+"NOR","Norway","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",2253,1478,125,8.457374831
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",11541,8431,2868,34.017317044
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",78151,58122,40949,70.453528784
+"PER","Peru","Region of the Americas",2023,"URINE","Escherichia coli","Ciprofloxacin",20341,8030,4864,60.572851806
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",10948,6818,2990,43.854502787
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",11744,3973,2863,72.061414548
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",2163,1813,852,46.993932708
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",12683,7843,3179,40.532959327
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Escherichia coli","Ciprofloxacin",9899,7297,3168,43.415102097
+"LKA","Sri Lanka","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",5435,1383,833,60.231381056
+"SWE","Sweden","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",243714,217353,24226,11.145923912
+"CHE","Switzerland","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",196935,164085,19872,12.110796234
+"THA","Thailand","South-East Asia Region",2023,"URINE","Escherichia coli","Ciprofloxacin",22725,14101,8631,61.208424934
+"TTO","Trinidad and Tobago","Region of the Americas",2023,"URINE","Escherichia coli","Ciprofloxacin",233,153,54,35.294117647
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",8083,5578,1073,19.236285407
+"UGA","Uganda","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",188,120,89,74.166666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",58693,41027,14504,35.352328954
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1011886,799899,87300,10.913877877
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",2343,1548,879,56.782945736
+"YEM","Yemen","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",5508,2412,1249,51.782752902
+"ZMB","Zambia","African Region",2023,"URINE","Escherichia coli","Ciprofloxacin",1429,543,248,45.672191529
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ciprofloxacin",6814,4803,1672,34.811576098
+"ARG","Argentina","Region of the Americas",2024,"URINE","Escherichia coli","Ciprofloxacin",46264,38178,10923,28.610718215
+"AUS","Australia","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",151102,90124,13468,14.943855133
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",9056,6260,1866,29.808306709
+"BGD","Bangladesh","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",364,342,197,57.602339181
+"BRA","Brazil","Region of the Americas",2024,"URINE","Escherichia coli","Ciprofloxacin",15903,4933,1778,36.042975877
+"BFA","Burkina Faso","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2540,1331,866,65.063861758
+"CAN","Canada","Region of the Americas",2024,"URINE","Escherichia coli","Ciprofloxacin",618928,485531,96226,19.818713944
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",41361,6304,2731,43.321700508
+"EGY","Egypt","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2964,1794,1269,70.735785953
+"ETH","Ethiopia","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",1733,1006,783,77.833001988
+"FIN","Finland","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",110070,96358,6670,6.922102991
+"DEU","Germany","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",849487,717170,98325,13.710138461
+"IND","India","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",132858,91411,62647,68.533327499
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",11977,7884,5295,67.161339422
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",7506,3763,2510,66.702099389
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",12004,7724,4493,58.16934231
+"JPN","Japan","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",620240,265243,97194,36.643379844
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",30798,16367,7535,46.037758905
+"KEN","Kenya","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",1851,1364,759,55.64516129
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",16435,12888,4914,38.12849162
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",616,516,272,52.713178295
+"LVA","Latvia","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2122,1590,379,23.836477987
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",4699,3132,1515,48.37164751
+"MWI","Malawi","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",558,354,259,73.163841808
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",28704,18611,5671,30.471226694
+"MLI","Mali","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",279,221,145,65.610859729
+"MLT","Malta","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",5435,4147,1401,33.783457921
+"MAR","Morocco","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",7711,5354,2281,42.603660814
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",944,358,289,80.726256983
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",19211,12080,6516,53.940397351
+"NOR","Norway","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2090,1317,95,7.213363705
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",12471,8930,3514,39.350503919
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",42272,36424,25754,70.706127828
+"PER","Peru","Region of the Americas",2024,"URINE","Escherichia coli","Ciprofloxacin",14261,12107,7293,60.237878913
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",12875,8425,4136,49.091988131
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",12379,4013,2859,71.243458759
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",58317,51116,25099,49.102042413
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",11958,7673,2818,36.726182719
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Escherichia coli","Ciprofloxacin",10015,7310,3205,43.844049248
+"LKA","Sri Lanka","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",4127,2757,1595,57.852738484
+"SDN","Sudan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",120,74,40,54.054054054
+"SWE","Sweden","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",251756,223733,25509,11.401536653
+"CHE","Switzerland","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",162796,134811,16176,11.999020851
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",572,438,213,48.630136986
+"THA","Thailand","South-East Asia Region",2024,"URINE","Escherichia coli","Ciprofloxacin",43948,28693,17688,61.645697557
+"TTO","Trinidad and Tobago","Region of the Americas",2024,"URINE","Escherichia coli","Ciprofloxacin",411,274,103,37.591240876
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",7648,4835,1089,22.523267839
+"UGA","Uganda","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",213,119,102,85.714285714
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",51578,36973,12868,34.803775728
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Escherichia coli","Ciprofloxacin",1024360,805145,98645,12.251830416
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2375,1251,817,65.307753797
+"YEM","Yemen","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",1545,578,297,51.384083045
+"ZMB","Zambia","African Region",2024,"URINE","Escherichia coli","Ciprofloxacin",2072,722,393,54.432132964
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ciprofloxacin",6746,4524,1519,33.57648099

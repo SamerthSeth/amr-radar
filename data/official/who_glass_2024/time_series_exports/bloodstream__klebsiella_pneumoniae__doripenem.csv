@@ -1,0 +1,34 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Doripenem",1381,17,3,17.647058824
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Doripenem",5595,14,3,21.428571429
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Doripenem",2629,51,6,11.764705882
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Doripenem",1114,31,19,61.290322581
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Doripenem",2314,62,9,14.516129032
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Doripenem",6468,66,14,21.212121212
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Doripenem",5463,205,18,8.780487805
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Doripenem",901,19,10,52.631578947
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Doripenem",1676,45,16,35.555555556
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Doripenem",4276,100,22,22
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Doripenem",6159,308,35,11.363636364
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Doripenem",4850,135,26,19.259259259
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Doripenem",6559,256,26,10.15625
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Doripenem",383,38,27,71.052631579
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Doripenem",5596,341,152,44.574780059
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Doripenem",5937,31,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Doripenem",9544,545,41,7.52293578
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Doripenem",919,46,43,93.47826087
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Doripenem",9180,384,93,24.21875
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Doripenem",7705,17,5,29.411764706
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Doripenem",14722,953,166,17.418677859
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Doripenem",2815,12,10,83.333333333
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Doripenem",29787,1536,237,15.4296875

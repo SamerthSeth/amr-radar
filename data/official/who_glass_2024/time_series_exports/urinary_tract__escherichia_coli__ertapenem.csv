@@ -1,0 +1,221 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Escherichia coli","Ertapenem",0,0.252764126,1.110778552,3.978240391,41.666666667
+2019,"URINE","Escherichia coli","Ertapenem",0.054095335,0.337200772,1.144944666,3.987510674,28.08320951
+2020,"URINE","Escherichia coli","Ertapenem",0,0.36664237,1.123872732,4.248348828,34.693877551
+2021,"URINE","Escherichia coli","Ertapenem",0.056253824,0.46342605,3.291627072,8.988819945,36.093660765
+2022,"URINE","Escherichia coli","Ertapenem",0.071929825,0.405282764,2.576586508,6.793594552,19.241458231
+2023,"URINE","Escherichia coli","Ertapenem",0.076205766,0.441361917,2.037351443,6.993217784,37.5
+2024,"URINE","Escherichia coli","Ertapenem",0.086349158,0.643382353,1.995967742,6.720060068,45.833333333
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"CAN","Canada","Region of the Americas",2018,"URINE","Escherichia coli","Ertapenem",26379,18897,75,0.396888395
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Escherichia coli","Ertapenem",32579,14681,18,0.122607452
+"EGY","Egypt","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",262,12,5,41.666666667
+"FIN","Finland","European Region",2018,"URINE","Escherichia coli","Ertapenem",159588,2746,25,0.910415149
+"IND","India","South-East Asia Region",2018,"URINE","Escherichia coli","Ertapenem",25203,8057,2700,33.511232469
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Escherichia coli","Ertapenem",2820,1285,41,3.190661479
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",2676,1723,16,0.928612885
+"LVA","Latvia","European Region",2018,"URINE","Escherichia coli","Ertapenem",1229,996,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",3964,2707,35,1.292944219
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Escherichia coli","Ertapenem",19914,11118,87,0.782514841
+"MLI","Mali","African Region",2018,"URINE","Escherichia coli","Ertapenem",85,65,13,20
+"MLT","Malta","European Region",2018,"URINE","Escherichia coli","Ertapenem",4168,3195,5,0.156494523
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",3636,365,6,1.643835616
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Escherichia coli","Ertapenem",8074,3823,145,3.792832854
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Escherichia coli","Ertapenem",8554,7255,15,0.206753963
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",5627,2797,113,4.040042903
+"CHE","Switzerland","European Region",2018,"URINE","Escherichia coli","Ertapenem",118114,72205,40,0.055397826
+"THA","Thailand","South-East Asia Region",2018,"URINE","Escherichia coli","Ertapenem",4301,1980,100,5.050505051
+"TTO","Trinidad and Tobago","Region of the Americas",2018,"URINE","Escherichia coli","Ertapenem",21,18,1,5.555555556
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",12711,9212,36,0.390794616
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Ertapenem",22331,8035,135,1.680149347
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Escherichia coli","Ertapenem",863293,351561,455,0.129422774
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",4535,221,11,4.977375566
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",34384,14877,21,0.141157491
+"FIN","Finland","European Region",2019,"URINE","Escherichia coli","Ertapenem",159676,3379,37,1.09499852
+"DEU","Germany","European Region",2019,"URINE","Escherichia coli","Ertapenem",416849,188556,102,0.054095335
+"IND","India","South-East Asia Region",2019,"URINE","Escherichia coli","Ertapenem",47746,13760,2914,21.177325581
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",3383,1797,41,2.281580412
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",5265,2427,29,1.194890812
+"LVA","Latvia","European Region",2019,"URINE","Escherichia coli","Ertapenem",1477,1193,4,0.335289187
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",1363,928,15,1.61637931
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",19312,11418,97,0.849535821
+"MLI","Mali","African Region",2019,"URINE","Escherichia coli","Ertapenem",105,62,10,16.129032258
+"MLT","Malta","European Region",2019,"URINE","Escherichia coli","Ertapenem",4623,3667,4,0.109080993
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Escherichia coli","Ertapenem",1841,673,189,28.08320951
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",8941,1580,21,1.329113924
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",15455,3208,390,12.157107232
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",9132,5348,238,4.45026178
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",8565,7270,7,0.096286107
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",5587,2653,41,1.545420279
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Escherichia coli","Ertapenem",5180,3961,18,0.454430699
+"CHE","Switzerland","European Region",2019,"URINE","Escherichia coli","Ertapenem",139721,70730,39,0.055139262
+"THA","Thailand","South-East Asia Region",2019,"URINE","Escherichia coli","Ertapenem",9011,3501,91,2.599257355
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",5444,4374,15,0.342935528
+"UGA","Uganda","African Region",2019,"URINE","Escherichia coli","Ertapenem",214,50,5,10
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",27055,12848,115,0.895080946
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Escherichia coli","Ertapenem",880701,439827,630,0.143238137
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Ertapenem",6931,4969,50,1.00623868
+"AUS","Australia","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",87257,3580,36,1.005586592
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",3517,316,13,4.113924051
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",30866,12888,22,0.170701428
+"FIN","Finland","European Region",2020,"URINE","Escherichia coli","Ertapenem",146108,2869,19,0.662251656
+"DEU","Germany","European Region",2020,"URINE","Escherichia coli","Ertapenem",555313,211012,140,0.066346938
+"IND","India","South-East Asia Region",2020,"URINE","Escherichia coli","Ertapenem",18235,6439,1491,23.155769529
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",1595,720,15,2.083333333
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",1502,30,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",5385,1803,15,0.831946755
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",3918,1576,32,2.030456853
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",18124,10983,66,0.600928708
+"MLI","Mali","African Region",2020,"URINE","Escherichia coli","Ertapenem",339,94,30,31.914893617
+"MAR","Morocco","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",26,22,1,4.545454545
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Escherichia coli","Ertapenem",1185,473,131,27.695560254
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",3343,98,34,34.693877551
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",28695,1903,113,5.937992643
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",4560,2665,196,7.354596623
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",8236,6282,28,0.445717924
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",8567,7293,11,0.150829563
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",4464,2632,44,1.671732523
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Escherichia coli","Ertapenem",4844,3732,14,0.375133976
+"CHE","Switzerland","European Region",2020,"URINE","Escherichia coli","Ertapenem",153286,75131,60,0.07986051
+"THA","Thailand","South-East Asia Region",2020,"URINE","Escherichia coli","Ertapenem",11131,6483,269,4.149313589
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",5309,2638,9,0.341167551
+"UGA","Uganda","African Region",2020,"URINE","Escherichia coli","Ertapenem",452,196,3,1.530612245
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",29681,16101,200,1.242158872
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Escherichia coli","Ertapenem",651538,339155,557,0.164231693
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Ertapenem",5548,4117,32,0.777264999
+"AUS","Australia","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",127745,5264,68,1.291793313
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",4056,122,19,15.573770492
+"CAN","Canada","Region of the Americas",2021,"URINE","Escherichia coli","Ertapenem",323541,23501,107,0.455299774
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",36070,16563,20,0.120751072
+"EGY","Egypt","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",72,34,3,8.823529412
+"FIN","Finland","European Region",2021,"URINE","Escherichia coli","Ertapenem",137778,23441,23,0.098118681
+"DEU","Germany","European Region",2021,"URINE","Escherichia coli","Ertapenem",599868,243539,137,0.056253824
+"IND","India","South-East Asia Region",2021,"URINE","Escherichia coli","Ertapenem",64919,22614,4219,18.656584417
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",3900,1074,48,4.469273743
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",3797,69,3,4.347826087
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",13316,1751,632,36.093660765
+"LVA","Latvia","European Region",2021,"URINE","Escherichia coli","Ertapenem",1431,615,3,0.487804878
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",2927,867,46,5.305651672
+"MLI","Mali","African Region",2021,"URINE","Escherichia coli","Ertapenem",241,127,22,17.322834646
+"MAR","Morocco","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",1499,1106,41,3.707052441
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Escherichia coli","Ertapenem",161,22,6,27.272727273
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",7380,58,7,12.068965517
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",47908,23795,2152,9.043916789
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",5654,3381,207,6.12244898
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",8379,6317,34,0.538230173
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",9408,7901,7,0.08859638
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",2641,1266,33,2.606635071
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Escherichia coli","Ertapenem",8314,6214,16,0.257483103
+"THA","Thailand","South-East Asia Region",2021,"URINE","Escherichia coli","Ertapenem",10402,5412,163,3.011825573
+"TTO","Trinidad and Tobago","Region of the Americas",2021,"URINE","Escherichia coli","Ertapenem",348,28,1,3.571428571
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",5334,3499,15,0.428693913
+"UGA","Uganda","African Region",2021,"URINE","Escherichia coli","Ertapenem",269,126,15,11.904761905
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",49312,29532,513,1.73709874
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Escherichia coli","Ertapenem",725182,366578,516,0.140761311
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Ertapenem",5931,4023,45,1.118568233
+"AUS","Australia","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",127640,5231,110,2.102848404
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",4214,584,17,2.910958904
+"CAN","Canada","Region of the Americas",2022,"URINE","Escherichia coli","Ertapenem",26148,19644,87,0.442883323
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",32976,15556,46,0.295705837
+"EGY","Egypt","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",494,56,7,12.5
+"FIN","Finland","European Region",2022,"URINE","Escherichia coli","Ertapenem",114665,25628,29,0.113157484
+"DEU","Germany","European Region",2022,"URINE","Escherichia coli","Ertapenem",609086,285000,205,0.071929825
+"IND","India","South-East Asia Region",2022,"URINE","Escherichia coli","Ertapenem",96309,30585,5885,19.241458231
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",7106,1882,75,3.98512221
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",5960,411,17,4.136253041
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",18196,6998,194,2.772220634
+"LVA","Latvia","European Region",2022,"URINE","Escherichia coli","Ertapenem",1972,1538,25,1.625487646
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",3672,1808,100,5.530973451
+"MLI","Mali","African Region",2022,"URINE","Escherichia coli","Ertapenem",487,202,27,13.366336634
+"MLT","Malta","European Region",2022,"URINE","Escherichia coli","Ertapenem",4930,3799,5,0.131613583
+"MAR","Morocco","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",4149,2380,75,3.151260504
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Escherichia coli","Ertapenem",428,38,4,10.526315789
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",9426,209,26,12.440191388
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",79700,27470,2654,9.661448853
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",8324,5087,367,7.214468252
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",9365,6915,55,0.795372379
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",10028,8465,14,0.165386887
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",6824,2576,61,2.368012422
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Escherichia coli","Ertapenem",8978,3343,10,0.299132516
+"THA","Thailand","South-East Asia Region",2022,"URINE","Escherichia coli","Ertapenem",6488,3976,162,4.07444668
+"TTO","Trinidad and Tobago","Region of the Americas",2022,"URINE","Escherichia coli","Ertapenem",678,68,7,10.294117647
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",5231,3310,13,0.392749245
+"UGA","Uganda","African Region",2022,"URINE","Escherichia coli","Ertapenem",124,42,1,2.380952381
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Ertapenem",57098,32705,554,1.693930592
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Escherichia coli","Ertapenem",945966,409429,675,0.164863749
+"AUS","Australia","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",136303,5512,89,1.614658926
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",7827,2422,300,12.386457473
+"CAN","Canada","Region of the Americas",2023,"URINE","Escherichia coli","Ertapenem",337246,46750,64,0.136898396
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",38197,17731,85,0.479386385
+"EGY","Egypt","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",1026,179,45,25.139664804
+"FIN","Finland","European Region",2023,"URINE","Escherichia coli","Ertapenem",96123,26507,36,0.135813181
+"DEU","Germany","European Region",2023,"URINE","Escherichia coli","Ertapenem",690728,393671,300,0.076205766
+"IND","India","South-East Asia Region",2023,"URINE","Escherichia coli","Ertapenem",104947,36810,7571,20.567780494
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",11518,3168,149,4.703282828
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",8451,863,58,6.720741599
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",25767,9807,289,2.946874681
+"LVA","Latvia","European Region",2023,"URINE","Escherichia coli","Ertapenem",2076,1586,7,0.441361917
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",619,497,38,7.645875252
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",26434,17097,147,0.859799965
+"MLI","Mali","African Region",2023,"URINE","Escherichia coli","Ertapenem",67,55,9,16.363636364
+"MLT","Malta","European Region",2023,"URINE","Escherichia coli","Ertapenem",5617,4324,15,0.346901018
+"MAR","Morocco","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",6180,4241,131,3.088894129
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Escherichia coli","Ertapenem",723,112,42,37.5
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",11541,2145,66,3.076923077
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",78151,31035,2917,9.399065571
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",10948,6635,464,6.993217784
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",11744,8803,74,0.840622515
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",2163,1813,7,0.386100386
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",12683,4123,84,2.037351443
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Escherichia coli","Ertapenem",9899,3277,13,0.396704303
+"CHE","Switzerland","European Region",2023,"URINE","Escherichia coli","Ertapenem",196935,106388,119,0.11185472
+"THA","Thailand","South-East Asia Region",2023,"URINE","Escherichia coli","Ertapenem",22725,13282,722,5.435928324
+"TTO","Trinidad and Tobago","Region of the Americas",2023,"URINE","Escherichia coli","Ertapenem",233,19,7,36.842105263
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",8083,4316,31,0.718257646
+"UGA","Uganda","African Region",2023,"URINE","Escherichia coli","Ertapenem",188,82,3,3.658536585
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",58693,37475,533,1.422281521
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Escherichia coli","Ertapenem",1011886,464274,956,0.205912888
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Ertapenem",6814,4810,84,1.746361746
+"AUS","Australia","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",151102,8305,228,2.745334136
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",9056,2410,90,3.734439834
+"CAN","Canada","Region of the Americas",2024,"URINE","Escherichia coli","Ertapenem",618928,104228,90,0.086349158
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",41361,18666,133,0.712525447
+"EGY","Egypt","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",2964,886,193,21.783295711
+"FIN","Finland","European Region",2024,"URINE","Escherichia coli","Ertapenem",110070,22163,47,0.212065154
+"DEU","Germany","European Region",2024,"URINE","Escherichia coli","Ertapenem",849487,426098,405,0.095048557
+"IND","India","South-East Asia Region",2024,"URINE","Escherichia coli","Ertapenem",132858,50464,9965,19.746750159
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",11977,5036,275,5.460683082
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",12004,1805,120,6.648199446
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",30798,10042,332,3.30611432
+"LVA","Latvia","European Region",2024,"URINE","Escherichia coli","Ertapenem",2122,1596,8,0.501253133
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",4699,2554,187,7.321848081
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",28704,19331,162,0.838032176
+"MLI","Mali","African Region",2024,"URINE","Escherichia coli","Ertapenem",279,71,12,16.901408451
+"MLT","Malta","European Region",2024,"URINE","Escherichia coli","Ertapenem",5435,4147,24,0.578731613
+"MAR","Morocco","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",7711,5292,197,3.722600151
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Escherichia coli","Ertapenem",944,168,77,45.833333333
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",12471,5951,77,1.293900185
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",42272,33199,2983,8.985210398
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",12875,7991,537,6.720060068
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",12379,9018,95,1.053448658
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",58317,51117,172,0.33648297
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",11958,4960,99,1.995967742
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Escherichia coli","Ertapenem",10015,3264,21,0.643382353
+"CHE","Switzerland","European Region",2024,"URINE","Escherichia coli","Ertapenem",162796,84720,117,0.138101983
+"THA","Thailand","South-East Asia Region",2024,"URINE","Escherichia coli","Ertapenem",43948,28674,1593,5.555555556
+"TTO","Trinidad and Tobago","Region of the Americas",2024,"URINE","Escherichia coli","Ertapenem",411,30,9,30
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",7648,5328,64,1.201201201
+"UGA","Uganda","African Region",2024,"URINE","Escherichia coli","Ertapenem",213,135,12,8.888888889
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",51578,32696,291,0.890017127
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Escherichia coli","Ertapenem",1024360,488132,1116,0.228626683
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Ertapenem",6746,4828,57,1.18061309

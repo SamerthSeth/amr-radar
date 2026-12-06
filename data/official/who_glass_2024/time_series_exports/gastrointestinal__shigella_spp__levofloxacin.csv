@@ -1,0 +1,22 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Levofloxacin
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"DEU","Germany","European Region",2019,"STOOL","Shigella spp.","Levofloxacin",1610,63,23,36.507936508
+"DEU","Germany","European Region",2020,"STOOL","Shigella spp.","Levofloxacin",2065,24,8,33.333333333
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Levofloxacin",415,10,4,40
+"DEU","Germany","European Region",2021,"STOOL","Shigella spp.","Levofloxacin",4257,23,9,39.130434783
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Levofloxacin",322,29,6,20.689655172
+"DEU","Germany","European Region",2022,"STOOL","Shigella spp.","Levofloxacin",2713,53,22,41.509433962
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Levofloxacin",446,31,19,61.290322581
+"DEU","Germany","European Region",2023,"STOOL","Shigella spp.","Levofloxacin",2858,63,34,53.968253968
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Levofloxacin",594,31,19,61.290322581
+"DEU","Germany","European Region",2024,"STOOL","Shigella spp.","Levofloxacin",2613,66,39,59.090909091
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Levofloxacin",505,20,9,45

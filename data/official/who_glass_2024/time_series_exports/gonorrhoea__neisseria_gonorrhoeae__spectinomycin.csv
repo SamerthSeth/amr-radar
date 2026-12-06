@@ -1,0 +1,61 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Spectinomycin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0
+2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0
+2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0
+2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0
+2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,0
+2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,5.555555556
+2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",0,0,0,0,3.278688525
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"CAN","Canada","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",22429,2417,0,0
+"JPN","Japan","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",1167,1167,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",183,31,0,0
+"PHL","Philippines","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",103,47,0,0
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",170,122,0,0
+"AUS","Australia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",5649,5237,0,0
+"JPN","Japan","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",1023,1023,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",168,19,0,0
+"PHL","Philippines","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",140,119,0,0
+"SGP","Singapore","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",359,359,0,0
+"AUS","Australia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",4420,4138,0,0
+"JPN","Japan","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",825,825,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",138,26,0,0
+"PHL","Philippines","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",44,16,0,0
+"SGP","Singapore","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",225,225,0,0
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",42,12,0,0
+"AUS","Australia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",3735,3449,0,0
+"CAN","Canada","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",16954,1443,0,0
+"JPN","Japan","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",698,698,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",89,23,0,0
+"PHL","Philippines","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",14,10,0,0
+"SGP","Singapore","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",121,121,0,0
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",70,63,0,0
+"AUS","Australia","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",4643,4251,0,0
+"CAN","Canada","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",16661,1682,0,0
+"JPN","Japan","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",950,950,0,0
+"PHL","Philippines","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",42,29,0,0
+"SGP","Singapore","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",181,181,0,0
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",96,59,0,0
+"AUS","Australia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",6002,5490,0,0
+"CAN","Canada","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",1738,1594,0,0
+"JPN","Japan","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",1134,1134,0,0
+"PHL","Philippines","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",26,18,1,5.555555556
+"SGP","Singapore","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",271,271,0,0
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",264,171,0,0
+"AUS","Australia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",6180,4465,0,0
+"CAN","Canada","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",21715,1269,0,0
+"JPN","Japan","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",788,788,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",499,12,0,0
+"PHL","Philippines","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",135,61,2,3.278688525
+"SGP","Singapore","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",284,284,0,0
+"THA","Thailand","South-East Asia Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Spectinomycin",394,234,0,0

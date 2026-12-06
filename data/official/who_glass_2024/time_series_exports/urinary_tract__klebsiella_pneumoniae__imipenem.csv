@@ -1,0 +1,275 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Imipenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Imipenem",0,0.658841548,5.693581781,15.104154124,93.548387097
+2019,"URINE","Klebsiella pneumoniae","Imipenem",0,1.069493516,10.509765825,19.411279067,35.294117647
+2020,"URINE","Klebsiella pneumoniae","Imipenem",0,2.486728631,11.594202899,21.27573135,62.5
+2021,"URINE","Klebsiella pneumoniae","Imipenem",0,2.888202928,7.804878049,22.867595676,42.857142857
+2022,"URINE","Klebsiella pneumoniae","Imipenem",0.063011223,3.257170637,16.210045662,26.204490953,63.157894737
+2023,"URINE","Klebsiella pneumoniae","Imipenem",0.095361207,3.814675447,15.034207802,28.54551287,46.777546778
+2024,"URINE","Klebsiella pneumoniae","Imipenem",0,3.670634921,12.990654206,22.887864823,63.744427935
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Imipenem",44553,3808,417,10.950630252
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",3706,31,29,93.548387097
+"BGD","Bangladesh","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",412,78,11,14.102564103
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",32579,1225,3,0.244897959
+"FIN","Finland","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",159588,47,0,0
+"IND","India","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",25203,1699,677,39.846968805
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",2820,23,3,13.043478261
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",3640,234,73,31.196581197
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",177,36,6,16.666666667
+"JPN","Japan","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",423516,64930,77,0.11858925
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",2676,441,14,3.174603175
+"LVA","Latvia","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",1229,233,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",3964,486,17,3.497942387
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",19914,5153,172,3.33786144
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",4168,966,55,5.693581781
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",4866,164,53,32.317073171
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",3636,350,56,16
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",14284,254,26,10.236220472
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",8074,1661,236,14.208308248
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",8554,1299,8,0.615858353
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",5627,1513,283,18.704560476
+"SWE","Sweden","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",115520,1431,4,0.279524808
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",118114,10815,12,0.110957004
+"THA","Thailand","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",4301,691,82,11.866859624
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",12711,1944,70,3.600823045
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",22331,4050,218,5.382716049
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Klebsiella pneumoniae","Imipenem",863293,4987,35,0.701824744
+"ARG","Argentina","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Imipenem",35830,3537,385,10.884930732
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",4535,229,67,29.257641921
+"BGD","Bangladesh","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",488,89,10,11.235955056
+"BRA","Brazil","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Imipenem",4289,357,126,35.294117647
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",34384,1485,7,0.471380471
+"FIN","Finland","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",159676,45,0,0
+"DEU","Germany","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",416849,31940,94,0.294301816
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",47746,7811,2593,33.196773781
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",3383,77,8,10.38961039
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",7065,536,156,29.104477612
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",859,83,19,22.891566265
+"JPN","Japan","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",453889,69471,72,0.103640368
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",5265,815,57,6.993865031
+"LVA","Latvia","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",1477,251,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",1363,254,27,10.62992126
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",19312,4799,153,3.188164201
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",4623,937,44,4.69583778
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",1841,282,71,25.177304965
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",9953,411,116,28.223844282
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",8941,1011,151,14.935707221
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",15455,2029,229,11.286347955
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",9132,2160,338,15.648148148
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",8565,1295,16,1.235521236
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",5587,1509,310,20.543406229
+"LKA","Sri Lanka","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",4262,214,72,33.644859813
+"SWE","Sweden","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",229294,3119,10,0.320615582
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",139721,12742,16,0.125568984
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",9011,1611,258,16.014897579
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",5444,630,67,10.634920635
+"UGA","Uganda","African Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",214,29,3,10.344827586
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",27055,4737,170,3.588769263
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",880701,4240,43,1.014150943
+"ZMB","Zambia","African Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",581,20,0,0
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Imipenem",6931,479,19,3.966597077
+"ARG","Argentina","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Imipenem",29170,3174,430,13.547574039
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",3517,195,69,35.384615385
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",261,33,2,6.060606061
+"BRA","Brazil","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Imipenem",2805,343,154,44.897959184
+"BFA","Burkina Faso","African Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",755,138,2,1.449275362
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",30866,1042,8,0.767754319
+"ETH","Ethiopia","African Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",576,40,6,15
+"FIN","Finland","European Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",146108,20,0,0
+"DEU","Germany","European Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",555313,33491,117,0.349347586
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",18235,3384,1164,34.397163121
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",1595,69,8,11.594202899
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",4235,367,145,39.509536785
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",1502,166,49,29.518072289
+"JPN","Japan","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",475584,72363,52,0.071859928
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",5385,581,88,15.146299484
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",1235,281,53,18.861209964
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",253,14,1,7.142857143
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",3918,316,37,11.708860759
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",18124,4899,197,4.021228822
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",1185,223,72,32.286995516
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",5975,332,82,24.698795181
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",3343,120,75,62.5
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",28695,748,97,12.967914439
+"PER","Peru","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Imipenem",3930,507,62,12.228796844
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",4560,1434,300,20.920502092
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",8236,1929,49,2.540176257
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",8567,1274,31,2.433281005
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",4464,1447,313,21.630960608
+"LKA","Sri Lanka","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",2056,193,53,27.461139896
+"SWE","Sweden","European Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",220828,2833,7,0.247087893
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",153286,13315,17,0.127675554
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",11131,2424,400,16.501650165
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",5309,684,32,4.678362573
+"UGA","Uganda","African Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",452,57,3,5.263157895
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",29681,5694,183,3.213909378
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",651538,4781,23,0.481070906
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",435,19,0,0
+"ZMB","Zambia","African Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",541,16,1,6.25
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Imipenem",5548,466,26,5.579399142
+"ARG","Argentina","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Imipenem",37956,4549,884,19.432842383
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",4056,192,68,35.416666667
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",241,13,1,7.692307692
+"BRA","Brazil","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Imipenem",2972,502,16,3.187250996
+"BFA","Burkina Faso","African Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",938,147,2,1.360544218
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",36070,1095,12,1.095890411
+"ETH","Ethiopia","African Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",768,26,10,38.461538462
+"FIN","Finland","European Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",137778,27,1,3.703703704
+"DEU","Germany","European Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",599868,27242,121,0.444167095
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",64919,11878,4318,36.352921367
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",3900,189,30,15.873015873
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",4521,550,209,38
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",3797,351,93,26.495726496
+"JPN","Japan","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",498905,76770,51,0.0664322
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",13316,459,106,23.093681917
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",3165,447,110,24.608501119
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",232,14,0,0
+"LVA","Latvia","European Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",1431,186,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",2927,205,16,7.804878049
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",16984,4562,191,4.186760193
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",161,33,13,39.393939394
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",7928,750,148,19.733333333
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",7380,266,114,42.857142857
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",47908,5400,1158,21.444444444
+"PER","Peru","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Imipenem",7501,783,142,18.135376756
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",5654,1743,315,18.072289157
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",8379,2047,53,2.589154861
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",9408,1507,37,2.455209025
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",2641,848,192,22.641509434
+"LKA","Sri Lanka","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",2310,99,36,36.363636364
+"SWE","Sweden","European Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",241241,2853,14,0.490711532
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",10402,2264,459,20.27385159
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",5334,1209,67,5.541770058
+"UGA","Uganda","African Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",269,30,2,6.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",49312,10201,463,4.538770709
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",725182,4263,36,0.844475721
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",1384,26,1,3.846153846
+"ZMB","Zambia","African Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",975,82,10,12.195121951
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Imipenem",5931,516,17,3.294573643
+"ARG","Argentina","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Imipenem",40377,4587,1202,26.204490953
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",4214,255,68,26.666666667
+"BRA","Brazil","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Imipenem",3568,152,96,63.157894737
+"BFA","Burkina Faso","African Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",2299,313,38,12.14057508
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",32976,989,16,1.617795753
+"ETH","Ethiopia","African Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",1311,24,5,20.833333333
+"FIN","Finland","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",114665,29,2,6.896551724
+"DEU","Germany","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",609086,27289,239,0.875810766
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",96309,15949,5722,35.876857483
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",7106,1133,251,22.153574581
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",6161,932,401,43.025751073
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",5960,542,132,24.354243542
+"JPN","Japan","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",535682,84112,53,0.063011223
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",18196,2106,296,14.055080722
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",10907,1407,285,20.255863539
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",443,40,1,2.5
+"LVA","Latvia","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",1972,432,10,2.314814815
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",3672,230,34,14.782608696
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",4930,1120,29,2.589285714
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",428,127,40,31.496062992
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",12921,788,213,27.030456853
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",9426,350,170,48.571428571
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",79700,7396,1702,23.012439156
+"PER","Peru","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Imipenem",8287,438,71,16.210045662
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",8324,2450,466,19.020408163
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",9365,2057,67,3.257170637
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",10028,1563,36,2.303262956
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",6824,1958,413,21.092951992
+"LKA","Sri Lanka","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",2927,112,47,41.964285714
+"SWE","Sweden","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",248868,3619,25,0.690798563
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",6488,1367,314,22.970007315
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",5231,703,38,5.405405405
+"UGA","Uganda","African Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",124,13,1,7.692307692
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",57098,10500,420,4
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",945966,3625,29,0.8
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",2067,29,8,27.586206897
+"ZMB","Zambia","African Region",2022,"URINE","Klebsiella pneumoniae","Imipenem",1508,115,5,4.347826087
+"ARG","Argentina","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Imipenem",46185,4880,1399,28.668032787
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",7827,904,164,18.14159292
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",591,56,17,30.357142857
+"BRA","Brazil","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Imipenem",7866,214,61,28.504672897
+"BFA","Burkina Faso","African Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",1827,189,32,16.931216931
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",38197,1066,42,3.939962477
+"ETH","Ethiopia","African Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",1402,57,17,29.824561404
+"FIN","Finland","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",96123,55,12,21.818181818
+"DEU","Germany","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",690728,23983,246,1.025726556
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",104947,18739,7900,42.158066065
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",11518,1493,344,23.040857334
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",6797,962,450,46.777546778
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",8451,906,296,32.671081678
+"JPN","Japan","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",591596,94378,90,0.095361207
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",25767,3097,315,10.171133355
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",14019,2665,371,13.92120075
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",562,45,1,2.222222222
+"LVA","Latvia","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",2076,444,27,6.081081081
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",619,45,1,2.222222222
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",26434,7264,547,7.530286344
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",5617,1282,45,3.510140406
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",723,168,70,41.666666667
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",17372,1194,442,37.018425461
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",11541,1188,275,23.148148148
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",78151,7406,1655,22.346745882
+"PER","Peru","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Imipenem",20341,47,19,40.425531915
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",10948,3229,670,20.749458037
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",11744,2896,93,3.211325967
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",2163,350,17,4.857142857
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",12683,3016,487,16.147214854
+"SWE","Sweden","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",243714,3225,44,1.364341085
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",196935,19611,60,0.305950742
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",22725,4591,1016,22.130254846
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",8083,1656,174,10.507246377
+"UGA","Uganda","African Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",188,22,1,4.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",58693,11693,453,3.874112717
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",1011886,4397,31,0.705026154
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",2343,67,22,32.835820896
+"ZMB","Zambia","African Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",1429,110,4,3.636363636
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Imipenem",6814,580,43,7.413793103
+"ARG","Argentina","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Imipenem",46264,4382,1461,33.34094021
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",9056,1297,111,8.558211257
+"BRA","Brazil","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Imipenem",15903,451,250,55.432372506
+"BFA","Burkina Faso","African Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",2540,378,10,2.645502646
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",41361,1232,44,3.571428571
+"ETH","Ethiopia","African Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",1733,71,18,25.352112676
+"FIN","Finland","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",110070,21,5,23.80952381
+"DEU","Germany","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",849487,29418,294,0.99938813
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",132858,22370,8934,39.937416182
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",11977,1103,219,19.85494107
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",7506,1346,858,63.744427935
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",12004,1665,491,29.489489489
+"JPN","Japan","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",620240,100447,88,0.08760839
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",30798,3184,316,9.924623116
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",16435,2685,271,10.09310987
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",616,38,0,0
+"LVA","Latvia","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",2122,479,48,10.020876827
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",4699,497,37,7.444668008
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",28704,8097,442,5.458811906
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",5435,1254,37,2.950558214
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",944,217,114,52.534562212
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",19211,1145,445,38.864628821
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",12471,2107,433,20.5505458
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",42272,2775,601,21.657657658
+"PER","Peru","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Imipenem",14261,493,71,14.401622718
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",12875,3794,740,19.504480759
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",12379,3227,122,3.780601178
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",58317,7195,647,8.992355803
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",11958,2634,453,17.198177677
+"LKA","Sri Lanka","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",4127,113,52,46.017699115
+"SWE","Sweden","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",251756,3278,46,1.403294692
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",162796,16305,46,0.282122048
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",43948,8511,1436,16.872282928
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",7648,1605,203,12.647975078
+"UGA","Uganda","African Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",213,30,4,13.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",51578,10156,319,3.141000394
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",1024360,5188,40,0.771010023
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",2375,62,14,22.580645161
+"ZMB","Zambia","African Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",2072,108,4,3.703703704
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Imipenem",6746,744,123,16.532258065

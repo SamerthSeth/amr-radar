@@ -1,0 +1,281 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Cefepime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Escherichia coli","Cefepime",0,12.608821822,36.635514019,49.438202247,88.405797101
+2019,"URINE","Escherichia coli","Cefepime",3.804302084,14.175371219,33.709615919,51.051401869,83.333333333
+2020,"URINE","Escherichia coli","Cefepime",3.777257282,15.050021881,37.12596378,53.816425121,94.433399602
+2021,"URINE","Escherichia coli","Cefepime",3.333333333,14.263573017,39.787807948,52.05991817,89.791183295
+2022,"URINE","Escherichia coli","Cefepime",4.029496971,15.408576975,37.998716387,55.301559178,71.063767693
+2023,"URINE","Escherichia coli","Cefepime",3.400577821,14.401107778,36.589147287,56.75,82.352941176
+2024,"URINE","Escherichia coli","Cefepime",3.66959795,14.411665113,36.82958388,52.395910698,75.968992248
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Escherichia coli","Cefepime",44553,22858,2534,11.085834281
+"BGD","Bangladesh","South-East Asia Region",2018,"URINE","Escherichia coli","Cefepime",412,214,104,48.598130841
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",32579,6395,412,6.442533229
+"EGY","Egypt","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",262,93,82,88.172043011
+"ETH","Ethiopia","African Region",2018,"URINE","Escherichia coli","Cefepime",388,157,93,59.23566879
+"IND","India","South-East Asia Region",2018,"URINE","Escherichia coli","Cefepime",25203,3403,2461,72.318542463
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",2820,1766,844,47.791619479
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",3640,2225,1100,49.438202247
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",177,138,122,88.405797101
+"JPN","Japan","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",423516,315402,40828,12.944749875
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",2676,1354,638,47.119645495
+"LVA","Latvia","European Region",2018,"URINE","Escherichia coli","Cefepime",1229,475,34,7.157894737
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",3964,3210,1176,36.635514019
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",19914,11731,1744,14.866592788
+"MLI","Mali","African Region",2018,"URINE","Escherichia coli","Cefepime",85,72,33,45.833333333
+"MLT","Malta","European Region",2018,"URINE","Escherichia coli","Cefepime",4168,3191,148,4.6380445
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Escherichia coli","Cefepime",4866,474,376,79.324894515
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",3636,791,400,50.568900126
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",14284,1354,759,56.056129985
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",8074,4884,1270,26.003276003
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Escherichia coli","Cefepime",8554,7255,1314,18.11164714
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",5627,3915,1617,41.302681992
+"CHE","Switzerland","European Region",2018,"URINE","Escherichia coli","Cefepime",118114,78663,2837,3.606524033
+"THA","Thailand","South-East Asia Region",2018,"URINE","Escherichia coli","Cefepime",4301,24,5,20.833333333
+"TTO","Trinidad and Tobago","Region of the Americas",2018,"URINE","Escherichia coli","Cefepime",21,18,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",12711,6892,869,12.608821822
+"UGA","Uganda","African Region",2018,"URINE","Escherichia coli","Cefepime",70,61,24,39.344262295
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Cefepime",22331,12251,1656,13.517263897
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Escherichia coli","Cefepime",863293,109425,11118,10.160383825
+"ARG","Argentina","Region of the Americas",2019,"URINE","Escherichia coli","Cefepime",35830,21196,2238,10.558595962
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",4535,778,203,26.092544987
+"BGD","Bangladesh","South-East Asia Region",2019,"URINE","Escherichia coli","Cefepime",488,321,165,51.401869159
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",34384,6794,422,6.211362967
+"EGY","Egypt","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",86,30,25,83.333333333
+"ETH","Ethiopia","African Region",2019,"URINE","Escherichia coli","Cefepime",449,142,71,50
+"DEU","Germany","European Region",2019,"URINE","Escherichia coli","Cefepime",416849,159256,13018,8.17426031
+"IND","India","South-East Asia Region",2019,"URINE","Escherichia coli","Cefepime",47746,11419,7514,65.802609686
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",3383,1600,703,43.9375
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",7065,3464,1950,56.29330254
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",859,486,360,74.074074074
+"JPN","Japan","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",453889,343291,47702,13.895499736
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",5265,1738,650,37.399309551
+"LVA","Latvia","European Region",2019,"URINE","Escherichia coli","Cefepime",1477,411,21,5.109489051
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",1363,1106,447,40.415913201
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",19312,11785,1734,14.713619007
+"MLI","Mali","African Region",2019,"URINE","Escherichia coli","Cefepime",105,62,30,48.387096774
+"MLT","Malta","European Region",2019,"URINE","Escherichia coli","Cefepime",4623,3665,301,8.212824011
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Escherichia coli","Cefepime",1841,1348,874,64.836795252
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Escherichia coli","Cefepime",9953,1369,788,57.560262966
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",8941,2051,1088,53.047294003
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",15455,679,517,76.141384389
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",9132,5682,1682,29.602252728
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",8565,7270,1334,18.349381018
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",5587,3462,1523,43.991912189
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Escherichia coli","Cefepime",5180,3962,985,24.861181222
+"CHE","Switzerland","European Region",2019,"URINE","Escherichia coli","Cefepime",139721,83169,3164,3.804302084
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",74,19,6,31.578947368
+"THA","Thailand","South-East Asia Region",2019,"URINE","Escherichia coli","Cefepime",9011,1481,481,32.478055368
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",5444,3663,519,14.168714169
+"UGA","Uganda","African Region",2019,"URINE","Escherichia coli","Cefepime",214,143,65,45.454545455
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",27055,14385,2042,14.195342371
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Escherichia coli","Cefepime",880701,108425,12721,11.73253401
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Cefepime",6931,1700,594,34.941176471
+"ARG","Argentina","Region of the Americas",2020,"URINE","Escherichia coli","Cefepime",29170,15658,1868,11.930003832
+"AUS","Australia","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",87257,61101,4489,7.346851934
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",3517,269,83,30.855018587
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Escherichia coli","Cefepime",261,180,94,52.222222222
+"BFA","Burkina Faso","African Region",2020,"URINE","Escherichia coli","Cefepime",755,152,84,55.263157895
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",30866,5707,335,5.86998423
+"ETH","Ethiopia","African Region",2020,"URINE","Escherichia coli","Cefepime",576,92,50,54.347826087
+"DEU","Germany","European Region",2020,"URINE","Escherichia coli","Cefepime",555313,198951,14563,7.319892838
+"IND","India","South-East Asia Region",2020,"URINE","Escherichia coli","Cefepime",18235,3469,2151,62.006341885
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",1595,825,303,36.727272727
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",4235,2063,1037,50.266602036
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",1502,760,592,77.894736842
+"JPN","Japan","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",475584,357331,48833,13.66604073
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",5385,1918,950,49.53076121
+"KEN","Kenya","African Region",2020,"URINE","Escherichia coli","Cefepime",163,50,21,42
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",3918,2159,892,41.315423807
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",18124,10848,1587,14.629424779
+"MLI","Mali","African Region",2020,"URINE","Escherichia coli","Cefepime",339,126,84,66.666666667
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Escherichia coli","Cefepime",1185,812,548,67.487684729
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Escherichia coli","Cefepime",5975,848,499,58.844339623
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",3343,503,475,94.433399602
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",28695,3115,2074,66.58105939
+"PER","Peru","Region of the Americas",2020,"URINE","Escherichia coli","Cefepime",3930,2912,475,16.311813187
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",4560,2834,770,27.170077629
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",8236,6283,1596,25.401878084
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",8567,7293,1373,18.826271767
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",4464,2984,1203,40.315013405
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Escherichia coli","Cefepime",4844,3733,868,23.252076078
+"CHE","Switzerland","European Region",2020,"URINE","Escherichia coli","Cefepime",153286,90939,3435,3.777257282
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",207,141,45,31.914893617
+"THA","Thailand","South-East Asia Region",2020,"URINE","Escherichia coli","Cefepime",11131,2919,696,23.843782117
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",5309,2364,310,13.113367174
+"UGA","Uganda","African Region",2020,"URINE","Escherichia coli","Cefepime",452,292,119,40.753424658
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",29681,15487,2168,13.998837735
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Escherichia coli","Cefepime",651538,78764,8065,10.239449495
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Escherichia coli","Cefepime",435,48,21,43.75
+"ZMB","Zambia","African Region",2020,"URINE","Escherichia coli","Cefepime",541,15,10,66.666666667
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Cefepime",5548,2028,761,37.524654832
+"ARG","Argentina","Region of the Americas",2021,"URINE","Escherichia coli","Cefepime",37956,20439,2551,12.481041147
+"AUS","Australia","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",127745,73915,5066,6.853818575
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",4056,158,45,28.481012658
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Escherichia coli","Cefepime",241,193,102,52.849740933
+"BFA","Burkina Faso","African Region",2021,"URINE","Escherichia coli","Cefepime",938,203,88,43.349753695
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",36070,7784,552,7.091469681
+"EGY","Egypt","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",72,68,44,64.705882353
+"ETH","Ethiopia","African Region",2021,"URINE","Escherichia coli","Cefepime",768,92,48,52.173913043
+"DEU","Germany","European Region",2021,"URINE","Escherichia coli","Cefepime",599868,227248,15388,6.771456734
+"IND","India","South-East Asia Region",2021,"URINE","Escherichia coli","Cefepime",64919,23394,11407,48.760365906
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",3900,1461,534,36.550308008
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",4521,2040,1008,49.411764706
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",3797,1691,1155,68.30277942
+"JPN","Japan","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",498905,373132,48901,13.105549779
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",13316,1990,898,45.125628141
+"KEN","Kenya","African Region",2021,"URINE","Escherichia coli","Cefepime",238,134,54,40.298507463
+"LVA","Latvia","European Region",2021,"URINE","Escherichia coli","Cefepime",1431,30,1,3.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",2927,1660,652,39.277108434
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",16984,11100,1374,12.378378378
+"MLI","Mali","African Region",2021,"URINE","Escherichia coli","Cefepime",241,82,45,54.87804878
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Escherichia coli","Cefepime",161,127,64,50.393700787
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Escherichia coli","Cefepime",7928,980,480,48.979591837
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",7380,862,774,89.791183295
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",47908,8475,5790,68.318584071
+"PER","Peru","Region of the Americas",2021,"URINE","Escherichia coli","Cefepime",7501,5292,2753,52.021919879
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",5654,3758,1088,28.951569984
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",8379,6321,926,14.649580763
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",9408,7901,1366,17.288950766
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",2641,1729,529,30.595720069
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Escherichia coli","Cefepime",8314,6215,1019,16.395816573
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",154,73,35,47.945205479
+"THA","Thailand","South-East Asia Region",2021,"URINE","Escherichia coli","Cefepime",10402,1958,387,19.765066394
+"TTO","Trinidad and Tobago","Region of the Americas",2021,"URINE","Escherichia coli","Cefepime",348,29,14,48.275862069
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",5334,3217,386,11.998756606
+"UGA","Uganda","African Region",2021,"URINE","Escherichia coli","Cefepime",269,145,82,56.551724138
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",49312,32377,3950,12.200018532
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Escherichia coli","Cefepime",725182,92119,6818,7.40129615
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Escherichia coli","Cefepime",1384,831,434,52.226233454
+"ZMB","Zambia","African Region",2021,"URINE","Escherichia coli","Cefepime",975,53,28,52.830188679
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Cefepime",5931,2024,754,37.252964427
+"ARG","Argentina","Region of the Americas",2022,"URINE","Escherichia coli","Cefepime",40377,20929,3118,14.897988437
+"AUS","Australia","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",127640,75425,4330,5.740802121
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",4214,580,254,43.793103448
+"BGD","Bangladesh","South-East Asia Region",2022,"URINE","Escherichia coli","Cefepime",342,267,157,58.801498127
+"BFA","Burkina Faso","African Region",2022,"URINE","Escherichia coli","Cefepime",2299,850,467,54.941176471
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",32976,7015,514,7.327156094
+"EGY","Egypt","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",494,239,163,68.20083682
+"ETH","Ethiopia","African Region",2022,"URINE","Escherichia coli","Cefepime",1311,160,105,65.625
+"DEU","Germany","European Region",2022,"URINE","Escherichia coli","Cefepime",609086,214137,14856,6.937614705
+"IND","India","South-East Asia Region",2022,"URINE","Escherichia coli","Cefepime",96309,40435,21419,52.971435637
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",7106,4422,2110,47.715965626
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",6161,2562,1384,54.020296643
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",5960,2733,1760,64.398097329
+"JPN","Japan","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",535682,399169,51284,12.847691078
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",18196,6013,1782,29.635789124
+"KEN","Kenya","African Region",2022,"URINE","Escherichia coli","Cefepime",279,82,52,63.414634146
+"LVA","Latvia","European Region",2022,"URINE","Escherichia coli","Cefepime",1972,104,8,7.692307692
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",3672,2642,997,37.73656321
+"MLI","Mali","African Region",2022,"URINE","Escherichia coli","Cefepime",487,166,92,55.421686747
+"MLT","Malta","European Region",2022,"URINE","Escherichia coli","Cefepime",4930,3797,153,4.029496971
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Escherichia coli","Cefepime",428,296,167,56.418918919
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Escherichia coli","Cefepime",12921,2457,1240,50.468050468
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",79700,6853,4870,71.063767693
+"PER","Peru","Region of the Americas",2022,"URINE","Escherichia coli","Cefepime",8287,4750,1397,29.410526316
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",8324,5539,1250,22.567250406
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",9365,6895,1650,23.930384336
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",10028,8465,1434,16.940342587
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",6824,4371,1393,31.869137497
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Escherichia coli","Cefepime",8978,6749,1191,17.647058824
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",763,364,170,46.703296703
+"THA","Thailand","South-East Asia Region",2022,"URINE","Escherichia coli","Cefepime",6488,1172,277,23.634812287
+"TTO","Trinidad and Tobago","Region of the Americas",2022,"URINE","Escherichia coli","Cefepime",678,71,42,59.154929577
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",5231,3021,299,9.897384972
+"UGA","Uganda","African Region",2022,"URINE","Escherichia coli","Cefepime",124,41,24,58.536585366
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Cefepime",57098,37852,5212,13.769417732
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Escherichia coli","Cefepime",945966,108491,8298,7.64856071
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Escherichia coli","Cefepime",2067,1232,617,50.081168831
+"ZMB","Zambia","African Region",2022,"URINE","Escherichia coli","Cefepime",1508,115,44,38.260869565
+"ARG","Argentina","Region of the Americas",2023,"URINE","Escherichia coli","Cefepime",46185,25513,1527,5.985184024
+"AUS","Australia","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",136303,83209,5092,6.119530339
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",7827,2089,779,37.290569651
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Escherichia coli","Cefepime",591,400,227,56.75
+"BFA","Burkina Faso","African Region",2023,"URINE","Escherichia coli","Cefepime",1827,672,391,58.18452381
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",38197,7620,629,8.254593176
+"EGY","Egypt","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",1026,549,355,64.663023679
+"ETH","Ethiopia","African Region",2023,"URINE","Escherichia coli","Cefepime",1402,384,260,67.708333333
+"DEU","Germany","European Region",2023,"URINE","Escherichia coli","Cefepime",690728,194690,14241,7.314705429
+"IND","India","South-East Asia Region",2023,"URINE","Escherichia coli","Cefepime",104947,48355,25991,53.750387757
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",11518,7260,3293,45.358126722
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",6797,2802,1524,54.389721627
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",8451,3948,2069,52.406281662
+"JPN","Japan","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",591596,437157,52555,12.021996674
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",25767,9721,3382,34.790659397
+"KEN","Kenya","African Region",2023,"URINE","Escherichia coli","Cefepime",1261,645,236,36.589147287
+"LVA","Latvia","European Region",2023,"URINE","Escherichia coli","Cefepime",2076,248,22,8.870967742
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",619,306,153,50
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",26434,17332,2496,14.401107778
+"MLI","Mali","African Region",2023,"URINE","Escherichia coli","Cefepime",67,55,37,67.272727273
+"MLT","Malta","European Region",2023,"URINE","Escherichia coli","Cefepime",5617,4322,200,4.627487274
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Escherichia coli","Cefepime",723,540,341,63.148148148
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Escherichia coli","Cefepime",17372,3565,1854,52.005610098
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",11541,2677,1627,60.776989167
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",78151,5464,3786,69.289897511
+"PER","Peru","Region of the Americas",2023,"URINE","Escherichia coli","Cefepime",20341,1721,1167,67.809413132
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",10948,6794,1221,17.97173977
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",11744,8807,2662,30.225956625
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",2163,1813,311,17.153888582
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",12683,5011,1837,36.659349431
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Escherichia coli","Cefepime",9899,7288,1218,16.712403952
+"CHE","Switzerland","European Region",2023,"URINE","Escherichia coli","Cefepime",196935,119068,4049,3.400577821
+"THA","Thailand","South-East Asia Region",2023,"URINE","Escherichia coli","Cefepime",22725,10688,2575,24.09244012
+"TTO","Trinidad and Tobago","Region of the Americas",2023,"URINE","Escherichia coli","Cefepime",233,17,14,82.352941176
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",8083,5337,603,11.298482293
+"UGA","Uganda","African Region",2023,"URINE","Escherichia coli","Cefepime",188,114,71,62.280701754
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",58693,38576,8626,22.361053505
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Escherichia coli","Cefepime",1011886,106550,9187,8.622243078
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Escherichia coli","Cefepime",2343,1478,656,44.384303112
+"ZMB","Zambia","African Region",2023,"URINE","Escherichia coli","Cefepime",1429,232,68,29.310344828
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Cefepime",6814,2384,728,30.536912752
+"ARG","Argentina","Region of the Americas",2024,"URINE","Escherichia coli","Cefepime",46264,25778,1673,6.490030258
+"AUS","Australia","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",151102,92760,7255,7.821259163
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",9056,1720,668,38.837209302
+"BGD","Bangladesh","South-East Asia Region",2024,"URINE","Escherichia coli","Cefepime",364,354,188,53.107344633
+"BFA","Burkina Faso","African Region",2024,"URINE","Escherichia coli","Cefepime",2540,979,575,58.73340143
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",41361,8631,822,9.523809524
+"EGY","Egypt","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",2964,1617,984,60.853432282
+"ETH","Ethiopia","African Region",2024,"URINE","Escherichia coli","Cefepime",1733,621,433,69.726247987
+"DEU","Germany","European Region",2024,"URINE","Escherichia coli","Cefepime",849487,273309,20061,7.340043687
+"IND","India","South-East Asia Region",2024,"URINE","Escherichia coli","Cefepime",132858,55606,30034,54.012156961
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",11977,8052,3175,39.431197218
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",7506,3058,1537,50.261608895
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",12004,7263,2973,40.933498554
+"JPN","Japan","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",620240,463830,57662,12.431709894
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",30798,7847,2364,30.126162865
+"KEN","Kenya","African Region",2024,"URINE","Escherichia coli","Cefepime",1851,1271,265,20.849724626
+"LVA","Latvia","European Region",2024,"URINE","Escherichia coli","Cefepime",2122,610,74,12.131147541
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",4699,2314,1097,47.407087295
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",28704,19041,2593,13.617982249
+"MLI","Mali","African Region",2024,"URINE","Escherichia coli","Cefepime",279,129,98,75.968992248
+"MLT","Malta","European Region",2024,"URINE","Escherichia coli","Cefepime",5435,4144,398,9.604247104
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Escherichia coli","Cefepime",944,545,379,69.541284404
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Escherichia coli","Cefepime",19211,4695,2358,50.223642173
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",12471,6740,2347,34.821958457
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",42272,9515,6055,63.636363636
+"PER","Peru","Region of the Americas",2024,"URINE","Escherichia coli","Cefepime",14261,11709,5037,43.018191135
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",12875,8158,1560,19.122333905
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",12379,8998,2802,31.14025339
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",58317,49896,8532,17.0995671
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",11958,4527,1898,41.926220455
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Escherichia coli","Cefepime",10015,7302,1188,16.269515201
+"CHE","Switzerland","European Region",2024,"URINE","Escherichia coli","Cefepime",162796,94043,3451,3.66959795
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",572,311,134,43.08681672
+"THA","Thailand","South-East Asia Region",2024,"URINE","Escherichia coli","Cefepime",43948,20419,5555,27.205054116
+"TTO","Trinidad and Tobago","Region of the Americas",2024,"URINE","Escherichia coli","Cefepime",411,24,16,66.666666667
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",7648,4778,659,13.79238175
+"UGA","Uganda","African Region",2024,"URINE","Escherichia coli","Cefepime",213,151,99,65.562913907
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",51578,34123,8546,25.044691264
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Escherichia coli","Cefepime",1024360,101792,10058,9.880933669
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Escherichia coli","Cefepime",2375,1354,731,53.988183161
+"ZMB","Zambia","African Region",2024,"URINE","Escherichia coli","Cefepime",2072,254,120,47.244094488
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Cefepime",6746,628,136,21.656050955

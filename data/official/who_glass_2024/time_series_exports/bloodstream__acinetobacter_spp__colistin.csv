@@ -1,0 +1,226 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Colistin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Acinetobacter spp.","Colistin",0,0,0.814358001,3.722570533,10.526315789
+2019,"BLOOD","Acinetobacter spp.","Colistin",0,0,2.429847228,4.886363636,24.137931034
+2020,"BLOOD","Acinetobacter spp.","Colistin",0,0,2.2,7.272727273,36.697247706
+2021,"BLOOD","Acinetobacter spp.","Colistin",0,1.239352314,2.34375,8.026960784,46.153846154
+2022,"BLOOD","Acinetobacter spp.","Colistin",0,1.606819869,3.119627231,8.392271865,26.344086022
+2023,"BLOOD","Acinetobacter spp.","Colistin",0,0.927501989,2.947222911,7.692307692,44.897959184
+2024,"BLOOD","Acinetobacter spp.","Colistin",0,2.272727273,3.571428571,7.142857143,60.344827586
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Colistin",7385,352,9,2.556818182
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",633,58,0,0
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Acinetobacter spp.","Colistin",841,63,3,4.761904762
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Colistin",11313,60,0,0
+"IND","India","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Colistin",14459,42,0,0
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",1826,246,20,8.130081301
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",345,38,4,10.526315789
+"XKX","Kosovo","European Region",2018,"BLOOD","Acinetobacter spp.","Colistin",164,60,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",330,10,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Colistin",26268,138,3,2.173913043
+"MKD","North Macedonia","European Region",2018,"BLOOD","Acinetobacter spp.","Colistin",176,21,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",631,33,0,0
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Colistin",5595,408,5,1.225490196
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Colistin",3519,248,1,0.403225806
+"RUS","Russian Federation","European Region",2018,"BLOOD","Acinetobacter spp.","Colistin",427,76,1,1.315789474
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",2420,257,21,8.171206226
+"CHE","Switzerland","European Region",2018,"BLOOD","Acinetobacter spp.","Colistin",19539,26,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Colistin",2629,72,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",1660,58,2,3.448275862
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Colistin",2452,22,1,4.545454545
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Colistin",5783,198,2,1.01010101
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Colistin",9533,11,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",780,53,1,1.886792453
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",1020,60,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Colistin",11456,86,2,2.325581395
+"CYP","Cyprus","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",250,29,7,24.137931034
+"CZE","Czechia","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",7711,95,4,4.210526316
+"FRA","France","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",24352,34,1,2.941176471
+"GEO","Georgia","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",433,26,0,0
+"IND","India","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Colistin",24223,330,15,4.545454545
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",2277,105,10,9.523809524
+"ITA","Italy","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",37247,1108,97,8.754512635
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",627,52,0,0
+"XKX","Kosovo","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",151,45,0,0
+"LVA","Latvia","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",1712,61,0,0
+"LTU","Lithuania","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",2452,70,14,20
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Colistin",25194,69,0,0
+"MKD","North Macedonia","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",276,35,0,0
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",1007,60,1,1.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",8980,186,27,14.516129032
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Colistin",6468,513,13,2.53411306
+"POL","Poland","European Region",2019,"BLOOD","Acinetobacter spp.","Colistin",6404,222,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",2528,238,28,11.764705882
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Colistin",5463,195,5,2.564102564
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",932,40,2,5
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Colistin",2464,23,1,4.347826087
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Colistin",7376,500,11,2.2
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Colistin",9316,17,1,5.882352941
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",568,88,4,4.545454545
+"BEL","Belgium","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",7424,21,0,0
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",954,60,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Colistin",10894,84,1,1.19047619
+"CYP","Cyprus","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",739,110,8,7.272727273
+"CZE","Czechia","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",6846,82,4,4.87804878
+"FRA","France","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",33629,20,1,5
+"GEO","Georgia","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",741,26,0,0
+"IND","India","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Colistin",12371,371,3,0.808625337
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",1854,115,23,20
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",497,28,1,3.571428571
+"ITA","Italy","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",41249,1762,157,8.910329171
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",446,30,0,0
+"XKX","Kosovo","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",161,59,0,0
+"LVA","Latvia","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",980,44,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",565,17,0,0
+"LTU","Lithuania","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",2507,109,40,36.697247706
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Colistin",20249,41,0,0
+"MUS","Mauritius","African Region",2020,"BLOOD","Acinetobacter spp.","Colistin",1353,288,24,8.333333333
+"MKD","North Macedonia","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",293,38,2,5.263157895
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",876,21,7,33.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",5623,98,2,2.040816327
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Colistin",4276,447,14,3.131991051
+"POL","Poland","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",4975,298,2,0.67114094
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Colistin",4095,217,19,8.755760369
+"RUS","Russian Federation","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",1305,85,1,1.176470588
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",2458,386,49,12.694300518
+"CHE","Switzerland","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",10256,11,2,18.181818182
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Colistin",6159,407,5,1.228501229
+"UKR","Ukraine","European Region",2020,"BLOOD","Acinetobacter spp.","Colistin",292,24,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Colistin",2925,25,0,0
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Colistin",9243,498,8,1.606425703
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Colistin",9783,12,0,0
+"BEL","Belgium","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",8120,45,2,4.444444444
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1457,109,4,3.669724771
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Colistin",11056,87,3,3.448275862
+"CYP","Cyprus","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",742,202,31,15.346534653
+"CZE","Czechia","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",7181,122,4,3.278688525
+"FRA","France","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",34356,24,2,8.333333333
+"GEO","Georgia","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",666,157,2,1.27388535
+"IND","India","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Colistin",34056,3880,79,2.036082474
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",2037,272,21,7.720588235
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1242,61,7,11.475409836
+"ITA","Italy","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",42929,2033,117,5.75504181
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1611,52,24,46.153846154
+"XKX","Kosovo","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",213,93,0,0
+"LVA","Latvia","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1786,83,1,1.204819277
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",315,18,4,22.222222222
+"LTU","Lithuania","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",2871,280,79,28.214285714
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Colistin",24658,182,1,0.549450549
+"MUS","Mauritius","African Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1400,256,6,2.34375
+"MKD","North Macedonia","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",284,33,0,0
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1621,23,4,17.391304348
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",10931,1042,24,2.303262956
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Colistin",4850,500,206,41.2
+"POL","Poland","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",6358,694,16,2.305475504
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Colistin",4488,265,6,2.264150943
+"RUS","Russian Federation","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",2762,20,1,5
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",1126,133,1,0.751879699
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Colistin",6559,218,0,0
+"UKR","Ukraine","European Region",2021,"BLOOD","Acinetobacter spp.","Colistin",662,53,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Colistin",3989,53,1,1.886792453
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Colistin",8366,221,7,3.167420814
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Colistin",10715,16,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",582,91,12,13.186813187
+"BEL","Belgium","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",8179,11,1,9.090909091
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1207,79,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Colistin",10173,96,0,0
+"CYP","Cyprus","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",837,186,49,26.344086022
+"CZE","Czechia","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",8099,85,6,7.058823529
+"FRA","France","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",32868,34,2,5.882352941
+"GEO","Georgia","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1007,193,5,2.590673575
+"IND","India","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Colistin",43929,4955,38,0.766902119
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",2263,36,2,5.555555556
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1525,96,10,10.416666667
+"ITA","Italy","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",52853,2116,65,3.071833648
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",2027,181,4,2.209944751
+"XKX","Kosovo","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",189,35,1,2.857142857
+"LVA","Latvia","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",845,14,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1084,15,0,0
+"LTU","Lithuania","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",2952,106,25,23.58490566
+"MUS","Mauritius","African Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1305,211,1,0.473933649
+"MKD","North Macedonia","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",279,13,1,7.692307692
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",16099,1899,55,2.89626119
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Colistin",5937,527,43,8.159392789
+"POL","Poland","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",6631,325,7,2.153846154
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Colistin",4484,388,10,2.577319588
+"RUS","Russian Federation","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",4369,334,12,3.592814371
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1962,135,14,10.37037037
+"CHE","Switzerland","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",11308,11,1,9.090909091
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Colistin",9544,301,10,3.322259136
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",858,34,0,0
+"UKR","Ukraine","European Region",2022,"BLOOD","Acinetobacter spp.","Colistin",1208,53,1,1.886792453
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Colistin",4194,29,3,10.344827586
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Colistin",9290,164,8,4.87804878
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Colistin",11075,13,1,7.692307692
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",964,76,11,14.473684211
+"BEL","Belgium","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",8519,16,0,0
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1233,62,1,1.612903226
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Colistin",10749,84,1,1.19047619
+"CYP","Cyprus","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",939,98,44,44.897959184
+"CZE","Czechia","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",8388,89,3,3.370786517
+"GEO","Georgia","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",912,100,4,4
+"IND","India","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Colistin",41375,6726,65,0.966399048
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",2925,55,4,7.272727273
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",2164,242,17,7.024793388
+"ITA","Italy","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",60627,1936,150,7.747933884
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",3297,197,1,0.507614213
+"XKX","Kosovo","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",146,27,2,7.407407407
+"LVA","Latvia","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1252,42,0,0
+"LTU","Lithuania","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",3116,103,26,25.242718447
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Colistin",27407,34,0,0
+"MUS","Mauritius","African Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1551,213,1,0.469483568
+"MKD","North Macedonia","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",267,16,0,0
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",2586,39,3,7.692307692
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",13338,951,24,2.523659306
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Colistin",7705,398,10,2.512562814
+"POL","Poland","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",7385,350,4,1.142857143
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Colistin",5416,394,4,1.015228426
+"RUS","Russian Federation","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",9671,646,23,3.560371517
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1927,88,11,12.5
+"CHE","Switzerland","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",12511,12,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Colistin",14722,1110,9,0.810810811
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1332,66,16,24.242424242
+"UKR","Ukraine","European Region",2023,"BLOOD","Acinetobacter spp.","Colistin",1636,65,1,1.538461538
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Colistin",3959,23,3,13.043478261
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Colistin",8586,101,4,3.96039604
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Colistin",11676,15,1,6.666666667
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1008,86,21,24.418604651
+"BEL","Belgium","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",9838,49,3,6.12244898
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1312,143,5,3.496503497
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Colistin",11345,38,1,2.631578947
+"CYP","Cyprus","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1095,58,35,60.344827586
+"CZE","Czechia","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",8898,101,1,0.99009901
+"FRA","France","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",38112,84,6,7.142857143
+"GEO","Georgia","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",842,36,2,5.555555556
+"IND","India","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Colistin",44440,6706,18,0.268416344
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2845,84,3,3.571428571
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2841,342,9,2.631578947
+"ITA","Italy","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",66863,1940,293,15.103092784
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",3023,225,2,0.888888889
+"XKX","Kosovo","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",137,41,0,0
+"LVA","Latvia","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1581,43,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",303,17,0,0
+"LTU","Lithuania","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",3728,122,38,31.147540984
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Colistin",27538,174,22,12.643678161
+"MUS","Mauritius","African Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1383,176,4,2.272727273
+"MKD","North Macedonia","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",250,17,2,11.764705882
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2452,34,1,2.941176471
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",8461,1292,28,2.167182663
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Colistin",7930,339,10,2.949852507
+"POL","Poland","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",8713,326,11,3.374233129
+"RUS","Russian Federation","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2175,178,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2185,81,6,7.407407407
+"CHE","Switzerland","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",11759,16,1,6.25
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Colistin",29787,2398,74,3.085904921
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",1421,58,8,13.793103448
+"UKR","Ukraine","European Region",2024,"BLOOD","Acinetobacter spp.","Colistin",2769,167,8,4.790419162
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Colistin",4539,20,1,5

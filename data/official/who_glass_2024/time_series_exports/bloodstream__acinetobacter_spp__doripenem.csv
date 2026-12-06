@@ -1,0 +1,29 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Doripenem",1381,13,4,30.769230769
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Doripenem",5595,12,3,25
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Doripenem",2629,31,16,51.612903226
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Doripenem",2314,19,17,89.473684211
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Doripenem",6468,52,17,32.692307692
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Doripenem",5463,145,80,55.172413793
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Doripenem",1676,26,21,80.769230769
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Doripenem",4276,36,5,13.888888889
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Doripenem",6159,239,158,66.108786611
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Doripenem",4850,53,21,39.622641509
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Doripenem",6559,132,84,63.636363636
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Doripenem",5596,246,128,52.032520325
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Doripenem",5937,68,24,35.294117647
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Doripenem",9544,250,133,53.2
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Doripenem",9180,224,129,57.589285714
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Doripenem",7705,60,24,40
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Doripenem",14722,656,415,63.262195122
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Doripenem",29787,1161,754,64.944013781

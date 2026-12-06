@@ -1,0 +1,323 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Co-trimoxazole
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Escherichia coli","Co-trimoxazole",19.536191145,35.617238146,43.376750949,66.46689478,97.222222222
+2019,"URINE","Escherichia coli","Co-trimoxazole",20.356171766,34.441924918,46.127415891,64.705882353,89.473684211
+2020,"URINE","Escherichia coli","Co-trimoxazole",19.727047146,35.181079084,46.56240779,67.410196987,92.307692308
+2021,"URINE","Escherichia coli","Co-trimoxazole",16.387885214,32.399893099,45.594708161,68.257629995,88.405797101
+2022,"URINE","Escherichia coli","Co-trimoxazole",15.497999884,31.90409214,41.942083727,65.785021461,90.936555891
+2023,"URINE","Escherichia coli","Co-trimoxazole",15.480033201,33.729266192,47.269321262,66.858297489,96.363636364
+2024,"URINE","Escherichia coli","Co-trimoxazole",16.571322812,34.638793332,40.399255625,64.184397163,91.262135922
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Escherichia coli","Co-trimoxazole",44553,36896,14919,40.435277537
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",3706,1906,713,37.40818468
+"BRA","Brazil","Region of the Americas",2018,"URINE","Escherichia coli","Co-trimoxazole",2818,2416,790,32.698675497
+"CAN","Canada","Region of the Americas",2018,"URINE","Escherichia coli","Co-trimoxazole",26379,23888,5145,21.538010717
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",32579,27087,10174,37.560453354
+"ETH","Ethiopia","African Region",2018,"URINE","Escherichia coli","Co-trimoxazole",388,250,193,77.2
+"FIN","Finland","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",159588,12244,3385,27.646194054
+"IND","India","South-East Asia Region",2018,"URINE","Escherichia coli","Co-trimoxazole",25203,12977,8611,66.355860368
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",2820,1024,681,66.50390625
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",3640,2247,1578,70.226969292
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",177,139,113,81.294964029
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",2676,1780,1030,57.865168539
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",120,110,74,67.272727273
+"LVA","Latvia","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",1229,501,176,35.129740519
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",3964,3119,1420,45.527412632
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",19914,12492,4632,37.079731028
+"MLI","Mali","African Region",2018,"URINE","Escherichia coli","Co-trimoxazole",85,72,70,97.222222222
+"MLT","Malta","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",4168,3192,890,27.882205514
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Escherichia coli","Co-trimoxazole",4866,3236,1536,47.466007417
+"NOR","Norway","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",2117,1423,278,19.536191145
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",3636,2905,1085,37.34939759
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",14284,1886,1115,59.119830329
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",8074,4894,3003,61.36085002
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Escherichia coli","Co-trimoxazole",8554,7255,2743,37.808407994
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",5627,2817,1472,52.254171104
+"SWE","Sweden","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",115520,103223,21620,20.944944441
+"CHE","Switzerland","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",118114,101910,22744,22.317731332
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",115,108,83,76.851851852
+"THA","Thailand","South-East Asia Region",2018,"URINE","Escherichia coli","Co-trimoxazole",4301,1987,1049,52.793155511
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",12711,7287,2954,40.537944284
+"UGA","Uganda","African Region",2018,"URINE","Escherichia coli","Co-trimoxazole",70,61,48,78.68852459
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",22331,15056,6207,41.226089267
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Escherichia coli","Co-trimoxazole",863293,70313,24328,34.599576181
+"YEM","Yemen","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Co-trimoxazole",24,13,9,69.230769231
+"AFG","Afghanistan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",28,16,11,68.75
+"ARG","Argentina","Region of the Americas",2019,"URINE","Escherichia coli","Co-trimoxazole",35830,30338,12419,40.935460479
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",4535,3301,1177,35.65586186
+"BRA","Brazil","Region of the Americas",2019,"URINE","Escherichia coli","Co-trimoxazole",4289,3428,1155,33.693115519
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",34384,28309,10521,37.164859232
+"ETH","Ethiopia","African Region",2019,"URINE","Escherichia coli","Co-trimoxazole",449,291,238,81.786941581
+"FIN","Finland","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",159676,39235,8340,21.256531158
+"DEU","Germany","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",416849,356802,75395,21.130767204
+"IND","India","South-East Asia Region",2019,"URINE","Escherichia coli","Co-trimoxazole",47746,29371,17686,60.215859181
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",3383,1901,1228,64.597580221
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",7065,4463,3039,68.093210845
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",859,257,194,75.486381323
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",5265,3623,1970,54.374827491
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",175,153,99,64.705882353
+"LVA","Latvia","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",1477,795,218,27.421383648
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",1363,1096,505,46.076642336
+"MWI","Malawi","African Region",2019,"URINE","Escherichia coli","Co-trimoxazole",983,501,427,85.229540918
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",19312,11838,4350,36.746071972
+"MLI","Mali","African Region",2019,"URINE","Escherichia coli","Co-trimoxazole",105,76,68,89.473684211
+"MLT","Malta","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",4623,3666,950,25.91380251
+"MAR","Morocco","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",22,22,5,22.727272727
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Escherichia coli","Co-trimoxazole",1841,1268,1004,79.179810726
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Escherichia coli","Co-trimoxazole",9953,6985,3222,46.127415891
+"NOR","Norway","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",2187,1501,307,20.453031312
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",8941,7049,2635,37.381188821
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",15455,10308,7066,68.548700039
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",9132,5642,3396,60.191421482
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",8565,7270,2893,39.793672627
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",5587,3220,1531,47.546583851
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Escherichia coli","Co-trimoxazole",5180,3969,1367,34.441924918
+"SWE","Sweden","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",229294,204115,41550,20.356171766
+"CHE","Switzerland","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",139721,118418,26130,22.065902143
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",74,47,28,59.574468085
+"THA","Thailand","South-East Asia Region",2019,"URINE","Escherichia coli","Co-trimoxazole",9011,5692,3108,54.602951511
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",5444,3643,1356,37.222069723
+"UGA","Uganda","African Region",2019,"URINE","Escherichia coli","Co-trimoxazole",214,137,118,86.131386861
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",27055,17843,6939,38.889200247
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Escherichia coli","Co-trimoxazole",880701,62651,14905,23.790522099
+"YEM","Yemen","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",320,171,95,55.555555556
+"ZMB","Zambia","African Region",2019,"URINE","Escherichia coli","Co-trimoxazole",581,22,16,72.727272727
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Co-trimoxazole",6931,4850,2685,55.360824742
+"AFG","Afghanistan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",36,13,12,92.307692308
+"ARG","Argentina","Region of the Americas",2020,"URINE","Escherichia coli","Co-trimoxazole",29170,24877,9561,38.433090807
+"AUS","Australia","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",87257,55179,13790,24.991391653
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",3517,2495,865,34.669338677
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",261,191,91,47.643979058
+"BRA","Brazil","Region of the Americas",2020,"URINE","Escherichia coli","Co-trimoxazole",2805,2066,689,33.34946757
+"BFA","Burkina Faso","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",755,434,376,86.6359447
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",30866,25078,8764,34.946965468
+"ETH","Ethiopia","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",576,274,219,79.927007299
+"FIN","Finland","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",146108,49166,9699,19.727047146
+"DEU","Germany","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",555313,475189,95271,20.04907521
+"IND","India","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",18235,3533,2250,63.685253326
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",1595,849,527,62.073027091
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",4235,2509,1658,66.082104424
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",1502,879,618,70.307167235
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",5385,3415,1846,54.055636896
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",1235,840,359,42.738095238
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",253,215,142,66.046511628
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",3918,2348,1022,43.526405451
+"MWI","Malawi","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",983,501,427,85.229540918
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",18124,11254,3839,34.112315621
+"MLI","Mali","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",339,149,134,89.932885906
+"MAR","Morocco","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",26,22,9,40.909090909
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",1185,792,629,79.419191919
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",5975,3389,1578,46.56240779
+"NOR","Norway","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",3219,2520,536,21.26984127
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",3343,2314,849,36.68971478
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",28695,3452,2327,67.410196987
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",4560,2890,1709,59.134948097
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",8236,6277,2311,36.816950773
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Escherichia coli","Co-trimoxazole",8567,7293,2625,35.993418346
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",4464,2819,1221,43.313231642
+"SWE","Sweden","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",220828,199171,39643,19.904002089
+"CHE","Switzerland","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",153286,130377,27237,20.890954693
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",207,82,34,41.463414634
+"THA","Thailand","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",11131,7396,4007,54.177934018
+"TLS","Timor-Leste","South-East Asia Region",2020,"URINE","Escherichia coli","Co-trimoxazole",55,42,34,80.952380952
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",5309,2706,952,35.181079084
+"UGA","Uganda","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",452,269,211,78.43866171
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",29681,20193,7260,35.953053038
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Escherichia coli","Co-trimoxazole",651538,53214,12351,23.210057504
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",435,157,125,79.617834395
+"YEM","Yemen","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",348,105,52,49.523809524
+"ZMB","Zambia","African Region",2020,"URINE","Escherichia coli","Co-trimoxazole",541,120,97,80.833333333
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Escherichia coli","Co-trimoxazole",5548,4123,2087,50.618481688
+"AFG","Afghanistan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",27,13,11,84.615384615
+"ARG","Argentina","Region of the Americas",2021,"URINE","Escherichia coli","Co-trimoxazole",37956,32047,11387,35.5321871
+"AUS","Australia","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",127745,68595,16413,23.927399956
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",4056,2949,945,32.044760936
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",241,196,109,55.612244898
+"BRA","Brazil","Region of the Americas",2021,"URINE","Escherichia coli","Co-trimoxazole",2972,2039,394,19.323197646
+"BFA","Burkina Faso","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",938,308,247,80.194805195
+"CAN","Canada","Region of the Americas",2021,"URINE","Escherichia coli","Co-trimoxazole",323541,278927,49482,17.740125553
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",36070,28305,9148,32.319378202
+"ETH","Ethiopia","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",768,229,182,79.475982533
+"FIN","Finland","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",137778,71681,11747,16.387885214
+"DEU","Germany","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",599868,513325,98626,19.213169045
+"IND","India","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",64919,43699,25306,57.909791986
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",3900,1497,951,63.527054108
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",4521,2434,1655,67.995069844
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",3797,1558,1063,68.228498074
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",13316,2736,1429,52.229532164
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",3165,1785,738,41.344537815
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",232,193,132,68.393782383
+"LVA","Latvia","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",1431,584,159,27.226027397
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",2927,1404,653,46.50997151
+"MWI","Malawi","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",167,69,61,88.405797101
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",16984,9773,3302,33.786964085
+"MLI","Mali","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",241,85,74,87.058823529
+"MAR","Morocco","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",1499,1105,537,48.597285068
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",161,120,92,76.666666667
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",7928,4539,2028,44.679444812
+"NOR","Norway","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",2069,1335,245,18.352059925
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",7380,5793,1850,31.935094079
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",47908,35610,24310,68.267340635
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",5654,3746,2085,55.659369995
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",8379,6312,2267,35.915716096
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",9408,7901,2579,32.641437793
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",2641,1442,597,41.400832178
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Escherichia coli","Co-trimoxazole",8314,2121,805,37.95379538
+"SWE","Sweden","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",241241,218099,40092,18.382477682
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",154,113,48,42.477876106
+"THA","Thailand","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",10402,5961,3107,52.12212716
+"TLS","Timor-Leste","South-East Asia Region",2021,"URINE","Escherichia coli","Co-trimoxazole",89,61,52,85.245901639
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",5334,3513,1324,37.688585255
+"UGA","Uganda","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",269,175,149,85.142857143
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",49312,36083,12175,33.741651193
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Escherichia coli","Co-trimoxazole",725182,59937,12211,20.373058378
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",1384,709,589,83.074753173
+"ZMB","Zambia","African Region",2021,"URINE","Escherichia coli","Co-trimoxazole",975,210,183,87.142857143
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Co-trimoxazole",5931,4016,2201,54.805776892
+"ARG","Argentina","Region of the Americas",2022,"URINE","Escherichia coli","Co-trimoxazole",40377,33954,12777,37.630323379
+"AUS","Australia","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",127640,70905,16457,23.209928778
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",4214,3047,1000,32.819166393
+"BGD","Bangladesh","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",342,282,141,50
+"BRA","Brazil","Region of the Americas",2022,"URINE","Escherichia coli","Co-trimoxazole",3568,2715,860,31.67587477
+"BFA","Burkina Faso","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",2299,1328,1105,83.207831325
+"CAN","Canada","Region of the Americas",2022,"URINE","Escherichia coli","Co-trimoxazole",26148,24521,4734,19.305901064
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",32976,25462,7959,31.25834577
+"ETH","Ethiopia","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",1311,558,432,77.419354839
+"FIN","Finland","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",114665,68996,10693,15.497999884
+"DEU","Germany","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",609086,518834,98075,18.902963183
+"IND","India","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",96309,65511,36711,56.037917296
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",7106,765,423,55.294117647
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",6161,4435,3030,68.320180383
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",5960,2276,1461,64.191564148
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",18196,9059,5171,57.081355558
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",10907,6354,2665,41.942083727
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",443,373,252,67.560321716
+"LVA","Latvia","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",1972,1422,427,30.028129395
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",3672,2354,1215,51.614273577
+"MLI","Mali","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",487,222,197,88.738738739
+"MLT","Malta","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",4930,3797,1001,26.362918093
+"MAR","Morocco","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",4149,2248,826,36.743772242
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",428,255,192,75.294117647
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",12921,6111,2418,39.567992145
+"NOR","Norway","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",2030,1308,259,19.801223242
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",9426,7411,2537,34.232897045
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",79700,50341,33919,67.378478775
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",8324,5381,2830,52.592454934
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",9365,7026,2766,39.368061486
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",10028,8465,2720,32.13230951
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",6824,2992,1316,43.983957219
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Escherichia coli","Co-trimoxazole",8978,3412,1105,32.385697538
+"SWE","Sweden","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",248868,222996,41444,18.585086728
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",763,505,265,52.475247525
+"THA","Thailand","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",6488,2802,1406,50.178443969
+"TLS","Timor-Leste","South-East Asia Region",2022,"URINE","Escherichia coli","Co-trimoxazole",111,75,53,70.666666667
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",5231,2324,758,32.616179002
+"UGA","Uganda","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",124,62,53,85.483870968
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Co-trimoxazole",57098,42090,14992,35.618911856
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Escherichia coli","Co-trimoxazole",945966,72444,14994,20.697366242
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",2067,1155,937,81.125541126
+"ZMB","Zambia","African Region",2022,"URINE","Escherichia coli","Co-trimoxazole",1508,331,301,90.936555891
+"AFG","Afghanistan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",159,100,80,80
+"ARG","Argentina","Region of the Americas",2023,"URINE","Escherichia coli","Co-trimoxazole",46185,38278,13926,36.38121114
+"AUS","Australia","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",136303,78249,18807,24.034811946
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",7827,3550,1205,33.943661972
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",591,388,197,50.773195876
+"BRA","Brazil","Region of the Americas",2023,"URINE","Escherichia coli","Co-trimoxazole",7866,5615,2113,37.631344613
+"BFA","Burkina Faso","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",1827,658,586,89.05775076
+"CAN","Canada","Region of the Americas",2023,"URINE","Escherichia coli","Co-trimoxazole",337246,287815,56210,19.529906363
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",38197,29080,9349,32.149243466
+"ETH","Ethiopia","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",1402,753,594,78.884462151
+"FIN","Finland","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",96123,65058,10071,15.480033201
+"DEU","Germany","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",690728,588332,113885,19.357267665
+"IND","India","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",104947,60906,32755,53.779594785
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",11518,5151,2592,50.32032615
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",6797,4370,2917,66.750572082
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",8451,3892,2580,66.289825283
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",25767,14681,8609,58.64041959
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",14019,8375,3187,38.053731343
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",562,465,319,68.602150538
+"LVA","Latvia","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",2076,1332,430,32.282282282
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",619,508,290,57.086614173
+"MWI","Malawi","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",485,155,134,86.451612903
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",26434,16555,5653,34.146783449
+"MLI","Mali","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",67,55,53,96.363636364
+"MLT","Malta","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",5617,4323,1206,27.897293546
+"MAR","Morocco","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",6180,4324,1912,44.218316374
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",723,397,306,77.078085642
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",17372,11673,4939,42.311316714
+"NOR","Norway","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",2253,1478,270,18.267929635
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",11541,8959,3193,35.640138408
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",78151,42630,28517,66.894205958
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",10948,6829,3824,55.996485576
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",11744,8803,3582,40.690673634
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",2163,1813,582,32.101489244
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Escherichia coli","Co-trimoxazole",9899,7294,2455,33.657800932
+"CHE","Switzerland","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",196935,165771,34383,20.74126355
+"THA","Thailand","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",22725,12098,6516,53.860142172
+"TLS","Timor-Leste","South-East Asia Region",2023,"URINE","Escherichia coli","Co-trimoxazole",82,57,45,78.947368421
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",8083,3852,1332,34.579439252
+"UGA","Uganda","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",188,105,89,84.761904762
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",58693,41615,15537,37.335095518
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Escherichia coli","Co-trimoxazole",1011886,79172,17458,22.050725004
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",2343,1514,1070,70.673712021
+"YEM","Yemen","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",5508,1928,1187,61.566390041
+"ZMB","Zambia","African Region",2023,"URINE","Escherichia coli","Co-trimoxazole",1429,258,192,74.418604651
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Co-trimoxazole",6814,4795,2417,50.406673618
+"AFG","Afghanistan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",161,12,3,25
+"ARG","Argentina","Region of the Americas",2024,"URINE","Escherichia coli","Co-trimoxazole",46264,37706,13383,35.493024983
+"AUS","Australia","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",151102,88918,22802,25.643851639
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",9056,3779,1309,34.638793332
+"BGD","Bangladesh","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",364,347,168,48.414985591
+"BRA","Brazil","Region of the Americas",2024,"URINE","Escherichia coli","Co-trimoxazole",15903,4847,1843,38.023519703
+"BFA","Burkina Faso","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",2540,1150,929,80.782608696
+"CAN","Canada","Region of the Americas",2024,"URINE","Escherichia coli","Co-trimoxazole",618928,522431,107597,20.595447054
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",41361,30889,10582,34.258150151
+"ETH","Ethiopia","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",1733,1032,785,76.065891473
+"FIN","Finland","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",110070,59434,9849,16.571322812
+"DEU","Germany","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",849487,716175,143280,20.00628338
+"IND","India","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",132858,79601,40457,50.824738383
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",11977,7627,3678,48.223416809
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",7506,3948,2534,64.184397163
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",12004,7338,5282,71.98146634
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",30798,15143,8911,58.845671267
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",16435,9516,3590,37.725935267
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",616,525,386,73.523809524
+"LVA","Latvia","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",2122,969,353,36.429308566
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",4699,3130,1513,48.338658147
+"MWI","Malawi","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",558,206,188,91.262135922
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",28704,16929,5536,32.701281824
+"MLI","Mali","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",279,203,175,86.206896552
+"MLT","Malta","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",5435,4145,1237,29.84318456
+"MAR","Morocco","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",7711,4953,2181,44.033918837
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",944,314,245,78.025477707
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",19211,11822,4776,40.399255625
+"NOR","Norway","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",2090,1317,226,17.160212604
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",12471,9281,3441,37.075746148
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",42272,36307,23609,65.026028039
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",12875,8276,4320,52.199130014
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",12379,9122,3463,37.963165972
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",58317,51118,18374,35.94428577
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",11958,6961,2663,38.255997701
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Escherichia coli","Co-trimoxazole",10015,7303,2601,35.615500479
+"SWE","Sweden","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",251756,223893,43929,19.620533022
+"CHE","Switzerland","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",162796,135551,29127,21.48785328
+"SYR","Syrian Arab Republic","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",572,334,194,58.083832335
+"THA","Thailand","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",43948,24532,13350,54.418718409
+"TLS","Timor-Leste","South-East Asia Region",2024,"URINE","Escherichia coli","Co-trimoxazole",107,64,45,70.3125
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",7648,4299,1552,36.101418935
+"UGA","Uganda","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",213,151,122,80.794701987
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",51578,36899,13515,36.627008862
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Escherichia coli","Co-trimoxazole",1024360,80524,20097,24.957776564
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",2375,1203,970,80.631753948
+"YEM","Yemen","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",1545,722,399,55.263157895
+"ZMB","Zambia","African Region",2024,"URINE","Escherichia coli","Co-trimoxazole",2072,364,273,75
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Co-trimoxazole",6746,4691,2337,49.818801961

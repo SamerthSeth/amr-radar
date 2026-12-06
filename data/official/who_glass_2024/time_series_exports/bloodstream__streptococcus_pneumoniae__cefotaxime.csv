@@ -1,0 +1,185 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+Antibiotic filter: Cefotaxime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0.093949643,0.639062205,4.455909944,9.803921569
+2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0.479097575,1.506166983,12.195121951
+2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0,0.93004287,10.714285714
+2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0,0.59430512,10
+2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0.21070989,2.369992876,32.142857143
+2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0.120918984,1.05334785,7.407407407
+2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",0,0,0.225218424,1.286759724,40.476190476
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7385,215,1,0.465116279
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",841,30,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11313,123,1,0.81300813
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",126859,2661,10,0.375798572
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",26268,55,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3519,48,3,6.25
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2420,51,5,9.803921569
+"CHE","Switzerland","European Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",19539,86,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2629,39,2,5.128205128
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2452,41,1,2.43902439
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",5783,168,1,0.595238095
+"AUT","Austria","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10215,422,2,0.473933649
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1020,41,5,12.195121951
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11456,111,2,1.801801802
+"CZE","Czechia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7711,371,0,0
+"FRA","France","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",24352,1264,1,0.079113924
+"DEU","Germany","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",41630,1708,0,0
+"IRL","Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",5053,307,0,0
+"ITA","Italy","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",37247,1157,9,0.777873812
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",136246,2606,23,0.882578665
+"LVA","Latvia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1712,83,1,1.204819277
+"LTU","Lithuania","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2452,63,0,0
+"LUX","Luxembourg","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",852,30,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",25194,52,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",12741,619,0,0
+"NOR","Norway","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6599,413,2,0.484261501
+"POL","Poland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6404,202,4,1.98019802
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3646,36,1,2.777777778
+"RUS","Russian Federation","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1173,11,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2528,33,3,9.090909091
+"CHE","Switzerland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10424,21,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",5463,124,2,1.612903226
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2464,68,1,1.470588235
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Cefotaxime",39230,1131,1,0.08841733
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7376,73,1,1.369863014
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9316,41,0,0
+"AUT","Austria","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8660,216,1,0.462962963
+"BEL","Belgium","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7424,858,3,0.34965035
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",954,20,1,5
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10894,22,1,4.545454545
+"CYP","Cyprus","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",739,10,0,0
+"CZE","Czechia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6846,191,0,0
+"FRA","France","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",33629,668,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",48396,1145,1,0.087336245
+"IRL","Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3278,97,0,0
+"ITA","Italy","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",41249,601,6,0.998336106
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",142185,1379,10,0.725163162
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",351,11,0,0
+"LTU","Lithuania","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2507,37,0,0
+"LUX","Luxembourg","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",742,23,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",20249,11,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",12566,416,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",5774,196,0,0
+"POL","Poland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4975,132,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4095,28,3,10.714285714
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2458,32,1,3.125
+"CHE","Switzerland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10256,16,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6159,59,3,5.084745763
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2925,29,0,0
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Cefotaxime",40326,458,3,0.655021834
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9243,121,0,0
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9783,55,0,0
+"AUT","Austria","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8978,232,1,0.431034483
+"BEL","Belgium","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8120,843,8,0.948991696
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11056,19,1,5.263157895
+"CYP","Cyprus","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",742,11,0,0
+"CZE","Czechia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7181,217,0,0
+"FRA","France","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",34356,1339,2,0.149365198
+"DEU","Germany","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",52195,1032,4,0.387596899
+"IRL","Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4465,150,0,0
+"ITA","Italy","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",42929,529,2,0.378071834
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",148205,1188,9,0.757575758
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",515,11,0,0
+"LVA","Latvia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1786,52,0,0
+"LTU","Lithuania","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2871,75,0,0
+"LUX","Luxembourg","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",684,21,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",24658,15,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11306,364,0,0
+"NOR","Norway","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6126,215,0,0
+"POL","Poland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6358,197,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4488,20,2,10
+"RUS","Russian Federation","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2762,16,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1126,12,1,8.333333333
+"CHE","Switzerland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10322,18,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6559,60,3,5
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3989,60,1,1.666666667
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Cefotaxime",55018,582,0,0
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8366,237,4,1.687763713
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10715,103,0,0
+"AUT","Austria","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9738,395,0,0
+"BEL","Belgium","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8179,1457,3,0.205902539
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1207,18,1,5.555555556
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10173,21,1,4.761904762
+"CYP","Cyprus","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",837,14,0,0
+"CZE","Czechia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8099,377,0,0
+"FRA","France","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",32868,928,2,0.215517241
+"DEU","Germany","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",58337,1961,2,0.101988781
+"IRL","Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4957,221,0,0
+"ITA","Italy","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",52853,1001,8,0.799200799
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",158356,1266,12,0.947867299
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1853,77,2,2.597402597
+"LVA","Latvia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",845,39,0,0
+"LTU","Lithuania","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2952,70,0,0
+"LUX","Luxembourg","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",883,44,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",12954,750,0,0
+"POL","Poland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6631,306,3,0.980392157
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4484,28,9,32.142857143
+"RUS","Russian Federation","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4369,69,2,2.898550725
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1962,33,7,21.212121212
+"CHE","Switzerland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11308,13,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9544,49,3,6.12244898
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4194,111,1,0.900900901
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Cefotaxime",57886,924,0,0
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11075,110,1,0.909090909
+"AUT","Austria","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9268,424,1,0.235849057
+"BEL","Belgium","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8519,1654,2,0.120918984
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1233,18,1,5.555555556
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10749,54,1,1.851851852
+"CYP","Cyprus","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",939,28,0,0
+"CZE","Czechia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8388,413,0,0
+"FRA","France","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",919,863,1,0.115874855
+"DEU","Germany","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",68742,2955,3,0.101522843
+"IRL","Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4975,257,0,0
+"ITA","Italy","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",60627,1352,12,0.887573964
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",169604,1772,16,0.902934537
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1731,71,0,0
+"LVA","Latvia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1252,18,0,0
+"LTU","Lithuania","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3116,55,0,0
+"LUX","Luxembourg","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",805,61,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",27407,90,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",13712,721,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6606,394,1,0.253807107
+"POL","Poland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",7385,334,4,1.19760479
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",5416,27,2,7.407407407
+"RUS","Russian Federation","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9671,134,4,2.985074627
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1927,21,0,0
+"CHE","Switzerland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",12511,25,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",14722,156,2,1.282051282
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3959,147,3,2.040816327
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Cefotaxime",63207,1135,7,0.616740088
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11676,408,1,0.245098039
+"AUT","Austria","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",10288,490,2,0.408163265
+"BEL","Belgium","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",9838,487,1,0.205338809
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1312,22,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11345,62,1,1.612903226
+"CYP","Cyprus","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1095,17,0,0
+"CZE","Czechia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8898,434,0,0
+"FRA","France","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",38112,730,0,0
+"DEU","Germany","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",97443,4144,8,0.193050193
+"IRL","Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4623,325,0,0
+"ITA","Italy","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",66863,1570,14,0.891719745
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",171754,2265,12,0.529801325
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1614,76,0,0
+"LVA","Latvia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",1581,65,1,1.538461538
+"LTU","Lithuania","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",3728,54,0,0
+"LUX","Luxembourg","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",901,29,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",27538,50,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",16067,758,0,0
+"NOR","Norway","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",6730,388,0,0
+"POL","Poland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",8713,387,2,0.516795866
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",11870,42,17,40.476190476
+"RUS","Russian Federation","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2175,58,3,5.172413793
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",2185,21,2,9.523809524
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",29787,551,10,1.814882033
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",4539,141,2,1.418439716
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Cefotaxime",66079,1285,4,0.311284047

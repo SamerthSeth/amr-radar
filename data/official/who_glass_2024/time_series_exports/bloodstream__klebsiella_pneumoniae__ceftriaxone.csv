@@ -1,0 +1,372 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6.157980837,49.425287356,69.5,85.869565217,99.14893617
+2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2.083333333,26.294820717,54.066985646,76.793248945,97.872340426
+2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5.813953488,20.921985816,62.14953271,77.528089888,98.275862069
+2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4.465116279,13.764044944,61.666666667,76.838235294,97.727272727
+2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3.440860215,18.062734962,60.925822123,79.329562902,99.090909091
+2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4.660194175,17.09121173,54.838709677,79.42441918,100
+2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2.857142857,19.633204633,55.137097225,79.283396367,93.238434164
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",633,125,57,45.6
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",841,200,139,69.5
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",314,87,43,49.425287356
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",520,89,46,51.685393258
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11313,1156,150,12.975778547
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",967,235,233,99.14893617
+"ETH","Ethiopia","African Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",122,46,44,95.652173913
+"GEO","Georgia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",216,70,59,84.285714286
+"IND","India","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",14459,92,79,85.869565217
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1381,279,205,73.476702509
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1826,131,100,76.335877863
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",43,13,12,92.307692308
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",126859,17116,1054,6.157980837
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",345,55,40,72.727272727
+"XKX","Kosovo","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",164,64,63,98.4375
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",275,36,11,30.555555556
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",330,52,27,51.923076923
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",26268,2223,740,33.288349078
+"MLI","Mali","African Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",422,32,26,81.25
+"MOZ","Mozambique","African Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",51,19,17,89.473684211
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1202,58,44,75.862068966
+"MKD","North Macedonia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",176,34,32,94.117647059
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",631,132,78,59.090909091
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",7410,110,102,92.727272727
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5595,1235,680,55.060728745
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2420,721,496,68.79334258
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",19539,2066,178,8.615682478
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2629,451,126,27.937915743
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2452,150,80,53.333333333
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9533,1140,98,8.596491228
+"AUT","Austria","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10215,347,40,11.527377522
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",780,209,113,54.066985646
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1020,211,164,77.725118483
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",606,150,81,54
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",677,111,16,14.414414414
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11456,1146,134,11.692844677
+"HRV","Croatia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2093,316,165,52.215189873
+"CYP","Cyprus","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",250,13,6,46.153846154
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1114,290,280,96.551724138
+"ETH","Ethiopia","African Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",139,47,46,97.872340426
+"FIN","Finland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9354,955,60,6.282722513
+"FRA","France","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",24352,1177,348,29.566694987
+"GEO","Georgia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",433,126,96,76.19047619
+"DEU","Germany","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",41630,3220,370,11.49068323
+"GRC","Greece","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5814,1202,842,70.049916805
+"IND","India","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",24223,188,159,84.574468085
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2314,643,508,79.00466563
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2277,237,182,76.793248945
+"IRL","Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5053,182,33,18.131868132
+"ITA","Italy","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",37247,593,377,63.575042159
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",136246,17323,1125,6.494256191
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",627,100,74,74
+"XKX","Kosovo","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",151,54,44,81.481481481
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",314,39,11,28.205128205
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",218,43,26,60.465116279
+"LTU","Lithuania","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2452,159,83,52.201257862
+"LUX","Luxembourg","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",852,50,14,28
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",25194,1613,520,32.238065716
+"MLI","Mali","African Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",387,18,15,83.333333333
+"MOZ","Mozambique","African Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",103,16,11,68.75
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2380,113,89,78.761061947
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",12741,645,57,8.837209302
+"MKD","North Macedonia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",276,36,34,94.444444444
+"NOR","Norway","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6599,48,1,2.083333333
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1007,363,197,54.269972452
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8980,382,331,86.64921466
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6468,1533,827,53.946510111
+"POL","Poland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6404,290,166,57.24137931
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",91,37,30,81.081081081
+"RUS","Russian Federation","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1173,151,118,78.145695364
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2528,763,540,70.773263434
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1057,251,66,26.294820717
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1677,117,73,62.393162393
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10424,1232,88,7.142857143
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5463,603,236,39.137645108
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2464,209,88,42.105263158
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",39230,1427,166,11.632796076
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1247,85,55,64.705882353
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9316,1141,98,8.588957055
+"AUT","Austria","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8660,269,24,8.921933086
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",568,168,112,66.666666667
+"BEL","Belgium","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",7424,403,47,11.662531017
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",954,207,153,73.913043478
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",584,156,105,67.307692308
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",909,163,25,15.337423313
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1191,214,133,62.14953271
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10894,1172,157,13.395904437
+"HRV","Croatia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1800,270,139,51.481481481
+"CYP","Cyprus","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",739,56,38,67.857142857
+"DNK","Denmark","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",15267,661,49,7.41301059
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",901,162,155,95.679012346
+"ETH","Ethiopia","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",431,89,85,95.505617978
+"FIN","Finland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8809,988,65,6.578947368
+"FRA","France","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",33629,1602,461,28.776529338
+"GEO","Georgia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",741,219,167,76.255707763
+"DEU","Germany","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",48396,4175,402,9.628742515
+"GRC","Greece","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2415,544,423,77.757352941
+"IND","India","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",12371,58,57,98.275862069
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1676,336,230,68.452380952
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1854,247,190,76.923076923
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",497,30,23,76.666666667
+"IRL","Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3278,107,17,15.887850467
+"ITA","Italy","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",41249,828,458,55.314009662
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",142185,18103,1265,6.987792079
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",446,33,20,60.606060606
+"XKX","Kosovo","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",161,76,71,93.421052632
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",351,126,91,72.222222222
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",422,82,39,47.56097561
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",565,34,22,64.705882353
+"LTU","Lithuania","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2507,205,92,44.87804878
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",20249,1120,367,32.767857143
+"MLI","Mali","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",297,27,17,62.962962963
+"MUS","Mauritius","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1353,364,261,71.703296703
+"MOZ","Mozambique","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",72,15,11,73.333333333
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1515,142,114,80.281690141
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",12566,677,84,12.407680945
+"MKD","North Macedonia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",293,30,29,96.666666667
+"NOR","Norway","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5774,86,5,5.813953488
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",876,178,138,77.528089888
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5623,245,195,79.591836735
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4276,1143,604,52.843394576
+"POL","Poland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4975,418,259,61.961722488
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1116,276,92,33.333333333
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",154,76,71,93.421052632
+"RUS","Russian Federation","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1305,135,127,94.074074074
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2458,673,527,78.306092125
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",870,282,59,20.921985816
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",907,60,34,56.666666667
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10256,1273,80,6.284367636
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6159,942,329,34.925690021
+"UKR","Ukraine","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",292,57,47,82.456140351
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2925,300,165,55
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",40326,1315,152,11.558935361
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",378,29,27,93.103448276
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1313,115,90,78.260869565
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9783,1239,75,6.053268765
+"AUT","Austria","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8978,310,24,7.741935484
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",677,216,149,68.981481481
+"BEL","Belgium","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8120,397,45,11.335012594
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1457,272,209,76.838235294
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",953,275,107,38.909090909
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",729,103,13,12.621359223
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11056,1190,140,11.764705882
+"HRV","Croatia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2164,360,222,61.666666667
+"CYP","Cyprus","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",742,70,46,65.714285714
+"DNK","Denmark","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",15439,651,43,6.605222734
+"ETH","Ethiopia","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",786,141,123,87.234042553
+"FIN","Finland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9416,1075,48,4.465116279
+"FRA","France","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",34356,1563,434,27.767114523
+"GEO","Georgia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",666,189,167,88.35978836
+"DEU","Germany","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",52195,4364,375,8.593033914
+"GRC","Greece","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3973,1026,883,86.062378168
+"IND","India","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",34056,1337,992,74.195961107
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3070,529,403,76.18147448
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2037,260,186,71.538461538
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1242,51,43,84.31372549
+"IRL","Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4465,161,15,9.316770186
+"ITA","Italy","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",42929,1516,958,63.192612137
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",148205,19778,1651,8.347659015
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1611,44,23,52.272727273
+"XKX","Kosovo","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",213,88,86,97.727272727
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",515,121,86,71.074380165
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",340,78,25,32.051282051
+"LTU","Lithuania","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2871,202,86,42.574257426
+"LUX","Luxembourg","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",684,39,13,33.333333333
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",24658,1408,429,30.46875
+"MUS","Mauritius","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1400,379,275,72.559366755
+"MOZ","Mozambique","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",78,31,30,96.774193548
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1301,156,112,71.794871795
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11306,658,81,12.310030395
+"MKD","North Macedonia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",284,27,22,81.481481481
+"NOR","Norway","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6126,130,8,6.153846154
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1621,338,287,84.911242604
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10931,1502,1284,85.486018642
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4850,1300,685,52.692307692
+"POL","Poland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6358,547,382,69.835466179
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",742,181,49,27.071823204
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",200,108,105,97.222222222
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1126,355,265,74.647887324
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2011,545,112,20.550458716
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1628,60,48,80
+"CHE","Switzerland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10322,1210,80,6.611570248
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6559,893,308,34.490481523
+"UKR","Ukraine","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",662,164,149,90.853658537
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3989,723,407,56.293222683
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",55018,2136,294,13.764044944
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1410,212,186,87.735849057
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1236,136,99,72.794117647
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10715,1392,92,6.609195402
+"AUT","Austria","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9738,324,25,7.716049383
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",582,147,80,54.421768707
+"BEL","Belgium","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8179,328,49,14.93902439
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1207,142,92,64.788732394
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",776,221,155,70.135746606
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",466,68,8,11.764705882
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1086,141,75,53.191489362
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10173,1068,160,14.981273408
+"HRV","Croatia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2333,367,197,53.678474114
+"CYP","Cyprus","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",837,117,90,76.923076923
+"DNK","Denmark","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9810,490,26,5.306122449
+"ETH","Ethiopia","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1371,220,196,89.090909091
+"FIN","Finland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8202,930,32,3.440860215
+"FRA","France","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",32868,1655,411,24.833836858
+"GEO","Georgia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1007,114,96,84.210526316
+"DEU","Germany","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",58337,4850,439,9.051546392
+"GRC","Greece","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5450,1256,1026,81.687898089
+"IND","India","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",43929,3181,2555,80.320653882
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5596,1290,963,74.651162791
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2263,418,320,76.555023923
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1525,75,65,86.666666667
+"IRL","Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4957,163,14,8.588957055
+"ITA","Italy","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",52853,2076,1277,61.512524085
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",158356,22085,1805,8.172968078
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2027,270,192,71.111111111
+"XKX","Kosovo","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",189,110,109,99.090909091
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1853,273,180,65.934065934
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",461,64,14,21.875
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1084,48,29,60.416666667
+"LTU","Lithuania","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2952,202,72,35.643564356
+"LUX","Luxembourg","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",883,44,11,25
+"MLI","Mali","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",286,27,15,55.555555556
+"MUS","Mauritius","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1305,301,239,79.401993355
+"MOZ","Mozambique","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",80,25,24,96
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2829,383,303,79.11227154
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",12954,738,72,9.756097561
+"MKD","North Macedonia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",279,32,27,84.375
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2075,372,265,71.23655914
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",16099,4133,3415,82.627631261
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5937,1472,781,53.057065217
+"POL","Poland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6631,567,359,63.315696649
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1010,244,67,27.459016393
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",191,76,74,97.368421053
+"RUS","Russian Federation","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4369,274,252,91.97080292
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1962,446,274,61.434977578
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2732,399,67,16.79197995
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2487,80,57,71.25
+"CHE","Switzerland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11308,1208,115,9.51986755
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9544,1288,450,34.937888199
+"UKR","Ukraine","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1208,121,112,92.561983471
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4194,634,290,45.741324921
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",57886,2191,345,15.746234596
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2072,541,498,92.051756007
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11075,1350,85,6.296296296
+"AUT","Austria","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9268,303,48,15.841584158
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",964,246,126,51.219512195
+"BEL","Belgium","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8519,117,19,16.239316239
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1233,375,308,82.133333333
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3041,753,524,69.588313413
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",703,203,22,10.837438424
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1186,219,123,56.164383562
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10749,1060,167,15.754716981
+"HRV","Croatia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3001,562,306,54.448398577
+"CYP","Cyprus","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",939,96,60,62.5
+"DNK","Denmark","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9735,515,24,4.660194175
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",919,245,234,95.510204082
+"ETH","Ethiopia","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1761,450,419,93.111111111
+"FIN","Finland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5584,248,20,8.064516129
+"GEO","Georgia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",912,163,134,82.208588957
+"DEU","Germany","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",68742,4818,416,8.634288086
+"GRC","Greece","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6577,1450,1107,76.344827586
+"IND","India","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",41375,5693,4659,81.837344107
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9180,1936,1454,75.103305785
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2925,435,335,77.011494253
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2164,166,140,84.337349398
+"IRL","Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4975,142,22,15.492957746
+"ITA","Italy","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",60627,2570,1618,62.957198444
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",169604,25309,2208,8.724169268
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3297,213,144,67.605633803
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1731,328,205,62.5
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",605,93,23,24.731182796
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",54,23,23,100
+"LTU","Lithuania","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3116,263,106,40.30418251
+"LUX","Luxembourg","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",805,19,7,36.842105263
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",27407,1556,521,33.483290488
+"MLI","Mali","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",275,27,18,66.666666667
+"MUS","Mauritius","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1551,298,227,76.174496644
+"MOZ","Mozambique","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",51,17,14,82.352941176
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",13712,853,75,8.792497069
+"MKD","North Macedonia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",267,31,28,90.322580645
+"NOR","Norway","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6606,81,6,7.407407407
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2586,558,293,52.508960573
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",13338,2884,2495,86.511789182
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",7705,1860,994,53.440860215
+"POL","Poland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",7385,641,416,64.898595944
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1274,274,91,33.211678832
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",380,173,161,93.063583815
+"RUS","Russian Federation","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9671,692,649,93.786127168
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1927,310,170,54.838709677
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2967,457,82,17.943107221
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3208,81,44,54.320987654
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",12511,1400,128,9.142857143
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",14722,2048,966,47.16796875
+"UKR","Ukraine","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1636,358,301,84.078212291
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3959,579,255,44.041450777
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",63207,2411,369,15.304852758
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1810,459,386,84.095860566
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1066,130,84,64.615384615
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11676,1447,150,10.366275052
+"AUT","Austria","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",10288,317,47,14.826498423
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1008,235,129,54.893617021
+"BEL","Belgium","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9838,576,74,12.847222222
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1312,374,314,83.957219251
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6911,890,603,67.752808989
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1206,259,48,18.532818533
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2184,381,211,55.380577428
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11345,1174,191,16.269165247
+"HRV","Croatia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2485,496,303,61.088709677
+"DNK","Denmark","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9761,536,34,6.343283582
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2815,362,275,75.966850829
+"ETH","Ethiopia","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1794,405,358,88.395061728
+"FIN","Finland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8463,691,71,10.274963821
+"FRA","France","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",38112,1603,399,24.890829694
+"GEO","Georgia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",842,184,151,82.065217391
+"DEU","Germany","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",97443,6552,640,9.768009768
+"GRC","Greece","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",5168,1138,816,71.704745167
+"IND","India","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",44440,7602,6200,81.557484872
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",9692,2244,1594,71.033868093
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2845,348,291,83.620689655
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2841,281,262,93.238434164
+"IRL","Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4623,151,19,12.582781457
+"ITA","Italy","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",66863,4522,2715,60.039805396
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",171754,27140,2594,9.557848195
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3023,371,253,68.194070081
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1614,384,220,57.291666667
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",657,106,30,28.301886792
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",303,73,62,84.931506849
+"LTU","Lithuania","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3728,320,135,42.1875
+"LUX","Luxembourg","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",901,45,13,28.888888889
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",27538,1403,424,30.220955096
+"MLI","Mali","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",135,12,5,41.666666667
+"MUS","Mauritius","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1383,280,211,75.357142857
+"MOZ","Mozambique","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",28,10,8,80
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2866,363,287,79.063360882
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",16067,1142,147,12.872154116
+"MKD","North Macedonia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",250,32,27,84.375
+"NOR","Norway","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",6730,105,3,2.857142857
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2452,521,281,53.934740883
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8461,1179,1022,86.683630195
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",7930,2116,1154,54.536862004
+"POL","Poland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",8713,769,472,61.378413524
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1283,331,91,27.49244713
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",362,129,115,89.147286822
+"RUS","Russian Federation","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2175,176,148,84.090909091
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2185,370,178,48.108108108
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2797,470,94,20
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",3326,99,76,76.767676768
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",11759,1585,153,9.652996845
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",29787,4134,1539,37.227866473
+"UKR","Ukraine","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",2769,634,530,83.596214511
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",4539,745,295,39.597315436
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",66079,2631,457,17.369821361
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1805,354,283,79.943502825
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Ceftriaxone",1326,242,180,74.380165289

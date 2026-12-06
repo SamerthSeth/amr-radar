@@ -1,0 +1,16 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Doripenem",5463,18,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Doripenem",6159,31,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Doripenem",6559,25,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Doripenem",9544,81,0,0
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Doripenem",29787,18,0,0

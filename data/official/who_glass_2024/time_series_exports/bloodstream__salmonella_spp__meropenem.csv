@@ -1,0 +1,171 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Meropenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0.564679709,38.461538462
+2019,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0,1.111111111
+2020,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0,1.666666667
+2021,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0,6.666666667
+2022,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0,5.223880597
+2023,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0.069060773,4.583333333
+2024,"BLOOD","Salmonella spp.","Meropenem",0,0,0,0.02787068,5.405405405
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Salmonella spp.","Meropenem",7385,40,0,0
+"CAN","Canada","Region of the Americas",2018,"BLOOD","Salmonella spp.","Meropenem",1413,351,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Meropenem",11313,89,0,0
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Meropenem",1381,39,15,38.461538462
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Meropenem",126859,527,1,0.189753321
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Meropenem",26268,145,1,0.689655172
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Meropenem",7410,188,3,1.595744681
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Meropenem",6477,28,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Meropenem",2420,42,1,2.380952381
+"ZAF","South Africa","African Region",2018,"BLOOD","Salmonella spp.","Meropenem",20691,561,1,0.178253119
+"CHE","Switzerland","European Region",2018,"BLOOD","Salmonella spp.","Meropenem",19539,109,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Meropenem",2629,55,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Meropenem",2452,106,0,0
+"USA","United States of America","Region of the Americas",2018,"BLOOD","Salmonella spp.","Meropenem",660,660,0,0
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Salmonella spp.","Meropenem",5783,142,0,0
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",9533,208,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",677,40,0,0
+"CAN","Canada","Region of the Americas",2019,"BLOOD","Salmonella spp.","Meropenem",437,437,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",11456,124,0,0
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Meropenem",41630,151,0,0
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",2314,90,1,1.111111111
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",136246,570,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",25194,115,0,0
+"NOR","Norway","European Region",2019,"BLOOD","Salmonella spp.","Meropenem",6599,62,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Meropenem",8980,2001,7,0.349825087
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",6468,14,0,0
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Meropenem",6404,46,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Meropenem",2528,40,0,0
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Meropenem",1057,42,0,0
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Meropenem",20489,716,2,0.279329609
+"CHE","Switzerland","European Region",2019,"BLOOD","Salmonella spp.","Meropenem",10424,57,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Meropenem",5463,94,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Meropenem",2464,130,0,0
+"USA","United States of America","Region of the Americas",2019,"BLOOD","Salmonella spp.","Meropenem",702,702,0,0
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Salmonella spp.","Meropenem",7376,78,0,0
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",9316,129,0,0
+"BEL","Belgium","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",7424,73,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",909,47,0,0
+"CAN","Canada","Region of the Americas",2020,"BLOOD","Salmonella spp.","Meropenem",368,368,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",10894,139,0,0
+"FRA","France","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",33629,60,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",48396,180,0,0
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",1676,60,1,1.666666667
+"ITA","Italy","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",41249,51,0,0
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",142185,524,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",20249,60,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",12566,38,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",5774,52,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Meropenem",5623,1007,4,0.397219464
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",4276,12,0,0
+"POL","Poland","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",4975,24,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Meropenem",1116,82,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Meropenem",2458,32,0,0
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Meropenem",870,30,0,0
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Meropenem",23840,810,2,0.24691358
+"CHE","Switzerland","European Region",2020,"BLOOD","Salmonella spp.","Meropenem",10256,41,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Meropenem",6159,100,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Meropenem",2925,89,0,0
+"USA","United States of America","Region of the Americas",2020,"BLOOD","Salmonella spp.","Meropenem",378,378,0,0
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Salmonella spp.","Meropenem",9243,142,0,0
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",9783,81,0,0
+"BEL","Belgium","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",8120,59,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",729,29,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",11056,120,0,0
+"FRA","France","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",34356,64,0,0
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",52195,213,0,0
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",3070,75,5,6.666666667
+"ITA","Italy","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",42929,40,0,0
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",148205,482,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",24658,30,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",11306,38,0,0
+"NOR","Norway","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",6126,28,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Meropenem",10931,1929,1,0.051840332
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",4850,10,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Meropenem",742,38,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Meropenem",1126,17,0,0
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Meropenem",2011,22,0,0
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Meropenem",23334,923,5,0.541711809
+"CHE","Switzerland","European Region",2021,"BLOOD","Salmonella spp.","Meropenem",10322,52,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Meropenem",6559,110,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Meropenem",3989,161,0,0
+"USA","United States of America","Region of the Americas",2021,"BLOOD","Salmonella spp.","Meropenem",166,166,0,0
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Salmonella spp.","Meropenem",8366,119,0,0
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",10715,133,0,0
+"BEL","Belgium","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",8179,95,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",466,21,1,4.761904762
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",10173,115,0,0
+"FRA","France","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",32868,54,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",58337,259,0,0
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",5596,134,7,5.223880597
+"ITA","Italy","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",52853,69,0,0
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",158356,719,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",12954,82,0,0
+"NOR","Norway","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",58,58,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Meropenem",16099,61,0,0
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",6631,35,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Meropenem",1010,27,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Meropenem",1962,25,0,0
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Meropenem",2732,29,0,0
+"ZAF","South Africa","African Region",2022,"BLOOD","Salmonella spp.","Meropenem",24658,700,0,0
+"CHE","Switzerland","European Region",2022,"BLOOD","Salmonella spp.","Meropenem",11308,59,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Meropenem",9544,172,1,0.581395349
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Meropenem",4194,119,0,0
+"USA","United States of America","Region of the Americas",2022,"BLOOD","Salmonella spp.","Meropenem",197,197,0,0
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Salmonella spp.","Meropenem",9290,83,1,1.204819277
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",11075,137,0,0
+"BEL","Belgium","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",8519,51,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",703,25,0,0
+"CAN","Canada","Region of the Americas",2023,"BLOOD","Salmonella spp.","Meropenem",18090,467,0,0
+"FRA","France","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",919,56,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",68742,327,0,0
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",9180,240,11,4.583333333
+"ITA","Italy","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",60627,97,0,0
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",169604,875,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",27407,71,3,4.225352113
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",13712,118,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",6606,36,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Meropenem",13338,84,0,0
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",7705,63,0,0
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",7385,54,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Meropenem",1274,40,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Meropenem",1927,27,1,3.703703704
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Meropenem",2967,23,0,0
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Meropenem",26026,870,5,0.574712644
+"CHE","Switzerland","European Region",2023,"BLOOD","Salmonella spp.","Meropenem",12511,77,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Meropenem",14722,362,1,0.276243094
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Meropenem",3959,110,0,0
+"USA","United States of America","Region of the Americas",2023,"BLOOD","Salmonella spp.","Meropenem",199,199,0,0
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Salmonella spp.","Meropenem",8586,85,0,0
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",11676,148,0,0
+"BEL","Belgium","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",9838,110,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",1206,38,0,0
+"CAN","Canada","Region of the Americas",2024,"BLOOD","Salmonella spp.","Meropenem",28141,534,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",11345,137,0,0
+"FRA","France","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",38112,69,0,0
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",97443,436,0,0
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",9692,215,6,2.790697674
+"ITA","Italy","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",66863,71,0,0
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",171754,897,1,0.11148272
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",27538,83,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",16067,87,0,0
+"NOR","Norway","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",6730,85,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Meropenem",8461,139,1,0.71942446
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",7930,100,1,1
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",8713,48,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Meropenem",1283,41,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Meropenem",2185,37,2,5.405405405
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Meropenem",2797,33,0,0
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Meropenem",26226,594,2,0.336700337
+"CHE","Switzerland","European Region",2024,"BLOOD","Salmonella spp.","Meropenem",11759,109,0,0
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Meropenem",29787,597,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Meropenem",4539,129,0,0

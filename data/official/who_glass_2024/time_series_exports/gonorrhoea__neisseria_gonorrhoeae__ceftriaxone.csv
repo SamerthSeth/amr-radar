@@ -1,0 +1,169 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.602409639,4.04040404
+2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0.145985401,4.079956188,10.810810811
+2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.1540802,6.818181818
+2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0.013386881,2.007837519,37.931034483
+2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.138685133,10.130718954
+2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.575373993,10.891089109
+2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",0,0,0,0.516129032,7.594936709
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"AUS","Australia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",9006,9006,6,0.066622252
+"AUT","Austria","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",242,242,0,0
+"CAN","Canada","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",22429,3124,15,0.480153649
+"FRA","France","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",65,65,0,0
+"DEU","Germany","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",166,166,1,0.602409639
+"GRC","Greece","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",79,79,0,0
+"IRL","Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",98,98,0,0
+"ITA","Italy","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",86,86,0,0
+"JPN","Japan","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",1167,1167,41,3.513281919
+"MYS","Malaysia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",183,170,4,2.352941176
+"NLD","Netherlands (Kingdom of the)","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",148,148,0,0
+"NOR","Norway","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",226,226,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",19,11,0,0
+"PHL","Philippines","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",103,99,4,4.04040404
+"ZAF","South Africa","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",167,167,0,0
+"SWE","Sweden","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",129,129,0,0
+"CHE","Switzerland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",110,110,2,1.818181818
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",170,136,1,0.735294118
+"UGA","Uganda","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",340,340,2,0.588235294
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",132,132,0,0
+"USA","United States of America","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",5160,5160,9,0.174418605
+"AUS","Australia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",5649,5649,9,0.159320234
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",71,71,0,0
+"JPN","Japan","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",1023,1023,55,5.376344086
+"MYS","Malaysia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",168,138,9,6.52173913
+"NOR","Norway","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",325,325,0,0
+"OMN","Oman","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",54,48,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",12,12,0,0
+"PHL","Philippines","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",140,83,3,3.614457831
+"SGP","Singapore","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",359,359,2,0.557103064
+"ZAF","South Africa","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",227,227,0,0
+"CHE","Switzerland","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",154,154,0,0
+"THA","Thailand","South-East Asia Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",79,22,1,4.545454545
+"UGA","Uganda","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",329,328,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",180,111,12,10.810810811
+"USA","United States of America","Region of the Americas",2019,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",5480,5480,8,0.145985401
+"AUS","Australia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",4420,4420,4,0.090497738
+"AUT","Austria","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",198,198,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",59,59,1,1.694915254
+"FRA","France","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",162,162,0,0
+"DEU","Germany","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",998,914,0,0
+"GRC","Greece","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",99,99,0,0
+"IRL","Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",50,50,0,0
+"ITA","Italy","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",90,90,0,0
+"JPN","Japan","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",825,825,22,2.666666667
+"MYS","Malaysia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",138,132,9,6.818181818
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",125,125,0,0
+"NOR","Norway","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",254,254,0,0
+"OMN","Oman","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",23,20,0,0
+"PHL","Philippines","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",44,41,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",119,115,0,0
+"SGP","Singapore","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",225,225,0,0
+"ZAF","South Africa","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",316,316,0,0
+"SWE","Sweden","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",108,108,0,0
+"CHE","Switzerland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",154,154,0,0
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",42,35,1,2.857142857
+"UGA","Uganda","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",290,290,1,0.344827586
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",292,220,4,1.818181818
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",129,129,0,0
+"USA","United States of America","Region of the Americas",2020,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3741,3741,3,0.080192462
+"AUS","Australia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3735,3735,1,0.026773762
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",52,52,0,0
+"CAN","Canada","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",16954,1811,4,0.220872446
+"JPN","Japan","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",698,698,5,0.716332378
+"MYS","Malaysia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",89,85,5,5.882352941
+"NOR","Norway","European Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",115,115,0,0
+"OMN","Oman","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",41,34,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",58,58,0,0
+"PHL","Philippines","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",14,14,1,7.142857143
+"QAT","Qatar","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",66,66,0,0
+"SGP","Singapore","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",121,121,0,0
+"ZAF","South Africa","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",510,510,0,0
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",70,67,0,0
+"UGA","Uganda","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",34,29,11,37.931034483
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",269,185,24,12.972972973
+"USA","United States of America","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3823,3823,4,0.104629872
+"AUS","Australia","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",4643,4643,27,0.581520569
+"AUT","Austria","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",307,307,1,0.325732899
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",36,36,0,0
+"CAN","Canada","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",16661,1995,7,0.350877193
+"FRA","France","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",200,200,0,0
+"DEU","Germany","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",148,148,0,0
+"GRC","Greece","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",83,83,0,0
+"IRL","Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",143,143,0,0
+"ITA","Italy","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",81,81,0,0
+"JPN","Japan","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",950,950,18,1.894736842
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",190,190,0,0
+"NOR","Norway","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",441,441,0,0
+"OMN","Oman","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",41,40,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",48,41,0,0
+"PHL","Philippines","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",42,37,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",99,89,0,0
+"SGP","Singapore","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",181,181,0,0
+"ZAF","South Africa","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",362,362,0,0
+"SWE","Sweden","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",89,89,0,0
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",96,80,0,0
+"UGA","Uganda","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",148,92,8,8.695652174
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",424,306,31,10.130718954
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3619,2620,2,0.076335878
+"USA","United States of America","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3684,3684,1,0.027144408
+"AUS","Australia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",6002,6002,19,0.316561146
+"AUT","Austria","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",303,303,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",51,50,1,2
+"CAN","Canada","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",1738,1738,10,0.575373993
+"FRA","France","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",174,174,1,0.574712644
+"DEU","Germany","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",164,164,0,0
+"GRC","Greece","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",72,72,0,0
+"IRL","Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",108,108,0,0
+"ITA","Italy","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",75,75,0,0
+"JPN","Japan","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",1134,1134,20,1.76366843
+"MYS","Malaysia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",396,361,4,1.108033241
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",72,72,0,0
+"NOR","Norway","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",815,815,2,0.245398773
+"OMN","Oman","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",52,38,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",65,63,0,0
+"PHL","Philippines","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",26,26,2,7.692307692
+"QAT","Qatar","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",102,101,0,0
+"SGP","Singapore","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",271,271,3,1.10701107
+"ZAF","South Africa","African Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",341,341,0,0
+"SWE","Sweden","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",93,93,0,0
+"CHE","Switzerland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",229,228,0,0
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",264,215,1,0.465116279
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",377,303,33,10.891089109
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",4247,2839,0,0
+"USA","United States of America","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",3502,3502,3,0.085665334
+"AUS","Australia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",6180,6180,50,0.809061489
+"AUT","Austria","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",330,329,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",33,26,0,0
+"CAN","Canada","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",21715,1271,15,1.180173092
+"FRA","France","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",197,197,1,0.507614213
+"DEU","Germany","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",163,163,0,0
+"GRC","Greece","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",80,80,0,0
+"IRL","Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",115,115,0,0
+"ITA","Italy","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",82,82,0,0
+"JPN","Japan","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",788,788,5,0.634517766
+"MYS","Malaysia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",499,453,11,2.428256071
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",75,74,0,0
+"NOR","Norway","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",775,775,4,0.516129032
+"OMN","Oman","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",45,39,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",14,10,0,0
+"PHL","Philippines","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",135,79,6,7.594936709
+"QAT","Qatar","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",192,192,0,0
+"SGP","Singapore","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",284,284,1,0.352112676
+"ZAF","South Africa","African Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",236,236,0,0
+"SWE","Sweden","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",118,118,0,0
+"CHE","Switzerland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",217,216,0,0
+"THA","Thailand","South-East Asia Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",394,310,4,1.290322581
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",239,181,0,0
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",2830,2050,2,0.097560976
+"USA","United States of America","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Ceftriaxone",1820,1820,2,0.10989011

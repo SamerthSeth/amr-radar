@@ -1,0 +1,319 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4.121755389,23.138832998,36.756638139,44.206008584,79.365079365
+2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4.399687133,25.918644777,36.280233528,53.558179044,90
+2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4.989886866,24.372759857,40.55666004,56.227407164,76.923076923
+2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4.917689732,23.005836576,36.61971831,55,87.096774194
+2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5.414661991,27.400412088,40.224358974,55.160117164,74.175824176
+2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5.46230717,29.629493625,43.583116162,55.410930898,78.873239437
+2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5.562626338,30.623228711,44.426362897,57.079762154,87.628865979
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",44553,4557,1675,36.756638139
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3706,98,24,24.489795918
+"BGD","Bangladesh","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",412,84,39,46.428571429
+"BRA","Brazil","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2818,398,154,38.693467337
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",32579,205,38,18.536585366
+"EGY","Egypt","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",262,63,50,79.365079365
+"ETH","Ethiopia","African Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",388,91,54,59.340659341
+"FIN","Finland","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",159588,11122,546,4.909188995
+"IND","India","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",25203,1850,1134,61.297297297
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2820,619,364,58.804523425
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3640,599,358,59.766277129
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",177,36,14,38.888888889
+"JPN","Japan","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",423516,36368,1499,4.121755389
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2676,391,93,23.78516624
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",120,10,4,40
+"LVA","Latvia","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1229,233,103,44.206008584
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3964,497,115,23.138832998
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",19914,5226,882,16.877152698
+"MLI","Mali","African Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",85,13,8,61.538461538
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4168,966,344,35.610766046
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4866,370,148,40
+"NOR","Norway","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2117,694,70,10.086455331
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3636,605,227,37.520661157
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",14284,100,64,64
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8074,1895,678,35.778364116
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8554,1299,422,32.486528099
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5627,1603,690,43.044291953
+"SWE","Sweden","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",115520,9891,1055,10.666262259
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",118114,13486,1047,7.763606703
+"THA","Thailand","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4301,350,146,41.714285714
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12711,1971,582,29.528158295
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",22331,4443,1320,29.709655638
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Klebsiella pneumoniae","Ciprofloxacin",863293,46414,7271,15.665531952
+"ARG","Argentina","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",35830,4121,1596,38.728463965
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4535,331,67,20.241691843
+"BGD","Bangladesh","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",488,88,44,50
+"BRA","Brazil","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4289,860,401,46.627906977
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",34384,365,85,23.287671233
+"EGY","Egypt","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",86,30,27,90
+"FIN","Finland","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",159676,10735,569,5.30041919
+"DEU","Germany","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",416849,59020,6612,11.20298204
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",47746,8020,4804,59.900249377
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3383,855,600,70.175438596
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7065,1311,719,54.843630816
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",859,88,46,52.272727273
+"JPN","Japan","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",453889,40912,1800,4.399687133
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5265,736,228,30.97826087
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",175,18,7,38.888888889
+"LVA","Latvia","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1477,254,113,44.488188976
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1363,254,82,32.283464567
+"MWI","Malawi","African Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",983,482,269,55.809128631
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",19312,4898,849,17.333605553
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4623,937,303,32.337246531
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1841,119,84,70.588235294
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9953,1005,337,33.532338308
+"NOR","Norway","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2187,686,70,10.204081633
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8941,1801,590,32.759578012
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",15455,2013,796,39.542970691
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9132,2348,1336,56.899488927
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8565,1295,413,31.891891892
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5587,1571,639,40.674729472
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5180,1199,435,36.280233528
+"LKA","Sri Lanka","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4262,369,213,57.723577236
+"SWE","Sweden","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",229294,21089,1734,8.222295984
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",139721,17808,1159,6.508310872
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9011,1293,779,60.247486466
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5444,655,187,28.549618321
+"UGA","Uganda","African Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",214,33,12,36.363636364
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",27055,5468,1805,33.010241405
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",880701,57770,7664,13.266401246
+"ZMB","Zambia","African Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",581,31,19,61.290322581
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6931,824,280,33.980582524
+"ARG","Argentina","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",29170,3686,1482,40.206185567
+"AUS","Australia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",87257,9895,657,6.639717029
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3517,912,191,20.942982456
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",261,46,26,56.52173913
+"BRA","Brazil","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2805,722,361,50
+"BFA","Burkina Faso","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",755,164,79,48.170731707
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",30866,279,68,24.372759857
+"ETH","Ethiopia","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",576,134,89,66.417910448
+"FIN","Finland","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",146108,10802,623,5.767450472
+"DEU","Germany","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",555313,78738,7906,10.040895121
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",18235,3043,1711,56.227407164
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1595,445,306,68.764044944
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4235,746,516,69.168900804
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1502,157,69,43.949044586
+"JPN","Japan","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",475584,44991,2245,4.989886866
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5385,532,150,28.195488722
+"KEN","Kenya","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",163,17,8,47.058823529
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1235,281,86,30.604982206
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",253,26,14,53.846153846
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3918,318,81,25.471698113
+"MWI","Malawi","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",983,482,269,55.809128631
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",18124,5021,986,19.637522406
+"MLI","Mali","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",339,39,30,76.923076923
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1185,95,66,69.473684211
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5975,503,204,40.55666004
+"NOR","Norway","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3219,699,54,7.725321888
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3343,680,304,44.705882353
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",28695,721,398,55.20110957
+"PER","Peru","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3930,508,236,46.456692913
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4560,1423,831,58.39775123
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8236,711,406,57.102672293
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8567,1274,423,33.202511774
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4464,1467,578,39.400136333
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4844,1099,405,36.851683348
+"LKA","Sri Lanka","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2056,502,271,53.984063745
+"SWE","Sweden","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",220828,20488,1598,7.799687622
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",153286,19556,1303,6.662916752
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11131,2086,1234,59.156279962
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5309,683,200,29.282576867
+"UGA","Uganda","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",452,79,20,25.316455696
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",29681,6129,1427,23.28275412
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",651538,46020,6394,13.893959148
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",435,41,26,63.414634146
+"ZMB","Zambia","African Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",541,25,15,60
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5548,832,276,33.173076923
+"ARG","Argentina","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",37956,5210,2192,42.07293666
+"AUS","Australia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",127745,11144,707,6.344221106
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4056,1064,188,17.669172932
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",241,30,10,33.333333333
+"BRA","Brazil","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2972,882,178,20.181405896
+"BFA","Burkina Faso","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",938,134,61,45.52238806
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",36070,1267,300,23.677979479
+"ETH","Ethiopia","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",768,55,38,69.090909091
+"FIN","Finland","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",137778,14336,705,4.917689732
+"DEU","Germany","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",599868,84418,7501,8.885545737
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",64919,12428,7834,63.035082073
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3900,855,619,72.397660819
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4521,966,563,58.281573499
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3797,368,138,37.5
+"JPN","Japan","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",498905,48269,2688,5.568791564
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",13316,497,182,36.61971831
+"KEN","Kenya","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",238,58,31,53.448275862
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3165,712,264,37.078651685
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",232,38,23,60.526315789
+"LVA","Latvia","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1431,188,93,49.468085106
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2927,214,56,26.168224299
+"MWI","Malawi","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",167,20,11,55
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",16984,4449,872,19.599910092
+"MLI","Mali","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",241,33,13,39.393939394
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",161,31,27,87.096774194
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7928,1014,362,35.700197239
+"NOR","Norway","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2069,734,38,5.177111717
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7380,1396,482,34.52722063
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",47908,7544,3854,51.086956522
+"PER","Peru","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7501,926,609,65.766738661
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5654,1739,974,56.00920069
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8379,2056,473,23.005836576
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9408,1507,458,30.391506304
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2641,829,365,44.028950543
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8314,2076,757,36.464354528
+"LKA","Sri Lanka","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2310,461,268,58.134490239
+"SWE","Sweden","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",241241,22189,1667,7.512731534
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",10402,2119,1185,55.922605002
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5334,1263,402,31.828978622
+"UGA","Uganda","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",269,26,9,34.615384615
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",49312,11483,2381,20.734999565
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",725182,54473,6775,12.437354286
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1384,257,99,38.521400778
+"ZMB","Zambia","African Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",975,32,18,56.25
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5931,954,303,31.761006289
+"ARG","Argentina","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",40377,5444,2472,45.407788391
+"AUS","Australia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",127640,11742,752,6.404360416
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4214,1038,189,18.208092486
+"BGD","Bangladesh","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",342,43,22,51.162790698
+"BRA","Brazil","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3568,845,469,55.50295858
+"BFA","Burkina Faso","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2299,326,152,46.625766871
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",32976,1321,278,21.044663134
+"EGY","Egypt","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",494,61,28,45.901639344
+"ETH","Ethiopia","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1311,182,135,74.175824176
+"FIN","Finland","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",114665,12263,664,5.414661991
+"DEU","Germany","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",609086,88600,7957,8.980812641
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",96309,17447,10934,62.669799966
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7106,1886,1380,73.170731707
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6161,1380,955,69.202898551
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5960,551,214,38.838475499
+"JPN","Japan","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",535682,53787,3359,6.245003439
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",18196,1957,773,39.499233521
+"KEN","Kenya","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",279,21,12,57.142857143
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",10907,1836,717,39.052287582
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",443,54,17,31.481481481
+"LVA","Latvia","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1972,432,170,39.351851852
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",3672,234,81,34.615384615
+"MLI","Mali","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",487,72,32,44.444444444
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4930,1120,295,26.339285714
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",428,125,91,72.8
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12921,1248,502,40.224358974
+"NOR","Norway","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2030,722,66,9.141274238
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9426,1798,668,37.152391546
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",79700,12854,6089,47.370468337
+"PER","Peru","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8287,666,414,62.162162162
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8324,2429,1362,56.072457802
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9365,795,424,53.333333333
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",10028,1563,495,31.669865643
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6824,2001,850,42.47876062
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8978,971,310,31.92584964
+"LKA","Sri Lanka","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2927,400,230,57.5
+"SWE","Sweden","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",248868,24427,2333,9.550906783
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6488,1204,660,54.817275748
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5231,650,185,28.461538462
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",57098,12675,2697,21.278106509
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",945966,63766,8167,12.807765894
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2067,533,242,45.403377111
+"ZMB","Zambia","African Region",2022,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1508,99,55,55.555555556
+"ARG","Argentina","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",46185,6361,2982,46.879421475
+"AUS","Australia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",136303,14040,1057,7.528490028
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7827,1606,359,22.353673724
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",591,149,70,46.979865772
+"BRA","Brazil","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7866,1902,1109,58.307045216
+"BFA","Burkina Faso","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1827,263,114,43.346007605
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",38197,1487,326,21.923335575
+"EGY","Egypt","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1026,142,112,78.873239437
+"ETH","Ethiopia","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1402,282,213,75.531914894
+"FIN","Finland","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",96123,10307,563,5.46230717
+"DEU","Germany","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",690728,100884,9919,9.832084374
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",104947,19723,13095,66.394564721
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11518,2594,1801,69.429452583
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6797,1593,1081,67.859384809
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8451,955,505,52.879581152
+"JPN","Japan","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",591596,60669,3951,6.512386886
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",25767,2952,1173,39.735772358
+"KEN","Kenya","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1261,267,163,61.048689139
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",14019,2833,1224,43.205082951
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",562,89,27,30.337078652
+"LVA","Latvia","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2076,483,204,42.236024845
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",619,44,19,43.181818182
+"MWI","Malawi","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",485,69,38,55.072463768
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",26434,7420,2041,27.506738544
+"MLI","Mali","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",67,10,5,50
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5617,1281,406,31.693989071
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",723,161,121,75.155279503
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",17372,2043,1098,53.744493392
+"NOR","Norway","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2253,775,63,8.129032258
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11541,2412,904,37.479270315
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",78151,14195,6935,48.855230715
+"PER","Peru","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",20341,957,540,56.426332288
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",10948,3174,1671,52.646502836
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11744,1106,679,61.392405063
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2163,350,157,44.857142857
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12683,3529,1340,37.971096628
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9899,2600,988,38
+"LKA","Sri Lanka","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5435,595,340,57.142857143
+"SWE","Sweden","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",243714,25217,2749,10.901376056
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",196935,28984,2374,8.190725918
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",22725,4576,2851,62.303321678
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",8083,1566,480,30.651340996
+"UGA","Uganda","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",188,19,10,52.631578947
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",58693,12461,2991,24.002889014
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1011886,72626,10281,14.156087352
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2343,574,222,38.675958188
+"ZMB","Zambia","African Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1429,199,88,44.221105528
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6814,979,429,43.820224719
+"ARG","Argentina","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",46264,6561,3035,46.258192349
+"AUS","Australia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",151102,15773,1269,8.045394028
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",9056,2159,518,23.992589162
+"BRA","Brazil","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",15903,1874,967,51.600853789
+"BFA","Burkina Faso","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2540,389,154,39.588688946
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",41361,1448,341,23.549723757
+"EGY","Egypt","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2964,515,375,72.815533981
+"ETH","Ethiopia","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1733,303,224,73.927392739
+"FIN","Finland","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",110070,13357,743,5.562626338
+"DEU","Germany","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",849487,130023,12464,9.585996324
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",132858,27131,16734,61.678522723
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11977,2691,1824,67.781493868
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7506,1698,1233,72.614840989
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12004,1649,932,56.519102486
+"JPN","Japan","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",620240,64234,4610,7.176884516
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",30798,3570,1441,40.364145658
+"KEN","Kenya","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1851,413,263,63.680387409
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",16435,3139,1122,35.743867474
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",616,86,38,44.186046512
+"LVA","Latvia","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2122,523,244,46.653919694
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4699,494,183,37.044534413
+"MWI","Malawi","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",558,116,75,64.655172414
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",28704,8270,2248,27.182587666
+"MLI","Mali","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",279,49,30,61.224489796
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",5435,1254,439,35.007974482
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",944,194,170,87.628865979
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",19211,2640,1292,48.939393939
+"NOR","Norway","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2090,773,57,7.373868047
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12471,2938,1124,38.257317903
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",42272,4670,2241,47.987152034
+"PER","Peru","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",14261,1847,1107,59.935029778
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12875,3770,1956,51.883289125
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",12379,1112,631,56.744604317
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",58317,7196,3091,42.954419122
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",11958,3168,1084,34.217171717
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",10015,2704,1016,37.573964497
+"LKA","Sri Lanka","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",4127,794,414,52.141057935
+"SWE","Sweden","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",251756,27829,3045,10.941823278
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",162796,25404,1870,7.361045505
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",43948,8874,5095,57.414919991
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",7648,1597,544,34.063869756
+"UGA","Uganda","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",213,32,26,81.25
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",51578,11953,2686,22.471346106
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",1024360,82196,12311,14.977614482
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2375,510,280,54.901960784
+"ZMB","Zambia","African Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",2072,265,128,48.301886792
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ciprofloxacin",6746,1229,546,44.426362897

@@ -1,0 +1,142 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ceftazidime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Ceftazidime",0,0.980392157,2.631578947,3.571428571,11.267605634
+2019,"STOOL","Salmonella spp.","Ceftazidime",0,0.568605706,1.688888889,4.421487603,9.927360775
+2020,"STOOL","Salmonella spp.","Ceftazidime",0,0.52541785,1.176470588,3.364372021,8.974358974
+2021,"STOOL","Salmonella spp.","Ceftazidime",0,0,0.849073257,3.567773563,11.764705882
+2022,"STOOL","Salmonella spp.","Ceftazidime",0,0.534112412,1.07175102,4.017516967,20.833333333
+2023,"STOOL","Salmonella spp.","Ceftazidime",0,0.877192982,1.264755481,1.638225256,34.722222222
+2024,"STOOL","Salmonella spp.","Ceftazidime",0,0.543478261,1.363284875,3.022332037,39.130434783
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Salmonella spp.","Ceftazidime",3376,219,6,2.739726027
+"HRV","Croatia","European Region",2018,"STOOL","Salmonella spp.","Ceftazidime",212,212,1,0.471698113
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftazidime",317,161,4,2.48447205
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftazidime",115,68,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftazidime",1999,228,6,2.631578947
+"MLT","Malta","European Region",2018,"STOOL","Salmonella spp.","Ceftazidime",106,102,1,0.980392157
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Ceftazidime",539,115,1,0.869565217
+"KOR","Republic of Korea","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftazidime",165,163,14,8.588957055
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftazidime",166,151,6,3.973509934
+"ZAF","South Africa","African Region",2018,"STOOL","Salmonella spp.","Ceftazidime",1481,426,48,11.267605634
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Ceftazidime",592,208,4,1.923076923
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftazidime",49,28,1,3.571428571
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftazidime",818,445,15,3.370786517
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Salmonella spp.","Ceftazidime",2892,197,2,1.015228426
+"HRV","Croatia","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",475,455,1,0.21978022
+"DEU","Germany","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",1610,1125,19,1.688888889
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftazidime",306,215,2,0.930232558
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftazidime",72,56,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftazidime",2165,272,6,2.205882353
+"MLT","Malta","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",115,109,1,0.917431193
+"NOR","Norway","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",438,330,6,1.818181818
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",232,21,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftazidime",140,140,11,7.857142857
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftazidime",235,164,11,6.707317073
+"ZAF","South Africa","African Region",2019,"STOOL","Salmonella spp.","Ceftazidime",1225,413,41,9.927360775
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Ceftazidime",640,218,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftazidime",26,22,1,4.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftazidime",1005,605,26,4.297520661
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Salmonella spp.","Ceftazidime",2201,155,5,3.225806452
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftazidime",2818,2187,12,0.548696845
+"CYP","Cyprus","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",105,105,1,0.952380952
+"FRA","France","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",634,634,4,0.630914826
+"DEU","Germany","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",2065,1455,31,2.130584192
+"ITA","Italy","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",714,714,10,1.400560224
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftazidime",241,167,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftazidime",56,35,2,5.714285714
+"LUX","Luxembourg","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",86,86,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftazidime",2083,291,11,3.780068729
+"MLT","Malta","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",152,152,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",439,439,2,0.455580866
+"NOR","Norway","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",314,276,2,0.724637681
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",156,21,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftazidime",415,392,9,2.295918367
+"KOR","Republic of Korea","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftazidime",102,102,4,3.921568627
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftazidime",103,92,7,7.608695652
+"ZAF","South Africa","African Region",2020,"STOOL","Salmonella spp.","Ceftazidime",1138,468,42,8.974358974
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Ceftazidime",482,163,1,0.613496933
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftazidime",1068,688,16,2.325581395
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Salmonella spp.","Ceftazidime",2270,145,0,0
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftazidime",2711,2129,12,0.563644904
+"CYP","Cyprus","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",69,69,0,0
+"FRA","France","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",759,759,3,0.395256917
+"DEU","Germany","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",4257,3754,27,0.719232818
+"ITA","Italy","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",610,604,24,3.973509934
+"JPN","Japan","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftazidime",103,103,1,0.970873786
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftazidime",34,17,2,11.764705882
+"LUX","Luxembourg","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",113,113,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftazidime",1647,206,8,3.883495146
+"MLT","Malta","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",188,187,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",550,550,4,0.727272727
+"NOR","Norway","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",188,188,0,0
+"POL","Poland","European Region",2021,"STOOL","Salmonella spp.","Ceftazidime",260,96,2,2.083333333
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftazidime",322,293,4,1.365187713
+"KOR","Republic of Korea","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftazidime",157,157,6,3.821656051
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftazidime",97,86,2,2.325581395
+"ZAF","South Africa","African Region",2021,"STOOL","Salmonella spp.","Ceftazidime",995,429,23,5.361305361
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftazidime",14,14,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftazidime",1289,890,31,3.483146067
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Salmonella spp.","Ceftazidime",2265,190,3,1.578947368
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftazidime",2171,1808,9,0.497787611
+"HRV","Croatia","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",616,397,1,0.251889169
+"CYP","Cyprus","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",89,88,0,0
+"FRA","France","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",1114,1114,11,0.987432675
+"DEU","Germany","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",2713,2624,21,0.800304878
+"ITA","Italy","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",926,919,35,3.808487486
+"JPN","Japan","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftazidime",187,173,2,1.156069364
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftazidime",63,48,10,20.833333333
+"LUX","Luxembourg","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",120,120,0,0
+"MLT","Malta","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",174,152,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",625,625,6,0.96
+"NOR","Norway","European Region",2022,"STOOL","Salmonella spp.","Ceftazidime",383,311,2,0.643086817
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftazidime",446,367,15,4.08719346
+"KOR","Republic of Korea","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftazidime",171,170,17,10
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftazidime",92,88,11,12.5
+"ZAF","South Africa","African Region",2022,"STOOL","Salmonella spp.","Ceftazidime",1107,367,24,6.539509537
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftazidime",1509,948,25,2.637130802
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftazidime",2584,1954,19,0.972364381
+"HRV","Croatia","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1354,924,8,0.865800866
+"CYP","Cyprus","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",124,122,1,0.819672131
+"FRA","France","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1191,1191,16,1.3434089
+"DEU","Germany","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",2858,2647,27,1.020022667
+"ITA","Italy","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1478,1465,24,1.638225256
+"LUX","Luxembourg","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",189,149,2,1.342281879
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftazidime",2818,72,25,34.722222222
+"MLT","Malta","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",138,114,1,0.877192982
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1186,1186,15,1.264755481
+"NOR","Norway","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",455,341,0,0
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1052,761,5,0.657030223
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftazidime",594,527,8,1.518026565
+"KOR","Republic of Korea","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftazidime",194,194,21,10.824742268
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Ceftazidime",836,367,4,1.089918256
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftazidime",99,32,1,3.125
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftazidime",1777,327,12,3.669724771
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftazidime",2880,2243,12,0.534997771
+"HRV","Croatia","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",1366,305,4,1.31147541
+"CYP","Cyprus","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",152,146,0,0
+"FRA","France","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",1720,1243,10,0.804505229
+"DEU","Germany","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",2613,2308,33,1.429809359
+"ITA","Italy","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",1039,1035,12,1.15942029
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftazidime",41,17,2,11.764705882
+"LUX","Luxembourg","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",184,184,1,0.543478261
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftazidime",3390,23,9,39.130434783
+"MLT","Malta","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",226,69,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",939,939,7,0.745473908
+"NOR","Norway","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",518,424,6,1.41509434
+"POL","Poland","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",650,649,3,0.462249615
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftazidime",505,417,7,1.678657074
+"KOR","Republic of Korea","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftazidime",519,88,4,4.545454545
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftazidime",133,84,5,5.952380952
+"ZAF","South Africa","African Region",2024,"STOOL","Salmonella spp.","Ceftazidime",1408,337,10,2.96735905
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Ceftazidime",884,368,2,0.543478261
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftazidime",65,36,1,2.777777778
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftazidime",1517,502,16,3.187250996

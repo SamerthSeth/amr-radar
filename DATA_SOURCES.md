@@ -7,20 +7,21 @@
 - WHO Global AMR surveillance report 2025: <https://www.who.int/publications/i/item/9789240116337>
 - WHO data policy and terms: <https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions>
 
-The WHO GLASS dashboard was refreshed on **30 November 2026**. Its latest country-reported resistance observations currently available in the selected-year chart are for **2024**. The app does not invent 2025 or 2026 observation years, and it does not mix the dashboard's unadjusted observations with WHO's separately published modelled estimates.
+WHO says its GLASS-AMR dashboard presents unadjusted reports from **2016–2024**. The dashboard refresh date is **30 November 2026**; the latest country-reported resistance observations in that refresh are for **2024**. The comparable trend-chart exports included in this app cover **2018–2024**. They do not include the broader dashboard's 2016–2017 data, and no 2025 or 2026 AMR observation values are published in this refresh. The app does not invent missing years or mix crude reports with WHO's separately published modelled estimates. See [WHO's dashboard update](https://www.who.int/philippines/news/detail-global/30-11-2026-who-updates-the-global-dashboard-on-antimicrobial-resistance-and-use).
 
-The committed snapshot contains **4,637 country-level observation rows** from 10 chart exports, covering **115 countries and areas, 7 pathogen groups, 22 antibiotics, and 4 infection types**. The included pathogen/infection combinations are the combinations available through the selected-year dashboard filters when acquired. This is not every record held by GLASS, nor a multi-year time series.
+The app bundle contains **19,706 country-level observation rows** from **103 chart exports**: 93 country trend exports plus 10 latest-year exports. It covers **115 countries and areas, 7 pathogen groups, 23 antibiotics, and 4 infection types** across the seven years 2018–2024. Included pathogen/infection combinations are those available through these dashboard exports when acquired. This is not every record held by GLASS or the full 2016–2024 dashboard history.
 
-Each observation is from the chart's country-level `Data for boxplots` section. Counts and percentages are retained as reported; AMR Radar does not pool, model, interpolate, or recalculate them. `InterpretableAST` is the sample denominator and `Resistant` is the resistant count. Source rows are traceable to the unchanged CSV export and line number through `source_row_id`.
+Latest-year observations are from country-level `Data for boxplots` exports; historical observations are from WHO's country-level time-series exports. Counts and percentages are retained as reported; AMR Radar does not pool, model, interpolate, or recalculate them. `InterpretableAST` is the sample denominator and `Resistant` is the resistant count. Source rows are traceable to the unchanged CSV export and line number through `source_row_id`.
 
 ### Repository files
 
-- Original chart exports: `data/official/who_glass_2024/source_exports/`
-- Row-level app bundle: `frontend/public/glass_amr_2024.json`
+- Latest-year chart exports: `data/official/who_glass_2024/source_exports/`
+- Historical time-series exports: `data/official/who_glass_2024/time_series_exports/`
+- Row-level app bundle: `frontend/public/glass_amr_2018_2024.json`
 - Dataset counts, file hashes, and limits: `data/official/who_glass_2024/manifest.json`
 - Rebuild command: `python scripts/import_who_glass_exports.py`
 
-The parser verifies export headers and filter labels, checks count/percentage consistency, rejects duplicate country/pathogen/antibiotic records, and writes the app bundle. It never edits the original CSV exports.
+The parser verifies export headers and filter labels, checks count/percentage consistency, rejects duplicate country/pathogen/antibiotic/year records, and writes the app bundle. It never edits the original CSV exports.
 
 ### Attribution and reuse
 

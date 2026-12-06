@@ -2,7 +2,7 @@
 
 **Open-source global antimicrobial resistance surveillance intelligence.** AMR Radar is designed to help researchers and public-health analysts explore reported AMR observations, surveillance coverage, and data-quality limitations in one transparent workspace.
 
-> **WHO GLASS data included:** 4,637 country-level observations across 115 countries and areas, 7 pathogen groups, 22 antibiotics, and 4 infection types. The dashboard was refreshed on 30 November 2026; the latest observations in this release are from **2024**. No 2025 or 2026 resistance observations are presented as if they existed.
+> **WHO GLASS data included:** 19,706 country-level observations across 115 countries and areas, 7 pathogen groups, 23 antibiotics, and 4 infection types. This comparable trend bundle covers **2018–2024**; its latest observation year is 2024. WHO refreshed its dashboard on 30 November 2026, but that does not make 2025 or 2026 AMR observations available.
 
 ## Why this project
 
@@ -12,7 +12,7 @@ AMR Radar adds an explicit analytical layer to surveillance data. It distinguish
 
 ## MVP features
 
-- Overview cards computed from the active dataset and a map showing where the 2024 source reports data.
+- Overview cards computed from the active dataset and a map showing where WHO reports data.
 - Global explorer with country, pathogen, antibiotic, infection-type, year-range, and minimum-sample filters; trend summaries, country comparison, pathogen–antibiotic matrix, record table, and filtered CSV export.
 - Pathogen explorer, searchable country profiles, and up-to-five country coverage comparison.
 - Candidate signal monitor with eligibility, threshold, historical baseline, sample count, algorithm version, and suggested follow-up.
@@ -21,7 +21,7 @@ AMR Radar adds an explicit analytical layer to surveillance data. It distinguish
 - CSV/XLSX profiling, suggested schema mappings, validation reports, and CLI import/export tools.
 - FastAPI REST API, SQLAlchemy 2 models, Alembic migration, SQLite local default, PostgreSQL Compose setup, and frontend/backend CI workflows.
 
-The UI starts from the bundled WHO GLASS 2024 observations if the API is unavailable. When connected, it reads the active dataset and import metadata from the FastAPI API. The fictional synthetic fixture remains in the repository for tests and development only; it is not mixed with WHO observations. If signal retrieval fails, the frontend calculates fallback signals from the currently loaded dataset.
+The UI starts from the bundled WHO GLASS 2018–2024 observations if the API is unavailable. When connected, it reads the active dataset and import metadata from the FastAPI API. The fictional synthetic fixture remains in the repository for tests and development only; it is not mixed with WHO observations. If signal retrieval fails, the frontend calculates fallback signals from the currently loaded dataset.
 
 ## Screenshots
 
@@ -32,7 +32,7 @@ The frontend has been smoke-tested in a browser against the bundled fixture, inc
 ```mermaid
 flowchart LR
   Browser[React + TypeScript + Vite] -->|REST / JSON| API[FastAPI]
-  Browser -->|API unavailable| Bundle[Bundled WHO GLASS 2024 observations]
+  Browser -->|API unavailable| Bundle[Bundled WHO GLASS 2018–2024 observations]
   API --> ORM[SQLAlchemy 2]
   ORM --> DB[(SQLite local / PostgreSQL Compose)]
   WHO[Manual WHO GLASS export] --> Inspect[CSV/XLSX inspection + mapping]
@@ -87,7 +87,7 @@ By default, a local API run creates its SQLite tables and seeds the fictional fi
 
 ```powershell
 $env:SEED_DATA_KIND = "official"
-$env:SEED_DATA_PATH = "frontend/public/glass_amr_2024.json"
+$env:SEED_DATA_PATH = "frontend/public/glass_amr_2018_2024.json"
 $env:SEED_DATA_RETRIEVED_AT = "2026-12-06"
 cd backend
 uvicorn app.main:app --reload
@@ -103,7 +103,7 @@ Requires Docker Desktop / Docker Engine and Compose.
 docker compose up --build
 ```
 
-Open `http://localhost:8080`; the API is exposed at `http://localhost:8000`. The backend seeds the WHO GLASS snapshot on first startup and updates a database previously seeded with the synthetic fixture. For any shared deployment, set a unique `POSTGRES_PASSWORD` and review CORS, secrets, backups, and TLS configuration first.
+Open `http://localhost:8080`; the API is exposed at `http://localhost:8000`. The backend seeds the WHO GLASS snapshot on first startup and refreshes databases using the previous bundled release or the synthetic starter data. Manually imported datasets are preserved. For any shared deployment, set a unique `POSTGRES_PASSWORD` and review CORS, secrets, backups, and TLS configuration first.
 
 ## Environment
 
@@ -111,13 +111,13 @@ Copy `.env.example` to `.env` for local configuration. `DATABASE_URL` defaults t
 
 ## Data import workflow
 
-AMR Radar does not assume an undocumented WHO API and does not scrape private dashboard endpoints. The repository contains ten original WHO GLASS chart exports for the latest reported year and the parser that makes the app bundle:
+AMR Radar does not assume an undocumented WHO API and does not scrape private dashboard endpoints. The repository contains WHO GLASS latest-year chart exports plus 93 country trend-chart exports used to build the multi-year bundle. The parser is:
 
 ```powershell
 python scripts/import_who_glass_exports.py
 ```
 
-This extracts country-level rows from the official `Data for boxplots` section, checks that the source counts and percentages agree, and writes the app bundle and a source manifest. The downloaded exports remain unchanged under `data/official/who_glass_2024/source_exports/`. For a new WHO release, download its official chart exports and update the parser's release metadata only after checking the new observation year and terms.
+This preserves the latest-year country rows and adds eligible historical country trend rows from the WHO chart exports, checks that source counts and percentages agree, and writes the app bundle and source manifest. The downloaded exports remain unchanged under `data/official/who_glass_2024/`. The comparable trend bundle starts in 2018; although WHO's broader dashboard covers 2016–2024, 2016–2017 are not in these exports. For a new WHO release, download its official chart exports and update the parser's release metadata only after checking the new observation year and terms.
 
 For other files, AMR Radar does not assume an undocumented WHO API. Download a file using the official dashboard's available export function, review the applicable reuse terms, then inspect it:
 
@@ -147,7 +147,7 @@ The local CLI import workflow is used instead of a public unauthenticated upload
 
 ## Data and methods
 
-The bundled WHO GLASS dashboard export was refreshed 30 November 2026 and contains unadjusted country-reported observations for 2024. That refresh date is not an observation year. WHO modelled estimates are a separate evidence product and are not combined with the reported rows.
+The bundled WHO GLASS dashboard export was refreshed 30 November 2026 and contains unadjusted country-reported observations for 2018–2024. The latest observation year is 2024; a dashboard refresh date is not an observation year. This snapshot does not include 2025 or 2026 AMR results. WHO modelled estimates are a separate evidence product and are not combined with the reported rows.
 
 Trend lines are arithmetic means of available reported percentages, not pooled estimates. Missing data are not zero-filled or interpolated. The default candidate signal requires four valid years and a latest sample count of at least 30, then checks a 15 percentage-point final step and a two-MAD-scaled deviation. These are AMR Radar defaults, not WHO methodology. See [METHODOLOGY.md](METHODOLOGY.md), [MODEL_CARD.md](MODEL_CARD.md), and [DATA_DICTIONARY.md](DATA_DICTIONARY.md).
 
@@ -165,7 +165,7 @@ The backend tests include analytics and CSV/XLSX mapping/validation cases. The f
 
 ## Limitations and ethics
 
-- The committed WHO snapshot covers one observation year (2024), so it cannot establish multi-year trends or generate historical candidate signals by itself.
+- The comparable trend export bundle covers 2018–2024. It does not include the 2016–2017 values available elsewhere in WHO's broader dashboard, or unpublished 2025–2026 AMR observations.
 - Only combinations offered by the dashboard's selected-year filters are included; this is not every observation held by GLASS.
 - Country comparisons depend on reporting coverage, definitions, and sample sizes.
 - No WHO logo or endorsement is implied.

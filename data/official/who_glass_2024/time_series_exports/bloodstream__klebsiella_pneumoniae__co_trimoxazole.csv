@@ -1,0 +1,263 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Co-trimoxazole
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",15.267947422,43.563755289,55.919284373,70.359032689,100
+2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12.424503883,33.125,52.685154212,69.269911504,94.805194805
+2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",8.333333333,36.893203883,55.729166667,69.370629371,100
+2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12.540453074,34.867025483,62.266690596,72.001488095,100
+2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12.676056338,34.354967949,55.643147021,72.323630612,91.176470588
+2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12.648716343,28.571428571,53.223228556,70.292887029,100
+2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",14.087301587,32.047379872,52.569345661,69.492882562,86.440677966
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",7385,1472,766,52.038043478
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",633,119,54,45.378151261
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",520,83,46,55.421686747
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11313,1285,297,23.112840467
+"ETH","Ethiopia","African Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",122,72,59,81.944444444
+"IND","India","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",14459,341,200,58.651026393
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1381,174,105,60.344827586
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1826,368,228,61.956521739
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",43,13,12,92.307692308
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",345,17,11,64.705882353
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",275,36,10,27.777777778
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",330,31,17,54.838709677
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",26268,5135,1711,33.320350536
+"MLI","Mali","African Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",422,31,27,87.096774194
+"MLT","Malta","European Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1116,142,76,53.521126761
+"MOZ","Mozambique","African Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",51,19,19,100
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1202,73,50,68.493150685
+"MKD","North Macedonia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",176,19,18,94.736842105
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",631,131,67,51.145038168
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",7410,94,72,76.595744681
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5595,1161,655,56.416881998
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3519,701,165,23.537803138
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2420,705,462,65.531914894
+"ZAF","South Africa","African Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",20691,5540,4208,75.9566787
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",19539,989,151,15.267947422
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2629,209,54,25.837320574
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1660,342,164,47.953216374
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2452,564,215,38.120567376
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5783,1147,603,52.571926765
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9533,1140,190,16.666666667
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",780,207,104,50.241545894
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",606,71,41,57.746478873
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",677,111,17,15.315315315
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11456,1346,329,24.442793462
+"ETH","Ethiopia","African Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",139,77,73,94.805194805
+"IND","India","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",24223,1613,1043,64.662120273
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2314,497,303,60.965794769
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2277,409,229,55.990220049
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",627,51,35,68.62745098
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",314,40,13,32.5
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",218,42,22,52.380952381
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",25194,4785,1538,32.142110763
+"MLI","Mali","African Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",387,18,16,88.888888889
+"MLT","Malta","European Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",624,137,57,41.605839416
+"MOZ","Mozambique","African Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",103,18,13,72.222222222
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2380,113,78,69.026548673
+"MKD","North Macedonia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",276,20,14,70
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1007,341,166,48.680351906
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",8980,351,259,73.789173789
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",6468,1483,783,52.798381659
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3646,716,168,23.463687151
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2528,792,521,65.782828283
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1057,250,67,26.8
+"ZAF","South Africa","African Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",20489,5761,4209,73.060232599
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10424,1159,144,12.424503883
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5463,750,250,33.333333333
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",932,189,92,48.677248677
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2464,511,176,34.442270059
+"ZMB","Zambia","African Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1377,14,12,85.714285714
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1247,61,44,72.131147541
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",7376,1744,1003,57.51146789
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9316,1139,175,15.364354697
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",568,168,93,55.357142857
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",584,84,46,54.761904762
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",909,168,14,8.333333333
+"BFA","Burkina Faso","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",117,37,34,91.891891892
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1191,139,96,69.064748201
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10894,1311,279,21.281464531
+"ETH","Ethiopia","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",431,105,94,89.523809524
+"IND","India","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12371,760,466,61.315789474
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1676,337,185,54.896142433
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1854,331,206,62.235649547
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",497,44,29,65.909090909
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",446,48,23,47.916666667
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",422,81,19,23.456790123
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",565,43,23,53.488372093
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",20249,4007,1273,31.769403544
+"MLI","Mali","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",297,26,18,69.230769231
+"MUS","Mauritius","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1353,364,224,61.538461538
+"MOZ","Mozambique","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",72,15,11,73.333333333
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1515,106,68,64.150943396
+"MKD","North Macedonia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",293,19,9,47.368421053
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",876,216,119,55.092592593
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5623,241,171,70.954356846
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4276,1108,563,50.812274368
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1116,276,85,30.797101449
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4095,870,189,21.724137931
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2458,715,496,69.370629371
+"ZAF","South Africa","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",23840,7290,5295,72.633744856
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10256,1209,130,10.752688172
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",6159,1138,377,33.128295255
+"TLS","Timor-Leste","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",54,12,10,83.333333333
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",917,192,107,55.729166667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2925,618,228,36.893203883
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",378,20,20,100
+"ZMB","Zambia","African Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",132,18,16,88.888888889
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1313,95,73,76.842105263
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9243,2328,1264,54.295532646
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9783,1236,155,12.540453074
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",677,217,142,65.437788018
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",953,197,69,35.025380711
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",729,109,19,17.431192661
+"BFA","Burkina Faso","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",135,43,37,86.046511628
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11056,1312,265,20.198170732
+"ETH","Ethiopia","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",786,110,98,89.090909091
+"IND","India","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",34056,3028,1937,63.969616909
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3070,616,373,60.551948052
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2037,267,171,64.04494382
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1242,68,45,66.176470588
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1611,28,17,60.714285714
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",340,77,20,25.974025974
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",315,74,41,55.405405405
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",24658,4975,1711,34.391959799
+"MLI","Mali","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",280,28,22,78.571428571
+"MUS","Mauritius","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1400,380,249,65.526315789
+"MOZ","Mozambique","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",78,30,24,80
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1301,128,92,71.875
+"MKD","North Macedonia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",284,24,19,79.166666667
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1621,398,254,63.819095477
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10931,1457,1037,71.173644475
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4850,1303,688,52.801227936
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",742,181,52,28.729281768
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4488,957,226,23.615464995
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1126,357,265,74.229691877
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2011,269,79,29.36802974
+"ZAF","South Africa","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",23334,6720,4607,68.556547619
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",6559,1042,348,33.39731286
+"TLS","Timor-Leste","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",86,25,13,52
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",854,232,110,47.413793103
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3989,1121,470,41.926851026
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1410,135,121,89.62962963
+"ZMB","Zambia","African Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",377,104,104,100
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1236,105,76,72.380952381
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",8366,1807,993,54.952960708
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10715,1392,180,12.931034483
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",582,152,79,51.973684211
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",776,163,108,66.257668712
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",466,71,9,12.676056338
+"BFA","Burkina Faso","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",148,23,19,82.608695652
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1086,139,56,40.287769784
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10173,1252,277,22.124600639
+"ETH","Ethiopia","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1371,381,282,74.015748031
+"IND","India","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",43929,5122,3241,63.276064037
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5596,284,163,57.394366197
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2263,514,363,70.622568093
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1525,120,92,76.666666667
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2027,300,169,56.333333333
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",461,63,17,26.984126984
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1084,46,22,47.826086957
+"MLI","Mali","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",286,30,24,80
+"MLT","Malta","European Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",706,145,32,22.068965517
+"MUS","Mauritius","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1305,301,194,64.451827243
+"MOZ","Mozambique","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",80,25,20,80
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2829,327,178,54.434250765
+"MKD","North Macedonia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",279,19,14,73.684210526
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2075,501,241,48.103792415
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",16099,2154,1605,74.512534819
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5937,1486,714,48.048452221
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1010,244,61,25
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4484,1003,221,22.033898305
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1962,496,283,57.056451613
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2732,252,66,26.19047619
+"ZAF","South Africa","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",24658,7021,5046,71.870103974
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9544,1248,419,33.573717949
+"TLS","Timor-Leste","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",163,21,13,61.904761905
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",858,168,74,44.047619048
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4194,1040,360,34.615384615
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2072,514,449,87.354085603
+"ZMB","Zambia","African Region",2022,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",244,34,31,91.176470588
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9290,1877,999,53.223228556
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11075,1350,172,12.740740741
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",964,108,47,43.518518519
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3041,357,231,64.705882353
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",703,204,27,13.235294118
+"BFA","Burkina Faso","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",273,24,23,95.833333333
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1186,12,2,16.666666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",10749,1275,298,23.37254902
+"ETH","Ethiopia","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1761,484,405,83.67768595
+"IND","India","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",41375,5586,3501,62.674543502
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9180,1648,844,51.213592233
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2925,478,336,70.292887029
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2164,305,226,74.098360656
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3297,328,153,46.646341463
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",605,92,25,27.173913043
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",54,23,9,39.130434783
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",27407,6319,2163,34.230099699
+"MLI","Mali","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",275,27,20,74.074074074
+"MLT","Malta","European Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",859,168,43,25.595238095
+"MUS","Mauritius","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1551,298,197,66.10738255
+"MOZ","Mozambique","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",51,14,11,78.571428571
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2740,335,230,68.656716418
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2586,594,288,48.484848485
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",13338,1680,1268,75.476190476
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",7705,1871,1005,53.714591128
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1274,273,78,28.571428571
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",5416,1244,320,25.723472669
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2967,751,177,23.568575233
+"ZAF","South Africa","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",26026,6967,4857,69.714367734
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",12511,1597,202,12.648716343
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",14722,2130,893,41.924882629
+"TLS","Timor-Leste","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",187,62,42,67.741935484
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1332,271,145,53.505535055
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3959,955,327,34.240837696
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1810,450,327,72.666666667
+"ZMB","Zambia","African Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",510,57,57,100
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1066,103,75,72.815533981
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",8586,1626,891,54.79704797
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11676,1430,239,16.713286713
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1008,134,64,47.76119403
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",6911,465,300,64.516129032
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1206,259,39,15.057915058
+"BFA","Burkina Faso","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",622,59,51,86.440677966
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2184,346,203,58.670520231
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11345,1512,395,26.124338624
+"ETH","Ethiopia","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1794,612,485,79.248366013
+"IND","India","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",44440,7425,4410,59.393939394
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",9692,2116,1036,48.960302457
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2845,550,406,73.818181818
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2841,524,439,83.778625954
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",3023,349,151,43.266475645
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",657,106,30,28.301886792
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",303,85,36,42.352941176
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",27538,6172,1976,32.015554115
+"MLI","Mali","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",135,12,4,33.333333333
+"MLT","Malta","European Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",978,196,63,32.142857143
+"MUS","Mauritius","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1383,281,191,67.971530249
+"MOZ","Mozambique","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",28,10,7,70
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2866,354,236,66.666666667
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2452,559,279,49.910554562
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",8461,1145,862,75.283842795
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",7930,2109,1075,50.972024656
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1283,331,77,23.262839879
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11870,2493,547,21.941436021
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2185,576,312,54.166666667
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",2797,788,204,25.888324873
+"ZAF","South Africa","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",26226,5408,3883,71.801035503
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",11759,1512,213,14.087301587
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",29787,4079,1371,33.611179211
+"TLS","Timor-Leste","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",351,83,59,71.084337349
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1421,358,201,56.145251397
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",4539,1035,272,26.280193237
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1805,291,212,72.852233677
+"ZMB","Zambia","African Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",595,57,49,85.964912281
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Co-trimoxazole",1326,182,112,61.538461538

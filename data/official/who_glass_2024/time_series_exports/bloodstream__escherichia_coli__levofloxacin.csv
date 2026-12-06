@@ -1,0 +1,262 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Levofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Levofloxacin",14.012738854,27.165082836,37.534435262,50,83.333333333
+2019,"BLOOD","Escherichia coli","Levofloxacin",9.693621296,18.571428571,35.294117647,49.512195122,92.105263158
+2020,"BLOOD","Escherichia coli","Levofloxacin",10.283073368,19.88372093,34.87654321,48.891730605,76.923076923
+2021,"BLOOD","Escherichia coli","Levofloxacin",9.014869888,18.568765103,33.278465688,50.099469496,90
+2022,"BLOOD","Escherichia coli","Levofloxacin",8.371385084,25.249288478,37.008695215,52.767020336,100
+2023,"BLOOD","Escherichia coli","Levofloxacin",7.142857143,29.132062831,41.287971833,54.67032967,92.775665399
+2024,"BLOOD","Escherichia coli","Levofloxacin",7.876106195,26.848105534,41.414141414,53.605442177,97.368421053
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Levofloxacin",841,234,52,22.222222222
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Levofloxacin",11313,6715,2087,31.079672375
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",967,49,33,67.346938776
+"GEO","Georgia","European Region",2018,"BLOOD","Escherichia coli","Levofloxacin",216,46,23,50
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Levofloxacin",1381,137,20,14.598540146
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Levofloxacin",126859,71346,20448,28.660331343
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",345,86,49,56.976744186
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Levofloxacin",164,12,6,50
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",330,66,25,37.878787879
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Escherichia coli","Levofloxacin",1202,35,18,51.428571429
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Levofloxacin",176,12,10,83.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",7410,157,22,14.012738854
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Levofloxacin",5595,484,180,37.190082645
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",2420,401,180,44.887780549
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Levofloxacin",19539,4857,846,17.418159358
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Levofloxacin",2629,286,99,34.615384615
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",1660,60,16,26.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Levofloxacin",2452,41,20,48.780487805
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",10215,2257,383,16.969428445
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",1020,261,73,27.969348659
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Escherichia coli","Levofloxacin",606,10,7,70
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Escherichia coli","Levofloxacin",677,169,32,18.934911243
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Levofloxacin",11456,6798,2259,33.230361871
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",1114,62,34,54.838709677
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",9354,1991,193,9.693621296
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",24352,5455,689,12.630614115
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",433,18,8,44.444444444
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",41630,17829,3080,17.275225756
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Levofloxacin",2314,151,98,64.900662252
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",5053,400,72,18
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",37247,3400,1403,41.264705882
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Levofloxacin",136246,77358,23168,29.94906797
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",627,151,96,63.57615894
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",151,17,6,35.294117647
+"LVA","Latvia","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",1712,162,25,15.432098765
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",218,18,12,66.666666667
+"MMR","Myanmar","South-East Asia Region",2019,"BLOOD","Escherichia coli","Levofloxacin",1201,290,201,69.310344828
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Escherichia coli","Levofloxacin",2380,140,26,18.571428571
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",12741,1119,204,18.230563003
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",276,25,12,48
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",8980,38,35,92.105263158
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Levofloxacin",6468,556,221,39.748201439
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",6404,560,172,30.714285714
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",91,14,6,42.857142857
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",1173,47,24,51.063829787
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",2528,410,203,49.512195122
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",10424,2232,351,15.725806452
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Levofloxacin",5463,762,294,38.582677165
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",932,34,9,26.470588235
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Levofloxacin",2464,42,20,47.619047619
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Levofloxacin",39230,2672,503,18.824850299
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",8660,1913,341,17.825405123
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",568,32,15,46.875
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",7424,1943,346,17.807514153
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",954,172,34,19.76744186
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Escherichia coli","Levofloxacin",584,11,8,72.727272727
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Escherichia coli","Levofloxacin",909,193,54,27.979274611
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Levofloxacin",10894,6538,2164,33.098806975
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",739,62,38,61.290322581
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",901,45,21,46.666666667
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",8809,1731,178,10.283073368
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",33629,5646,710,12.575274531
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",741,38,17,44.736842105
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",48396,21373,3524,16.488092453
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",2415,411,138,33.576642336
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Levofloxacin",1676,103,68,66.019417476
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",497,33,20,60.606060606
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",3278,118,19,16.101694915
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",41249,3564,1243,34.87654321
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Levofloxacin",142185,84435,24808,29.38118079
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",446,34,16,47.058823529
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",161,10,2,20
+"LVA","Latvia","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",980,150,41,27.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",565,69,35,50.724637681
+"MMR","Myanmar","South-East Asia Region",2020,"BLOOD","Escherichia coli","Levofloxacin",845,231,144,62.337662338
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Escherichia coli","Levofloxacin",1515,114,31,27.192982456
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",12566,1105,185,16.742081448
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",293,13,10,76.923076923
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",5623,190,119,62.631578947
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Levofloxacin",4276,271,114,42.066420664
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",4975,504,151,29.96031746
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",1116,228,164,71.929824561
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",1305,56,37,66.071428571
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",2458,421,198,47.03087886
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",10256,2489,380,15.267175573
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Levofloxacin",6159,1029,448,43.537414966
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",917,18,6,33.333333333
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",292,22,9,40.909090909
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Levofloxacin",2925,125,52,41.6
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Levofloxacin",40326,2386,429,17.979882649
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",8978,1474,226,15.332428765
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",677,30,11,36.666666667
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",8120,1874,338,18.036286019
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1457,197,66,33.502538071
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Escherichia coli","Levofloxacin",953,11,6,54.545454545
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Escherichia coli","Levofloxacin",729,158,33,20.886075949
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Levofloxacin",11056,6397,2101,32.8435204
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",742,78,44,56.41025641
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",9416,2152,194,9.014869888
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",34356,5836,675,11.566141193
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",666,40,8,20
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",52195,18611,2689,14.448444468
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",3973,478,158,33.054393305
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Levofloxacin",3070,214,148,69.158878505
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1242,95,41,43.157894737
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",4465,346,44,12.716763006
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",42929,4397,1291,29.360927905
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Levofloxacin",148205,87557,25260,28.849777859
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1611,39,20,51.282051282
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",213,10,4,40
+"LVA","Latvia","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1786,183,32,17.486338798
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",315,55,31,56.363636364
+"MMR","Myanmar","South-East Asia Region",2021,"BLOOD","Escherichia coli","Levofloxacin",24,10,9,90
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1301,46,20,43.47826087
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",11306,1056,164,15.53030303
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",10931,636,487,76.572327044
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Levofloxacin",4850,279,125,44.802867384
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",6358,605,188,31.074380165
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",742,324,119,36.728395062
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",200,12,7,58.333333333
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",2762,176,105,59.659090909
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",1126,174,81,46.551724138
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",10322,2264,331,14.620141343
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Levofloxacin",6559,958,399,41.649269311
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",854,22,4,18.181818182
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",662,58,19,32.75862069
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Levofloxacin",3989,305,157,51.475409836
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Levofloxacin",55018,4364,861,19.729605866
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",9738,1743,246,14.113597246
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",582,12,12,100
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",8179,1359,228,16.777041943
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1207,251,81,32.270916335
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Escherichia coli","Levofloxacin",466,58,14,24.137931034
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Levofloxacin",10173,5580,1869,33.494623656
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",837,111,54,48.648648649
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",383,34,26,76.470588235
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",8202,1971,165,8.371385084
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",32868,6428,714,11.107654014
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1007,35,14,40
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",58337,16059,2523,15.710816365
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",5450,899,310,34.482758621
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Levofloxacin",5596,511,312,61.056751468
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1525,174,91,52.298850575
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",4957,277,41,14.801444043
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",52853,6753,2080,30.801125426
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Levofloxacin",158356,90990,26008,28.583360809
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",2027,96,48,50
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",189,13,4,30.769230769
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1084,829,320,38.600723764
+"MMR","Myanmar","South-East Asia Region",2022,"BLOOD","Escherichia coli","Levofloxacin",60,16,13,81.25
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Escherichia coli","Levofloxacin",2829,150,80,53.333333333
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",12954,1050,132,12.571428571
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",279,16,8,50
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",16099,1338,953,71.225710015
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Levofloxacin",5937,239,97,40.585774059
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",6631,652,200,30.674846626
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1010,196,161,82.142857143
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",191,29,17,58.620689655
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",4369,61,40,65.573770492
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1962,315,160,50.793650794
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",11308,2324,315,13.554216867
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Levofloxacin",9544,1372,572,41.690962099
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",858,20,7,35
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",1208,96,34,35.416666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Levofloxacin",4194,325,172,52.923076923
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Levofloxacin",57886,4358,908,20.835245525
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",9268,1639,254,15.497254423
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",964,131,65,49.618320611
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",8519,769,153,19.895968791
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1233,328,114,34.756097561
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Escherichia coli","Levofloxacin",3041,21,7,33.333333333
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Escherichia coli","Levofloxacin",703,99,35,35.353535354
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Levofloxacin",10749,6305,2017,31.990483743
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",939,138,56,40.579710145
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",919,150,106,70.666666667
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",5584,863,91,10.544611819
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",912,175,63,36
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",68742,14218,2303,16.197777465
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",6577,1508,533,35.344827586
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Levofloxacin",9180,949,623,65.64805058
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",2164,268,175,65.298507463
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",4975,28,2,7.142857143
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",60627,8348,2675,32.043603258
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Escherichia coli","Levofloxacin",169604,95439,26894,28.17925586
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",3297,91,50,54.945054945
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",146,22,10,45.454545455
+"LVA","Latvia","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1252,45,20,44.444444444
+"MMR","Myanmar","South-East Asia Region",2023,"BLOOD","Escherichia coli","Levofloxacin",130,20,13,65
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Escherichia coli","Levofloxacin",2740,207,111,53.623188406
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",13712,1099,135,12.283894449
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",267,13,7,53.846153846
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",13338,1647,1209,73.406193078
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Levofloxacin",7705,531,223,41.996233522
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",7385,686,188,27.405247813
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1274,263,244,92.775665399
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",380,60,34,56.666666667
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",9671,128,90,70.3125
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1927,277,143,51.624548736
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",12511,2498,384,15.372297838
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Levofloxacin",14722,2111,942,44.623401232
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1332,117,40,34.188034188
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",1636,119,64,53.781512605
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Levofloxacin",3959,210,127,60.476190476
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Levofloxacin",63207,4682,1016,21.70012815
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",10288,1668,248,14.868105516
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1008,147,76,51.700680272
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",9838,2210,468,21.176470588
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1312,367,122,33.242506812
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Escherichia coli","Levofloxacin",6911,170,85,50
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1206,48,12,25
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Levofloxacin",11345,6499,2098,32.281889521
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1095,134,60,44.776119403
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2815,189,128,67.724867725
+"FIN","Finland","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",8463,1130,89,7.876106195
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",38112,13179,1418,10.759541695
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",842,191,68,35.602094241
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",97443,19884,3198,16.083283042
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",5168,1332,468,35.135135135
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Levofloxacin",9692,1182,708,59.898477157
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2841,259,157,60.617760618
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",66863,16670,5446,32.669466107
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Escherichia coli","Levofloxacin",171754,94908,27235,28.696211068
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",3023,173,101,58.38150289
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",137,25,12,48
+"LVA","Latvia","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1581,351,107,30.484330484
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",303,74,32,43.243243243
+"MMR","Myanmar","South-East Asia Region",2024,"BLOOD","Escherichia coli","Levofloxacin",294,30,21,70
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2866,245,136,55.510204082
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",16067,1138,162,14.235500879
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",250,39,26,66.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",8461,1361,1019,74.871418075
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Levofloxacin",7930,891,369,41.414141414
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",8713,1039,240,23.099133782
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1283,228,222,97.368421053
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",362,92,60,65.217391304
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2175,138,64,46.376811594
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2185,271,140,51.660516605
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",11759,1900,254,13.368421053
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Levofloxacin",29787,4946,2111,42.680954307
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",1421,148,44,29.72972973
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",2769,233,94,40.343347639
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Levofloxacin",4539,335,148,44.179104478
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Levofloxacin",66079,4949,1112,22.469185694

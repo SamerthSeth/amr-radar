@@ -1,0 +1,77 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Imipenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Imipenem",0,0,0,0,0.775193798
+2019,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.162337662,0.613496933
+2020,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.425838926,1.098901099
+2021,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.210674157,8.695652174
+2022,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.26795284,0.535905681
+2023,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.269106566,1.538461538
+2024,"STOOL","Salmonella spp.","Imipenem",0,0,0,0.8,2.247191011
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Salmonella spp.","Imipenem",317,161,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Imipenem",115,85,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Imipenem",1999,139,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Imipenem",120,22,0,0
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Imipenem",539,97,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"STOOL","Salmonella spp.","Imipenem",165,163,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Imipenem",166,129,1,0.775193798
+"ZAF","South Africa","African Region",2018,"STOOL","Salmonella spp.","Imipenem",1481,483,1,0.207039337
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Imipenem",49,32,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Imipenem",818,443,0,0
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Salmonella spp.","Imipenem",306,215,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Imipenem",72,69,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Imipenem",2165,208,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Imipenem",209,11,0,0
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Imipenem",232,36,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"STOOL","Salmonella spp.","Imipenem",140,140,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Imipenem",235,163,1,0.613496933
+"ZAF","South Africa","African Region",2019,"STOOL","Salmonella spp.","Imipenem",1225,462,1,0.216450216
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Imipenem",26,20,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Imipenem",1005,599,3,0.500834725
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Salmonella spp.","Imipenem",241,167,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Imipenem",56,25,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Imipenem",2083,120,0,0
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Imipenem",156,46,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"STOOL","Salmonella spp.","Imipenem",102,102,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Imipenem",103,91,1,1.098901099
+"ZAF","South Africa","African Region",2020,"STOOL","Salmonella spp.","Imipenem",1138,500,2,0.4
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Imipenem",1068,596,3,0.503355705
+"JPN","Japan","Western Pacific Region",2021,"STOOL","Salmonella spp.","Imipenem",103,103,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Imipenem",34,23,2,8.695652174
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Imipenem",1647,44,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Imipenem",108,22,0,0
+"POL","Poland","European Region",2021,"STOOL","Salmonella spp.","Imipenem",260,16,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"STOOL","Salmonella spp.","Imipenem",157,157,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Imipenem",97,92,0,0
+"ZAF","South Africa","African Region",2021,"STOOL","Salmonella spp.","Imipenem",995,469,4,0.852878465
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Imipenem",14,14,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Imipenem",1289,712,2,0.280898876
+"POL","Poland","European Region",2022,"STOOL","Salmonella spp.","Imipenem",293,17,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"STOOL","Salmonella spp.","Imipenem",171,170,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Imipenem",1509,933,5,0.535905681
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Salmonella spp.","Imipenem",181,149,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Imipenem",18,15,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Imipenem",2818,65,1,1.538461538
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Imipenem",162,22,0,0
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Imipenem",1052,37,0,0
+"KOR","Republic of Korea","Western Pacific Region",2023,"STOOL","Salmonella spp.","Imipenem",194,194,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Imipenem",99,27,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Imipenem",1777,929,10,1.076426265
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Salmonella spp.","Imipenem",151,102,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Imipenem",41,27,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Imipenem",3390,112,1,0.892857143
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Imipenem",183,14,0,0
+"KOR","Republic of Korea","Western Pacific Region",2024,"STOOL","Salmonella spp.","Imipenem",519,88,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Imipenem",133,89,2,2.247191011
+"ZAF","South Africa","African Region",2024,"STOOL","Salmonella spp.","Imipenem",1408,500,4,0.8
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Imipenem",65,34,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Imipenem",1517,752,3,0.39893617

@@ -1,0 +1,28 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Doripenem",1381,18,9,50
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Doripenem",5595,12,1,8.333333333
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Doripenem",2629,88,0,0
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Doripenem",2314,13,2,15.384615385
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Doripenem",6468,55,8,14.545454545
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Doripenem",5463,455,8,1.758241758
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Doripenem",1676,13,1,7.692307692
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Doripenem",4276,89,8,8.988764045
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Doripenem",6159,695,9,1.294964029
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Doripenem",4850,79,12,15.189873418
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Doripenem",6559,541,5,0.924214418
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Doripenem",5596,147,10,6.802721088
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Doripenem",5937,13,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Doripenem",9544,941,16,1.70031881
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Doripenem",9180,252,17,6.746031746
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Doripenem",14722,1877,40,2.131060202
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Doripenem",29787,3501,76,2.17080834

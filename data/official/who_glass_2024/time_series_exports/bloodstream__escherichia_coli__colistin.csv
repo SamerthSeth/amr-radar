@@ -1,0 +1,183 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Colistin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Colistin",0,0,0,0.544487464,5.5
+2019,"BLOOD","Escherichia coli","Colistin",0,0,0.474310546,1.206709957,7.692307692
+2020,"BLOOD","Escherichia coli","Colistin",0,0,0.376744252,1.509501377,21.052631579
+2021,"BLOOD","Escherichia coli","Colistin",0,0,0.481380446,0.998110087,66.666666667
+2022,"BLOOD","Escherichia coli","Colistin",0,0,0.571596551,1.324229091,25.552050473
+2023,"BLOOD","Escherichia coli","Colistin",0,0.446051378,0.989121377,1.866450872,25
+2024,"BLOOD","Escherichia coli","Colistin",0,0.399968934,1.286826837,3.257575758,9.090909091
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Escherichia coli","Colistin",7385,1968,19,0.965447154
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Colistin",11313,14,0,0
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Colistin",14459,14,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Colistin",345,27,0,0
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Colistin",164,12,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Colistin",26268,185,1,0.540540541
+"MLT","Malta","European Region",2018,"BLOOD","Escherichia coli","Colistin",1116,10,0,0
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Colistin",176,45,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Colistin",631,28,0,0
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Colistin",5595,332,1,0.301204819
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Colistin",3519,1724,1,0.05800464
+"RUS","Russian Federation","European Region",2018,"BLOOD","Escherichia coli","Colistin",427,81,1,1.234567901
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Colistin",2420,200,11,5.5
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Colistin",19539,1438,8,0.556328234
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Colistin",2629,48,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Colistin",2452,19,0,0
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Escherichia coli","Colistin",5783,1506,9,0.597609562
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Colistin",9533,614,1,0.16286645
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Colistin",10215,274,1,0.364963504
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Colistin",11456,13,1,7.692307692
+"CZE","Czechia","European Region",2019,"BLOOD","Escherichia coli","Colistin",7711,502,8,1.593625498
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Colistin",24352,655,5,0.763358779
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Colistin",24223,514,3,0.583657588
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Colistin",37247,9156,109,1.19047619
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Colistin",627,37,0,0
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Colistin",151,16,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Colistin",25194,89,0,0
+"MLT","Malta","European Region",2019,"BLOOD","Escherichia coli","Colistin",624,22,0,0
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Colistin",276,52,1,1.923076923
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Colistin",1007,87,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Colistin",8980,192,6,3.125
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Colistin",6468,330,4,1.212121212
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Colistin",6404,691,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Colistin",3646,1939,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Colistin",2528,198,5,2.525252525
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Colistin",10424,283,3,1.060070671
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Colistin",5463,401,1,0.249376559
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Colistin",2464,36,0,0
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Escherichia coli","Colistin",7376,1617,8,0.494743352
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Colistin",9316,639,2,0.312989045
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Colistin",8660,311,0,0
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Colistin",7424,1774,16,0.901916573
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Colistin",10894,18,0,0
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Colistin",739,64,0,0
+"CZE","Czechia","European Region",2020,"BLOOD","Escherichia coli","Colistin",6846,373,11,2.949061662
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Colistin",33629,360,5,1.388888889
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Colistin",12371,571,2,0.350262697
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Colistin",41249,7332,103,1.404800873
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Colistin",161,10,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Colistin",20249,40,0,0
+"MLT","Malta","European Region",2020,"BLOOD","Escherichia coli","Colistin",530,40,0,0
+"MUS","Mauritius","African Region",2020,"BLOOD","Escherichia coli","Colistin",1353,367,0,0
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Colistin",293,29,1,3.448275862
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Colistin",876,19,4,21.052631579
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Colistin",5623,90,0,0
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Colistin",4276,315,6,1.904761905
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Colistin",4975,496,2,0.403225806
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Colistin",4095,2209,0,0
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Colistin",1305,18,1,5.555555556
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Colistin",2458,187,3,1.604278075
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Colistin",10256,259,4,1.544401544
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Colistin",6159,816,5,0.612745098
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Colistin",292,33,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Colistin",2925,32,0,0
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Escherichia coli","Colistin",9243,1203,6,0.498753117
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Colistin",9783,610,3,0.491803279
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Colistin",8978,298,1,0.33557047
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Colistin",8120,1539,18,1.169590643
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Colistin",11056,21,0,0
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Colistin",742,79,0,0
+"CZE","Czechia","European Region",2021,"BLOOD","Escherichia coli","Colistin",7181,285,4,1.403508772
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Colistin",34356,240,2,0.833333333
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Colistin",34056,3185,11,0.345368917
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Colistin",42929,9425,107,1.135278515
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Colistin",1611,18,12,66.666666667
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Colistin",213,10,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Colistin",24658,149,1,0.67114094
+"MLT","Malta","European Region",2021,"BLOOD","Escherichia coli","Colistin",569,49,0,0
+"MUS","Mauritius","African Region",2021,"BLOOD","Escherichia coli","Colistin",1400,315,3,0.952380952
+"MKD","North Macedonia","European Region",2021,"BLOOD","Escherichia coli","Colistin",284,15,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Colistin",10931,721,8,1.109570042
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Colistin",4850,229,54,23.580786026
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Colistin",6358,498,5,1.004016064
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Colistin",4488,2165,4,0.184757506
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Colistin",2762,11,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Colistin",1126,91,0,0
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Colistin",10322,306,3,0.980392157
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Colistin",6559,637,3,0.470957614
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Colistin",662,23,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Colistin",3989,50,0,0
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Escherichia coli","Colistin",8366,1035,10,0.966183575
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Colistin",10715,610,0,0
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Colistin",9738,147,0,0
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Colistin",8179,1489,10,0.671591672
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Colistin",10173,21,1,4.761904762
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Colistin",837,104,0,0
+"CZE","Czechia","European Region",2022,"BLOOD","Escherichia coli","Colistin",8099,353,6,1.699716714
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Colistin",32868,240,7,2.916666667
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Colistin",43929,4575,14,0.306010929
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Colistin",52853,8995,108,1.200667037
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Colistin",2027,15,0,0
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Colistin",189,13,0,0
+"MLT","Malta","European Region",2022,"BLOOD","Escherichia coli","Colistin",706,59,1,1.694915254
+"MUS","Mauritius","African Region",2022,"BLOOD","Escherichia coli","Colistin",1305,325,2,0.615384615
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Colistin",16099,1116,4,0.358422939
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Colistin",5937,317,81,25.552050473
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Colistin",6631,350,4,1.142857143
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Escherichia coli","Colistin",4484,2281,2,0.087680842
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Colistin",4369,356,2,0.561797753
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Colistin",1962,154,5,3.246753247
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Colistin",11308,172,1,0.581395349
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Colistin",9544,1278,6,0.469483568
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Colistin",1208,30,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Colistin",4194,48,0,0
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Escherichia coli","Colistin",9290,822,6,0.729927007
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Colistin",11075,528,1,0.189393939
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Colistin",9268,319,41,12.852664577
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Colistin",8519,778,3,0.385604113
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Colistin",10749,36,1,2.777777778
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Colistin",939,139,0,0
+"CZE","Czechia","European Region",2023,"BLOOD","Escherichia coli","Colistin",8388,452,7,1.548672566
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Colistin",41375,5446,21,0.385604113
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Colistin",60627,7061,74,1.048010197
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Colistin",3297,15,1,6.666666667
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Colistin",146,22,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Colistin",27407,149,2,1.342281879
+"MLT","Malta","European Region",2023,"BLOOD","Escherichia coli","Colistin",859,67,1,1.492537313
+"MUS","Mauritius","African Region",2023,"BLOOD","Escherichia coli","Colistin",1551,429,2,0.466200466
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Colistin",2586,11,2,18.181818182
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Colistin",13338,552,8,1.449275362
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Colistin",7705,157,4,2.547770701
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Colistin",7385,728,4,0.549450549
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Colistin",5416,2844,2,0.070323488
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Colistin",9671,682,4,0.586510264
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Colistin",12511,215,2,0.930232558
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Colistin",14722,2913,15,0.514933059
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Colistin",1636,61,1,1.639344262
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Colistin",3959,40,10,25
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Escherichia coli","Colistin",8586,649,6,0.92449923
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Colistin",11676,522,2,0.383141762
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Colistin",10288,418,37,8.851674641
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Colistin",9838,865,13,1.502890173
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Colistin",11345,41,3,7.317073171
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Colistin",1095,129,3,2.325581395
+"CZE","Czechia","European Region",2024,"BLOOD","Escherichia coli","Colistin",8898,513,14,2.729044834
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Colistin",38112,784,21,2.678571429
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Colistin",44440,6625,10,0.150943396
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Colistin",3023,33,0,0
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Colistin",137,25,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Colistin",27538,26,1,3.846153846
+"MLT","Malta","European Region",2024,"BLOOD","Escherichia coli","Colistin",978,222,1,0.45045045
+"MUS","Mauritius","African Region",2024,"BLOOD","Escherichia coli","Colistin",1383,357,3,0.840336134
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Colistin",250,30,1,3.333333333
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Colistin",2452,39,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Colistin",8461,672,6,0.892857143
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Colistin",7930,132,4,3.03030303
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Colistin",8713,784,7,0.892857143
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Escherichia coli","Colistin",11870,2361,1,0.042354934
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Colistin",2175,176,5,2.840909091
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Colistin",2185,134,7,5.223880597
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Colistin",11759,561,2,0.356506239
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Colistin",29787,6444,69,1.070763501
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Colistin",2769,170,9,5.294117647
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Colistin",4539,33,3,9.090909091

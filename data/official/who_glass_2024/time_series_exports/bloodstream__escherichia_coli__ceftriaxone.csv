@@ -1,0 +1,376 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Ceftriaxone",10.191082803,32.944196861,53.93258427,70.337693946,97.872340426
+2019,"BLOOD","Escherichia coli","Ceftriaxone",2.846975089,15.68627451,35.214827296,55.696202532,93.103448276
+2020,"BLOOD","Escherichia coli","Ceftriaxone",4.728132388,16.103386809,41.670186182,63.688811189,89.189189189
+2021,"BLOOD","Escherichia coli","Ceftriaxone",4.447852761,12.93345232,39.473684211,55.436862245,85.037211124
+2022,"BLOOD","Escherichia coli","Ceftriaxone",5.889908257,16.021515391,42.652329749,63.279962326,90.909090909
+2023,"BLOOD","Escherichia coli","Ceftriaxone",5.326876513,19.572026889,45.247075674,65.113871636,88.461538462
+2024,"BLOOD","Escherichia coli","Ceftriaxone",4.418604651,18.366723979,44.444444444,65.397293546,86.625332152
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",633,199,86,43.216080402
+"BGD","Bangladesh","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",122,19,13,68.421052632
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",841,248,48,19.35483871
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Escherichia coli","Ceftriaxone",314,82,13,15.853658537
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",520,217,158,72.811059908
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",11313,3633,1056,29.06688687
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",967,47,46,97.872340426
+"ETH","Ethiopia","African Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",122,10,9,90
+"GEO","Georgia","European Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",216,50,27,54
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",14459,55,48,87.272727273
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",1381,346,250,72.25433526
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",1826,173,114,65.895953757
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",126859,50510,10163,20.120768165
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",345,88,54,61.363636364
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",275,109,50,45.871559633
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",330,164,85,51.829268293
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",26268,2482,634,25.543916197
+"MLI","Mali","African Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",422,78,25,32.051282051
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",1202,61,41,67.213114754
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",176,52,41,78.846153846
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",631,178,96,53.93258427
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",7410,156,133,85.256410256
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",5595,1191,403,33.837111671
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",2420,480,262,54.583333333
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",19539,11775,1200,10.191082803
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",2629,1029,371,36.054421769
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ceftriaxone",2452,209,100,47.846889952
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",9533,4885,649,13.285568066
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",10215,1730,154,8.901734104
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",780,197,106,53.807106599
+"BGD","Bangladesh","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",170,29,27,93.103448276
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1020,288,57,19.791666667
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Escherichia coli","Ceftriaxone",606,155,43,27.741935484
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",677,174,28,16.091954023
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",650,359,255,71.030640669
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",11456,3614,1069,29.579413392
+"HRV","Croatia","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2093,1078,168,15.584415584
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1114,41,36,87.804878049
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",9354,6219,473,7.605724393
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",24352,4739,430,9.073644229
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",433,76,42,55.263157895
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",41630,16172,1853,11.458075686
+"GRC","Greece","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",5814,1077,234,21.727019499
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",24223,424,320,75.471698113
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2314,576,404,70.138888889
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2277,484,328,67.768595041
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",5053,1237,155,12.530315279
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",37247,1193,401,33.612740989
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",136246,53211,11147,20.948676026
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",627,146,97,66.438356164
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",314,100,50,50
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",218,79,44,55.696202532
+"LTU","Lithuania","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2452,308,54,17.532467532
+"LUX","Luxembourg","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",852,147,23,15.646258503
+"MWI","Malawi","African Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1467,357,56,15.68627451
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",25194,2215,580,26.18510158
+"MLI","Mali","African Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",387,78,31,39.743589744
+"MMR","Myanmar","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1201,273,196,71.794871795
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2380,172,90,52.325581395
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",12741,3349,219,6.539265452
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",276,62,38,61.290322581
+"NOR","Norway","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",6599,281,8,2.846975089
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1007,475,253,53.263157895
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",8980,755,671,88.874172185
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",6468,1350,539,39.925925926
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",6404,677,122,18.020679468
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",91,19,10,52.631578947
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1173,76,41,53.947368421
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2528,496,284,57.258064516
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1057,488,139,28.483606557
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1677,165,93,56.363636364
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",10424,6030,619,10.265339967
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",5463,1187,418,35.214827296
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",2464,293,135,46.075085324
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",39230,7909,850,10.747249968
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ceftriaxone",1247,272,116,42.647058824
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",9316,4867,650,13.35524964
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",8660,1404,120,8.547008547
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",568,127,75,59.05511811
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",7424,2264,197,8.701413428
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",954,179,40,22.346368715
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Escherichia coli","Ceftriaxone",584,114,37,32.456140351
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",909,185,32,17.297297297
+"BFA","Burkina Faso","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",117,11,7,63.636363636
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1191,392,289,73.724489796
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",10894,3679,1087,29.546072302
+"HRV","Croatia","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1800,825,134,16.242424242
+"DNK","Denmark","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",15267,2216,161,7.26534296
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",901,44,38,86.363636364
+"ETH","Ethiopia","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",431,20,13,65
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",8809,6068,402,6.624917601
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",33629,5718,596,10.423224904
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",741,126,55,43.650793651
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",48396,19955,2035,10.197945377
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",2415,323,79,24.458204334
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",12371,91,79,86.813186813
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1676,356,234,65.730337079
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1854,372,253,68.010752688
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",497,37,33,89.189189189
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",3278,702,74,10.541310541
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",41249,1825,523,28.657534247
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",142185,57677,11914,20.656414169
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",446,52,33,63.461538462
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",351,78,40,51.282051282
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",422,177,90,50.847457627
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",565,117,66,56.41025641
+"LTU","Lithuania","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",2507,393,54,13.740458015
+"MWI","Malawi","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1678,357,56,15.68627451
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",20249,1162,283,24.354561102
+"MLI","Mali","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",297,67,40,59.701492537
+"MUS","Mauritius","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1353,367,182,49.591280654
+"MMR","Myanmar","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",845,194,141,72.680412371
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1515,130,83,63.846153846
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",12566,3711,237,6.386418755
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",293,36,30,83.333333333
+"NOR","Norway","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",5774,423,20,4.728132388
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",876,150,97,64.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",5623,463,381,82.289416847
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",4276,800,282,35.25
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",4975,747,125,16.733601071
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1116,451,179,39.689578714
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1305,41,30,73.170731707
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",2458,405,236,58.271604938
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",870,502,153,30.478087649
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",907,70,40,57.142857143
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",10256,5945,579,9.739276703
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",6159,1808,648,35.840707965
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",292,24,12,50
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",2925,392,212,54.081632653
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",40326,6556,598,9.121415497
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",378,28,21,75
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ceftriaxone",1313,277,130,46.931407942
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",9783,4912,612,12.459283388
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",8978,1427,109,7.638402242
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",677,128,74,57.8125
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",8120,2412,178,7.379767828
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1457,192,55,28.645833333
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Escherichia coli","Ceftriaxone",953,129,33,25.581395349
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",729,159,20,12.578616352
+"BFA","Burkina Faso","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",135,26,21,80.769230769
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",11056,3592,1061,29.537861915
+"HRV","Croatia","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",2164,726,129,17.768595041
+"DNK","Denmark","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",15439,2569,162,6.305955625
+"ETH","Ethiopia","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",786,61,45,73.770491803
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",9416,6536,413,6.318849449
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",34356,5581,498,8.923132055
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",666,78,27,34.615384615
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",52195,19182,1602,8.351579606
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",3973,383,84,21.932114883
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",34056,1255,871,69.402390438
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",3070,436,310,71.100917431
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",2037,400,281,70.25
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1242,102,78,76.470588235
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",4465,1209,95,7.857733664
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",42929,2516,619,24.60254372
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",148205,61596,12713,20.639327229
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1611,49,26,53.06122449
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",515,71,31,43.661971831
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",340,134,61,45.52238806
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",315,20,10,50
+"LTU","Lithuania","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",2871,444,59,13.288288288
+"LUX","Luxembourg","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",684,115,12,10.434782609
+"MWI","Malawi","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",114,10,6,60
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",24658,1304,285,21.855828221
+"MLI","Mali","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",280,69,32,46.376811594
+"MUS","Mauritius","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1400,314,160,50.955414013
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1301,134,89,66.417910448
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",11306,3361,225,6.69443618
+"MKD","North Macedonia","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",284,41,21,51.219512195
+"NOR","Norway","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",6126,652,29,4.447852761
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1621,212,127,59.905660377
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",10931,2553,2171,85.037211124
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",4850,874,345,39.473684211
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",6358,836,143,17.105263158
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",742,324,137,42.283950617
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",200,13,9,69.230769231
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",2762,118,69,58.474576271
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1126,185,98,52.972972973
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",2011,1068,265,24.812734082
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1628,102,51,50
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",10322,5177,495,9.561522117
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",6559,1787,595,33.296026861
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",662,59,29,49.152542373
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",3989,689,356,51.669085631
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",55018,9450,920,9.735449735
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1410,109,85,77.981651376
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ceftriaxone",1236,268,121,45.149253731
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",10715,5261,667,12.678198061
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",9738,1362,104,7.635829662
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",582,137,85,62.04379562
+"BGD","Bangladesh","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",129,38,32,84.210526316
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",8179,1993,141,7.074761666
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1207,194,46,23.711340206
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Escherichia coli","Ceftriaxone",776,182,66,36.263736264
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",466,109,17,15.596330275
+"BFA","Burkina Faso","African Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",148,35,30,85.714285714
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1086,302,222,73.509933775
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",10173,3009,905,30.076437355
+"HRV","Croatia","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2333,985,162,16.446700508
+"DNK","Denmark","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",9810,1956,140,7.157464213
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",383,15,13,86.666666667
+"ETH","Ethiopia","African Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1371,64,50,78.125
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",8202,5450,321,5.889908257
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",32868,5102,466,9.133673069
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1007,93,37,39.784946237
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",58337,21953,1842,8.390652758
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",5450,654,157,24.006116208
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",43929,3128,2425,77.525575448
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",5596,1176,820,69.727891156
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2263,579,409,70.639032815
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1525,147,126,85.714285714
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",4957,1161,89,7.66580534
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",52853,3505,929,26.504992867
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",158356,66391,13538,20.3913181
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2027,318,182,57.232704403
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1853,279,119,42.652329749
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",461,211,111,52.606635071
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1084,618,230,37.216828479
+"LTU","Lithuania","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2952,514,62,12.062256809
+"LUX","Luxembourg","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",883,138,15,10.869565217
+"MLI","Mali","African Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",286,69,42,60.869565217
+"MUS","Mauritius","African Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1305,325,196,60.307692308
+"MMR","Myanmar","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",60,11,10,90.909090909
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2829,262,160,61.06870229
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",12954,3957,296,7.480414455
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",279,59,33,55.93220339
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2075,387,273,70.542635659
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",16099,4142,3459,83.510381458
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",5937,1233,524,42.497972425
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",6631,968,161,16.632231405
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1010,441,191,43.310657596
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",191,31,20,64.516129032
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",4369,144,79,54.861111111
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1962,318,168,52.830188679
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2732,851,211,24.794359577
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2487,383,199,51.958224543
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",11308,4992,488,9.775641026
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",9544,2153,700,32.512772875
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",1208,22,12,54.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",4194,821,430,52.375152253
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",57886,9610,1054,10.967741935
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Escherichia coli","Ceftriaxone",2072,278,191,68.705035971
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",11075,5402,670,12.402813773
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",9268,1298,155,11.941448382
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",964,266,140,52.631578947
+"BGD","Bangladesh","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",298,48,38,79.166666667
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",8519,653,61,9.341500766
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1233,334,74,22.155688623
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Escherichia coli","Ceftriaxone",3041,765,263,34.379084967
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",703,263,63,23.954372624
+"BFA","Burkina Faso","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",273,26,23,88.461538462
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1186,529,376,71.077504726
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",10749,3325,1015,30.526315789
+"HRV","Croatia","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",3001,1309,255,19.480519481
+"DNK","Denmark","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",9735,1943,140,7.205352548
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",919,119,105,88.235294118
+"ETH","Ethiopia","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1761,179,138,77.094972067
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",5584,1422,91,6.399437412
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",912,198,88,44.444444444
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",68742,21691,2047,9.437093726
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",6577,1014,245,24.1617357
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",41375,5795,4489,77.463330457
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",9180,1792,1215,67.801339286
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",2925,579,403,69.602763385
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",2164,253,214,84.584980237
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",4975,967,85,8.790072389
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",60627,4795,1382,28.82168926
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",169604,72415,14674,20.263757509
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",3297,299,195,65.217391304
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1731,408,201,49.264705882
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",605,252,140,55.555555556
+"LTU","Lithuania","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",3116,594,83,13.973063973
+"LUX","Luxembourg","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",805,131,20,15.267175573
+"MWI","Malawi","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",368,56,44,78.571428571
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",27407,1625,396,24.369230769
+"MLI","Mali","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",275,71,32,45.070422535
+"MUS","Mauritius","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1551,430,253,58.837209302
+"MMR","Myanmar","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",130,51,39,76.470588235
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",13712,4505,347,7.702552719
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",267,34,21,61.764705882
+"NOR","Norway","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",6606,413,22,5.326876513
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",2586,658,351,53.343465046
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",13338,3007,2560,85.134685733
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",7705,1454,520,35.763411279
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",7385,1107,217,19.602529359
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1274,595,278,46.722689076
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",380,63,41,65.079365079
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",9671,332,188,56.626506024
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1927,308,161,52.272727273
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",2967,909,215,23.652365237
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",3208,179,100,55.865921788
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",12511,5634,617,10.951366702
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",14722,3807,1472,38.665615971
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1636,95,50,52.631578947
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",3959,844,430,50.947867299
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",63207,9895,1309,13.228903487
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1810,226,157,69.469026549
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ceftriaxone",1066,295,134,45.423728814
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",11676,5364,781,14.560029828
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",10288,1336,151,11.30239521
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1008,291,166,57.04467354
+"BGD","Bangladesh","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",341,56,45,80.357142857
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",9838,3049,277,9.084945884
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1312,375,111,29.6
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Escherichia coli","Ceftriaxone",6911,693,277,39.971139971
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1206,314,76,24.203821656
+"BFA","Burkina Faso","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",622,58,45,77.586206897
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2184,1127,888,78.793256433
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",11345,3402,995,29.24750147
+"HRV","Croatia","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2485,1053,198,18.803418803
+"DNK","Denmark","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",9761,2230,174,7.802690583
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2815,122,98,80.327868852
+"ETH","Ethiopia","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1794,189,139,73.544973545
+"FIN","Finland","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",8463,3213,231,7.189542484
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",38112,5371,596,11.09663005
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",842,228,89,39.035087719
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",97443,28855,3054,10.583954254
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",5168,902,227,25.166297118
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",44440,7535,6035,80.092899801
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",9692,2195,1479,67.380410023
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2845,455,308,67.692307692
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2841,312,265,84.935897436
+"IRL","Ireland","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",4623,900,101,11.222222222
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",66863,7770,2473,31.827541828
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",171754,75738,16474,21.751300536
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",3023,517,313,60.541586074
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1614,463,243,52.483801296
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",657,296,149,50.337837838
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",303,54,34,62.962962963
+"LTU","Lithuania","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",3728,672,80,11.904761905
+"LUX","Luxembourg","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",901,124,18,14.516129032
+"MWI","Malawi","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",232,44,29,65.909090909
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",27538,1489,419,28.139691068
+"MLI","Mali","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",135,50,29,58
+"MUS","Mauritius","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1383,356,223,62.640449438
+"MMR","Myanmar","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",294,20,17,85
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2866,348,244,70.114942529
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",16067,6021,541,8.985218402
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",250,58,37,63.793103448
+"NOR","Norway","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",6730,430,19,4.418604651
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2452,647,395,61.051004637
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",8461,2258,1956,86.625332152
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",7930,1616,633,39.170792079
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",8713,1372,246,17.930029155
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1283,583,296,50.77186964
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",362,98,65,66.326530612
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2175,79,49,62.025316456
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2185,263,135,51.330798479
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2797,778,174,22.36503856
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",3326,131,85,64.885496183
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",11759,6169,667,10.812125142
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",29787,9246,3317,35.874972961
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",2769,225,100,44.444444444
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",4539,1214,659,54.283360791
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",66079,10773,1536,14.257866889
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1805,271,205,75.645756458
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ceftriaxone",1326,387,161,41.602067183

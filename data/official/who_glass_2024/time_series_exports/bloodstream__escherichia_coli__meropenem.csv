@@ -1,0 +1,415 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Meropenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Meropenem",0,0.121203558,1.27356906,3.87510513,31.147540984
+2019,"BLOOD","Escherichia coli","Meropenem",0,0,0.35335689,1.798177342,28.571428571
+2020,"BLOOD","Escherichia coli","Meropenem",0,0.021757758,0.330033003,3.020616513,31.111111111
+2021,"BLOOD","Escherichia coli","Meropenem",0,0.020362452,0.520833333,3.154574132,28.571428571
+2022,"BLOOD","Escherichia coli","Meropenem",0,0.041614648,0.724637681,4.615384615,78.877005348
+2023,"BLOOD","Escherichia coli","Meropenem",0,0.054261898,0.715374575,4.961417892,29.981873112
+2024,"BLOOD","Escherichia coli","Meropenem",0,0.130780126,1.067687436,5.59272065,32.472324723
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Escherichia coli","Meropenem",7385,2111,7,0.3315964
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",633,199,4,2.010050251
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Meropenem",841,247,0,0
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Escherichia coli","Meropenem",314,102,1,0.980392157
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",520,134,7,5.223880597
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",11313,3861,12,0.310800311
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",967,61,19,31.147540984
+"GEO","Georgia","European Region",2018,"BLOOD","Escherichia coli","Meropenem",216,42,4,9.523809524
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Meropenem",14459,1527,371,24.296005239
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",1381,242,19,7.851239669
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",1826,205,8,3.902439024
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",126859,72658,23,0.031655152
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",345,90,0,0
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Meropenem",164,12,0,0
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",275,66,1,1.515151515
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",330,108,3,2.777777778
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",26268,5890,29,0.492359932
+"MLT","Malta","European Region",2018,"BLOOD","Escherichia coli","Meropenem",1116,352,0,0
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Escherichia coli","Meropenem",1202,47,6,12.765957447
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Meropenem",176,53,2,3.773584906
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",631,174,2,1.149425287
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",7410,692,126,18.208092486
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",5595,1160,44,3.793103448
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Meropenem",3519,1724,1,0.05800464
+"RUS","Russian Federation","European Region",2018,"BLOOD","Escherichia coli","Meropenem",427,81,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",2420,563,12,2.131438721
+"ZAF","South Africa","African Region",2018,"BLOOD","Escherichia coli","Meropenem",20691,3592,12,0.334075724
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Meropenem",19539,9411,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Meropenem",2629,846,9,1.063829787
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Meropenem",2452,787,11,1.397712834
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Escherichia coli","Meropenem",5783,1701,10,0.587889477
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",9533,4882,4,0.081933634
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Meropenem",10215,5938,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",780,195,4,2.051282051
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Meropenem",1020,290,0,0
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Escherichia coli","Meropenem",606,160,1,0.625
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",677,173,0,0
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",650,177,5,2.824858757
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",11456,3973,8,0.201359174
+"HRV","Croatia","European Region",2019,"BLOOD","Escherichia coli","Meropenem",2093,1083,0,0
+"CYP","Cyprus","European Region",2019,"BLOOD","Escherichia coli","Meropenem",250,92,0,0
+"CZE","Czechia","European Region",2019,"BLOOD","Escherichia coli","Meropenem",7711,1606,0,0
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",1114,64,18,28.125
+"ETH","Ethiopia","African Region",2019,"BLOOD","Escherichia coli","Meropenem",139,14,4,28.571428571
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Meropenem",9354,6172,0,0
+"FRA","France","European Region",2019,"BLOOD","Escherichia coli","Meropenem",24352,2590,6,0.231660232
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Meropenem",433,77,6,7.792207792
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Meropenem",41630,23385,1,0.004276245
+"GRC","Greece","European Region",2019,"BLOOD","Escherichia coli","Meropenem",5814,1453,23,1.582931865
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Meropenem",24223,3433,650,18.933877075
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",2314,576,25,4.340277778
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",2277,283,1,0.35335689
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Meropenem",5053,3229,0,0
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Meropenem",37247,17055,46,0.269715626
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",136246,78767,32,0.040626151
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",627,104,1,0.961538462
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Meropenem",151,17,0,0
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",314,62,0,0
+"LVA","Latvia","European Region",2019,"BLOOD","Escherichia coli","Meropenem",1712,636,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",218,28,3,10.714285714
+"LTU","Lithuania","European Region",2019,"BLOOD","Escherichia coli","Meropenem",2452,1006,1,0.099403579
+"LUX","Luxembourg","European Region",2019,"BLOOD","Escherichia coli","Meropenem",852,492,3,0.609756098
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",25194,6220,61,0.980707395
+"MLT","Malta","European Region",2019,"BLOOD","Escherichia coli","Meropenem",624,358,0,0
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Escherichia coli","Meropenem",2380,209,9,4.306220096
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Meropenem",12741,7299,0,0
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Meropenem",276,82,1,1.219512195
+"NOR","Norway","European Region",2019,"BLOOD","Escherichia coli","Meropenem",6599,3933,2,0.050851767
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",1007,447,9,2.013422819
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",8980,714,127,17.787114846
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",6468,1332,82,6.156156156
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Meropenem",6404,2671,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",3646,1939,1,0.051572976
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Meropenem",91,22,0,0
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Meropenem",1173,165,2,1.212121212
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",2528,563,5,0.888099467
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Escherichia coli","Meropenem",1057,487,4,0.821355236
+"ZAF","South Africa","African Region",2019,"BLOOD","Escherichia coli","Meropenem",20489,3948,17,0.430597771
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Escherichia coli","Meropenem",1677,388,33,8.505154639
+"SWE","Sweden","European Region",2019,"BLOOD","Escherichia coli","Meropenem",18598,9409,2,0.021256244
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Meropenem",10424,5080,1,0.019685039
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Meropenem",5463,1954,28,1.432958035
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",2464,741,7,0.944669366
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Meropenem",39230,27941,10,0.0357897
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Meropenem",1247,308,12,3.896103896
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Escherichia coli","Meropenem",7376,1933,5,0.258665287
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",9316,4865,2,0.041109969
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Meropenem",8660,5138,5,0.09731413
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",568,127,6,4.724409449
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Meropenem",7424,4126,1,0.024236549
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Meropenem",954,179,0,0
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Escherichia coli","Meropenem",584,125,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",909,191,0,0
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",1191,342,11,3.216374269
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",10894,4411,14,0.317388347
+"HRV","Croatia","European Region",2020,"BLOOD","Escherichia coli","Meropenem",1800,817,0,0
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Meropenem",739,228,0,0
+"CZE","Czechia","European Region",2020,"BLOOD","Escherichia coli","Meropenem",6846,1443,0,0
+"DNK","Denmark","European Region",2020,"BLOOD","Escherichia coli","Meropenem",15267,9364,11,0.117471166
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",901,45,14,31.111111111
+"ETH","Ethiopia","African Region",2020,"BLOOD","Escherichia coli","Meropenem",431,42,2,4.761904762
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Meropenem",8809,6092,1,0.01641497
+"FRA","France","European Region",2020,"BLOOD","Escherichia coli","Meropenem",33629,5403,2,0.037016472
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Meropenem",741,134,1,0.746268657
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Meropenem",48396,27514,4,0.014538053
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Meropenem",2415,431,1,0.232018561
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Meropenem",12371,2117,500,23.618327822
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",1676,391,13,3.324808184
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",1854,177,5,2.824858757
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",497,69,8,11.594202899
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Meropenem",3278,2106,2,0.094966762
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Meropenem",41249,17845,67,0.37545531
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",142185,85346,27,0.031635929
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",446,97,7,7.216494845
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Meropenem",161,10,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",351,80,2,2.5
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",422,161,0,0
+"LVA","Latvia","European Region",2020,"BLOOD","Escherichia coli","Meropenem",980,377,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",565,54,4,7.407407407
+"LTU","Lithuania","European Region",2020,"BLOOD","Escherichia coli","Meropenem",2507,1111,0,0
+"LUX","Luxembourg","European Region",2020,"BLOOD","Escherichia coli","Meropenem",742,428,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",20249,4850,38,0.783505155
+"MLT","Malta","European Region",2020,"BLOOD","Escherichia coli","Meropenem",530,277,0,0
+"MUS","Mauritius","African Region",2020,"BLOOD","Escherichia coli","Meropenem",1353,367,10,2.72479564
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Escherichia coli","Meropenem",1515,159,9,5.660377358
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Meropenem",12566,7486,3,0.040074806
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Meropenem",293,49,1,2.040816327
+"NOR","Norway","European Region",2020,"BLOOD","Escherichia coli","Meropenem",5774,3645,1,0.027434842
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",876,109,1,0.917431193
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",5623,382,85,22.251308901
+"PER","Peru","Region of the Americas",2020,"BLOOD","Escherichia coli","Meropenem",793,162,4,2.469135802
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",4276,766,55,7.180156658
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Meropenem",4975,2075,1,0.048192771
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",1116,386,9,2.331606218
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",4095,2209,1,0.045269353
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Meropenem",1305,141,6,4.255319149
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",2458,465,12,2.580645161
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Escherichia coli","Meropenem",870,505,2,0.396039604
+"ZAF","South Africa","African Region",2020,"BLOOD","Escherichia coli","Meropenem",23840,4272,17,0.397940075
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Escherichia coli","Meropenem",907,222,16,7.207207207
+"SWE","Sweden","European Region",2020,"BLOOD","Escherichia coli","Meropenem",19343,9846,1,0.010156409
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Meropenem",10256,5187,1,0.019278967
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Meropenem",6159,2407,34,1.412546739
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Meropenem",292,45,2,4.444444444
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",2925,767,18,2.346805737
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Meropenem",40326,23998,28,0.11667639
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Escherichia coli","Meropenem",378,18,3,16.666666667
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Meropenem",1313,303,1,0.330033003
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Escherichia coli","Meropenem",9243,2039,12,0.588523786
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",9783,4911,1,0.020362452
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Meropenem",8978,5203,1,0.019219681
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",677,126,7,5.555555556
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Meropenem",8120,4722,2,0.042354934
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Meropenem",1457,199,0,0
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Escherichia coli","Meropenem",953,132,1,0.757575758
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",729,169,1,0.591715976
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",11056,4178,16,0.382958353
+"HRV","Croatia","European Region",2021,"BLOOD","Escherichia coli","Meropenem",2164,683,0,0
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Meropenem",742,192,1,0.520833333
+"CZE","Czechia","European Region",2021,"BLOOD","Escherichia coli","Meropenem",7181,1341,0,0
+"DNK","Denmark","European Region",2021,"BLOOD","Escherichia coli","Meropenem",15439,9321,6,0.064370776
+"ETH","Ethiopia","African Region",2021,"BLOOD","Escherichia coli","Meropenem",786,42,1,2.380952381
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Meropenem",9416,6561,0,0
+"FRA","France","European Region",2021,"BLOOD","Escherichia coli","Meropenem",34356,5780,2,0.034602076
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Meropenem",666,80,4,5
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Meropenem",52195,28960,11,0.037983425
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Meropenem",3973,515,5,0.970873786
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Meropenem",34056,5888,1505,25.560461957
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",3070,550,23,4.181818182
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",2037,232,17,7.327586207
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",1242,127,20,15.748031496
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Meropenem",4465,2891,0,0
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Meropenem",42929,19534,54,0.276441077
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",148205,88964,44,0.049458208
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",1611,42,12,28.571428571
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Meropenem",213,10,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",515,128,7,5.46875
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",340,134,0,0
+"LVA","Latvia","European Region",2021,"BLOOD","Escherichia coli","Meropenem",1786,392,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",315,14,0,0
+"LTU","Lithuania","European Region",2021,"BLOOD","Escherichia coli","Meropenem",2871,1138,3,0.263620387
+"LUX","Luxembourg","European Region",2021,"BLOOD","Escherichia coli","Meropenem",684,354,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",24658,5189,63,1.214106764
+"MLT","Malta","European Region",2021,"BLOOD","Escherichia coli","Meropenem",569,299,0,0
+"MUS","Mauritius","African Region",2021,"BLOOD","Escherichia coli","Meropenem",1400,317,10,3.154574132
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Escherichia coli","Meropenem",1301,109,10,9.174311927
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Meropenem",11306,6569,3,0.045669052
+"MKD","North Macedonia","European Region",2021,"BLOOD","Escherichia coli","Meropenem",284,44,0,0
+"NOR","Norway","European Region",2021,"BLOOD","Escherichia coli","Meropenem",6126,3820,0,0
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",1621,183,4,2.18579235
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",10931,2463,595,24.157531466
+"PER","Peru","Region of the Americas",2021,"BLOOD","Escherichia coli","Meropenem",1363,212,11,5.188679245
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",4850,851,84,9.870740306
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Meropenem",6358,2273,2,0.087989441
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",742,272,3,1.102941176
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",4488,2165,1,0.046189376
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Meropenem",200,14,1,7.142857143
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",1126,214,4,1.869158879
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Escherichia coli","Meropenem",2011,1071,3,0.280112045
+"ZAF","South Africa","African Region",2021,"BLOOD","Escherichia coli","Meropenem",23334,3952,33,0.835020243
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Escherichia coli","Meropenem",1628,458,49,10.698689956
+"SWE","Sweden","European Region",2021,"BLOOD","Escherichia coli","Meropenem",21163,10624,6,0.056475904
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Meropenem",10322,4631,2,0.043187217
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Meropenem",6559,2389,18,0.753453328
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Meropenem",662,76,7,9.210526316
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",3989,1264,28,2.215189873
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Meropenem",55018,31714,0,0
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Escherichia coli","Meropenem",1410,112,3,2.678571429
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Meropenem",1236,276,6,2.173913043
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Escherichia coli","Meropenem",8366,2073,27,1.302460203
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",10715,5260,4,0.076045627
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Meropenem",9738,5621,7,0.124533001
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",582,138,6,4.347826087
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Meropenem",8179,4296,3,0.069832402
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Meropenem",1207,276,2,0.724637681
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Escherichia coli","Meropenem",776,186,3,1.612903226
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",466,107,0,0
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",1086,374,295,78.877005348
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",10173,3575,17,0.475524476
+"HRV","Croatia","European Region",2022,"BLOOD","Escherichia coli","Meropenem",2333,977,1,0.102354145
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Meropenem",837,211,1,0.473933649
+"CZE","Czechia","European Region",2022,"BLOOD","Escherichia coli","Meropenem",8099,1674,3,0.17921147
+"DNK","Denmark","European Region",2022,"BLOOD","Escherichia coli","Meropenem",9810,5580,1,0.017921147
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",383,23,8,34.782608696
+"ETH","Ethiopia","African Region",2022,"BLOOD","Escherichia coli","Meropenem",1371,71,11,15.492957746
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Meropenem",8202,5476,0,0
+"FRA","France","European Region",2022,"BLOOD","Escherichia coli","Meropenem",32868,6428,15,0.233354076
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Meropenem",1007,200,1,0.5
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Meropenem",58337,31658,9,0.028428833
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Meropenem",5450,1020,12,1.176470588
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Meropenem",43929,7641,1969,25.768878419
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",5596,1342,68,5.067064083
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",2263,263,14,5.323193916
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",1525,253,44,17.391304348
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Meropenem",4957,2996,0,0
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Meropenem",52853,23634,52,0.220022002
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",158356,93523,34,0.036354693
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",2027,289,29,10.034602076
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Meropenem",189,13,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",1853,462,11,2.380952381
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",461,209,0,0
+"LVA","Latvia","European Region",2022,"BLOOD","Escherichia coli","Meropenem",845,303,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",1084,52,5,9.615384615
+"LTU","Lithuania","European Region",2022,"BLOOD","Escherichia coli","Meropenem",2952,1284,1,0.07788162
+"LUX","Luxembourg","European Region",2022,"BLOOD","Escherichia coli","Meropenem",883,469,0,0
+"MLT","Malta","European Region",2022,"BLOOD","Escherichia coli","Meropenem",706,382,0,0
+"MUS","Mauritius","African Region",2022,"BLOOD","Escherichia coli","Meropenem",1305,325,15,4.615384615
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Escherichia coli","Meropenem",2829,256,32,12.5
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Meropenem",12954,7209,3,0.041614648
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Meropenem",279,62,1,1.612903226
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",2075,346,11,3.179190751
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",16099,3556,775,21.794150731
+"PER","Peru","Region of the Americas",2022,"BLOOD","Escherichia coli","Meropenem",1005,282,7,2.482269504
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",5937,1238,130,10.500807754
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Meropenem",6631,2437,1,0.041034058
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",1010,390,11,2.820512821
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",4484,2281,3,0.131521263
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Meropenem",191,35,0,0
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Meropenem",4369,676,14,2.071005917
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",1962,452,12,2.654867257
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Escherichia coli","Meropenem",2732,1321,8,0.605601817
+"ZAF","South Africa","African Region",2022,"BLOOD","Escherichia coli","Meropenem",24658,4306,52,1.207617278
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Escherichia coli","Meropenem",2487,443,84,18.961625282
+"SWE","Sweden","European Region",2022,"BLOOD","Escherichia coli","Meropenem",21788,10555,3,0.028422549
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Meropenem",11308,4455,1,0.022446689
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Meropenem",9544,2867,41,1.430066271
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Meropenem",1208,114,12,10.526315789
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Meropenem",4194,1531,29,1.894186806
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Meropenem",57886,31922,30,0.093979074
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Escherichia coli","Meropenem",2072,288,26,9.027777778
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Escherichia coli","Meropenem",9290,2387,20,0.837871806
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",11075,5402,8,0.148093299
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Meropenem",9268,5341,7,0.131061599
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",964,240,24,10
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Meropenem",8519,4619,4,0.086598831
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Meropenem",1233,334,2,0.598802395
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Escherichia coli","Meropenem",3041,764,4,0.523560209
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",703,264,0,0
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",1186,527,42,7.969639469
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",10749,4207,35,0.831946755
+"HRV","Croatia","European Region",2023,"BLOOD","Escherichia coli","Meropenem",3001,1300,2,0.153846154
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Meropenem",939,328,1,0.304878049
+"CZE","Czechia","European Region",2023,"BLOOD","Escherichia coli","Meropenem",8388,1844,0,0
+"DNK","Denmark","European Region",2023,"BLOOD","Escherichia coli","Meropenem",9735,5424,2,0.036873156
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",919,150,39,26
+"ETH","Ethiopia","African Region",2023,"BLOOD","Escherichia coli","Meropenem",1761,196,35,17.857142857
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Meropenem",5584,4155,1,0.024067389
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Meropenem",912,210,4,1.904761905
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Meropenem",68742,37231,15,0.040289006
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Meropenem",6577,1600,24,1.5
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Meropenem",41375,8275,2481,29.981873112
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",9180,2115,145,6.855791962
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",2925,436,32,7.339449541
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",2164,356,60,16.853932584
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Meropenem",4975,3067,1,0.032605152
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Meropenem",60627,27113,95,0.350385424
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",169604,99777,26,0.02605811
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",3297,367,34,9.264305177
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Meropenem",146,22,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",1731,584,18,3.082191781
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",605,251,0,0
+"LVA","Latvia","European Region",2023,"BLOOD","Escherichia coli","Meropenem",1252,454,0,0
+"LTU","Lithuania","European Region",2023,"BLOOD","Escherichia coli","Meropenem",3116,1453,1,0.068823125
+"LUX","Luxembourg","European Region",2023,"BLOOD","Escherichia coli","Meropenem",805,461,1,0.21691974
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",27407,7111,177,2.489101392
+"MLT","Malta","European Region",2023,"BLOOD","Escherichia coli","Meropenem",859,497,0,0
+"MUS","Mauritius","African Region",2023,"BLOOD","Escherichia coli","Meropenem",1551,429,23,5.361305361
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Escherichia coli","Meropenem",2740,327,65,19.877675841
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Meropenem",13712,7761,6,0.077309625
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Meropenem",267,50,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Escherichia coli","Meropenem",6606,3984,2,0.050200803
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",2586,658,19,2.887537994
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",13338,2473,622,25.151637687
+"PER","Peru","Region of the Americas",2023,"BLOOD","Escherichia coli","Meropenem",1623,35,0,0
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",7705,1491,134,8.987256875
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Meropenem",7385,2913,6,0.205973223
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",1274,586,15,2.559726962
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",5416,2844,4,0.140646976
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Meropenem",380,64,2,3.125
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Meropenem",9671,1495,45,3.010033445
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",1927,415,10,2.409638554
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Escherichia coli","Meropenem",2967,1505,1,0.066445183
+"ZAF","South Africa","African Region",2023,"BLOOD","Escherichia coli","Meropenem",26026,4504,89,1.976021314
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Escherichia coli","Meropenem",3208,649,82,12.634822804
+"SWE","Sweden","European Region",2023,"BLOOD","Escherichia coli","Meropenem",22276,10712,3,0.028005975
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Meropenem",12511,4911,2,0.040724903
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Meropenem",14722,4728,150,3.172588832
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Meropenem",1636,187,17,9.090909091
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",3959,1439,34,2.362751911
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Meropenem",63207,33173,63,0.189913484
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Escherichia coli","Meropenem",1810,237,20,8.438818565
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Meropenem",1066,319,12,3.761755486
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Escherichia coli","Meropenem",8586,2389,19,0.795311846
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",11676,5363,9,0.167816521
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Meropenem",10288,5862,4,0.068236097
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",1008,290,16,5.517241379
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Meropenem",9838,5302,5,0.094304036
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Meropenem",1312,375,1,0.266666667
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Escherichia coli","Meropenem",6911,735,9,1.224489796
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",1206,312,1,0.320512821
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",2184,1117,65,5.81915846
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",11345,4189,55,1.312962521
+"HRV","Croatia","European Region",2024,"BLOOD","Escherichia coli","Meropenem",2485,1048,0,0
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Meropenem",1095,398,9,2.261306533
+"CZE","Czechia","European Region",2024,"BLOOD","Escherichia coli","Meropenem",8898,1992,0,0
+"DNK","Denmark","European Region",2024,"BLOOD","Escherichia coli","Meropenem",9761,5542,3,0.054132082
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",2815,271,88,32.472324723
+"ETH","Ethiopia","African Region",2024,"BLOOD","Escherichia coli","Meropenem",1794,247,40,16.194331984
+"FIN","Finland","European Region",2024,"BLOOD","Escherichia coli","Meropenem",8463,3212,1,0.03113325
+"FRA","France","European Region",2024,"BLOOD","Escherichia coli","Meropenem",38112,8880,13,0.146396396
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Meropenem",842,248,1,0.403225806
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Meropenem",97443,52911,28,0.052919053
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Meropenem",5168,1373,12,0.873998543
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Meropenem",44440,9299,2694,28.970857081
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",9692,2419,146,6.035551881
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",2845,424,70,16.509433962
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",2841,473,65,13.742071882
+"IRL","Ireland","European Region",2024,"BLOOD","Escherichia coli","Meropenem",4623,2881,2,0.06942034
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Meropenem",66863,31039,111,0.357614614
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",171754,100454,29,0.028868935
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",3023,423,29,6.855791962
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Meropenem",137,25,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",1614,544,25,4.595588235
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",657,296,1,0.337837838
+"LVA","Latvia","European Region",2024,"BLOOD","Escherichia coli","Meropenem",1581,626,3,0.479233227
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",303,75,3,4
+"LTU","Lithuania","European Region",2024,"BLOOD","Escherichia coli","Meropenem",3728,1703,3,0.176159718
+"LUX","Luxembourg","European Region",2024,"BLOOD","Escherichia coli","Meropenem",901,524,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",27538,6587,60,0.910885077
+"MLT","Malta","European Region",2024,"BLOOD","Escherichia coli","Meropenem",978,603,0,0
+"MUS","Mauritius","African Region",2024,"BLOOD","Escherichia coli","Meropenem",1383,357,19,5.322128852
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Escherichia coli","Meropenem",2866,311,71,22.829581994
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Meropenem",16067,8983,7,0.077924969
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Meropenem",250,77,1,1.298701299
+"NOR","Norway","European Region",2024,"BLOOD","Escherichia coli","Meropenem",6730,3973,1,0.025169897
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",2452,662,11,1.66163142
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",8461,2023,512,25.308947108
+"PER","Peru","Region of the Americas",2024,"BLOOD","Escherichia coli","Meropenem",1611,598,26,4.347826087
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",7930,1593,119,7.470182046
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Meropenem",8713,3498,5,0.142938822
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",1283,580,16,2.75862069
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",11870,7311,19,0.259882369
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Meropenem",362,100,9,9
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Meropenem",2175,336,11,3.273809524
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",2185,490,41,8.367346939
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Escherichia coli","Meropenem",2797,1332,8,0.600600601
+"ZAF","South Africa","African Region",2024,"BLOOD","Escherichia coli","Meropenem",26226,3152,65,2.062182741
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Escherichia coli","Meropenem",3326,545,59,10.825688073
+"SWE","Sweden","European Region",2024,"BLOOD","Escherichia coli","Meropenem",21888,10497,5,0.047632657
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Meropenem",11759,5700,2,0.035087719
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Meropenem",29787,11061,307,2.775517584
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Meropenem",2769,394,29,7.360406091
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",4539,1757,36,2.048947069
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Meropenem",66079,36883,57,0.154542743
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Escherichia coli","Meropenem",1805,283,29,10.247349823
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Meropenem",1326,408,11,2.696078431

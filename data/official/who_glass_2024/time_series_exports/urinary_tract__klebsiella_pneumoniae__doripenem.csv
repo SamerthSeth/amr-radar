@@ -1,0 +1,28 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Doripenem",8074,42,3,7.142857143
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Doripenem",5627,27,2,7.407407407
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Doripenem",9132,91,26,28.571428571
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Doripenem",5587,11,0,0
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Doripenem",9011,94,26,27.659574468
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Doripenem",4560,102,9,8.823529412
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Doripenem",11131,805,130,16.149068323
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Doripenem",5654,110,16,14.545454545
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Doripenem",2641,14,2,14.285714286
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Doripenem",10402,338,66,19.526627219
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Doripenem",8324,18,2,11.111111111
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Doripenem",6824,24,10,41.666666667
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Doripenem",6488,303,51,16.831683168
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Doripenem",12683,73,17,23.287671233
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Doripenem",22725,1769,447,25.268513284
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Doripenem",11958,59,7,11.86440678
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Doripenem",43948,2656,501,18.862951807

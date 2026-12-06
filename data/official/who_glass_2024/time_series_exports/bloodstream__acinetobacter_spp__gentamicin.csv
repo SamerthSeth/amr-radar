@@ -1,0 +1,396 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Gentamicin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Acinetobacter spp.","Gentamicin",5.042016807,28.685983614,58.139534884,74.71438172,98.484848485
+2019,"BLOOD","Acinetobacter spp.","Gentamicin",0,17.284673432,48.699421965,72.437137331,96.506550218
+2020,"BLOOD","Acinetobacter spp.","Gentamicin",0,27.861319967,56.25,70.104325276,98.275862069
+2021,"BLOOD","Acinetobacter spp.","Gentamicin",0,24.137931034,50.819672131,72.074468085,99.707602339
+2022,"BLOOD","Acinetobacter spp.","Gentamicin",0,22.16570861,50.531914894,70.793121122,98.611111111
+2023,"BLOOD","Acinetobacter spp.","Gentamicin",0,19.290123457,53.448275862,65.969458704,96.153846154
+2024,"BLOOD","Acinetobacter spp.","Gentamicin",0,15.706806283,51.123595506,70.634920635,92.820512821
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Gentamicin",7385,368,221,60.054347826
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",633,81,41,50.617283951
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",841,132,130,98.484848485
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Gentamicin",314,27,4,14.814814815
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",520,101,26,25.742574257
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",11313,196,48,24.489795918
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",967,76,56,73.684210526
+"ETH","Ethiopia","African Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",122,16,12,75
+"GEO","Georgia","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",216,29,22,75.862068966
+"IND","India","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",14459,824,388,47.087378641
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",1381,215,125,58.139534884
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",1826,352,213,60.511363636
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",43,21,19,90.476190476
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",345,16,11,68.75
+"XKX","Kosovo","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",164,60,51,85
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",275,24,4,16.666666667
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",330,25,16,64
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",26268,2093,890,42.522694697
+"MLI","Mali","African Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",422,15,3,20
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",1202,97,22,22.680412371
+"MKD","North Macedonia","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",176,23,21,91.304347826
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",631,57,37,64.912280702
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",7410,151,27,17.880794702
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",5595,939,297,31.629392971
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",3519,247,143,57.894736842
+"RUS","Russian Federation","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",427,76,68,89.473684211
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",2420,304,237,77.960526316
+"ZAF","South Africa","African Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",20691,2976,2215,74.428763441
+"CHE","Switzerland","European Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",19539,119,6,5.042016807
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",2629,311,112,36.012861736
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Gentamicin",2452,103,46,44.660194175
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Gentamicin",5783,279,177,63.440860215
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",9533,99,8,8.080808081
+"AUT","Austria","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",10215,63,6,9.523809524
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",780,90,42,46.666666667
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1020,229,221,96.506550218
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Gentamicin",606,54,30,55.555555556
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",677,99,35,35.353535354
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",650,276,82,29.710144928
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",11456,216,40,18.518518519
+"HRV","Croatia","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2093,140,129,92.142857143
+"CYP","Cyprus","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",250,32,27,84.375
+"CZE","Czechia","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",7711,95,31,32.631578947
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1114,94,68,72.340425532
+"ETH","Ethiopia","African Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",139,16,13,81.25
+"FRA","France","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",24352,427,58,13.583138173
+"GEO","Georgia","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",433,82,31,37.804878049
+"DEU","Germany","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",41630,425,14,3.294117647
+"GRC","Greece","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",5814,1158,928,80.138169257
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2314,315,184,58.412698413
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2277,194,143,73.711340206
+"IRL","Ireland","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",5053,57,1,1.754385965
+"ITA","Italy","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",37247,1636,1289,78.789731051
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",627,47,38,80.85106383
+"XKX","Kosovo","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",151,45,39,86.666666667
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",314,25,2,8
+"LVA","Latvia","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1712,77,56,72.727272727
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",218,47,32,68.085106383
+"LTU","Lithuania","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2452,107,89,83.177570093
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",25194,1818,737,40.539053905
+"MLI","Mali","African Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",387,13,6,46.153846154
+"MLT","Malta","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",624,15,0,0
+"MMR","Myanmar","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1201,119,25,21.008403361
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2380,346,164,47.398843931
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",12741,110,4,3.636363636
+"MKD","North Macedonia","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",276,37,26,70.27027027
+"NOR","Norway","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",6599,21,1,4.761904762
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1007,133,77,57.894736842
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",8980,315,210,66.666666667
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",6468,1104,331,29.981884058
+"POL","Poland","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",6404,313,178,56.869009585
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",3646,225,144,64
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",91,10,5,50
+"RUS","Russian Federation","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1173,94,84,89.361702128
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2528,297,205,69.023569024
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1057,19,2,10.526315789
+"ZAF","South Africa","African Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",20489,2355,1785,75.796178344
+"SWE","Sweden","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",18598,76,6,7.894736842
+"CHE","Switzerland","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",10424,57,5,8.771929825
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",5463,522,213,40.804597701
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",2464,97,35,36.082474227
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",39230,692,32,4.624277457
+"ZMB","Zambia","African Region",2019,"BLOOD","Acinetobacter spp.","Gentamicin",1377,17,9,52.941176471
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Gentamicin",7376,615,464,75.447154472
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",9316,99,3,3.03030303
+"AUT","Austria","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",8660,57,5,8.771929825
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",568,96,54,56.25
+"BEL","Belgium","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",7424,145,4,2.75862069
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",954,348,330,94.827586207
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Gentamicin",584,65,42,64.615384615
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",909,133,34,25.563909774
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1191,421,187,44.418052257
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",10894,189,57,30.158730159
+"HRV","Croatia","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1800,225,217,96.444444444
+"CYP","Cyprus","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",739,116,80,68.965517241
+"CZE","Czechia","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",6846,82,27,32.926829268
+"DNK","Denmark","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",15267,78,6,7.692307692
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",901,42,33,78.571428571
+"ETH","Ethiopia","African Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",431,35,21,60
+"FRA","France","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",33629,643,40,6.220839813
+"GEO","Georgia","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",741,166,93,56.024096386
+"DEU","Germany","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",48396,517,21,4.061895551
+"GRC","Greece","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",2415,725,653,90.068965517
+"IND","India","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",12371,288,157,54.513888889
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1676,306,187,61.111111111
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1854,296,221,74.662162162
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",497,51,31,60.784313725
+"IRL","Ireland","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",3278,44,0,0
+"ITA","Italy","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",41249,2496,2003,80.248397436
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",446,57,35,61.403508772
+"XKX","Kosovo","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",161,59,43,72.881355932
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",422,28,1,3.571428571
+"LVA","Latvia","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",980,52,33,63.461538462
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",565,52,39,75
+"LTU","Lithuania","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",2507,153,132,86.274509804
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",20249,1600,744,46.5
+"MUS","Mauritius","African Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1353,289,187,64.705882353
+"MMR","Myanmar","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",845,101,41,40.594059406
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1515,167,83,49.700598802
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",12566,139,2,1.438848921
+"MKD","North Macedonia","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",293,39,32,82.051282051
+"NOR","Norway","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",5774,24,0,0
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",876,75,48,64
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",5623,171,110,64.32748538
+"PER","Peru","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Gentamicin",793,274,186,67.883211679
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",4276,850,272,32
+"POL","Poland","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",4975,363,216,59.504132231
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1116,31,7,22.580645161
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",4095,217,131,60.368663594
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",154,58,57,98.275862069
+"RUS","Russian Federation","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",1305,203,185,91.133004926
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",2458,477,364,76.310272537
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",870,12,5,41.666666667
+"ZAF","South Africa","African Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",23840,4544,3178,69.938380282
+"SWE","Sweden","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",19343,90,10,11.111111111
+"CHE","Switzerland","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",10256,81,11,13.580246914
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",6159,654,282,43.119266055
+"UKR","Ukraine","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",292,37,26,70.27027027
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",2925,122,59,48.360655738
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",40326,568,12,2.112676056
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",378,15,5,33.333333333
+"ZMB","Zambia","African Region",2020,"BLOOD","Acinetobacter spp.","Gentamicin",132,11,6,54.545454545
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Gentamicin",9243,752,542,72.074468085
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",9783,84,0,0
+"AUT","Austria","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",8978,50,6,12
+"BEL","Belgium","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",8120,141,8,5.673758865
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1457,684,682,99.707602339
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Gentamicin",953,204,57,27.941176471
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",729,76,30,39.473684211
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",11056,203,49,24.137931034
+"HRV","Croatia","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",2164,405,400,98.765432099
+"CYP","Cyprus","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",742,214,189,88.317757009
+"CZE","Czechia","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",7181,122,62,50.819672131
+"DNK","Denmark","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",15439,142,8,5.633802817
+"ETH","Ethiopia","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",786,72,42,58.333333333
+"FRA","France","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",34356,633,32,5.055292259
+"GEO","Georgia","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",666,211,130,61.611374408
+"DEU","Germany","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",52195,532,20,3.759398496
+"GRC","Greece","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",3973,1267,1155,91.160220994
+"IND","India","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",34056,3708,1912,51.564185545
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",3070,610,401,65.737704918
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",2037,464,234,50.431034483
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1242,94,50,53.191489362
+"IRL","Ireland","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",4465,63,2,3.174603175
+"ITA","Italy","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",42929,2697,2295,85.094549499
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1611,89,43,48.314606742
+"XKX","Kosovo","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",213,93,88,94.623655914
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",340,17,7,41.176470588
+"LVA","Latvia","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1786,82,56,68.292682927
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",315,49,39,79.591836735
+"LTU","Lithuania","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",2871,351,328,93.447293447
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",24658,2873,1446,50.33066481
+"MLI","Mali","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",280,21,7,33.333333333
+"MLT","Malta","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",569,15,0,0
+"MUS","Mauritius","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1400,258,185,71.705426357
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1301,234,115,49.145299145
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",11306,184,8,4.347826087
+"MKD","North Macedonia","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",284,44,41,93.181818182
+"NOR","Norway","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",6126,38,1,2.631578947
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1621,257,205,79.766536965
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",10931,1457,808,55.456417296
+"PER","Peru","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1363,307,208,67.752442997
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",4850,1125,450,40
+"POL","Poland","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",6358,808,435,53.836633663
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",742,15,1,6.666666667
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",4488,265,196,73.962264151
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",200,62,60,96.774193548
+"RUS","Russian Federation","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",2762,250,199,79.6
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1126,200,137,68.5
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",2011,49,15,30.612244898
+"ZAF","South Africa","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",23334,4871,3762,77.232601109
+"SWE","Sweden","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",21163,111,6,5.405405405
+"CHE","Switzerland","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",10322,76,10,13.157894737
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",6559,778,442,56.812339332
+"UKR","Ukraine","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",662,127,68,53.543307087
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",3989,215,106,49.302325581
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",55018,833,24,2.881152461
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",1410,55,24,43.636363636
+"ZMB","Zambia","African Region",2021,"BLOOD","Acinetobacter spp.","Gentamicin",377,28,12,42.857142857
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Gentamicin",8366,457,282,61.70678337
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",10715,110,2,1.818181818
+"AUT","Austria","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",9738,54,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",582,106,51,48.113207547
+"BEL","Belgium","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",8179,143,2,1.398601399
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1207,360,355,98.611111111
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Gentamicin",776,111,83,74.774774775
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",466,94,45,47.872340426
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1086,173,66,38.150289017
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",10173,223,72,32.286995516
+"HRV","Croatia","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2333,288,277,96.180555556
+"CYP","Cyprus","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",837,202,158,78.217821782
+"CZE","Czechia","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",8099,85,32,37.647058824
+"DNK","Denmark","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",9810,96,5,5.208333333
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",383,27,23,85.185185185
+"ETH","Ethiopia","African Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1371,117,77,65.811965812
+"FRA","France","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",32868,651,32,4.915514593
+"GEO","Georgia","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1007,207,146,70.531400966
+"DEU","Germany","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",58337,614,22,3.583061889
+"GRC","Greece","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",5450,1524,1356,88.976377953
+"IND","India","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",43929,6009,3443,57.297387252
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",5596,1108,653,58.935018051
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2263,443,314,70.880361174
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1525,349,220,63.037249284
+"IRL","Ireland","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",4957,62,1,1.612903226
+"ITA","Italy","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",52853,2819,2388,84.710890387
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2027,291,170,58.419243986
+"XKX","Kosovo","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",189,35,34,97.142857143
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",461,54,20,37.037037037
+"LVA","Latvia","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",845,46,23,50
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1084,23,18,78.260869565
+"LTU","Lithuania","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2952,133,112,84.210526316
+"MLI","Mali","African Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",286,17,8,47.058823529
+"MLT","Malta","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",706,15,1,6.666666667
+"MUS","Mauritius","African Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1305,211,176,83.412322275
+"MMR","Myanmar","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",60,10,6,60
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2829,356,154,43.258426966
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",12954,186,2,1.075268817
+"MKD","North Macedonia","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",279,31,30,96.774193548
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2075,184,91,49.456521739
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",16099,2993,1382,46.17440695
+"PER","Peru","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1005,94,48,51.063829787
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",5937,1177,425,36.108751062
+"POL","Poland","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",6631,446,194,43.497757848
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1010,26,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",4484,388,286,73.711340206
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",191,41,38,92.682926829
+"RUS","Russian Federation","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",4369,456,311,68.201754386
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1962,214,112,52.336448598
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2732,70,12,17.142857143
+"ZAF","South Africa","African Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",24658,5493,3581,65.192062625
+"SWE","Sweden","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",21788,94,2,2.127659574
+"CHE","Switzerland","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",11308,83,9,10.843373494
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",9544,764,380,49.738219895
+"UKR","Ukraine","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",1208,185,125,67.567567568
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",4194,149,28,18.791946309
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",57886,1005,20,1.990049751
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Acinetobacter spp.","Gentamicin",2072,180,101,56.111111111
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Gentamicin",9290,547,352,64.351005484
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",11075,128,1,0.78125
+"AUT","Austria","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",9268,47,5,10.638297872
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",964,92,61,66.304347826
+"BEL","Belgium","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",8519,111,6,5.405405405
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1233,204,196,96.078431373
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Gentamicin",3041,235,139,59.14893617
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",703,159,73,45.911949686
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1186,328,103,31.402439024
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",10749,226,58,25.663716814
+"HRV","Croatia","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",3001,259,239,92.277992278
+"CYP","Cyprus","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",939,132,107,81.060606061
+"CZE","Czechia","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",8388,89,28,31.460674157
+"DNK","Denmark","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",9735,87,2,2.298850575
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",919,68,50,73.529411765
+"ETH","Ethiopia","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1761,382,218,57.068062827
+"GEO","Georgia","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",912,104,80,76.923076923
+"DEU","Germany","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",68742,747,21,2.81124498
+"GRC","Greece","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",6577,1518,1332,87.747035573
+"IND","India","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",41375,8298,4940,59.53241745
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",9180,1787,1085,60.716284275
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",2925,552,352,63.768115942
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",2164,437,322,73.684210526
+"IRL","Ireland","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",4975,56,0,0
+"ITA","Italy","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",60627,3000,2187,72.9
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",3297,296,170,57.432432432
+"XKX","Kosovo","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",146,27,24,88.888888889
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",605,54,19,35.185185185
+"LVA","Latvia","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1252,75,39,52
+"LTU","Lithuania","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",3116,120,99,82.5
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",27407,2652,993,37.443438914
+"MLI","Mali","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",275,22,6,27.272727273
+"MLT","Malta","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",859,23,1,4.347826087
+"MUS","Mauritius","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1551,213,182,85.44600939
+"MMR","Myanmar","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",130,12,3,25
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",2740,492,232,47.154471545
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",13712,189,8,4.232804233
+"MKD","North Macedonia","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",267,26,25,96.153846154
+"NOR","Norway","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",6606,37,1,2.702702703
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",2586,232,124,53.448275862
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",13338,2063,1123,54.435288415
+"PER","Peru","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1623,123,79,64.227642276
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",7705,1428,426,29.831932773
+"POL","Poland","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",7385,425,202,47.529411765
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1274,43,3,6.976744186
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",5416,394,269,68.274111675
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",380,54,35,64.814814815
+"RUS","Russian Federation","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",9671,1041,726,69.740634006
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1927,167,86,51.497005988
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",2967,46,6,13.043478261
+"ZAF","South Africa","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",26026,5878,3858,65.634569581
+"SWE","Sweden","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",22276,87,1,1.149425287
+"CHE","Switzerland","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",12511,81,11,13.580246914
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",14722,1533,848,55.316373125
+"UKR","Ukraine","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1636,167,97,58.083832335
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",3959,147,16,10.884353741
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",63207,997,28,2.808425276
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",1810,213,131,61.502347418
+"ZMB","Zambia","African Region",2023,"BLOOD","Acinetobacter spp.","Gentamicin",510,22,10,45.454545455
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Gentamicin",8586,473,288,60.88794926
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",11676,138,0,0
+"AUT","Austria","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",10288,51,2,3.921568627
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1008,123,80,65.040650407
+"BEL","Belgium","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",9838,92,1,1.086956522
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1312,195,181,92.820512821
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Gentamicin",6911,275,158,57.454545455
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1206,178,91,51.123595506
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2184,395,180,45.569620253
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",11345,191,30,15.706806283
+"HRV","Croatia","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2485,210,188,89.523809524
+"CYP","Cyprus","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1095,118,96,81.355932203
+"CZE","Czechia","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",8898,101,18,17.821782178
+"DNK","Denmark","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",9761,96,5,5.208333333
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2815,236,172,72.881355932
+"ETH","Ethiopia","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1794,357,200,56.022408964
+"FRA","France","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",38112,818,29,3.545232274
+"GEO","Georgia","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",842,45,36,80
+"DEU","Germany","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",97443,963,33,3.426791277
+"GRC","Greece","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",5168,964,844,87.55186722
+"IND","India","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",44440,8432,5130,60.839658444
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",9692,1530,849,55.490196078
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2845,377,276,73.209549072
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2841,712,531,74.578651685
+"IRL","Ireland","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",4623,57,1,1.754385965
+"ITA","Italy","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",66863,2619,1823,69.606720122
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",3023,311,233,74.919614148
+"XKX","Kosovo","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",137,41,37,90.243902439
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",657,48,8,16.666666667
+"LVA","Latvia","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1581,56,36,64.285714286
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",303,34,27,79.411764706
+"LTU","Lithuania","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",3728,144,110,76.388888889
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",27538,2421,962,39.735646427
+"MLI","Mali","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",135,10,2,20
+"MLT","Malta","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",978,15,0,0
+"MUS","Mauritius","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1383,177,113,63.84180791
+"MMR","Myanmar","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",294,22,12,54.545454545
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2866,424,133,31.367924528
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",16067,194,6,3.092783505
+"MKD","North Macedonia","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",250,18,15,83.333333333
+"NOR","Norway","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",6730,54,1,1.851851852
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2452,183,82,44.808743169
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",8461,2069,992,47.945867569
+"PER","Peru","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1611,59,23,38.983050847
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",7930,1397,440,31.496062992
+"POL","Poland","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",8713,445,179,40.224719101
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1283,49,2,4.081632653
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",11870,382,252,65.968586387
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",362,48,37,77.083333333
+"RUS","Russian Federation","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2175,126,89,70.634920635
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2185,188,83,44.14893617
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2797,48,8,16.666666667
+"ZAF","South Africa","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",26226,4101,2635,64.252621312
+"SWE","Sweden","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",21888,77,4,5.194805195
+"CHE","Switzerland","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",11759,87,6,6.896551724
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",29787,3119,1626,52.13209362
+"UKR","Ukraine","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",2769,325,233,71.692307692
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",4539,146,6,4.109589041
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",66079,1062,47,4.425612053
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",1805,234,135,57.692307692
+"ZMB","Zambia","African Region",2024,"BLOOD","Acinetobacter spp.","Gentamicin",595,61,27,44.262295082

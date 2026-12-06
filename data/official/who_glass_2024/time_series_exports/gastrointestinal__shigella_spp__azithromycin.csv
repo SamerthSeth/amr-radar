@@ -1,0 +1,24 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Azithromycin
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Shigella spp.","Azithromycin",3376,1118,21,1.878354204
+"USA","United States of America","Region of the Americas",2018,"STOOL","Shigella spp.","Azithromycin",2915,458,160,34.934497817
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Shigella spp.","Azithromycin",2892,1327,18,1.356443105
+"USA","United States of America","Region of the Americas",2019,"STOOL","Shigella spp.","Azithromycin",2355,372,140,37.634408602
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Shigella spp.","Azithromycin",2201,1120,6,0.535714286
+"USA","United States of America","Region of the Americas",2020,"STOOL","Shigella spp.","Azithromycin",1783,225,94,41.777777778
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Shigella spp.","Azithromycin",2270,1233,8,0.648824006
+"USA","United States of America","Region of the Americas",2021,"STOOL","Shigella spp.","Azithromycin",1815,231,101,43.722943723
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Shigella spp.","Azithromycin",2265,1278,25,1.956181534
+"USA","United States of America","Region of the Americas",2022,"STOOL","Shigella spp.","Azithromycin",2069,275,74,26.909090909
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Shigella spp.","Azithromycin",3273,1838,29,1.577801959
+"USA","United States of America","Region of the Americas",2023,"STOOL","Shigella spp.","Azithromycin",2256,391,97,24.808184143
+"ARG","Argentina","Region of the Americas",2024,"STOOL","Shigella spp.","Azithromycin",2907,1730,48,2.774566474

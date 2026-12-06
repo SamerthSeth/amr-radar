@@ -2,9 +2,9 @@ import type { CountrySummary, DatasetResult, FilterOptions, Observation } from '
 
 const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000';
 let bundledCache: Observation[] | null = null;
-const BUNDLED_DATASET_NAME = 'WHO GLASS AMR (2024 observations; 2026 dashboard refresh)';
+const BUNDLED_DATASET_NAME = 'WHO GLASS AMR (2018–2024 observations; 2026 dashboard refresh)';
 const BUNDLED_SOURCE_URL = 'https://worldhealthorg.shinyapps.io/glass-dashboard/';
-const BUNDLED_ATTRIBUTION = 'World Health Organization (WHO), GLASS, country-reported unadjusted observations for 2024; dashboard refreshed 30 November 2026. Credit WHO and reporting countries; no WHO endorsement is implied. Reuse is subject to WHO data policy and terms.';
+const BUNDLED_ATTRIBUTION = 'World Health Organization (WHO), GLASS, country-reported unadjusted observations for 2018–2024; latest observation year 2024; dashboard refreshed 30 November 2026. Credit WHO and reporting countries; no WHO endorsement is implied. Reuse is subject to WHO data policy and terms.';
 
 async function request<T>(path: string): Promise<T> {
   const response = await fetch(`${API}/api/v1${path}`);
@@ -14,8 +14,8 @@ async function request<T>(path: string): Promise<T> {
 
 export async function getBundledData(): Promise<Observation[]> {
   if (bundledCache) return bundledCache;
-  const response = await fetch('/glass_amr_2024.json');
-  if (!response.ok) throw new Error('The bundled WHO GLASS 2024 data could not be loaded.');
+  const response = await fetch('/glass_amr_2018_2024.json');
+  if (!response.ok) throw new Error('The bundled WHO GLASS 2018–2024 data could not be loaded.');
   bundledCache = (await response.json()) as Observation[];
   return bundledCache;
 }
@@ -48,7 +48,7 @@ export async function getObservations(filters: FilterOptions = {}): Promise<Data
     return { items, total: first.total, dataMode: first.data_mode, datasetName: first.dataset_name, importedAt: first.imported_at, datasetVersion: first.dataset_version, originalFilename: first.original_filename, retrievedAt: first.retrieved_at, sourceUrl: first.source_url, licenseAttribution: first.license_attribution, dataPeriodStart: first.data_period_start, dataPeriodEnd: first.data_period_end, source: 'api' };
   } catch {
     const items = filterObservations(await getBundledData(), filters);
-    return { items, total: items.length, dataMode: 'official', datasetName: BUNDLED_DATASET_NAME, importedAt: null, datasetVersion: 'Dashboard refresh 2026-11-30', originalFilename: 'WHO GLASS 2024 dashboard export bundle (10 files)', retrievedAt: '2026-12-06', sourceUrl: BUNDLED_SOURCE_URL, licenseAttribution: BUNDLED_ATTRIBUTION, dataPeriodStart: 2024, dataPeriodEnd: 2024, source: 'bundled' };
+    return { items, total: items.length, dataMode: 'official', datasetName: BUNDLED_DATASET_NAME, importedAt: null, datasetVersion: 'Dashboard refresh 2026-11-30; comparable trend exports 2018–2024', originalFilename: 'WHO GLASS dashboard exports (103 files)', retrievedAt: '2026-12-06', sourceUrl: BUNDLED_SOURCE_URL, licenseAttribution: BUNDLED_ATTRIBUTION, dataPeriodStart: 2018, dataPeriodEnd: 2024, source: 'bundled' };
   }
 }
 

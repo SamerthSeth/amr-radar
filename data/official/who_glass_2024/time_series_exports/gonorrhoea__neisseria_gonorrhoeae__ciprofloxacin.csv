@@ -1,0 +1,163 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",25.890949972,54.545454545,58.43373494,66.628830874,100
+2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",27.367675695,62.954059829,72.009517629,80.715746866,100
+2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",30.746606335,51.837837838,62.697907831,81.581920904,100
+2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",32.827622286,57.391304348,81.434474616,87.439613527,92.753623188
+2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",31.433224756,58.518722804,74.033149171,87.715371049,100
+2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",36.750428327,62.5,72.842998586,81.108940972,100
+2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",36.923076923,58.485576923,68.976302177,81.670833333,94.871794872
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"AUS","Australia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",9006,8895,2303,25.890949972
+"AUT","Austria","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",242,242,136,56.198347107
+"CAN","Canada","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",22429,3124,1737,55.601792574
+"FRA","France","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",65,65,37,56.923076923
+"DEU","Germany","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",166,166,97,58.43373494
+"GRC","Greece","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",79,79,45,56.962025316
+"IRL","Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",98,97,49,50.515463918
+"ITA","Italy","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",86,86,51,59.302325581
+"JPN","Japan","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",1167,881,587,66.628830874
+"MYS","Malaysia","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",183,165,106,64.242424242
+"NLD","Netherlands (Kingdom of the)","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",148,148,42,28.378378378
+"NOR","Norway","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",226,226,141,62.389380531
+"OMN","Oman","Eastern Mediterranean Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",19,11,6,54.545454545
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",48,48,45,93.75
+"PHL","Philippines","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",103,100,80,80
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",73,72,67,93.055555556
+"SWE","Sweden","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",129,129,78,60.465116279
+"CHE","Switzerland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",110,96,49,51.041666667
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",170,164,153,93.292682927
+"UGA","Uganda","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",340,340,340,100
+"USA","United States of America","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",5160,5160,1611,31.220930233
+"AUS","Australia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",5649,5649,1546,27.367675695
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",71,69,52,75.362318841
+"JPN","Japan","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",1023,936,602,64.316239316
+"MYS","Malaysia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",168,134,92,68.656716418
+"NOR","Norway","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",325,325,178,54.769230769
+"OMN","Oman","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",54,46,36,78.260869565
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",12,12,12,100
+"PHL","Philippines","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",140,128,102,79.6875
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",99,99,94,94.949494949
+"SGP","Singapore","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",359,359,291,81.058495822
+"CHE","Switzerland","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",154,152,101,66.447368421
+"THA","Thailand","South-East Asia Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",79,32,20,62.5
+"UGA","Uganda","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",329,328,327,99.695121951
+"USA","United States of America","Region of the Americas",2019,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",5480,5480,1941,35.419708029
+"AUS","Australia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",4420,4420,1359,30.746606335
+"AUT","Austria","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",198,198,113,57.070707071
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",59,59,47,79.661016949
+"FRA","France","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",162,162,97,59.87654321
+"DEU","Germany","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",998,996,560,56.224899598
+"GRC","Greece","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",99,99,86,86.868686869
+"IRL","Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",50,50,28,56
+"ITA","Italy","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",90,90,59,65.555555556
+"JPN","Japan","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",825,793,565,71.248423707
+"MYS","Malaysia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",138,131,83,63.358778626
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",125,125,61,48.8
+"NOR","Norway","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",254,254,128,50.393700787
+"OMN","Oman","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",23,18,14,77.777777778
+"PHL","Philippines","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",44,39,34,87.179487179
+"QAT","Qatar","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",119,111,56,50.45045045
+"SGP","Singapore","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",225,225,185,82.222222222
+"SWE","Sweden","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",108,108,67,62.037037037
+"CHE","Switzerland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",154,153,77,50.326797386
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",42,40,35,87.5
+"UGA","Uganda","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",290,290,290,100
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",292,220,200,90.909090909
+"USA","United States of America","Region of the Americas",2020,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",3741,3741,1301,34.776797648
+"AUS","Australia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",3735,3735,1695,45.381526104
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",52,51,47,92.156862745
+"CAN","Canada","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",16954,1811,891,49.199337383
+"JPN","Japan","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",698,698,514,73.638968481
+"MYS","Malaysia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",89,83,61,73.493975904
+"NOR","Norway","European Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",115,115,57,49.565217391
+"OMN","Oman","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",41,33,28,84.848484848
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",58,57,49,85.964912281
+"PHL","Philippines","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",14,14,11,78.571428571
+"QAT","Qatar","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",66,65,39,60
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",10,10,9,90
+"SGP","Singapore","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",121,121,102,84.297520661
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",70,69,64,92.753623188
+"UGA","Uganda","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",34,23,20,86.956521739
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",269,180,160,88.888888889
+"USA","United States of America","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",3823,3823,1255,32.827622286
+"AUS","Australia","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",4643,4643,2515,54.167564075
+"AUT","Austria","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",307,307,242,78.827361564
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",36,36,36,100
+"CAN","Canada","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",16661,1995,1016,50.927318296
+"FRA","France","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",200,200,134,67
+"DEU","Germany","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",148,148,92,62.162162162
+"GRC","Greece","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",83,83,54,65.060240964
+"IRL","Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",143,143,78,54.545454545
+"ITA","Italy","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",81,81,70,86.419753086
+"JPN","Japan","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",950,950,792,83.368421053
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",190,190,90,47.368421053
+"NOR","Norway","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",441,441,242,54.875283447
+"OMN","Oman","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",41,40,39,97.5
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",48,40,36,90
+"PHL","Philippines","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",42,34,24,70.588235294
+"QAT","Qatar","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",99,96,75,78.125
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",18,15,14,93.333333333
+"SGP","Singapore","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",181,181,134,74.033149171
+"SWE","Sweden","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",89,89,60,67.415730337
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",96,91,81,89.010989011
+"UGA","Uganda","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",148,42,42,100
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",424,306,262,85.620915033
+"USA","United States of America","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",3684,3684,1158,31.433224756
+"AUS","Australia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",6002,5897,3276,55.553671358
+"AUT","Austria","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",303,303,225,74.257425743
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",51,49,31,63.265306122
+"CAN","Canada","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",1738,1737,1132,65.169833045
+"FRA","France","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",174,174,121,69.540229885
+"DEU","Germany","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",164,164,110,67.073170732
+"GRC","Greece","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",72,72,45,62.5
+"IRL","Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",108,108,50,46.296296296
+"ITA","Italy","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",75,75,59,78.666666667
+"JPN","Japan","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",1134,1134,903,79.62962963
+"MYS","Malaysia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",396,274,210,76.642335766
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",72,72,45,62.5
+"NOR","Norway","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",815,815,382,46.871165644
+"OMN","Oman","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",52,38,37,97.368421053
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",65,63,61,96.825396825
+"PHL","Philippines","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",26,22,22,100
+"QAT","Qatar","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",102,101,76,75.247524752
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",30,14,10,71.428571429
+"SGP","Singapore","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",271,271,236,87.084870849
+"SWE","Sweden","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",93,93,47,50.537634409
+"CHE","Switzerland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",229,213,160,75.117370892
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",264,244,224,91.803278689
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",377,256,219,85.546875
+"USA","United States of America","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",3502,3502,1287,36.750428327
+"AUS","Australia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",6180,5640,3164,56.09929078
+"AUT","Austria","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",330,329,213,64.741641337
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",33,26,15,57.692307692
+"CAN","Canada","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",21715,1271,936,73.642800944
+"FRA","France","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",197,197,121,61.421319797
+"DEU","Germany","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",163,163,113,69.325153374
+"GRC","Greece","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",80,80,47,58.75
+"IRL","Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",115,115,59,51.304347826
+"ITA","Italy","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",82,82,59,71.951219512
+"JPN","Japan","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",788,788,684,86.802030457
+"MYS","Malaysia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",499,375,311,82.933333333
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",75,74,33,44.594594595
+"NOR","Norway","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",775,775,442,57.032258065
+"OMN","Oman","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",45,39,37,94.871794872
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",14,14,9,64.285714286
+"PHL","Philippines","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",135,119,105,88.235294118
+"QAT","Qatar","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",192,192,156,81.25
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",25,22,17,77.272727273
+"SGP","Singapore","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",284,284,229,80.633802817
+"SWE","Sweden","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",118,118,76,64.406779661
+"CHE","Switzerland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",217,204,140,68.62745098
+"THA","Thailand","South-East Asia Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",394,332,294,88.554216867
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",239,181,154,85.082872928
+"USA","United States of America","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Ciprofloxacin",1820,1820,672,36.923076923

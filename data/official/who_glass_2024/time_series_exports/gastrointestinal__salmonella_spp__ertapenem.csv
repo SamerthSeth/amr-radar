@@ -1,0 +1,73 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Ertapenem",0,0,0,0.408163265,3.157894737
+2019,"STOOL","Salmonella spp.","Ertapenem",0,0,0.415800416,0.709219858,2.189781022
+2020,"STOOL","Salmonella spp.","Ertapenem",0,0,0,0.556586271,1.428571429
+2021,"STOOL","Salmonella spp.","Ertapenem",0,0,0,1.180356648,1.388888889
+2022,"STOOL","Salmonella spp.","Ertapenem",0,0,0.144092219,0.560965915,1.379310345
+2023,"STOOL","Salmonella spp.","Ertapenem",0,0,0,0.041493776,1.165501166
+2024,"STOOL","Salmonella spp.","Ertapenem",0,0,0,0.4,6.382978723
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ertapenem",3065,68,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ertapenem",115,81,0,0
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ertapenem",1999,99,1,1.01010101
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Ertapenem",539,114,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ertapenem",166,95,3,3.157894737
+"ZAF","South Africa","African Region",2018,"STOOL","Salmonella spp.","Ertapenem",1481,490,2,0.408163265
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Ertapenem",592,200,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ertapenem",49,46,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ertapenem",818,230,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ertapenem",2758,39,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ertapenem",72,51,1,1.960784314
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ertapenem",2165,141,1,0.709219858
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Ertapenem",232,37,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ertapenem",235,137,3,2.189781022
+"ZAF","South Africa","African Region",2019,"STOOL","Salmonella spp.","Ertapenem",1225,481,2,0.415800416
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Ertapenem",640,183,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ertapenem",26,25,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ertapenem",1005,419,2,0.477326969
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ertapenem",2818,350,5,1.428571429
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ertapenem",2347,24,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ertapenem",56,19,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ertapenem",2083,93,0,0
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Ertapenem",156,29,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ertapenem",103,84,0,0
+"ZAF","South Africa","African Region",2020,"STOOL","Salmonella spp.","Ertapenem",1138,539,3,0.556586271
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Ertapenem",482,150,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ertapenem",1068,393,3,0.763358779
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ertapenem",2711,274,3,1.094890511
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ertapenem",2293,57,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ertapenem",34,14,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ertapenem",97,39,0,0
+"ZAF","South Africa","African Region",2021,"STOOL","Salmonella spp.","Ertapenem",995,474,6,1.265822785
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ertapenem",14,14,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ertapenem",1289,432,6,1.388888889
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ertapenem",2171,347,1,0.288184438
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ertapenem",1883,51,0,0
+"POL","Poland","European Region",2022,"STOOL","Salmonella spp.","Ertapenem",293,20,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ertapenem",1509,725,10,1.379310345
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ertapenem",2584,1205,1,0.082987552
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ertapenem",18,13,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ertapenem",2818,65,0,0
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Ertapenem",1052,25,0,0
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Ertapenem",836,300,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ertapenem",99,30,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ertapenem",1777,858,10,1.165501166
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ertapenem",2880,1723,6,0.348229832
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ertapenem",2329,141,9,6.382978723
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ertapenem",41,27,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ertapenem",3390,111,2,1.801801802
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ertapenem",133,48,0,0
+"ZAF","South Africa","African Region",2024,"STOOL","Salmonella spp.","Ertapenem",1408,500,2,0.4
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Ertapenem",884,315,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ertapenem",65,37,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ertapenem",1517,717,0,0

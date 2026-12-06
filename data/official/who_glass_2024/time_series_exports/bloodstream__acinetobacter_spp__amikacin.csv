@@ -1,0 +1,374 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Amikacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Acinetobacter spp.","Amikacin",0,22.383771397,40.625,66.026711185,92.366412214
+2019,"BLOOD","Acinetobacter spp.","Amikacin",0,10.526315789,37.581699346,69.638554217,91.111111111
+2020,"BLOOD","Acinetobacter spp.","Amikacin",0,12.404371585,55.891238671,75.539531813,94.827586207
+2021,"BLOOD","Acinetobacter spp.","Amikacin",0,12,46.721311475,73.333333333,98.113207547
+2022,"BLOOD","Acinetobacter spp.","Amikacin",0,10.606060606,49.570166799,76.604278075,100
+2023,"BLOOD","Acinetobacter spp.","Amikacin",0,10.576325922,46.502057613,70.656155439,94.088669951
+2024,"BLOOD","Acinetobacter spp.","Amikacin",0,9.166666667,45.024266377,71.193941778,92.946859903
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Amikacin",7385,347,78,22.478386167
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",633,81,48,59.259259259
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",841,131,121,92.366412214
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Amikacin",314,32,13,40.625
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",520,98,14,14.285714286
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",11313,196,38,19.387755102
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",967,76,53,69.736842105
+"ETH","Ethiopia","African Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",122,15,4,26.666666667
+"GEO","Georgia","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",216,28,20,71.428571429
+"IND","India","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",14459,1862,1188,63.80236305
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",1381,205,51,24.87804878
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",1826,611,320,52.373158756
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",43,21,16,76.19047619
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",126859,1745,12,0.687679083
+"XKX","Kosovo","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",164,60,52,86.666666667
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",330,25,16,64
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",26268,2134,829,38.847235239
+"MLI","Mali","African Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",422,18,0,0
+"MLT","Malta","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",1116,10,0,0
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",1202,103,26,25.242718447
+"MKD","North Macedonia","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",176,21,14,66.666666667
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",631,55,32,58.181818182
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",7410,199,57,28.64321608
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",5595,664,148,22.289156627
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",3519,247,138,55.870445344
+"RUS","Russian Federation","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",427,76,67,88.157894737
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",2420,290,227,78.275862069
+"ZAF","South Africa","African Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",20691,1797,1175,65.386755704
+"CHE","Switzerland","European Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",19539,121,6,4.958677686
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",2629,312,96,30.769230769
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Amikacin",2452,17,3,17.647058824
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Amikacin",5783,275,76,27.636363636
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",9533,97,1,1.030927835
+"AUT","Austria","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",10215,58,5,8.620689655
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",780,90,40,44.444444444
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1020,221,199,90.045248869
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Amikacin",606,54,33,61.111111111
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",677,99,8,8.080808081
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",650,266,44,16.541353383
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",11456,216,36,16.666666667
+"HRV","Croatia","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2093,139,121,87.050359712
+"CZE","Czechia","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",7711,95,26,27.368421053
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1114,94,60,63.829787234
+"ETH","Ethiopia","African Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",139,10,4,40
+"FRA","France","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",24352,425,52,12.235294118
+"GEO","Georgia","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",433,38,21,55.263157895
+"DEU","Germany","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",41630,128,8,6.25
+"GRC","Greece","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",5814,1030,885,85.922330097
+"IND","India","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",24223,1245,867,69.638554217
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2314,305,98,32.131147541
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2277,526,360,68.441064639
+"IRL","Ireland","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",5053,30,1,3.333333333
+"ITA","Italy","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",37247,1584,1158,73.106060606
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",136246,1596,12,0.751879699
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",627,11,7,63.636363636
+"XKX","Kosovo","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",151,45,41,91.111111111
+"LVA","Latvia","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1712,78,60,76.923076923
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",218,47,33,70.212765957
+"LTU","Lithuania","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2452,106,88,83.018867925
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",25194,1797,644,35.837506956
+"MLI","Mali","African Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",387,13,1,7.692307692
+"MLT","Malta","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",624,16,0,0
+"MMR","Myanmar","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1201,50,13,26
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2380,365,150,41.095890411
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",12741,23,1,4.347826087
+"MKD","North Macedonia","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",276,34,24,70.588235294
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1007,135,68,50.37037037
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",8980,331,216,65.256797583
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",6468,731,161,22.024623803
+"POL","Poland","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",6404,306,115,37.581699346
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",3646,225,134,59.555555556
+"RUS","Russian Federation","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1173,118,95,80.508474576
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2528,274,206,75.182481752
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",1057,19,2,10.526315789
+"ZAF","South Africa","African Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",20489,1529,1073,70.176586004
+"SWE","Sweden","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",18598,65,5,7.692307692
+"CHE","Switzerland","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",10424,54,3,5.555555556
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",5463,489,131,26.789366053
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",2464,15,5,33.333333333
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Acinetobacter spp.","Amikacin",39230,314,9,2.866242038
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Amikacin",7376,626,167,26.677316294
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",9316,84,2,2.380952381
+"AUT","Austria","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",8660,46,4,8.695652174
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",568,96,62,64.583333333
+"BEL","Belgium","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",7424,154,2,1.298701299
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",954,348,330,94.827586207
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Amikacin",584,65,51,78.461538462
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",909,128,12,9.375
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1191,418,141,33.732057416
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",10894,189,50,26.455026455
+"HRV","Croatia","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1800,224,211,94.196428571
+"CYP","Cyprus","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",739,38,25,65.789473684
+"CZE","Czechia","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",6846,82,21,25.609756098
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",901,47,35,74.468085106
+"ETH","Ethiopia","African Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",431,60,8,13.333333333
+"FRA","France","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",33629,542,23,4.243542435
+"GEO","Georgia","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",741,80,50,62.5
+"DEU","Germany","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",48396,219,7,3.196347032
+"GRC","Greece","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",2415,724,651,89.917127072
+"IND","India","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",12371,1590,1088,68.427672956
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1676,310,118,38.064516129
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1854,422,335,79.383886256
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",497,50,34,68
+"IRL","Ireland","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",3278,14,0,0
+"ITA","Italy","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",41249,2394,1844,77.025898079
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",142185,1595,11,0.689655172
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",446,48,37,77.083333333
+"XKX","Kosovo","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",161,58,49,84.482758621
+"LVA","Latvia","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",980,52,37,71.153846154
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",565,52,36,69.230769231
+"LTU","Lithuania","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",2507,156,143,91.666666667
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",20249,1653,681,41.197822142
+"MUS","Mauritius","African Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1353,291,158,54.295532646
+"MMR","Myanmar","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",845,57,25,43.859649123
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1515,157,71,45.222929936
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",12566,34,0,0
+"MKD","North Macedonia","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",293,38,33,86.842105263
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",876,68,47,69.117647059
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",5623,331,185,55.891238671
+"PER","Peru","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Amikacin",793,212,119,56.132075472
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",4276,452,76,16.814159292
+"POL","Poland","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",4975,340,220,64.705882353
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1116,30,3,10
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",4095,217,122,56.221198157
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",154,58,50,86.206896552
+"RUS","Russian Federation","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",1305,244,225,92.213114754
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",2458,419,321,76.61097852
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",870,12,4,33.333333333
+"ZAF","South Africa","African Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",23840,2606,1606,61.627014582
+"SWE","Sweden","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",19343,61,7,11.475409836
+"CHE","Switzerland","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",10256,73,5,6.849315068
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",6159,612,195,31.862745098
+"UKR","Ukraine","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",292,45,36,80
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",2925,42,4,9.523809524
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Acinetobacter spp.","Amikacin",40326,258,6,2.325581395
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Amikacin",9243,749,313,41.789052069
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",9783,75,2,2.666666667
+"AUT","Austria","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",8978,60,7,11.666666667
+"BEL","Belgium","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",8120,144,5,3.472222222
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1457,689,676,98.113207547
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Amikacin",953,201,65,32.338308458
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",729,62,43,69.35483871
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",11056,203,43,21.18226601
+"HRV","Croatia","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",2164,384,371,96.614583333
+"CYP","Cyprus","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",742,38,31,81.578947368
+"CZE","Czechia","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",7181,122,55,45.081967213
+"ETH","Ethiopia","African Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",786,41,11,26.829268293
+"FRA","France","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",34356,596,22,3.691275168
+"GEO","Georgia","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",666,170,131,77.058823529
+"DEU","Germany","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",52195,183,11,6.010928962
+"GRC","Greece","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",3973,1267,1194,94.238358327
+"IND","India","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",34056,5777,3321,57.486584733
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",3070,601,214,35.607321131
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",2037,542,286,52.767527675
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1242,122,57,46.721311475
+"IRL","Ireland","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",4465,32,0,0
+"ITA","Italy","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",42929,2684,2240,83.45752608
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",148205,1616,27,1.670792079
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1611,89,45,50.561797753
+"XKX","Kosovo","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",213,93,79,84.946236559
+"LVA","Latvia","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1786,81,53,65.432098765
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",315,60,44,73.333333333
+"LTU","Lithuania","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",2871,359,342,95.264623955
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",24658,2945,1320,44.821731749
+"MLI","Mali","African Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",280,21,0,0
+"MLT","Malta","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",569,16,1,6.25
+"MUS","Mauritius","African Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1400,257,161,62.645914397
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1301,211,94,44.549763033
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",11306,40,0,0
+"MKD","North Macedonia","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",284,44,41,93.181818182
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1621,240,185,77.083333333
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",10931,1791,1030,57.509771078
+"PER","Peru","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Amikacin",1363,304,161,52.960526316
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",4850,624,155,24.83974359
+"POL","Poland","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",6358,797,519,65.119196989
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",742,15,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",4488,265,183,69.056603774
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",200,61,55,90.163934426
+"RUS","Russian Federation","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",2762,497,411,82.696177062
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",1126,177,119,67.231638418
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",2011,49,15,30.612244898
+"ZAF","South Africa","African Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",23334,2391,1768,73.943956504
+"SWE","Sweden","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",21163,65,1,1.538461538
+"CHE","Switzerland","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",10322,75,9,12
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",6559,702,323,46.011396011
+"UKR","Ukraine","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",662,136,90,66.176470588
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",3989,60,11,18.333333333
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Acinetobacter spp.","Amikacin",55018,482,16,3.319502075
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Amikacin",8366,480,172,35.833333333
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",10715,87,2,2.298850575
+"AUT","Austria","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",9738,87,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",582,107,53,49.53271028
+"BEL","Belgium","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",8179,149,1,0.67114094
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1207,341,328,96.187683284
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Amikacin",776,111,86,77.477477477
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",466,71,17,23.943661972
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1086,181,37,20.44198895
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",10173,224,68,30.357142857
+"HRV","Croatia","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2333,290,274,94.482758621
+"CYP","Cyprus","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",837,118,100,84.745762712
+"CZE","Czechia","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",8099,85,31,36.470588235
+"EGY","Egypt","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",383,34,26,76.470588235
+"ETH","Ethiopia","African Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1371,105,36,34.285714286
+"FRA","France","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",32868,671,30,4.470938897
+"GEO","Georgia","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1007,208,163,78.365384615
+"DEU","Germany","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",58337,235,11,4.680851064
+"GRC","Greece","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",5450,1524,1438,94.356955381
+"IND","India","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",43929,8187,5023,61.353365091
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",5596,1094,444,40.585009141
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2263,501,388,77.44510978
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1525,287,147,51.219512195
+"IRL","Ireland","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",4957,33,0,0
+"ITA","Italy","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",52853,2728,2256,82.697947214
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",158356,1656,24,1.449275362
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2027,305,181,59.344262295
+"XKX","Kosovo","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",189,35,34,97.142857143
+"LVA","Latvia","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",845,44,29,65.909090909
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1084,10,7,70
+"LTU","Lithuania","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2952,140,119,85
+"MLI","Mali","African Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",286,18,2,11.111111111
+"MLT","Malta","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",706,14,0,0
+"MUS","Mauritius","African Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1305,211,156,73.933649289
+"MMR","Myanmar","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",60,10,6,60
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2829,321,155,48.286604361
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",12954,28,1,3.571428571
+"MKD","North Macedonia","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",279,28,28,100
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2075,127,83,65.354330709
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",16099,3568,1770,49.607623318
+"PER","Peru","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Amikacin",1005,112,54,48.214285714
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",5937,715,180,25.174825175
+"POL","Poland","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",6631,460,270,58.695652174
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1010,26,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",4484,388,270,69.587628866
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",191,41,38,92.682926829
+"RUS","Russian Federation","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",4369,543,464,85.451197053
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1962,157,96,61.146496815
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",2732,46,10,21.739130435
+"ZAF","South Africa","African Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",24658,2822,1507,53.401842665
+"SWE","Sweden","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",21788,78,3,3.846153846
+"CHE","Switzerland","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",11308,88,8,9.090909091
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",9544,717,283,39.470013947
+"UKR","Ukraine","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",1208,187,144,77.005347594
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",4194,71,6,8.450704225
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Acinetobacter spp.","Amikacin",57886,630,19,3.015873016
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Amikacin",9290,561,248,44.206773619
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",11075,112,2,1.785714286
+"AUT","Austria","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",9268,77,5,6.493506494
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",964,91,57,62.637362637
+"BEL","Belgium","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",8519,135,8,5.925925926
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1233,203,191,94.088669951
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Amikacin",3041,210,148,70.476190476
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",703,159,26,16.352201258
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1186,315,72,22.857142857
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",10749,226,48,21.238938053
+"HRV","Croatia","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",3001,259,235,90.733590734
+"CYP","Cyprus","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",939,88,65,73.863636364
+"CZE","Czechia","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",8388,89,32,35.95505618
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",919,69,53,76.811594203
+"ETH","Ethiopia","African Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1761,233,63,27.038626609
+"GEO","Georgia","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",912,105,88,83.80952381
+"DEU","Germany","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",68742,289,7,2.422145329
+"GRC","Greece","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",6577,1523,1423,93.434011819
+"IND","India","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",41375,10244,6477,63.227254979
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",9180,1795,756,42.116991643
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",2925,624,429,68.75
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",2164,263,147,55.893536122
+"IRL","Ireland","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",4975,26,1,3.846153846
+"ITA","Italy","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",60627,2990,2118,70.836120401
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",169604,1712,16,0.934579439
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",3297,330,212,64.242424242
+"XKX","Kosovo","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",146,27,25,92.592592593
+"LVA","Latvia","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1252,63,38,60.317460317
+"LTU","Lithuania","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",3116,121,102,84.297520661
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",27407,2659,883,33.207972922
+"MLI","Mali","African Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",275,23,0,0
+"MLT","Malta","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",859,22,1,4.545454545
+"MUS","Mauritius","African Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1551,213,155,72.769953052
+"MMR","Myanmar","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",130,12,1,8.333333333
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",2740,486,226,46.502057613
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",13712,25,2,8
+"MKD","North Macedonia","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",267,26,24,92.307692308
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",2586,234,115,49.145299145
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",13338,2642,1512,57.229371688
+"PER","Peru","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Amikacin",1623,51,6,11.764705882
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",7705,1007,278,27.606752731
+"POL","Poland","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",7385,396,261,65.909090909
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1274,41,1,2.43902439
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",5416,394,249,63.197969543
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",380,55,47,85.454545455
+"RUS","Russian Federation","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",9671,1376,1186,86.191860465
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1927,129,81,62.790697674
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",2967,47,8,17.021276596
+"ZAF","South Africa","African Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",26026,2942,1704,57.919782461
+"SWE","Sweden","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",22276,70,6,8.571428571
+"CHE","Switzerland","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",12511,97,10,10.309278351
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",14722,1874,871,46.478121665
+"UKR","Ukraine","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",1636,194,155,79.896907216
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",3959,83,9,10.843373494
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Acinetobacter spp.","Amikacin",63207,605,10,1.652892562
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Amikacin",8586,512,218,42.578125
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",11676,125,3,2.4
+"AUT","Austria","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",10288,76,2,2.631578947
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1008,123,79,64.227642276
+"BEL","Belgium","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",9838,143,3,2.097902098
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1312,195,181,92.820512821
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Amikacin",6911,271,171,63.099630996
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1206,176,77,43.75
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2184,386,129,33.419689119
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",11345,191,23,12.041884817
+"HRV","Croatia","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2485,210,186,88.571428571
+"CYP","Cyprus","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1095,62,45,72.580645161
+"CZE","Czechia","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",8898,101,23,22.772277228
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2815,210,157,74.761904762
+"ETH","Ethiopia","African Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1794,245,64,26.12244898
+"FRA","France","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",38112,1117,42,3.76007162
+"GEO","Georgia","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",842,47,38,80.85106383
+"DEU","Germany","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",97443,399,11,2.756892231
+"GRC","Greece","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",5168,1035,962,92.946859903
+"IND","India","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",44440,10510,6654,63.311132255
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",9692,1542,511,33.138780804
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2845,369,279,75.609756098
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2841,313,219,69.968051118
+"IRL","Ireland","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",4623,18,0,0
+"ITA","Italy","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",66863,3156,2142,67.870722433
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",171754,1709,15,0.877706261
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",3023,369,261,70.731707317
+"XKX","Kosovo","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",137,41,34,82.926829268
+"LVA","Latvia","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1581,55,33,60
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",303,34,26,76.470588235
+"LTU","Lithuania","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",3728,144,109,75.694444444
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",27538,2415,815,33.747412008
+"MLI","Mali","African Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",135,10,1,10
+"MLT","Malta","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",978,15,1,6.666666667
+"MUS","Mauritius","African Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1383,176,91,51.704545455
+"MMR","Myanmar","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",294,22,11,50
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2866,451,139,30.820399113
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",16067,28,1,3.571428571
+"MKD","North Macedonia","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",250,21,19,90.476190476
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2452,172,78,45.348837209
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",8461,1975,1021,51.696202532
+"PER","Peru","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Amikacin",1611,183,76,41.530054645
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",7930,753,222,29.482071713
+"POL","Poland","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",8713,448,263,58.705357143
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",1283,50,1,2
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",11870,307,182,59.283387622
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",362,48,43,89.583333333
+"RUS","Russian Federation","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2175,305,265,86.885245902
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2185,169,85,50.295857988
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2797,48,8,16.666666667
+"SWE","Sweden","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",21888,81,4,4.938271605
+"CHE","Switzerland","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",11759,76,5,6.578947368
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",29787,3613,1615,44.699695544
+"UKR","Ukraine","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",2769,333,264,79.279279279
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",4539,128,3,2.34375
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Acinetobacter spp.","Amikacin",66079,650,17,2.615384615

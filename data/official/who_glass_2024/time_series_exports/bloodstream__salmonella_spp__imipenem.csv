@@ -1,0 +1,113 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Imipenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Imipenem",0,0,0.016207455,0.611257426,14.285714286
+2019,"BLOOD","Salmonella spp.","Imipenem",0,0,0,0,2.5
+2020,"BLOOD","Salmonella spp.","Imipenem",0,0,0,0.092137592,7.142857143
+2021,"BLOOD","Salmonella spp.","Imipenem",0,0,0,0,3.703703704
+2022,"BLOOD","Salmonella spp.","Imipenem",0,0,0,0.143678161,7.5
+2023,"BLOOD","Salmonella spp.","Imipenem",0,0,0,1.314721636,9.734513274
+2024,"BLOOD","Salmonella spp.","Imipenem",0,0,0,0.12541806,8.333333333
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"IND","India","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Imipenem",14459,49,7,14.285714286
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Imipenem",126859,491,1,0.203665988
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Imipenem",26268,145,2,1.379310345
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Imipenem",7410,3085,1,0.032414911
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Imipenem",5595,12,0,0
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Imipenem",6477,26,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Imipenem",3519,55,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Imipenem",2420,39,2,5.128205128
+"ZAF","South Africa","African Region",2018,"BLOOD","Salmonella spp.","Imipenem",20691,563,2,0.355239787
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Imipenem",2629,54,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Imipenem",1660,20,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Imipenem",2452,104,0,0
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Imipenem",41630,147,0,0
+"IND","India","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Imipenem",24223,275,0,0
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Imipenem",136246,530,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Imipenem",25194,112,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Imipenem",8980,4878,11,0.225502255
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Imipenem",6468,18,0,0
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Imipenem",6404,45,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Imipenem",3646,47,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Imipenem",2528,40,1,2.5
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Imipenem",20489,714,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Imipenem",5463,78,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Imipenem",932,19,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Imipenem",2464,129,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Imipenem",48396,176,0,0
+"IND","India","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Imipenem",12371,26,1,3.846153846
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Imipenem",1676,14,1,7.142857143
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Imipenem",142185,481,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Imipenem",20249,60,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Imipenem",5623,630,4,0.634920635
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Imipenem",4276,12,0,0
+"POL","Poland","European Region",2020,"BLOOD","Salmonella spp.","Imipenem",4975,23,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Imipenem",1116,80,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Imipenem",4095,37,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Imipenem",2458,34,0,0
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Imipenem",23840,814,1,0.122850123
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Imipenem",6159,101,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Imipenem",2925,87,0,0
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Imipenem",52195,206,0,0
+"IND","India","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Imipenem",34056,615,0,0
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Imipenem",3070,27,1,3.703703704
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Imipenem",148205,450,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Imipenem",24658,30,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Imipenem",10931,1755,0,0
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Imipenem",4850,14,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Imipenem",742,37,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Imipenem",4488,45,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Imipenem",1126,18,0,0
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Imipenem",23334,923,3,0.325027086
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Imipenem",6559,110,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Imipenem",854,11,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Imipenem",3989,140,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Imipenem",58337,240,0,0
+"IND","India","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Imipenem",43929,1652,20,1.210653753
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Imipenem",5596,80,6,7.5
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Imipenem",16099,128,0,0
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Imipenem",6631,27,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Imipenem",1010,26,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Imipenem",4484,49,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Imipenem",1962,30,0,0
+"ZAF","South Africa","African Region",2022,"BLOOD","Salmonella spp.","Imipenem",24658,710,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Imipenem",9544,174,1,0.574712644
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Imipenem",858,19,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Imipenem",4194,105,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Imipenem",68742,310,0,0
+"IND","India","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Imipenem",41375,11,0,0
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Imipenem",9180,113,11,9.734513274
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Imipenem",169604,764,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Imipenem",27407,68,3,4.411764706
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Imipenem",13338,59,0,0
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Imipenem",7705,61,1,1.639344262
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Imipenem",7385,28,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Imipenem",1274,42,0,0
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Imipenem",5416,75,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Imipenem",1927,27,1,3.703703704
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Imipenem",26026,874,4,0.457665904
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Imipenem",14722,352,1,0.284090909
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Imipenem",1332,18,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Imipenem",3959,101,1,0.99009901
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Imipenem",97443,383,0,0
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Imipenem",9692,96,8,8.333333333
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Imipenem",171754,752,2,0.265957447
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Imipenem",27538,71,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Imipenem",8461,40,0,0
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Imipenem",7930,98,1,1.020408163
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Imipenem",8713,37,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Imipenem",1283,43,0,0
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Imipenem",11870,69,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Imipenem",2185,33,0,0
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Imipenem",26226,598,1,0.16722408
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Imipenem",29787,575,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Imipenem",1421,27,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Imipenem",4539,116,0,0

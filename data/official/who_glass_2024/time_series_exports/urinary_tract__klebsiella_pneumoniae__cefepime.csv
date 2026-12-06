@@ -1,0 +1,248 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Cefepime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Cefepime",3.743315508,27.867590454,46.478873239,57.704918033,93.506493506
+2019,"URINE","Klebsiella pneumoniae","Cefepime",3.270066316,25.027981463,43.538268507,56.706893365,82.352941176
+2020,"URINE","Klebsiella pneumoniae","Cefepime",3.395436749,26.638907112,36.275510204,55.300802015,95.652173913
+2021,"URINE","Klebsiella pneumoniae","Cefepime",4.054875402,24.739310823,41.316526611,57.750147254,91.428571429
+2022,"URINE","Klebsiella pneumoniae","Cefepime",3.803860878,20.558149013,42.748917749,56.441864336,94.444444444
+2023,"URINE","Klebsiella pneumoniae","Cefepime",3.642474339,22.032158741,42.404281597,59.504950495,90
+2024,"URINE","Klebsiella pneumoniae","Cefepime",3.599543949,21.838011888,40.133380279,53.929719895,82.681564246
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Cefepime",44553,3593,1632,45.421653215
+"BGD","Bangladesh","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",412,56,29,51.785714286
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",32579,748,28,3.743315508
+"EGY","Egypt","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",262,77,72,93.506493506
+"ETH","Ethiopia","African Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",388,57,44,77.192982456
+"IND","India","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",25203,477,299,62.683438155
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",2820,615,334,54.308943089
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",3640,610,352,57.704918033
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",177,37,30,81.081081081
+"JPN","Japan","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",423516,65539,3304,5.041273135
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",2676,305,150,49.180327869
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",3964,493,173,35.09127789
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",19914,4926,1391,28.237921234
+"MLI","Mali","African Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",85,12,11,91.666666667
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",4168,966,170,17.598343685
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",4866,143,113,79.020979021
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",3636,250,134,53.6
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",14284,213,99,46.478873239
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",8074,1921,859,44.716293597
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",8554,1299,362,27.867590454
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",5627,1587,883,55.639571519
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",118114,11067,428,3.867353393
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",12711,1650,469,28.424242424
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",22331,3641,594,16.314199396
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Klebsiella pneumoniae","Cefepime",863293,15128,2060,13.617133792
+"ARG","Argentina","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Cefepime",35830,3434,1551,45.165987187
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",4535,142,35,24.647887324
+"BGD","Bangladesh","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",488,76,24,31.578947368
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",34384,754,41,5.437665782
+"EGY","Egypt","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",86,34,28,82.352941176
+"ETH","Ethiopia","African Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",449,56,42,75
+"DEU","Germany","European Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",416849,24518,2176,8.875112162
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",47746,2190,1399,63.881278539
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",3383,722,363,50.27700831
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",7065,1011,654,64.6884273
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",859,61,50,81.967213115
+"JPN","Japan","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",453889,71443,4213,5.897008804
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",5265,422,182,43.127962085
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",1363,254,94,37.007874016
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",19312,4656,1183,25.408075601
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",4623,937,177,18.890074707
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",1841,277,163,58.844765343
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",9953,250,177,70.8
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",8941,804,425,52.860696517
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",15455,123,82,66.666666667
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",9132,2391,1041,43.538268507
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",8565,1295,348,26.872586873
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",5587,1543,842,54.569021387
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",5180,1198,356,29.716193656
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",139721,13119,429,3.270066316
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",9011,614,274,44.625407166
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",5444,726,236,32.506887052
+"UGA","Uganda","African Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",214,29,14,48.275862069
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",27055,4496,642,14.279359431
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",880701,14294,2058,14.397649363
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Cefepime",6931,296,146,49.324324324
+"ARG","Argentina","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Cefepime",29170,2977,1336,44.877393349
+"AUS","Australia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",87257,10281,437,4.250559284
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",3517,119,40,33.613445378
+"BGD","Bangladesh","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",261,47,15,31.914893617
+"BFA","Burkina Faso","African Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",755,42,15,35.714285714
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",30866,627,42,6.698564593
+"ETH","Ethiopia","African Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",576,38,23,60.526315789
+"DEU","Germany","European Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",555313,32396,2646,8.167675022
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",18235,654,429,65.596330275
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",1595,428,193,45.093457944
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",4235,664,411,61.897590361
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",1502,124,95,76.612903226
+"JPN","Japan","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",475584,74738,4859,6.501378148
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",5385,445,229,51.460674157
+"KEN","Kenya","African Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",163,12,5,41.666666667
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",3918,313,136,43.450479233
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",18124,4731,1236,26.125554851
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",1185,221,142,64.253393665
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",5975,228,141,61.842105263
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",3343,230,220,95.652173913
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",28695,172,127,73.837209302
+"PER","Peru","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Cefepime",3930,509,144,28.290766208
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",4560,1407,593,42.146410803
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",8236,1952,395,20.235655738
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",8567,1274,359,28.178963893
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",4464,1464,815,55.669398907
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",4844,1099,318,28.935395814
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",153286,14814,503,3.395436749
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",11131,980,361,36.836734694
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",5309,599,207,34.557595993
+"UGA","Uganda","African Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",452,69,24,34.782608696
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",29681,4849,667,13.755413487
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",651538,12273,1612,13.134522937
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Cefepime",5548,441,239,54.195011338
+"ARG","Argentina","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Cefepime",37956,4139,1957,47.281952162
+"AUS","Australia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",127745,11517,467,4.054875402
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",4056,69,37,53.623188406
+"BGD","Bangladesh","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",241,25,8,32
+"BFA","Burkina Faso","African Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",938,49,21,42.857142857
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",36070,874,49,5.606407323
+"ETH","Ethiopia","African Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",768,26,21,80.769230769
+"DEU","Germany","European Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",599868,37730,2980,7.898224225
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",64919,6791,3803,56.000589015
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",3900,815,387,47.484662577
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",4521,780,477,61.153846154
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",3797,320,203,63.4375
+"JPN","Japan","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",498905,79421,5696,7.171906675
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",13316,311,116,37.29903537
+"KEN","Kenya","African Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",238,56,19,33.928571429
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",2927,201,78,38.805970149
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",16984,4936,1186,24.027552674
+"MLI","Mali","African Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",241,10,7,70
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",161,33,17,51.515151515
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",7928,312,191,61.217948718
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",7380,315,288,91.428571429
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",47908,485,294,60.618556701
+"PER","Peru","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Cefepime",7501,875,540,61.714285714
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",5654,1726,644,37.31170336
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",8379,2056,297,14.445525292
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",9408,1507,405,26.874585269
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",2641,846,412,48.699763593
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",8314,2077,450,21.665864227
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",10402,714,284,39.775910364
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",5334,1027,306,29.795520935
+"UGA","Uganda","African Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",269,24,14,58.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",49312,10478,1439,13.733536935
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",725182,13534,1706,12.60529038
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Cefepime",5931,544,276,50.735294118
+"ARG","Argentina","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Cefepime",40377,4340,2131,49.101382488
+"AUS","Australia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",127640,12277,467,3.803860878
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",4214,224,106,47.321428571
+"BGD","Bangladesh","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",342,36,15,41.666666667
+"BFA","Burkina Faso","African Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",2299,187,98,52.406417112
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",32976,972,73,7.510288066
+"EGY","Egypt","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",494,18,17,94.444444444
+"ETH","Ethiopia","African Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",1311,50,46,92
+"DEU","Germany","European Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",609086,35683,2876,8.059860438
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",96309,10139,5781,57.017457343
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",7106,1956,1072,54.805725971
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",6161,852,559,65.610328638
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",5960,445,247,55.505617978
+"JPN","Japan","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",535682,89010,6807,7.647455342
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",18196,1210,437,36.115702479
+"KEN","Kenya","African Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",279,16,9,56.25
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",3672,238,92,38.655462185
+"MLI","Mali","African Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",487,31,21,67.741935484
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",4930,1120,86,7.678571429
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",428,127,76,59.842519685
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",12921,617,372,60.291734198
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",79700,1163,725,62.33877902
+"PER","Peru","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Cefepime",8287,616,270,43.831168831
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",8324,2437,832,34.140336479
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",9365,2197,410,18.661811561
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",10028,1563,460,29.430582214
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",6824,1932,857,44.358178054
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",8978,2218,470,21.190261497
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",6488,340,140,41.176470588
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",5231,692,214,30.924855491
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",57098,11442,1444,12.620171299
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Klebsiella pneumoniae","Cefepime",945966,14813,1905,12.86032539
+"ARG","Argentina","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Cefepime",46185,5151,2153,41.797709183
+"AUS","Australia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",136303,14733,716,4.859838458
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",7827,709,264,37.235543018
+"BGD","Bangladesh","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",591,135,63,46.666666667
+"BFA","Burkina Faso","African Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",1827,104,64,61.538461538
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",38197,1361,113,8.302718589
+"EGY","Egypt","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",1026,79,61,77.215189873
+"ETH","Ethiopia","African Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",1402,131,105,80.152671756
+"DEU","Germany","European Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",690728,31654,2787,8.804574461
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",104947,13059,7903,60.517650662
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",11518,2764,1489,53.871201158
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",6797,933,609,65.273311897
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",8451,843,449,53.262158956
+"JPN","Japan","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",591596,104400,8356,8.003831418
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",25767,2078,743,35.755534167
+"KEN","Kenya","African Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",1261,246,115,46.74796748
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",619,41,20,48.780487805
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",26434,7399,1945,26.287336127
+"MLI","Mali","African Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",67,10,9,90
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",5617,1282,139,10.842433697
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",723,169,106,62.721893491
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",17372,1010,601,59.504950495
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",11541,969,598,61.713106295
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",78151,812,481,59.236453202
+"PER","Peru","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Cefepime",20341,215,147,68.372093023
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",10948,3148,1048,33.290978399
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",11744,2923,644,22.032158741
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",2163,350,115,32.857142857
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",12683,2429,1030,42.404281597
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",9899,2598,518,19.938414165
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",196935,22018,802,3.642474339
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",22725,3354,1670,49.791293977
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",8083,1513,491,32.452081956
+"UGA","Uganda","African Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",188,21,5,23.80952381
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",58693,11442,2067,18.065023597
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",1011886,13126,1929,14.69602316
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Cefepime",6814,510,254,49.803921569
+"ARG","Argentina","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Cefepime",46264,5265,2310,43.874643875
+"AUS","Australia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",151102,16090,898,5.581106277
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",9056,484,210,43.388429752
+"BFA","Burkina Faso","African Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",2540,260,140,53.846153846
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",41361,1984,167,8.41733871
+"EGY","Egypt","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",2964,441,324,73.469387755
+"ETH","Ethiopia","African Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",1733,179,148,82.681564246
+"DEU","Germany","European Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",849487,47571,3963,8.330705682
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",132858,17613,10441,59.280077216
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",11977,2802,1389,49.571734475
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",7506,1327,913,68.801808591
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",12004,1661,813,48.946417821
+"JPN","Japan","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",620240,115976,10047,8.662999241
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",30798,1800,620,34.444444444
+"KEN","Kenya","African Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",1851,414,205,49.516908213
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",4699,440,162,36.818181818
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",28704,8366,1987,23.750896486
+"MLI","Mali","African Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",279,22,13,59.090909091
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",5435,1252,171,13.658146965
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",944,220,164,74.545454545
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",19211,1315,764,58.098859316
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",12471,2181,819,37.551581843
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",42272,1257,594,47.255369928
+"PER","Peru","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Cefepime",14261,1818,985,54.180418042
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",12875,3687,1209,32.7908869
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",12379,3226,728,22.566646001
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",58317,7152,2399,33.543064877
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",11958,1963,923,47.01986755
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",10015,2702,531,19.652109548
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",162796,18419,663,3.599543949
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",43948,6239,2665,42.715178715
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",7648,1330,487,36.616541353
+"UGA","Uganda","African Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",213,29,17,58.620689655
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",51578,10911,1991,18.247639996
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",1024360,15140,2368,15.640686922
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Cefepime",6746,187,61,32.620320856

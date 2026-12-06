@@ -1,0 +1,29 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Doripenem
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Escherichia coli","Doripenem",8074,122,3,2.459016393
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Escherichia coli","Doripenem",5627,73,10,13.698630137
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Escherichia coli","Doripenem",9132,205,15,7.317073171
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Escherichia coli","Doripenem",5587,29,1,3.448275862
+"THA","Thailand","South-East Asia Region",2019,"URINE","Escherichia coli","Doripenem",9011,217,6,2.764976959
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Escherichia coli","Doripenem",4560,189,13,6.878306878
+"THA","Thailand","South-East Asia Region",2020,"URINE","Escherichia coli","Doripenem",11131,2520,75,2.976190476
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Escherichia coli","Doripenem",5654,147,18,12.244897959
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Escherichia coli","Doripenem",2641,15,1,6.666666667
+"THA","Thailand","South-East Asia Region",2021,"URINE","Escherichia coli","Doripenem",10402,989,20,2.022244692
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Escherichia coli","Doripenem",8324,45,1,2.222222222
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Escherichia coli","Doripenem",6824,38,16,42.105263158
+"THA","Thailand","South-East Asia Region",2022,"URINE","Escherichia coli","Doripenem",6488,1045,33,3.157894737
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Escherichia coli","Doripenem",10948,11,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Escherichia coli","Doripenem",12683,125,8,6.4
+"THA","Thailand","South-East Asia Region",2023,"URINE","Escherichia coli","Doripenem",22725,5379,213,3.959843837
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Escherichia coli","Doripenem",11958,28,4,14.285714286
+"THA","Thailand","South-East Asia Region",2024,"URINE","Escherichia coli","Doripenem",43948,9083,288,3.17075856

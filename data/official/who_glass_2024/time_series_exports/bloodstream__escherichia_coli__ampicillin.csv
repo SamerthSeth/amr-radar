@@ -1,0 +1,21 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ampicillin
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ampicillin",126859,69563,29207,41.986400817
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ampicillin",3519,1724,1173,68.039443155
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ampicillin",136246,75198,31856,42.362828799
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ampicillin",3646,1939,1309,67.509025271
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ampicillin",142185,81187,33331,41.054602338
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ampicillin",4095,2209,1449,65.595291987
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ampicillin",148205,84650,33895,40.041346722
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ampicillin",4488,2165,1433,66.189376443
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ampicillin",158356,88913,35301,39.7028556
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ampicillin",5416,2844,1970,69.268635724

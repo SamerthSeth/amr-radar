@@ -1,0 +1,145 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ceftazidime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Ceftazidime",0,0,1.818181818,4.761904762,33.962264151
+2019,"BLOOD","Salmonella spp.","Ceftazidime",0,0,1.442307692,6.072106262,21.739130435
+2020,"BLOOD","Salmonella spp.","Ceftazidime",0,0,2.044221944,4.235966736,16.666666667
+2021,"BLOOD","Salmonella spp.","Ceftazidime",0,0.355450237,2.024291498,7.62987013,15.217391304
+2022,"BLOOD","Salmonella spp.","Ceftazidime",0,0.516528926,3.005226481,5.599787686,9.352517986
+2023,"BLOOD","Salmonella spp.","Ceftazidime",0,0,1.139754496,4.797979798,19.758064516
+2024,"BLOOD","Salmonella spp.","Ceftazidime",0,0,1.220232395,4.102167183,17.647058824
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ceftazidime",7385,45,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",11313,55,1,1.818181818
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",1381,53,18,33.962264151
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",126859,527,3,0.569259962
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",26268,187,6,3.20855615
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",6477,29,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",3519,55,1,1.818181818
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",2420,42,2,4.761904762
+"ZAF","South Africa","African Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",20691,408,18,4.411764706
+"CHE","Switzerland","European Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",19539,136,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",2629,69,6,8.695652174
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",1660,20,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftazidime",2452,106,11,10.377358491
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ceftazidime",5783,144,1,0.694444444
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",9533,208,3,1.442307692
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",677,40,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",11456,37,1,2.702702703
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",41630,149,5,3.355704698
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",2314,92,20,21.739130435
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",136246,571,7,1.22591944
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",25194,180,1,0.555555556
+"NOR","Norway","European Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",6599,62,0,0
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",6404,44,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",3646,47,3,6.382978723
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",2528,40,2,5
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",20489,527,32,6.072106262
+"CHE","Switzerland","European Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",10424,59,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",5463,93,10,10.752688172
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",932,15,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftazidime",2464,130,19,14.615384615
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ceftazidime",7376,80,0,0
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",9316,129,3,2.325581395
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",909,47,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",10894,38,0,0
+"FRA","France","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",33629,60,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",48396,180,2,1.111111111
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",1676,53,4,7.547169811
+"ITA","Italy","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",41249,51,1,1.960784314
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",142185,522,9,1.724137931
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",20249,119,1,0.840336134
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",12566,38,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",5774,52,2,3.846153846
+"POL","Poland","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",4975,18,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",1116,99,8,8.080808081
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",4095,37,2,5.405405405
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",2458,32,1,3.125
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",23840,556,20,3.597122302
+"CHE","Switzerland","European Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",10256,47,1,2.127659574
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",6159,116,15,12.931034483
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftazidime",2925,90,15,16.666666667
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ceftazidime",9243,142,1,0.704225352
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",9783,81,1,1.234567901
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",729,31,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",11056,22,2,9.090909091
+"FRA","France","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",34356,64,0,0
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",52195,211,1,0.473933649
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",3070,71,10,14.084507042
+"ITA","Italy","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",42929,40,2,5
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",148205,494,7,1.417004049
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",24658,98,1,1.020408163
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",11306,38,1,2.631578947
+"NOR","Norway","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",6126,28,2,7.142857143
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",742,46,7,15.217391304
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",4488,45,2,4.444444444
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",1126,17,0,0
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",23334,584,18,3.082191781
+"CHE","Switzerland","European Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",10322,70,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",6559,111,15,13.513513514
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",854,12,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftazidime",3989,150,18,12
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ceftazidime",8366,130,0,0
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",10715,133,6,4.511278195
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",466,22,1,4.545454545
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",10173,23,0,0
+"FRA","France","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",32868,54,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",58337,252,3,1.19047619
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",5596,139,13,9.352517986
+"ITA","Italy","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",52853,69,3,4.347826087
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",158356,726,5,0.688705234
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",12954,82,2,2.43902439
+"NOR","Norway","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",58,58,0,0
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",6631,11,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",1010,28,1,3.571428571
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",4484,49,4,8.163265306
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",1962,30,2,6.666666667
+"ZAF","South Africa","African Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",24658,370,6,1.621621622
+"CHE","Switzerland","European Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",11308,73,1,1.369863014
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",9544,157,9,5.732484076
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",858,18,1,5.555555556
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftazidime",4194,114,7,6.140350877
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",11075,137,3,2.189781022
+"FRA","France","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",919,56,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",68742,320,3,0.9375
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",9180,248,49,19.758064516
+"ITA","Italy","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",60627,97,1,1.030927835
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",169604,881,11,1.248581158
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",27407,69,4,5.797101449
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",13712,118,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",6606,36,0,0
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",7385,32,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",1274,42,0,0
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",5416,75,5,6.666666667
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",26026,521,11,2.111324376
+"CHE","Switzerland","European Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",12511,93,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",1332,22,1,4.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftazidime",3959,36,2,5.555555556
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",11676,148,1,0.675675676
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",1206,12,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",11345,15,0,0
+"FRA","France","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",38112,69,1,1.449275362
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",97443,414,4,0.966183575
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",9692,181,20,11.049723757
+"ITA","Italy","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",66863,71,0,0
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",171754,908,9,0.991189427
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",27538,34,6,17.647058824
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",16067,87,0,0
+"NOR","Norway","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",6730,85,5,5.882352941
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",8713,17,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",1283,33,1,3.03030303
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",11870,145,5,3.448275862
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",2185,36,3,8.333333333
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",26226,307,6,1.954397394
+"CHE","Switzerland","European Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",11759,114,4,3.50877193
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",29787,106,1,0.943396226
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",1421,26,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftazidime",4539,99,8,8.080808081

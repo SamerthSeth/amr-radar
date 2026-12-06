@@ -1,0 +1,54 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Cefotaxime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Shigella spp.","Cefotaxime",1.603665521,4.247070226,6.41025641,13.344988345,30.303030303
+2019,"STOOL","Shigella spp.","Cefotaxime",1.557632399,4.745254745,10.563973064,20.054713805,46.153846154
+2020,"STOOL","Shigella spp.","Cefotaxime",4.096385542,13.157894737,20.833333333,27.027027027,50
+2021,"STOOL","Shigella spp.","Cefotaxime",1.607717042,16.3210999,31.034482759,47.517241379,64
+2022,"STOOL","Shigella spp.","Cefotaxime",0,0.606060606,21.351010101,45.939009662,62.121212121
+2023,"STOOL","Shigella spp.","Cefotaxime",0,8.00304878,23.355263158,38.00048434,48.837209302
+2024,"STOOL","Shigella spp.","Cefotaxime",0,27.659574468,33.333333333,43.253968254,68.181818182
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Shigella spp.","Cefotaxime",3376,873,14,1.603665521
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Shigella spp.","Cefotaxime",317,156,8,5.128205128
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Shigella spp.","Cefotaxime",67,13,1,7.692307692
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Cefotaxime",818,33,10,30.303030303
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Shigella spp.","Cefotaxime",2892,963,15,1.557632399
+"DEU","Germany","European Region",2019,"STOOL","Shigella spp.","Cefotaxime",1610,66,15,22.727272727
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Shigella spp.","Cefotaxime",306,91,3,3.296703297
+"NOR","Norway","European Region",2019,"STOOL","Shigella spp.","Cefotaxime",438,108,13,12.037037037
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Shigella spp.","Cefotaxime",77,11,1,9.090909091
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Cefotaxime",1005,39,18,46.153846154
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Shigella spp.","Cefotaxime",2201,415,17,4.096385542
+"DEU","Germany","European Region",2020,"STOOL","Shigella spp.","Cefotaxime",2065,24,5,20.833333333
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Shigella spp.","Cefotaxime",241,74,20,27.027027027
+"NOR","Norway","European Region",2020,"STOOL","Shigella spp.","Cefotaxime",314,38,5,13.157894737
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Cefotaxime",1068,12,6,50
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Shigella spp.","Cefotaxime",2270,311,5,1.607717042
+"DEU","Germany","European Region",2021,"STOOL","Shigella spp.","Cefotaxime",4257,29,9,31.034482759
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Cefotaxime",1289,25,16,64
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Shigella spp.","Cefotaxime",2265,330,8,2.424242424
+"DEU","Germany","European Region",2022,"STOOL","Shigella spp.","Cefotaxime",2713,66,41,62.121212121
+"JPN","Japan","Western Pacific Region",2022,"STOOL","Shigella spp.","Cefotaxime",187,14,0,0
+"NOR","Norway","European Region",2022,"STOOL","Shigella spp.","Cefotaxime",383,72,29,40.277777778
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Shigella spp.","Cefotaxime",70,10,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Cefotaxime",1509,46,22,47.826086957
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Shigella spp.","Cefotaxime",3273,492,32,6.504065041
+"DEU","Germany","European Region",2023,"STOOL","Shigella spp.","Cefotaxime",2858,163,64,39.263803681
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Shigella spp.","Cefotaxime",181,32,4,12.5
+"NOR","Norway","European Region",2023,"STOOL","Shigella spp.","Cefotaxime",455,114,39,34.210526316
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Shigella spp.","Cefotaxime",60,12,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Cefotaxime",1777,43,21,48.837209302
+"DEU","Germany","European Region",2024,"STOOL","Shigella spp.","Cefotaxime",2613,252,109,43.253968254
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Shigella spp.","Cefotaxime",151,48,16,33.333333333
+"NOR","Norway","European Region",2024,"STOOL","Shigella spp.","Cefotaxime",518,94,26,27.659574468
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Shigella spp.","Cefotaxime",105,19,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Cefotaxime",1517,22,15,68.181818182

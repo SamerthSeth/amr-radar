@@ -1,0 +1,288 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Co-trimoxazole
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",0,36.41309724,42.908788428,58.10684149,100
+2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",0,30.635855386,43.083003953,56.851941341,91.836734694
+2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8.628759211,29.858984502,47.49374214,58.56088666,92.173913043
+2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9.620262083,32.237587849,48.562053658,62.589928058,85
+2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9.391412149,25.324883728,45.320831035,59.841910426,89.473684211
+2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9.396829794,27.506899724,46.652409936,60.571428571,81.818181818
+2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10.224488853,29.095380539,45.619139994,60.006313131,93.75
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",44553,4483,1948,43.453044836
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3706,462,168,36.363636364
+"BRA","Brazil","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2818,395,151,38.227848101
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",32579,2814,685,24.34257285
+"ETH","Ethiopia","African Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",388,79,67,84.810126582
+"FIN","Finland","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",159588,2576,656,25.465838509
+"IND","India","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",25203,2256,1311,58.111702128
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2820,391,274,70.076726343
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3640,584,397,67.979452055
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",177,36,31,86.111111111
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2676,406,216,53.201970443
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",120,10,5,50
+"LVA","Latvia","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1229,203,86,42.36453202
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3964,431,173,40.139211137
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",19914,5362,1866,34.800447594
+"MLI","Mali","African Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",85,13,13,100
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4168,966,363,37.577639752
+"NPL","Nepal","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4866,480,234,48.75
+"NOR","Norway","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2117,694,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3636,609,280,45.977011494
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",14284,269,183,68.029739777
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8074,1887,1137,60.254372019
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8554,1299,496,38.18321786
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5627,1279,743,58.092259578
+"SWE","Sweden","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",115520,9901,1845,18.634481366
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",118114,14194,1456,10.257855432
+"THA","Thailand","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4301,564,281,49.822695035
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12711,1838,672,36.561479869
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",22331,4442,1349,30.369203062
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Klebsiella pneumoniae","Co-trimoxazole",863293,8686,3382,38.936219203
+"ARG","Argentina","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",35830,4035,1854,45.94795539
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4535,985,350,35.532994924
+"BRA","Brazil","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4289,823,374,45.443499392
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",34384,3410,846,24.809384164
+"ETH","Ethiopia","African Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",449,98,90,91.836734694
+"FIN","Finland","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",159676,4809,974,20.253690996
+"DEU","Germany","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",416849,59040,6940,11.754742547
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",47746,7998,4590,57.389347337
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3383,795,515,64.779874214
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7065,1259,709,56.314535346
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",859,16,12,75
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5265,703,329,46.79943101
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",175,18,7,38.888888889
+"LVA","Latvia","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1477,238,107,44.957983193
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1363,253,109,43.083003953
+"MWI","Malawi","African Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",983,482,319,66.182572614
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",19312,4545,1478,32.519251925
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4623,937,292,31.163287086
+"MMR","Myanmar","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1841,267,182,68.164794007
+"NPL","Nepal","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9953,1093,445,40.713632205
+"NOR","Norway","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2187,686,0,0
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8941,1759,683,38.828880045
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",15455,2023,980,48.442906574
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9132,2345,1353,57.697228145
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8565,1295,519,40.077220077
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5587,1410,717,50.85106383
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5180,1199,361,30.108423686
+"SWE","Sweden","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",229294,21036,3779,17.964441909
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",139721,18377,1686,9.174511618
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9011,1760,846,48.068181818
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5444,725,272,37.517241379
+"UGA","Uganda","African Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",214,29,24,82.75862069
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",27055,5480,1406,25.656934307
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",880701,7927,2127,26.832345149
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6931,825,500,60.606060606
+"ARG","Argentina","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",29170,3653,1652,45.223104298
+"AUS","Australia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",87257,9472,993,10.483530405
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3517,914,288,31.509846827
+"BRA","Brazil","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2805,699,327,46.78111588
+"BFA","Burkina Faso","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",755,109,64,58.71559633
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",30866,3321,774,23.306233062
+"ETH","Ethiopia","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",576,115,106,92.173913043
+"FIN","Finland","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",146108,6028,1197,19.857332449
+"DEU","Germany","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",555313,78850,8099,10.271401395
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",18235,559,327,58.497316637
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1595,443,251,56.659142212
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4235,781,448,57.362355954
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1502,146,96,65.753424658
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5385,705,364,51.631205674
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1235,279,118,42.29390681
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",253,36,23,63.888888889
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3918,375,156,41.6
+"MWI","Malawi","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",983,482,319,66.182572614
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",18124,4793,1538,32.088462341
+"MLI","Mali","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",339,29,25,86.206896552
+"MMR","Myanmar","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1185,216,147,68.055555556
+"NPL","Nepal","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5975,539,235,43.599257885
+"NOR","Norway","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3219,699,98,14.020028612
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3343,644,287,44.565217391
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",28695,789,466,59.062103929
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4560,1425,819,57.473684211
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8236,1953,451,23.092677931
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8567,1274,457,35.871271586
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4464,1342,687,51.192250373
+"SWE","Sweden","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",220828,20492,3565,17.397032988
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",153286,20084,1733,8.628759211
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11131,2481,1196,48.2063684
+"TLS","Timor-Leste","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",55,11,6,54.545454545
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5309,688,261,37.936046512
+"UGA","Uganda","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",452,64,35,54.6875
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",29681,6143,1530,24.906397526
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",651538,8177,1825,22.318698789
+"TZA","United Republic of Tanzania","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",435,39,30,76.923076923
+"ZMB","Zambia","African Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",541,43,33,76.744186047
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5548,805,471,58.50931677
+"ARG","Argentina","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",37956,5181,2516,48.562053658
+"AUS","Australia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",127745,10854,1187,10.936060439
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4056,1056,363,34.375
+"BRA","Brazil","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2972,773,133,17.205692109
+"BFA","Burkina Faso","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",938,94,60,63.829787234
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",36070,5088,1139,22.386006289
+"ETH","Ethiopia","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",768,58,47,81.034482759
+"FIN","Finland","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",137778,8897,1229,13.813645049
+"DEU","Germany","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",599868,85164,8193,9.620262083
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",64919,12862,7522,58.482351112
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3900,834,522,62.589928058
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4521,881,553,62.769580023
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3797,304,179,58.881578947
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",13316,430,219,50.930232558
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3165,678,310,45.722713864
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",232,38,21,55.263157895
+"LVA","Latvia","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1431,185,91,49.189189189
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2927,175,70,40
+"MWI","Malawi","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",167,12,8,66.666666667
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",16984,4411,1422,32.237587849
+"MLI","Mali","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",241,20,17,85
+"MMR","Myanmar","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",161,27,19,70.37037037
+"NPL","Nepal","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7928,885,372,42.033898305
+"NOR","Norway","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2069,734,89,12.125340599
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7380,1427,581,40.714786265
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",47908,7316,3833,52.392017496
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5654,1744,903,51.777522936
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8379,2054,537,26.144109056
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9408,1507,493,32.714001327
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2641,698,366,52.435530086
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8314,828,324,39.130434783
+"SWE","Sweden","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",241241,22200,3623,16.31981982
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10402,2165,999,46.143187067
+"TLS","Timor-Leste","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",89,23,19,82.608695652
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5334,1201,525,43.713572023
+"UGA","Uganda","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",269,27,21,77.777777778
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",49312,11641,2682,23.039257796
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",725182,8753,2102,24.014623558
+"TZA","United Republic of Tanzania","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1384,190,143,75.263157895
+"ZMB","Zambia","African Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",975,106,90,84.905660377
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5931,931,553,59.398496241
+"ARG","Argentina","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",40377,5439,2465,45.320831035
+"AUS","Australia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",127640,11528,1360,11.797362942
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4214,1037,339,32.69045323
+"BRA","Brazil","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3568,781,378,48.399487836
+"BFA","Burkina Faso","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2299,308,188,61.038961039
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",32976,5127,1054,20.55783109
+"ETH","Ethiopia","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1311,152,136,89.473684211
+"FIN","Finland","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",114665,8621,1083,12.562347755
+"DEU","Germany","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",609086,88730,8333,9.391412149
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",96309,17315,9523,54.998556165
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7106,395,244,61.772151899
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6161,1406,918,65.291607397
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5960,428,251,58.644859813
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",18196,1787,872,48.796866256
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10907,1866,805,43.140407288
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",443,65,28,43.076923077
+"LVA","Latvia","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1972,430,205,47.674418605
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",3672,183,74,40.43715847
+"MLI","Mali","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",487,50,33,66
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4930,1119,285,25.469168901
+"MMR","Myanmar","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",428,118,74,62.711864407
+"NPL","Nepal","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12921,1173,438,37.340153453
+"NOR","Norway","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2030,722,114,15.789473684
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9426,1939,749,38.628158845
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",79700,12283,6133,49.930798665
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8324,2464,1290,52.353896104
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9365,2236,554,24.776386404
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10028,1563,548,35.06078055
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6824,1467,712,48.534423995
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8978,969,244,25.180598555
+"SWE","Sweden","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",248868,24475,4398,17.969356486
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6488,1022,512,50.097847358
+"TLS","Timor-Leste","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",111,20,13,65
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5231,510,159,31.176470588
+"UGA","Uganda","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",124,14,11,78.571428571
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",57098,12638,2885,22.827979111
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",945966,12929,2989,23.118570655
+"TZA","United Republic of Tanzania","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2067,478,342,71.548117155
+"ZMB","Zambia","African Region",2022,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1508,137,114,83.211678832
+"ARG","Argentina","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",46185,6079,2836,46.652409936
+"AUS","Australia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",136303,13894,1621,11.666906578
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7827,1087,299,27.506899724
+"BRA","Brazil","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7866,1625,791,48.676923077
+"BFA","Burkina Faso","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1827,175,106,60.571428571
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",38197,6081,1304,21.443841473
+"ETH","Ethiopia","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1402,261,211,80.842911877
+"FIN","Finland","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",96123,8266,1032,12.484877813
+"DEU","Germany","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",690728,101066,9497,9.396829794
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",104947,16175,9070,56.074188563
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11518,1970,1053,53.45177665
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6797,1479,952,64.367816092
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8451,832,550,66.105769231
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",25767,2962,1441,48.649561107
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",14019,2888,1142,39.542936288
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",562,91,41,45.054945055
+"LVA","Latvia","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2076,444,211,47.522522523
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",619,39,17,43.58974359
+"MWI","Malawi","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",485,18,14,77.777777778
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",26434,6972,2225,31.913367757
+"MLI","Mali","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",67,11,9,81.818181818
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5617,1282,351,27.379095164
+"MMR","Myanmar","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",723,163,116,71.165644172
+"NPL","Nepal","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",17372,2144,999,46.595149254
+"NOR","Norway","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2253,775,112,14.451612903
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11541,2487,923,37.112987535
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",78151,9549,4847,50.759241805
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10948,3229,1893,58.624961288
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11744,2925,744,25.435897436
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2163,350,142,40.571428571
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9899,2599,815,31.358214698
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",196935,29028,2938,10.12126223
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",22725,4282,2382,55.628211116
+"TLS","Timor-Leste","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",82,23,18,78.260869565
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",8083,1274,429,33.673469388
+"UGA","Uganda","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",188,18,12,66.666666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",58693,12579,2802,22.275220606
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1011886,14884,3422,22.991131416
+"TZA","United Republic of Tanzania","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2343,553,347,62.748643761
+"ZMB","Zambia","African Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1429,88,54,61.363636364
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6814,973,585,60.123329908
+"ARG","Argentina","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",46264,6186,2822,45.619139994
+"AUS","Australia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",151102,15509,2061,13.289057966
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",9056,1334,405,30.35982009
+"BRA","Brazil","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",15903,1686,757,44.899169632
+"BFA","Burkina Faso","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2540,317,182,57.413249211
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",41361,6873,1627,23.672341045
+"ETH","Ethiopia","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1733,312,246,78.846153846
+"FIN","Finland","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",110070,8571,1396,16.287481041
+"DEU","Germany","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",849487,129806,13272,10.224488853
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",132858,22229,11388,51.230374736
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11977,2624,1402,53.429878049
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7506,1809,1207,66.721945826
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12004,1665,1197,71.891891892
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",30798,3253,1670,51.337227175
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",16435,3108,1080,34.749034749
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",616,87,47,54.022988506
+"LVA","Latvia","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2122,466,304,65.236051502
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",4699,499,233,46.693386774
+"MWI","Malawi","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",558,48,45,93.75
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",28704,7628,2415,31.659674882
+"MLI","Mali","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",279,48,29,60.416666667
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",5435,1254,349,27.830940989
+"MMR","Myanmar","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",944,184,143,77.717391304
+"NPL","Nepal","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",19211,2599,1068,41.092727972
+"NOR","Norway","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2090,773,124,16.041397154
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12471,3074,994,32.335718933
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",42272,4653,2284,49.086610789
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12875,3750,1975,52.666666667
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",12379,3247,797,24.545734524
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",58317,7196,2327,32.337409672
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",11958,2823,993,35.175345377
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",10015,2704,895,33.099112426
+"SWE","Sweden","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",251756,27863,5417,19.441553314
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",162796,25324,2652,10.472279261
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",43948,7897,4035,51.095352666
+"TLS","Timor-Leste","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",107,14,11,78.571428571
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",7648,1249,467,37.38991193
+"UGA","Uganda","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",213,35,28,80
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",51578,11904,2650,22.261424731
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",1024360,16571,4179,25.218755657
+"TZA","United Republic of Tanzania","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2375,503,359,71.371769384
+"ZMB","Zambia","African Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",2072,164,123,75
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Co-trimoxazole",6746,1188,708,59.595959596

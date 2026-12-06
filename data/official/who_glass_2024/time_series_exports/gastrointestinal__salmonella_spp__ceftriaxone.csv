@@ -1,0 +1,148 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Ceftriaxone",0,2.259887006,2.93040293,5.657835653,11.111111111
+2019,"STOOL","Salmonella spp.","Ceftriaxone",0,1.89754557,4.117921329,7.094988345,28.205128205
+2020,"STOOL","Salmonella spp.","Ceftriaxone",0,1.72385818,3.306594212,6.854594004,42.857142857
+2021,"STOOL","Salmonella spp.","Ceftriaxone",0.719137036,2.04778157,3.76344086,6.060606061,10.526315789
+2022,"STOOL","Salmonella spp.","Ceftriaxone",0,2.557880112,5.030874063,11.04939017,31.944444444
+2023,"STOOL","Salmonella spp.","Ceftriaxone",0.758396533,2.096048592,5.647058824,9.689518132,25.641025641
+2024,"STOOL","Salmonella spp.","Ceftriaxone",0,2.809395242,5.961538462,8.18815331,24.675324675
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",205,177,4,2.259887006
+"CAN","Canada","Region of the Americas",2018,"STOOL","Salmonella spp.","Ceftriaxone",1952,1952,44,2.254098361
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",3065,2227,126,5.657835653
+"HRV","Croatia","European Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",212,212,0,0
+"IND","India","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",168,82,2,2.43902439
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",42,35,3,8.571428571
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",115,96,1,1.041666667
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",1999,1812,33,1.821192053
+"NPL","Nepal","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",52,11,1,9.090909091
+"OMN","Oman","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",272,213,5,2.34741784
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",67,36,4,11.111111111
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",166,92,3,3.260869565
+"ZAF","South Africa","African Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",1481,602,53,8.803986711
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",592,303,8,2.640264026
+"THA","Thailand","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",393,44,2,4.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ceftriaxone",818,240,11,4.583333333
+"USA","United States of America","Region of the Americas",2018,"STOOL","Salmonella spp.","Ceftriaxone",2915,2457,72,2.93040293
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",316,271,14,5.166051661
+"CAN","Canada","Region of the Americas",2019,"STOOL","Salmonella spp.","Ceftriaxone",5116,5116,96,1.876465989
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",2758,1966,80,4.069175992
+"HRV","Croatia","European Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",475,455,1,0.21978022
+"IND","India","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",224,140,2,1.428571429
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",30,27,4,14.814814815
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",72,51,1,1.960784314
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",2165,1981,43,2.170620899
+"NPL","Nepal","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",89,51,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",209,39,11,28.205128205
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",77,39,3,7.692307692
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",235,79,11,13.924050633
+"SGP","Singapore","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",181,172,8,4.651162791
+"ZAF","South Africa","African Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",1225,538,50,9.293680297
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",640,326,0,0
+"THA","Thailand","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",857,72,3,4.166666667
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ceftriaxone",1005,396,21,5.303030303
+"USA","United States of America","Region of the Americas",2019,"STOOL","Salmonella spp.","Ceftriaxone",2355,1983,50,2.521432173
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",2818,2559,13,0.508010942
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",172,156,4,2.564102564
+"CAN","Canada","Region of the Americas",2020,"STOOL","Salmonella spp.","Ceftriaxone",3865,3865,67,1.733505821
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",2347,1770,54,3.050847458
+"IND","India","South-East Asia Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",140,107,7,6.542056075
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",83,77,6,7.792207792
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",26,26,4,15.384615385
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",56,23,1,4.347826087
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",2083,1993,37,1.856497742
+"NPL","Nepal","South-East Asia Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",18,16,0,0
+"OMN","Oman","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",228,118,2,1.694915254
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",117,14,6,42.857142857
+"PHL","Philippines","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",43,27,1,3.703703704
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",415,393,14,3.562340967
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",103,46,6,13.043478261
+"SGP","Singapore","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",163,159,2,1.257861635
+"ZAF","South Africa","African Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",1138,571,51,8.931698774
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",482,250,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ceftriaxone",1068,418,15,3.588516746
+"USA","United States of America","Region of the Americas",2020,"STOOL","Salmonella spp.","Ceftriaxone",1783,1558,42,2.6957638
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",2711,2503,18,0.719137036
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",178,168,3,1.785714286
+"CAN","Canada","Region of the Americas",2021,"STOOL","Salmonella spp.","Ceftriaxone",2616,2616,47,1.796636086
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",2293,1972,134,6.795131846
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",41,30,2,6.666666667
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",35,32,1,3.125
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",1647,1534,47,3.063885267
+"OMN","Oman","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",476,268,8,2.985074627
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",108,33,2,6.060606061
+"PHL","Philippines","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",46,38,4,10.526315789
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",322,293,6,2.04778157
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",97,68,4,5.882352941
+"SGP","Singapore","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",191,186,7,3.76344086
+"ZAF","South Africa","African Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",995,504,30,5.952380952
+"THA","Thailand","South-East Asia Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",503,171,14,8.187134503
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ceftriaxone",1289,638,33,5.172413793
+"USA","United States of America","Region of the Americas",2021,"STOOL","Salmonella spp.","Ceftriaxone",1815,1584,30,1.893939394
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",2171,1939,13,0.670448685
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",234,219,6,2.739726027
+"CAN","Canada","Region of the Americas",2022,"STOOL","Salmonella spp.","Ceftriaxone",3727,3727,75,2.012342367
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",1883,1649,119,7.216494845
+"HRV","Croatia","European Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",616,396,0,0
+"IND","India","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",26,12,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",203,169,7,4.142011834
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",67,49,6,12.244897959
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",63,23,6,26.086956522
+"NPL","Nepal","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",24,15,2,13.333333333
+"OMN","Oman","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",630,317,17,5.362776025
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",234,72,23,31.944444444
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",70,48,12,25
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",446,374,14,3.743315508
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",92,49,3,6.12244898
+"SGP","Singapore","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",138,72,3,4.166666667
+"ZAF","South Africa","African Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",1107,507,54,10.650887574
+"THA","Thailand","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",712,202,15,7.425742574
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ceftriaxone",1509,681,32,4.6989721
+"USA","United States of America","Region of the Americas",2022,"STOOL","Salmonella spp.","Ceftriaxone",2069,1794,31,1.727982163
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",2584,2243,27,1.203744984
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",389,305,21,6.885245902
+"CAN","Canada","Region of the Americas",2023,"STOOL","Salmonella spp.","Ceftriaxone",4578,4578,106,2.315421581
+"HRV","Croatia","European Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",1354,923,7,0.758396533
+"IND","India","South-East Asia Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",540,17,1,5.882352941
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",246,222,6,2.702702703
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",63,55,6,10.909090909
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",18,15,3,20
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",2818,2602,167,6.418139892
+"OMN","Oman","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",980,788,27,3.426395939
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",162,39,10,25.641025641
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",60,38,5,13.157894737
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",594,522,9,1.724137931
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",206,81,9,11.111111111
+"SGP","Singapore","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",238,83,4,4.819277108
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",836,374,3,0.802139037
+"THA","Thailand","South-East Asia Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",1243,366,31,8.469945355
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ceftriaxone",1777,850,48,5.647058824
+"USA","United States of America","Region of the Americas",2023,"STOOL","Salmonella spp.","Ceftriaxone",2256,1865,35,1.876675603
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",2880,2564,27,1.053042122
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",617,525,29,5.523809524
+"CAN","Canada","Region of the Americas",2024,"STOOL","Salmonella spp.","Ceftriaxone",5431,5113,129,2.522980638
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",2329,2034,142,6.981317601
+"HRV","Croatia","European Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",1366,327,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",346,312,18,5.769230769
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",95,79,5,6.329113924
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",41,14,1,7.142857143
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",3390,3139,304,9.684612934
+"NPL","Nepal","South-East Asia Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",107,44,8,18.181818182
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",183,31,5,16.129032258
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",105,77,19,24.675324675
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",505,460,10,2.173913043
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",133,65,4,6.153846154
+"SGP","Singapore","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",267,82,7,8.536585366
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",884,567,8,1.410934744
+"THA","Thailand","South-East Asia Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",2476,729,35,4.801097394
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ceftriaxone",1517,845,31,3.668639053

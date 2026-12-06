@@ -1,0 +1,46 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Gentamicin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0.019379845,0.233833129,0.448286414,0.662739698,0.877192982
+2019,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0.009124088,0.018248175
+2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0.026730821,4.545454545
+2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0,0.209259744
+2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0,0.217155266
+2023,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0.735294118,2.941176471
+2024,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",0,0,0,0,0
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",170,114,1,0.877192982
+"USA","United States of America","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",5160,5160,1,0.019379845
+"AUS","Australia","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",5649,705,0,0
+"SGP","Singapore","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",359,359,0,0
+"USA","United States of America","Region of the Americas",2019,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",5480,5480,1,0.018248175
+"AUS","Australia","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",4420,1083,0,0
+"SGP","Singapore","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",225,225,0,0
+"ZAF","South Africa","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",316,316,0,0
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",42,22,1,4.545454545
+"USA","United States of America","Region of the Americas",2020,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",3741,3741,1,0.026730821
+"AUS","Australia","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",3735,1781,0,0
+"SGP","Singapore","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",121,121,0,0
+"ZAF","South Africa","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",510,510,0,0
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",70,63,0,0
+"USA","United States of America","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",3823,3823,8,0.209259744
+"AUS","Australia","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",4643,2278,0,0
+"SGP","Singapore","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",181,181,0,0
+"ZAF","South Africa","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",362,362,0,0
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",96,60,0,0
+"USA","United States of America","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",3684,3684,8,0.217155266
+"AUS","Australia","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",6002,3208,0,0
+"SGP","Singapore","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",271,271,0,0
+"ZAF","South Africa","African Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",341,341,0,0
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",264,170,5,2.941176471
+"AUS","Australia","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",6180,1096,0,0
+"SGP","Singapore","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",284,284,0,0
+"ZAF","South Africa","African Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Gentamicin",236,236,0,0

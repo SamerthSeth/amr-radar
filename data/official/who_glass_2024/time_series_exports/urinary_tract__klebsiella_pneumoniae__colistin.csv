@@ -1,0 +1,149 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Colistin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Colistin",0,1.071649862,2.258064516,5.696428571,32.258064516
+2019,"URINE","Klebsiella pneumoniae","Colistin",0,1.555260425,2.898550725,9.717487036,24.137931034
+2020,"URINE","Klebsiella pneumoniae","Colistin",0,2.612955906,5.919661734,9.704155571,23.076923077
+2021,"URINE","Klebsiella pneumoniae","Colistin",0,2.248613456,5.960500142,14.396612562,38.743455497
+2022,"URINE","Klebsiella pneumoniae","Colistin",0,2.365055217,4.983388704,8.845793684,28.947368421
+2023,"URINE","Klebsiella pneumoniae","Colistin",0,3.448275862,7.575757576,16.363636364,26.12244898
+2024,"URINE","Klebsiella pneumoniae","Colistin",0.86148876,3.571428571,10.400866739,14.035087719,37.254901961
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"URINE","Klebsiella pneumoniae","Colistin",44553,3714,173,4.658050619
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",3706,31,10,32.258064516
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",3640,152,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",2676,16,1,6.25
+"LVA","Latvia","European Region",2018,"URINE","Klebsiella pneumoniae","Colistin",1229,16,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",3964,82,1,1.219512195
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Colistin",19914,310,7,2.258064516
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Colistin",4168,175,9,5.142857143
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",3636,76,6,7.894736842
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Colistin",8074,517,7,1.353965184
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Colistin",8554,1299,12,0.923787529
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",5627,674,130,19.287833828
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Colistin",118114,913,6,0.657174151
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",12711,221,4,1.809954751
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Colistin",22331,453,13,2.869757174
+"ARG","Argentina","Region of the Americas",2019,"URINE","Klebsiella pneumoniae","Colistin",35830,2843,219,7.703130496
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",4535,58,12,20.689655172
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Colistin",47746,798,38,4.761904762
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",7065,180,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",5265,27,0,0
+"LVA","Latvia","European Region",2019,"URINE","Klebsiella pneumoniae","Colistin",1477,22,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",1363,17,3,17.647058824
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Colistin",19312,176,3,1.704545455
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Colistin",4623,175,3,1.714285714
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",8941,156,9,5.769230769
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",15455,179,21,11.731843575
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Colistin",9132,488,11,2.254098361
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Colistin",8565,1295,9,0.694980695
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",5587,700,114,16.285714286
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Colistin",139721,569,8,1.405975395
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Colistin",9011,69,2,2.898550725
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",5444,94,7,7.446808511
+"UGA","Uganda","African Region",2019,"URINE","Klebsiella pneumoniae","Colistin",214,29,7,24.137931034
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Colistin",27055,763,14,1.834862385
+"ARG","Argentina","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Colistin",29170,2313,195,8.430609598
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",3517,70,16,22.857142857
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Colistin",30866,17,1,5.882352941
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Colistin",18235,501,11,2.195608782
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",4235,75,1,1.333333333
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",3918,13,3,23.076923077
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Colistin",18124,66,2,3.03030303
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",3343,90,17,18.888888889
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",28695,67,4,5.970149254
+"PER","Peru","Region of the Americas",2020,"URINE","Klebsiella pneumoniae","Colistin",3930,13,1,7.692307692
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Colistin",4560,605,51,8.429752066
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",8236,113,6,5.309734513
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Colistin",8567,1274,14,1.098901099
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",4464,583,64,10.977701544
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Colistin",153286,406,6,1.477832512
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Colistin",11131,473,28,5.919661734
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",5309,27,0,0
+"UGA","Uganda","African Region",2020,"URINE","Klebsiella pneumoniae","Colistin",452,48,9,18.75
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Colistin",29681,528,19,3.598484848
+"ARG","Argentina","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Colistin",37956,2316,286,12.348877375
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Colistin",36070,13,0,0
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Colistin",64919,5601,69,1.231922871
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",4521,87,2,2.298850575
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",13316,191,74,38.743455497
+"LVA","Latvia","European Region",2021,"URINE","Klebsiella pneumoniae","Colistin",1431,10,2,20
+"MYS","Malaysia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Colistin",16984,77,4,5.194805195
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",47908,749,102,13.618157543
+"PER","Peru","Region of the Americas",2021,"URINE","Klebsiella pneumoniae","Colistin",7501,34,2,5.882352941
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Colistin",5654,503,147,29.224652087
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",8379,143,3,2.097902098
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Colistin",9408,1507,10,0.663570007
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",2641,327,46,14.067278287
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Colistin",10402,414,25,6.038647343
+"UGA","Uganda","African Region",2021,"URINE","Klebsiella pneumoniae","Colistin",269,13,2,15.384615385
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Colistin",49312,972,31,3.189300412
+"ARG","Argentina","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Colistin",40377,2253,220,9.7647581
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",4214,76,22,28.947368421
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Colistin",32976,15,1,6.666666667
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Colistin",96309,7888,154,1.952332657
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",6161,160,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",18196,116,4,3.448275862
+"LVA","Latvia","European Region",2022,"URINE","Klebsiella pneumoniae","Colistin",1972,18,1,5.555555556
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",3672,164,13,7.926829268
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Colistin",4930,261,3,1.149425287
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",79700,1153,114,9.88725065
+"PER","Peru","Region of the Americas",2022,"URINE","Klebsiella pneumoniae","Colistin",8287,13,1,7.692307692
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Colistin",8324,570,91,15.964912281
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",9365,116,4,3.448275862
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Colistin",10028,1563,27,1.727447217
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",6824,675,118,17.481481481
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Colistin",6488,396,11,2.777777778
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",5231,301,15,4.983388704
+"UGA","Uganda","African Region",2022,"URINE","Klebsiella pneumoniae","Colistin",124,10,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Colistin",57098,898,37,4.120267261
+"ARG","Argentina","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Colistin",46185,1861,172,9.242342826
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",7827,120,21,17.5
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Colistin",38197,29,1,3.448275862
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Colistin",104947,11176,229,2.049033644
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",6797,41,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",25767,66,5,7.575757576
+"LVA","Latvia","European Region",2023,"URINE","Klebsiella pneumoniae","Colistin",2076,25,3,12
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Colistin",26434,132,3,2.272727273
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Colistin",5617,329,13,3.951367781
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",11541,64,16,25
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",78151,591,85,14.382402707
+"PER","Peru","Region of the Americas",2023,"URINE","Klebsiella pneumoniae","Colistin",20341,340,13,3.823529412
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Colistin",10948,312,5,1.602564103
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",11744,55,9,16.363636364
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Colistin",2163,350,8,2.285714286
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",12683,891,117,13.131313131
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Colistin",196935,45,10,22.222222222
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Colistin",22725,2894,213,7.360055287
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",8083,538,25,4.646840149
+"UGA","Uganda","African Region",2023,"URINE","Klebsiella pneumoniae","Colistin",188,11,2,18.181818182
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Colistin",58693,490,128,26.12244898
+"ARG","Argentina","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Colistin",46264,923,96,10.400866739
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",9056,51,19,37.254901961
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Colistin",41361,34,1,2.941176471
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Colistin",132858,14858,128,0.86148876
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",7506,209,24,11.483253589
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",30798,167,22,13.173652695
+"LVA","Latvia","European Region",2024,"URINE","Klebsiella pneumoniae","Colistin",2122,40,3,7.5
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",4699,148,16,10.810810811
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Colistin",28704,17,4,23.529411765
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Colistin",5435,388,4,1.030927835
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",12471,135,39,28.888888889
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",42272,554,73,13.176895307
+"PER","Peru","Region of the Americas",2024,"URINE","Klebsiella pneumoniae","Colistin",14261,116,4,3.448275862
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Colistin",12875,236,9,3.813559322
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",12379,28,1,3.571428571
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Colistin",58317,373,7,1.876675603
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",11958,407,70,17.199017199
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Colistin",162796,48,11,22.916666667
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Colistin",43948,5390,245,4.545454545
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",7648,448,46,10.267857143
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Colistin",51578,114,16,14.035087719

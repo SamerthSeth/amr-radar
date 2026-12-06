@@ -1,0 +1,235 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Ciprofloxacin",0.531914894,3.441940887,11.111111111,23.183105761,68.431929734
+2019,"BLOOD","Salmonella spp.","Ciprofloxacin",0,2.646713615,15.714285714,31.345663265,94.871794872
+2020,"BLOOD","Salmonella spp.","Ciprofloxacin",0,3.814855001,17.735631328,26.55075188,71.319018405
+2021,"BLOOD","Salmonella spp.","Ciprofloxacin",0,2.380952381,12.5,21.739130435,65.847116674
+2022,"BLOOD","Salmonella spp.","Ciprofloxacin",0,3.053435115,15.384615385,30.526315789,60.382916053
+2023,"BLOOD","Salmonella spp.","Ciprofloxacin",0,4.5995671,17.425474255,26.100478469,55.882352941
+2024,"BLOOD","Salmonella spp.","Ciprofloxacin",0.45045045,4.157239819,15.14084507,27.531760436,41.176470588
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",7385,43,1,2.325581395
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",633,22,3,13.636363636
+"BGD","Bangladesh","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",122,73,16,21.917808219
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",520,17,8,47.058823529
+"CAN","Canada","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",1413,351,39,11.111111111
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",11313,300,7,2.333333333
+"IND","India","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",14459,619,167,26.978998384
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",1381,54,4,7.407407407
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",126859,260,2,0.769230769
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",26268,837,30,3.584229391
+"MLI","Mali","African Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",422,188,1,0.531914894
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",1202,451,182,40.354767184
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",631,24,2,8.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",7410,3871,2649,68.431929734
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",5595,199,6,3.015075377
+"POL","Poland","European Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",6477,36,6,16.666666667
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",3519,55,2,3.636363636
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",2420,36,11,30.555555556
+"ZAF","South Africa","African Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",20691,560,29,5.178571429
+"CHE","Switzerland","European Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",19539,140,20,14.285714286
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",2629,88,1,1.136363636
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",1660,18,2,11.111111111
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",2452,92,36,39.130434783
+"USA","United States of America","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ciprofloxacin",660,660,77,11.666666667
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",5783,108,3,2.777777778
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",9533,78,74,94.871794872
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",780,49,11,22.448979592
+"BGD","Bangladesh","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",170,98,31,31.632653061
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",677,40,0,0
+"CAN","Canada","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",437,437,130,29.748283753
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",11456,355,8,2.253521127
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",41630,149,39,26.174496644
+"IND","India","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",24223,1215,484,39.835390947
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",2314,86,9,10.465116279
+"IRQ","Iraq","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",82,15,3,20
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",136246,318,3,0.943396226
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",25194,998,17,1.703406814
+"MLI","Mali","African Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",387,195,0,0
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",2380,464,134,28.879310345
+"NOR","Norway","European Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",6599,62,16,25.806451613
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",8980,5729,4600,80.293244894
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",6468,241,4,1.659751037
+"POL","Poland","European Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",6404,50,17,34
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",3646,47,3,6.382978723
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",2528,32,10,31.25
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",1057,42,14,33.333333333
+"ZAF","South Africa","African Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",20489,709,53,7.475317348
+"CHE","Switzerland","European Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",10424,70,8,11.428571429
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",5463,137,6,4.379562044
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",932,17,0,0
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",2464,107,53,49.53271028
+"USA","United States of America","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ciprofloxacin",702,702,73,10.398860399
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",7376,264,0,0
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",9316,133,36,27.067669173
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",568,12,2,16.666666667
+"BGD","Bangladesh","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",65,48,12,25
+"BEL","Belgium","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",7424,73,13,17.808219178
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",909,44,1,2.272727273
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",1191,15,7,46.666666667
+"CAN","Canada","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",368,368,65,17.663043478
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",10894,274,9,3.284671533
+"FRA","France","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",33629,60,4,6.666666667
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",48396,177,40,22.598870056
+"IND","India","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",12371,278,128,46.043165468
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",1676,48,0,0
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",497,53,32,60.377358491
+"ITA","Italy","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",41249,51,9,17.647058824
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",142185,345,3,0.869565217
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",20249,691,9,1.302460203
+"MLI","Mali","African Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",297,87,0,0
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",1515,56,13,23.214285714
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",12566,38,6,15.789473684
+"NOR","Norway","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",5774,52,20,38.461538462
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",876,21,4,19.047619048
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",5623,1304,930,71.319018405
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",4276,127,4,3.149606299
+"POL","Poland","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",4975,25,10,40
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",1116,90,17,18.888888889
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",4095,37,2,5.405405405
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",2458,30,10,33.333333333
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",870,30,7,23.333333333
+"ZAF","South Africa","African Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",23840,794,20,2.518891688
+"CHE","Switzerland","European Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",10256,61,12,19.672131148
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",6159,150,11,7.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",2925,96,30,31.25
+"USA","United States of America","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ciprofloxacin",378,378,52,13.756613757
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",9243,832,0,0
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",9783,73,3,4.109589041
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",677,17,2,11.764705882
+"BGD","Bangladesh","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",73,41,1,2.43902439
+"BEL","Belgium","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",8120,59,12,20.338983051
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",729,26,0,0
+"CAN","Canada","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",13936,341,117,34.31085044
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",11056,233,5,2.145922747
+"FRA","France","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",34356,64,8,12.5
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",52195,216,41,18.981481481
+"IND","India","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",34056,1330,714,53.684210526
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",3070,70,12,17.142857143
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",1242,212,98,46.226415094
+"ITA","Italy","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",42929,40,8,20
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",148205,308,1,0.324675325
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",24658,777,7,0.900900901
+"MLI","Mali","African Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",280,70,0,0
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",1301,99,35,35.353535354
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",11306,38,7,18.421052632
+"NOR","Norway","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",6126,28,7,25
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",1621,42,1,2.380952381
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",10931,2237,1473,65.847116674
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",4850,125,5,4
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",742,46,10,21.739130435
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",4488,45,2,4.444444444
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",1126,18,5,27.777777778
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",2011,45,2,4.444444444
+"ZAF","South Africa","African Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",23334,922,18,1.952277657
+"CHE","Switzerland","European Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",10322,87,16,18.390804598
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",6559,192,11,5.729166667
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",854,10,2,20
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",3989,164,61,37.195121951
+"USA","United States of America","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ciprofloxacin",166,166,1,0.602409639
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",8366,612,6,0.980392157
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",10715,135,45,33.333333333
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",582,16,1,6.25
+"BGD","Bangladesh","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",129,26,1,3.846153846
+"BEL","Belgium","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",8179,95,29,30.526315789
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",1086,33,0,0
+"CAN","Canada","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",6491,679,410,60.382916053
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",10173,198,4,2.02020202
+"FRA","France","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",32868,54,17,31.481481481
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",58337,255,76,29.803921569
+"IND","India","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",43929,3261,1831,56.14842073
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",5596,65,10,15.384615385
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",1525,27,4,14.814814815
+"ITA","Italy","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",52853,69,23,33.333333333
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",158356,378,0,0
+"MLI","Mali","African Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",286,66,1,1.515151515
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",2829,125,73,58.4
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",12954,82,15,18.292682927
+"NOR","Norway","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",58,58,12,20.689655172
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",2075,73,2,2.739726027
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",16099,164,30,18.292682927
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",5937,126,11,8.73015873
+"POL","Poland","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",6631,48,21,43.75
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",1010,20,2,10
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",4484,49,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",1962,33,10,30.303030303
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",2732,29,15,51.724137931
+"ZAF","South Africa","African Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",24658,655,20,3.053435115
+"CHE","Switzerland","European Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",11308,89,12,13.483146067
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",9544,221,11,4.977375566
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",858,14,4,28.571428571
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",4194,135,25,18.518518519
+"USA","United States of America","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ciprofloxacin",197,197,3,1.52284264
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",9290,784,5,0.637755102
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",11075,133,22,16.541353383
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",964,22,1,4.545454545
+"BGD","Bangladesh","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",298,65,15,23.076923077
+"BEL","Belgium","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",8519,51,16,31.37254902
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",703,31,0,0
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",1186,11,2,18.181818182
+"CAN","Canada","Region of the Americas",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",18090,467,142,30.406852248
+"FRA","France","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",919,56,16,28.571428571
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",68742,319,92,28.840125392
+"IND","India","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",41375,15,5,33.333333333
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",9180,110,28,25.454545455
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",2164,66,12,18.181818182
+"ITA","Italy","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",60627,97,20,20.618556701
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",169604,509,2,0.392927308
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",27407,798,17,2.130325815
+"MLI","Mali","African Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",275,63,3,4.761904762
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",2740,34,19,55.882352941
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",13712,118,30,25.423728814
+"NOR","Norway","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",6606,36,5,13.888888889
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",2586,89,2,2.247191011
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",13338,101,27,26.732673267
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",7705,97,11,11.340206186
+"POL","Poland","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",7385,69,29,42.028985507
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",1274,41,7,17.073170732
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",5416,75,1,1.333333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",1927,37,9,24.324324324
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",2967,60,4,6.666666667
+"ZAF","South Africa","African Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",26026,794,47,5.919395466
+"CHE","Switzerland","European Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",12511,102,17,16.666666667
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",14722,475,17,3.578947368
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",1332,19,5,26.315789474
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",3959,90,16,17.777777778
+"USA","United States of America","Region of the Americas",2023,"BLOOD","Salmonella spp.","Ciprofloxacin",199,199,0,0
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",8586,310,3,0.967741935
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",11676,144,31,21.527777778
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",1008,48,5,10.416666667
+"BGD","Bangladesh","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",341,82,7,8.536585366
+"BEL","Belgium","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",9838,110,41,37.272727273
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",1206,37,1,2.702702703
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",2184,45,14,31.111111111
+"CAN","Canada","Region of the Americas",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",28141,534,181,33.895131086
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",11345,222,1,0.45045045
+"FRA","France","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",38112,69,13,18.84057971
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",97443,431,135,31.3225058
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",9692,95,26,27.368421053
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",2841,39,15,38.461538462
+"ITA","Italy","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",66863,71,10,14.084507042
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",171754,535,3,0.560747664
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",27538,785,26,3.312101911
+"MLI","Mali","African Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",135,13,1,7.692307692
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",16067,87,24,27.586206897
+"NOR","Norway","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",6730,85,35,41.176470588
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",8461,147,37,25.170068027
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",7930,109,3,2.752293578
+"POL","Poland","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",8713,51,13,25.490196078
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",1283,41,3,7.317073171
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",11870,204,13,6.37254902
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",2185,37,12,32.432432432
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",2797,58,8,13.793103448
+"ZAF","South Africa","African Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",26226,585,20,3.418803419
+"CHE","Switzerland","European Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",11759,125,26,20.8
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",29787,806,24,2.977667494
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ciprofloxacin",4539,142,23,16.197183099

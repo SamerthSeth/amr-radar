@@ -1,0 +1,202 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0.235452405,1.234567901,10.416666667
+2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0.494267949,2.403846154,7.317073171
+2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0,1.071802935,10.714285714
+2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0,1.006957092,15
+2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0,1.18355776,28.571428571
+2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0.093353249,1.133888446,7.407407407
+2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",0,0,0.293561961,0.934995327,16.666666667
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",841,30,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11313,85,1,1.176470588
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",126859,2973,7,0.235452405
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",26268,174,1,0.574712644
+"MLT","Malta","European Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1116,36,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",631,23,0,0
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5595,29,0,0
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3519,48,5,10.416666667
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2420,44,1,2.272727273
+"ZAF","South Africa","African Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",20691,405,5,1.234567901
+"CHE","Switzerland","European Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",19539,999,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2629,44,2,4.545454545
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2452,72,0,0
+"AUT","Austria","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10215,340,3,0.882352941
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1020,41,3,7.317073171
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11456,78,1,1.282051282
+"HRV","Croatia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2093,114,0,0
+"DEU","Germany","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",41630,1623,1,0.061614295
+"IRL","Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5053,219,1,0.456621005
+"ITA","Italy","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",37247,940,5,0.531914894
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",136246,2982,23,0.771294433
+"LVA","Latvia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1712,79,0,0
+"LTU","Lithuania","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2452,60,0,0
+"LUX","Luxembourg","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",852,22,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",25194,176,2,1.136363636
+"MLT","Malta","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",624,26,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",12741,935,0,0
+"NOR","Norway","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6599,19,1,5.263157895
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",8980,29,0,0
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6468,26,1,3.846153846
+"POL","Poland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6404,204,0,0
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3646,36,1,2.777777778
+"RUS","Russian Federation","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1173,11,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2528,43,2,4.651162791
+"ZAF","South Africa","African Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",20489,428,14,3.271028037
+"CHE","Switzerland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10424,507,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5463,39,2,5.128205128
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2464,100,1,1
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",39230,861,2,0.232288037
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9316,208,0,0
+"AUT","Austria","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",8660,155,0,0
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",954,20,1,5
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10894,17,0,0
+"HRV","Croatia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1800,38,0,0
+"DEU","Germany","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",48396,1103,0,0
+"IRL","Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3278,71,0,0
+"ITA","Italy","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",41249,432,4,0.925925926
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",142185,1514,11,0.72655218
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",351,11,0,0
+"LVA","Latvia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",980,33,0,0
+"LTU","Lithuania","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2507,62,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",20249,60,2,3.333333333
+"MLT","Malta","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",530,13,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",12566,622,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5774,11,0,0
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",876,19,1,5.263157895
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5623,29,0,0
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4276,15,0,0
+"POL","Poland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4975,112,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1116,50,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4095,28,3,10.714285714
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2458,32,0,0
+"ZAF","South Africa","African Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",23840,265,4,1.509433962
+"CHE","Switzerland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10256,360,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6159,56,2,3.571428571
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2925,45,1,2.222222222
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",40326,410,3,0.731707317
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9783,315,1,0.317460317
+"AUT","Austria","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",8978,148,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11056,14,0,0
+"HRV","Croatia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2164,43,1,2.325581395
+"DEU","Germany","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",52195,946,1,0.105708245
+"IRL","Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4465,113,0,0
+"ITA","Italy","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",42929,518,5,0.965250965
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",148205,1339,10,0.74682599
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",515,10,0,0
+"LVA","Latvia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1786,52,0,0
+"LTU","Lithuania","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2871,41,0,0
+"LUX","Luxembourg","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",684,11,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",24658,78,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11306,567,0,0
+"NOR","Norway","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6126,49,0,0
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1621,38,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10931,146,0,0
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4850,22,1,4.545454545
+"POL","Poland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6358,176,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",742,38,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4488,20,3,15
+"RUS","Russian Federation","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2762,22,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1126,10,1,10
+"ZAF","South Africa","African Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",23334,265,3,1.132075472
+"CHE","Switzerland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10322,276,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6559,61,4,6.557377049
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3989,86,1,1.162790698
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",55018,846,0,0
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10715,371,0,0
+"AUT","Austria","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9738,306,1,0.326797386
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1207,18,1,5.555555556
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10173,14,0,0
+"HRV","Croatia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2333,52,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",58337,1741,1,0.057438254
+"IRL","Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4957,170,2,1.176470588
+"ITA","Italy","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",52853,935,8,0.855614973
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",158356,1368,13,0.950292398
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1853,82,1,1.219512195
+"LVA","Latvia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",845,38,0,0
+"LTU","Lithuania","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2952,102,0,0
+"LUX","Luxembourg","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",883,20,0,0
+"MLT","Malta","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",706,12,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",12954,1146,0,0
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2075,48,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",16099,243,0,0
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5937,44,0,0
+"POL","Poland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6631,322,2,0.621118012
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1010,55,0,0
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4484,28,8,28.571428571
+"RUS","Russian Federation","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4369,71,2,2.816901408
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1962,33,5,15.151515152
+"ZAF","South Africa","African Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",24658,337,0,0
+"CHE","Switzerland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11308,490,0,0
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9544,101,2,1.98019802
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4194,166,2,1.204819277
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",57886,1234,0,0
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11075,458,2,0.436681223
+"AUT","Austria","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9268,328,1,0.304878049
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1233,19,1,5.263157895
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10749,37,0,0
+"HRV","Croatia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3001,75,0,0
+"DEU","Germany","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",68742,2678,5,0.186706497
+"IRL","Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4975,187,0,0
+"ITA","Italy","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",60627,1306,15,1.148545176
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",169604,1938,15,0.773993808
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1731,94,0,0
+"LVA","Latvia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1252,19,0,0
+"LTU","Lithuania","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3116,123,0,0
+"LUX","Luxembourg","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",805,27,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",27407,232,2,0.862068966
+"MLT","Malta","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",859,26,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",13712,1122,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6606,78,0,0
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2586,92,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",13338,250,0,0
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",7705,34,1,2.941176471
+"POL","Poland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",7385,367,4,1.089918256
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1274,97,0,0
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",5416,27,2,7.407407407
+"RUS","Russian Federation","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",9671,136,4,2.941176471
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1927,35,1,2.857142857
+"ZAF","South Africa","African Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",26026,363,0,0
+"CHE","Switzerland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",12511,561,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",14722,157,3,1.910828025
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3959,228,5,2.192982456
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",63207,1559,8,0.513149455
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11676,965,3,0.310880829
+"AUT","Austria","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",10288,362,1,0.276243094
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1312,32,1,3.125
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11345,42,0,0
+"HRV","Croatia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2485,96,0,0
+"DEU","Germany","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",97443,4084,7,0.171400588
+"IRL","Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4623,233,1,0.429184549
+"ITA","Italy","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",66863,1403,15,1.069137562
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",171754,2441,13,0.532568619
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1614,74,0,0
+"LVA","Latvia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1581,41,0,0
+"LTU","Lithuania","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",3728,80,0,0
+"LUX","Luxembourg","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",901,16,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",27538,211,0,0
+"MLT","Malta","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",978,19,1,5.263157895
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",16067,1418,0,0
+"NOR","Norway","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",6730,90,0,0
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2452,98,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",8461,168,0,0
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",7930,82,1,1.219512195
+"POL","Poland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",8713,475,2,0.421052632
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",1283,93,0,0
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11870,42,7,16.666666667
+"RUS","Russian Federation","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2175,57,2,3.50877193
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",2185,24,2,8.333333333
+"ZAF","South Africa","African Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",26226,909,4,0.440044004
+"CHE","Switzerland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",11759,669,0,0
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",29787,460,6,1.304347826
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",4539,230,1,0.434782609
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Ceftriaxone",66079,1870,9,0.481283422

@@ -256,11 +256,16 @@ export function MethodologyPage() {
 function Reference({ href, title, text }: { href: string; title: string; text: string }) { return <a className="reference-row" href={href} target="_blank" rel="noreferrer"><span><strong>{title}</strong><small>{text}</small></span><ArrowUpRight size={15} /></a>; }
 
 export function AboutPage() {
-  const { dataMode, datasetName } = useRows();
-  return <><PageHeading title="About AMR Radar" subtitle="A simple way to explore reports about antibiotic resistance." />
-    <Panel className="about-hero"><div className="about-hero-mark"><span className="brand-mark"><span /></span></div><div><h2>What is antibiotic resistance?</h2><p>Sometimes bacteria stop responding to medicines that used to work against them. This site helps people explore reports about that problem.</p></div></Panel>
-    <div className="about-grid"><Panel title="What you can do"><ul className="about-list"><li>See which countries have reports.</li><li>Explore results by bacteria, antibiotic, and year.</li><li>Check what information is missing.</li></ul></Panel><Panel title="What this site cannot do"><ul className="about-list"><li>Tell you which medicine to take.</li><li>Diagnose an illness or confirm an outbreak.</li><li>Use missing information to assume resistance is zero.</li></ul></Panel></div>
-    <div className="source-note"><Database size={17} /><div><strong>About the current data</strong><p>{dataMode === 'synthetic_demo' ? 'These are made-up sample numbers. They do not describe real countries or health events.' : dataMode === 'empty' ? 'No data has been added yet.' : `Reports are from ${datasetName}.`}</p></div><Link to="/data-quality">See data details <ArrowRight size={14} /></Link></div>
-    <details className="inline-details"><summary>More about the project</summary><div className="about-disclaimer"><strong>Use with care</strong><p>Reports can differ because places test different people and use different methods. The charts are for learning and research, not personal medical decisions.</p></div></details>
+  const { dataMode, datasetName, dataPeriodStart, dataPeriodEnd } = useRows();
+  return <><PageHeading title="Why AMR Radar exists" subtitle="A simple guide to the project." />
+    <Panel className="about-hero"><div className="about-hero-mark"><span className="brand-mark"><span /></span></div><div><h2>What is antibiotic resistance?</h2><p>It happens when bacteria stop responding to medicines that used to treat them. AMR Radar makes public reports about this easier to explore.</p></div></Panel>
+    <div className="project-guide-grid">
+      <Panel title="The objective" className="project-guide-card"><p className="project-guide-text">Make antibiotic resistance reports easier for anyone to find and understand.</p></Panel>
+      <Panel title="How it works" className="project-guide-card"><p className="project-guide-text">Choose a country, bacteria, medicine, or year. AMR Radar shows the available reports in simple charts and tables. Missing data stays blank.</p></Panel>
+      <Panel title="Why it matters" className="project-guide-card"><p className="project-guide-text">Resistance can make infections harder to treat. Clear reports help people see what is known and where more information is needed.</p></Panel>
+    </div>
+    <div className="source-note"><Database size={17} /><div><strong>About the data</strong><p>{dataMode === 'synthetic_demo' ? 'Sample numbers are made up and do not describe real countries.' : dataMode === 'empty' ? 'No data has been added yet.' : `${datasetName}${dataPeriodStart && dataPeriodEnd ? ` · ${dataPeriodStart}–${dataPeriodEnd}` : ''}.`}</p></div><Link to="/data-quality">See data details <ArrowRight size={14} /></Link></div>
+    {dataMode === 'official' && <p className="about-data-range-note">This copy contains comparable trend reports from 2018–2024. WHO’s wider dashboard includes reports dating back to 2016, but those earlier years are not part of this export set. The latest published observations here are for 2024; 2025–2026 values are not available in this release. <a href="https://worldhealthorg.shinyapps.io/glass-dashboard/" target="_blank" rel="noreferrer">Open WHO’s dashboard</a>.</p>}
+    <div className="about-disclaimer"><strong>For learning and research</strong><p>This site cannot diagnose an illness or tell anyone which medicine to take.</p></div>
   </>;
 }

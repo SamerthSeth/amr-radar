@@ -1,0 +1,95 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Minocycline
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Acinetobacter spp.","Minocycline",0.24024024,2.898550725,6.896551724,27.906976744,45.454545455
+2019,"BLOOD","Acinetobacter spp.","Minocycline",0.527704485,3.381621305,8.409090909,15.948412698,64
+2020,"BLOOD","Acinetobacter spp.","Minocycline",0,0.349069149,12.838545563,19.276403743,64.788732394
+2021,"BLOOD","Acinetobacter spp.","Minocycline",0.133779264,3.354063018,11.913086913,25.44583069,45.238095238
+2022,"BLOOD","Acinetobacter spp.","Minocycline",0,1.652372703,8.943089431,19.329336583,34.482758621
+2023,"BLOOD","Acinetobacter spp.","Minocycline",0.251730648,3.377623997,7.106598985,19.720385279,26.444699579
+2024,"BLOOD","Acinetobacter spp.","Minocycline",0.568900126,2.635193754,17.5,23.546853541,46.794554455
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Acinetobacter spp.","Minocycline",7385,226,10,4.424778761
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",11313,57,4,7.01754386
+"IND","India","South-East Asia Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",14459,629,180,28.616852146
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",1826,87,6,6.896551724
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",126859,1665,4,0.24024024
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",5595,207,6,2.898550725
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",3519,247,1,0.4048583
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",2420,44,20,45.454545455
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Minocycline",2452,43,12,27.906976744
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Acinetobacter spp.","Minocycline",5783,201,13,6.467661692
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",11456,85,2,2.352941176
+"IND","India","South-East Asia Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",24223,2120,406,19.150943396
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",2277,120,12,10
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",136246,1516,8,0.527704485
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",8980,56,10,17.857142857
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",6468,295,4,1.355932203
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",3646,225,23,10.222222222
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",2528,25,16,64
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Minocycline",2464,44,3,6.818181818
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Acinetobacter spp.","Minocycline",7376,374,78,20.855614973
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",568,21,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",10894,106,6,5.660377358
+"IND","India","South-East Asia Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",12371,1329,418,31.452219714
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",1854,163,18,11.042944785
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",497,16,3,18.75
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",142185,1504,7,0.465425532
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",5623,64,11,17.1875
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",4276,248,0,0
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",4095,217,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",2458,71,46,64.788732394
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Minocycline",2925,41,6,14.634146341
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Acinetobacter spp.","Minocycline",9243,546,97,17.765567766
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",677,45,1,2.222222222
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",11056,147,6,4.081632653
+"IND","India","South-East Asia Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",34056,4729,1079,22.816663142
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",2037,18,7,38.888888889
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",1242,54,11,20.37037037
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",148205,1495,2,0.133779264
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",10931,396,24,6.060606061
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",4850,402,15,3.731343284
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",4488,265,2,0.754716981
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",1126,42,19,45.238095238
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Minocycline",3989,48,16,33.333333333
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Acinetobacter spp.","Minocycline",8366,353,79,22.379603399
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",582,29,10,34.482758621
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",10173,178,11,6.179775281
+"IND","India","South-East Asia Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",43929,6015,1611,26.783042394
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",1525,86,14,16.279069767
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",158356,1531,4,0.261267146
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",16099,984,88,8.943089431
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",5937,460,14,3.043478261
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",4484,388,1,0.257731959
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",1962,10,1,10
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Minocycline",4194,35,0,0
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Acinetobacter spp.","Minocycline",9290,421,95,22.565320665
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",964,37,8,21.621621622
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",10749,190,4,2.105263158
+"IND","India","South-East Asia Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",41375,7839,2073,26.444699579
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",2925,376,67,17.819148936
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",2164,236,33,13.983050847
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",169604,1589,4,0.251730648
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",13338,878,30,3.416856492
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",7705,659,22,3.338391502
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",5416,394,28,7.106598985
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Minocycline",3959,28,1,3.571428571
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Acinetobacter spp.","Minocycline",8586,389,99,25.449871465
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",1008,40,7,17.5
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",11345,152,3,1.973684211
+"IND","India","South-East Asia Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",44440,8080,3781,46.794554455
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",2845,242,47,19.421487603
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",2841,365,79,21.643835616
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",171754,1582,9,0.568900126
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",8461,621,27,4.347826087
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",7930,728,24,3.296703297
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",11870,380,6,1.578947368
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Minocycline",2185,16,6,37.5

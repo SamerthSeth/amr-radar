@@ -17,11 +17,12 @@ SEED_DATA_PATH = Path(os.getenv("SEED_DATA_PATH", os.getenv("DEMO_DATA_PATH", DE
 if not SEED_DATA_PATH.is_absolute():
     SEED_DATA_PATH = REPO_ROOT / SEED_DATA_PATH
 
-OFFICIAL_SOURCE_NAME = "WHO GLASS AMR (2024 observations; 2026 dashboard refresh)"
+OFFICIAL_SOURCE_NAME = "WHO GLASS AMR (2018–2024 observations; 2026 dashboard refresh)"
 OFFICIAL_SOURCE_URL = "https://worldhealthorg.shinyapps.io/glass-dashboard/"
 OFFICIAL_ATTRIBUTION = (
     "World Health Organization (WHO), Global Antimicrobial Resistance and Use Surveillance System "
-    "(GLASS), country-reported unadjusted observations for 2024; dashboard refreshed 30 November 2026. "
+    "(GLASS), country-reported unadjusted observations for 2018–2024; latest observation year 2024; "
+    "dashboard refreshed 30 November 2026. "
     "Retrieved 6 December 2026. Credit WHO and reporting countries; no WHO endorsement is implied. "
     "Reuse is subject to the WHO data policy and terms and conditions."
 )
@@ -34,9 +35,16 @@ def seed_if_empty(db: Session) -> None:
     existing_count = db.scalar(select(func.count()).select_from(AMRObservation)) or 0
     if existing_count:
         active_batch = db.scalar(select(ImportBatch).where(ImportBatch.is_active.is_(True)).order_by(ImportBatch.id.desc()))
-        # Upgrade a database seeded by an earlier demo build while preserving its
+        # Upgrade an earlier bundled demo or official release while preserving its
         # rows as an inactive batch. Never replace a manually imported dataset.
-        if SEED_DATA_KIND != "official" or active_batch is None or active_batch.dataset_kind != "synthetic_demo":
+        bundled_release = active_batch is not None and (
+            active_batch.dataset_kind == "synthetic_demo"
+            or (
+                active_batch.dataset_kind == "official"
+                and active_batch.original_filename == "WHO GLASS 2024 dashboard export bundle (10 files)"
+            )
+        )
+        if SEED_DATA_KIND != "official" or not bundled_release:
             return
         active_batch.is_active = False
         db.flush()
@@ -48,8 +56,8 @@ def seed_if_empty(db: Session) -> None:
     source_name = OFFICIAL_SOURCE_NAME if is_official else "Synthetic demonstration fixture"
     source_url = OFFICIAL_SOURCE_URL if is_official else None
     attribution = OFFICIAL_ATTRIBUTION if is_official else "Generated fictional aggregate data; not WHO data."
-    dataset_version = os.getenv("SEED_DATASET_VERSION", "Dashboard refresh 2026-11-30; latest AMR observation year 2024" if is_official else "demo-1.0")
-    original_filename = os.getenv("SEED_ORIGINAL_FILENAME", "WHO GLASS 2024 dashboard export bundle (10 files)" if is_official else SEED_DATA_PATH.name)
+    dataset_version = os.getenv("SEED_DATASET_VERSION", "Dashboard refresh 2026-11-30; comparable trend exports 2018-2024" if is_official else "demo-1.0")
+    original_filename = os.getenv("SEED_ORIGINAL_FILENAME", "WHO GLASS dashboard exports (103 files)" if is_official else SEED_DATA_PATH.name)
     retrieved_at_text = os.getenv("SEED_DATA_RETRIEVED_AT", "2026-12-06" if is_official else "")
     retrieved_at = date.fromisoformat(retrieved_at_text) if retrieved_at_text else None
 

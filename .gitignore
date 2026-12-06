@@ -21,6 +21,7 @@ data/processed/*
 !data/sample/*.csv
 !data/sample/*.json
 !data/official/who_glass_2024/source_exports/*.csv
+!data/official/who_glass_2024/time_series_exports/*.csv
 !.github/ISSUE_TEMPLATE/*.yml
 .DS_Store
 Thumbs.db

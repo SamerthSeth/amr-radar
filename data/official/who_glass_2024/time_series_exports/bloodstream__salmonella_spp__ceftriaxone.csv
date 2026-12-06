@@ -1,0 +1,182 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Salmonella spp.","Ceftriaxone",0,1.40356025,3.606237817,11.233108108,31.578947368
+2019,"BLOOD","Salmonella spp.","Ceftriaxone",0,0.58527367,2.179348561,5.861244019,61.550946799
+2020,"BLOOD","Salmonella spp.","Ceftriaxone",0,1.533917683,3.198549916,8.580901857,100
+2021,"BLOOD","Salmonella spp.","Ceftriaxone",0,1.240318994,2.687740693,9.374511031,92.485549133
+2022,"BLOOD","Salmonella spp.","Ceftriaxone",0,1.550387597,4.511278195,8.333333333,55.555555556
+2023,"BLOOD","Salmonella spp.","Ceftriaxone",0,0,4.396966721,8.225108225,92.307692308
+2024,"BLOOD","Salmonella spp.","Ceftriaxone",0,3.246732748,5.620842572,7.692307692,78.787878788
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",633,22,2,9.090909091
+"BGD","Bangladesh","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",122,72,1,1.388888889
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",520,16,2,12.5
+"CAN","Canada","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ceftriaxone",1413,351,13,3.703703704
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",11313,254,5,1.968503937
+"IND","India","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",14459,489,10,2.044989775
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",1381,57,18,31.578947368
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",126859,385,3,0.779220779
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",275,57,2,3.50877193
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",26268,890,12,1.348314607
+"MLI","Mali","African Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",422,189,0,0
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",1202,426,6,1.408450704
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",631,23,3,13.043478261
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",7410,438,117,26.712328767
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",5595,204,6,2.941176471
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",2420,37,4,10.810810811
+"CHE","Switzerland","European Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",19539,160,0,0
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",2629,96,8,8.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Salmonella spp.","Ceftriaxone",2452,46,8,17.391304348
+"USA","United States of America","Region of the Americas",2018,"BLOOD","Salmonella spp.","Ceftriaxone",660,660,26,3.939393939
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",9533,208,3,1.442307692
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",780,51,13,25.490196078
+"BGD","Bangladesh","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",170,97,5,5.154639175
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",677,40,0,0
+"CAN","Canada","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ceftriaxone",437,437,23,5.263157895
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",11456,302,7,2.317880795
+"DEU","Germany","European Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",41630,107,5,4.672897196
+"IND","India","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",24223,1237,18,1.455133387
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",2314,91,19,20.879120879
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",136246,368,2,0.543478261
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",314,49,1,2.040816327
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",25194,985,7,0.710659898
+"MLI","Mali","African Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",387,195,1,0.512820513
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",2380,455,5,1.098901099
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",8980,5545,3413,61.550946799
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",6468,251,1,0.398406375
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",2528,33,2,6.060606061
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",1057,42,0,0
+"CHE","Switzerland","European Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",10424,73,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",5463,103,3,2.912621359
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Salmonella spp.","Ceftriaxone",2464,62,9,14.516129032
+"USA","United States of America","Region of the Americas",2019,"BLOOD","Salmonella spp.","Ceftriaxone",702,702,44,6.267806268
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",9316,129,3,2.325581395
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",568,12,3,25
+"BGD","Bangladesh","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",65,47,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",909,46,0,0
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",1191,26,3,11.538461538
+"CAN","Canada","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ceftriaxone",368,368,17,4.619565217
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",10894,224,5,2.232142857
+"DEU","Germany","European Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",48396,142,0,0
+"IND","India","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",12371,328,5,1.524390244
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",1676,58,5,8.620689655
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",497,27,27,100
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",142185,326,9,2.760736196
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",422,34,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",20249,673,6,0.891530461
+"MLI","Mali","African Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",297,89,2,2.247191011
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",1515,55,2,3.636363636
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",876,25,2,8
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",5623,1317,666,50.569476082
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",4276,128,3,2.34375
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",1116,99,8,8.080808081
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",2458,28,2,7.142857143
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",870,30,0,0
+"CHE","Switzerland","European Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",10256,64,1,1.5625
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",6159,130,11,8.461538462
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Salmonella spp.","Ceftriaxone",2925,62,11,17.741935484
+"USA","United States of America","Region of the Americas",2020,"BLOOD","Salmonella spp.","Ceftriaxone",378,378,43,11.375661376
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",9783,81,1,1.234567901
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",677,17,1,5.882352941
+"BGD","Bangladesh","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",73,38,1,2.631578947
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",729,28,0,0
+"CAN","Canada","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ceftriaxone",13936,341,18,5.278592375
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",11056,203,13,6.403940887
+"DEU","Germany","European Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",52195,145,1,0.689655172
+"IND","India","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",34056,1032,13,1.259689922
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",3070,57,9,15.789473684
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",1242,173,160,92.485549133
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",148205,328,9,2.743902439
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",340,20,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",24658,805,10,1.242236025
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",1301,100,0,0
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",1621,46,1,2.173913043
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",10931,2064,1259,60.998062016
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",4850,124,2,1.612903226
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",742,46,7,15.217391304
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",1126,16,1,6.25
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",2011,45,1,2.222222222
+"CHE","Switzerland","European Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",10322,73,0,0
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",6559,154,16,10.38961039
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Salmonella spp.","Ceftriaxone",3989,93,11,11.827956989
+"USA","United States of America","Region of the Americas",2021,"BLOOD","Salmonella spp.","Ceftriaxone",166,166,15,9.036144578
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",10715,133,6,4.511278195
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",582,16,1,6.25
+"BGD","Bangladesh","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",129,25,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",466,21,1,4.761904762
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",1086,33,9,27.272727273
+"CAN","Canada","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ceftriaxone",6491,679,31,4.565537555
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",10173,168,14,8.333333333
+"DEU","Germany","European Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",58337,194,1,0.515463918
+"IND","India","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",43929,2999,92,3.06768923
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",5596,121,13,10.743801653
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",1525,18,10,55.555555556
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",158356,510,9,1.764705882
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",461,12,0,0
+"MLI","Mali","African Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",286,66,0,0
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",2829,129,2,1.550387597
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",2075,78,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",16099,161,86,53.416149068
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",5937,132,3,2.272727273
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",1010,28,2,7.142857143
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",1962,17,2,11.764705882
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",2732,37,1,2.702702703
+"CHE","Switzerland","European Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",11308,84,1,1.19047619
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",9544,195,12,6.153846154
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Salmonella spp.","Ceftriaxone",4194,103,11,10.67961165
+"USA","United States of America","Region of the Americas",2022,"BLOOD","Salmonella spp.","Ceftriaxone",197,197,6,3.045685279
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",11075,137,2,1.459854015
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",964,25,4,16
+"BGD","Bangladesh","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",298,63,5,7.936507937
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",703,31,0,0
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",1186,11,1,9.090909091
+"CAN","Canada","Region of the Americas",2023,"BLOOD","Salmonella spp.","Ceftriaxone",18090,467,20,4.282655246
+"DEU","Germany","European Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",68742,227,1,0.440528634
+"IND","India","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",41375,12,0,0
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",9180,193,32,16.580310881
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",2164,91,84,92.307692308
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",169604,668,8,1.19760479
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",605,20,0,0
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",27407,828,49,5.917874396
+"MLI","Mali","African Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",275,63,0,0
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",2586,90,2,2.222222222
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",13338,99,50,50.505050505
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",7705,133,6,4.511278195
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",1274,42,0,0
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",1927,36,4,11.111111111
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",2967,37,0,0
+"CHE","Switzerland","European Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",12511,95,0,0
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",14722,404,19,4.702970297
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Salmonella spp.","Ceftriaxone",3959,70,5,7.142857143
+"USA","United States of America","Region of the Americas",2023,"BLOOD","Salmonella spp.","Ceftriaxone",199,199,10,5.025125628
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",11676,148,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",1008,48,5,10.416666667
+"BGD","Bangladesh","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",341,82,4,4.87804878
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",1206,43,0,0
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",2184,45,3,6.666666667
+"CAN","Canada","Region of the Americas",2024,"BLOOD","Salmonella spp.","Ceftriaxone",28141,534,21,3.93258427
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",11345,188,6,3.191489362
+"DEU","Germany","European Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",97443,274,3,1.094890511
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",9692,203,29,14.285714286
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",2841,33,26,78.787878788
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",171754,679,9,1.325478645
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",657,28,4,14.285714286
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",27538,855,55,6.432748538
+"MLI","Mali","African Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",135,13,1,7.692307692
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",8461,108,56,51.851851852
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",7930,156,12,7.692307692
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",1283,43,2,4.651162791
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",2185,27,2,7.407407407
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",2797,26,1,3.846153846
+"CHE","Switzerland","European Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",11759,132,4,3.03030303
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",29787,674,23,3.412462908
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Salmonella spp.","Ceftriaxone",4539,110,7,6.363636364

@@ -1,0 +1,118 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Shigella spp.","Ciprofloxacin",0,9.065876153,18.91025641,30.392156863,40.697674419
+2019,"STOOL","Shigella spp.","Ciprofloxacin",0,7.417582418,19.412144703,31.454480797,58.620689655
+2020,"STOOL","Shigella spp.","Ciprofloxacin",0.4048583,9.166666667,21.981424149,33.783783784,80
+2021,"STOOL","Shigella spp.","Ciprofloxacin",0.22172949,9.782608696,23.255813953,29.72972973,80
+2022,"STOOL","Shigella spp.","Ciprofloxacin",0,2.456422061,14.492753623,29.348940533,62.5
+2023,"STOOL","Shigella spp.","Ciprofloxacin",0,17.777777778,27.877237852,37.82318142,80
+2024,"STOOL","Shigella spp.","Ciprofloxacin",0,5.832528569,25.342465753,46.166640998,77.551020408
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Shigella spp.","Ciprofloxacin",3376,2810,5,0.177935943
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",205,25,3,12
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",3065,25,7,28
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",317,156,33,21.153846154
+"NPL","Nepal","South-East Asia Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",52,26,10,38.461538462
+"OMN","Oman","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",272,42,7,16.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",120,68,20,29.411764706
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",67,20,0,0
+"ZAF","South Africa","African Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",1481,759,2,0.263504611
+"CHE","Switzerland","European Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",592,144,48,33.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ciprofloxacin",818,86,35,40.697674419
+"USA","United States of America","Region of the Americas",2018,"STOOL","Shigella spp.","Ciprofloxacin",2915,458,66,14.410480349
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Shigella spp.","Ciprofloxacin",2892,2436,7,0.287356322
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",316,39,2,5.128205128
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",2758,25,10,40
+"DEU","Germany","European Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",1610,76,24,31.578947368
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",306,91,13,14.285714286
+"NPL","Nepal","South-East Asia Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",89,29,17,58.620689655
+"NOR","Norway","European Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",438,108,21,19.444444444
+"OMN","Oman","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",119,119,32,26.890756303
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",209,74,23,31.081081081
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",77,31,0,0
+"ZAF","South Africa","African Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",1225,649,0,0
+"CHE","Switzerland","European Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",640,129,25,19.379844961
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ciprofloxacin",1005,50,18,36
+"USA","United States of America","Region of the Americas",2019,"STOOL","Shigella spp.","Ciprofloxacin",2355,372,67,18.010752688
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Shigella spp.","Ciprofloxacin",2201,1669,8,0.479328939
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",2818,225,39,17.333333333
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",172,15,1,6.666666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",2347,15,12,80
+"DEU","Germany","European Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",2065,38,10,26.315789474
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",241,74,26,35.135135135
+"NOR","Norway","European Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",314,38,11,28.947368421
+"OMN","Oman","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",228,12,4,33.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",117,18,5,27.777777778
+"PER","Peru","Region of the Americas",2020,"STOOL","Shigella spp.","Ciprofloxacin",206,158,2,1.265822785
+"PHL","Philippines","Western Pacific Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",43,10,1,10
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",415,10,4,40
+"ZAF","South Africa","African Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",1138,494,2,0.4048583
+"CHE","Switzerland","European Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",482,36,13,36.111111111
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ciprofloxacin",1068,34,6,17.647058824
+"USA","United States of America","Region of the Americas",2020,"STOOL","Shigella spp.","Ciprofloxacin",1783,225,38,16.888888889
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Shigella spp.","Ciprofloxacin",2270,1610,5,0.310559006
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",2711,92,9,9.782608696
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",178,10,2,20
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",2293,12,7,58.333333333
+"DEU","Germany","European Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",4257,38,14,36.842105263
+"NPL","Nepal","South-East Asia Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",22,15,12,80
+"OMN","Oman","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",476,13,2,15.384615385
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",108,74,22,29.72972973
+"PER","Peru","Region of the Americas",2021,"STOOL","Shigella spp.","Ciprofloxacin",60,36,3,8.333333333
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",322,29,7,24.137931034
+"ZAF","South Africa","African Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",995,451,1,0.22172949
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ciprofloxacin",1289,43,10,23.255813953
+"USA","United States of America","Region of the Americas",2021,"STOOL","Shigella spp.","Ciprofloxacin",1815,231,65,28.138528139
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Shigella spp.","Ciprofloxacin",2265,1569,26,1.657106437
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",2171,115,18,15.652173913
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",234,12,0,0
+"DEU","Germany","European Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",2713,87,35,40.229885057
+"JPN","Japan","Western Pacific Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",187,14,1,7.142857143
+"NOR","Norway","European Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",383,72,45,62.5
+"OMN","Oman","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",630,45,6,13.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",234,154,43,27.922077922
+"PER","Peru","Region of the Americas",2022,"STOOL","Shigella spp.","Ciprofloxacin",467,103,5,4.854368932
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",70,14,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",446,57,17,29.824561404
+"ZAF","South Africa","African Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",1107,556,3,0.539568345
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ciprofloxacin",1509,85,34,40
+"USA","United States of America","Region of the Americas",2022,"STOOL","Shigella spp.","Ciprofloxacin",2069,275,76,27.636363636
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Shigella spp.","Ciprofloxacin",3273,2249,84,3.73499333
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",2584,246,69,28.048780488
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",389,60,8,13.333333333
+"DEU","Germany","European Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",2858,210,103,49.047619048
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",181,32,9,28.125
+"NPL","Nepal","South-East Asia Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",37,15,12,80
+"NOR","Norway","European Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",455,114,69,60.526315789
+"OMN","Oman","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",980,87,21,24.137931034
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",162,109,28,25.688073394
+"PER","Peru","Region of the Americas",2023,"STOOL","Shigella spp.","Ciprofloxacin",175,80,9,11.25
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",60,18,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",594,56,19,33.928571429
+"CHE","Switzerland","European Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",836,163,68,41.717791411
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ciprofloxacin",1777,63,14,22.222222222
+"USA","United States of America","Region of the Americas",2023,"STOOL","Shigella spp.","Ciprofloxacin",2256,391,109,27.877237852
+"ARG","Argentina","Region of the Americas",2024,"STOOL","Shigella spp.","Ciprofloxacin",2907,2071,69,3.331723805
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",2880,215,96,44.651162791
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",617,59,8,13.559322034
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",2329,24,2,8.333333333
+"DEU","Germany","European Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",2613,302,144,47.682119205
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",151,48,28,58.333333333
+"NPL","Nepal","South-East Asia Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",107,49,38,77.551020408
+"NOR","Norway","European Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",518,94,59,62.765957447
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",183,146,37,25.342465753
+"PER","Peru","Region of the Americas",2024,"STOOL","Shigella spp.","Ciprofloxacin",171,101,2,1.98019802
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",105,19,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",505,31,12,38.709677419
+"ZAF","South Africa","African Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",1408,480,2,0.416666667
+"CHE","Switzerland","European Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",884,142,45,31.690140845
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ciprofloxacin",1517,49,12,24.489795918

@@ -1,0 +1,21 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ampicillin
+
+Data for time series
+Not available for selected filters (median and IQR are shown only if data were available from >= 5 CTAs)
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"JPN","Japan","Western Pacific Region",2018,"URINE","Escherichia coli","Ampicillin",423516,331137,147721,44.610236851
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Escherichia coli","Ampicillin",8554,7255,5050,69.607167471
+"JPN","Japan","Western Pacific Region",2019,"URINE","Escherichia coli","Ampicillin",453889,351935,158246,44.964553114
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Escherichia coli","Ampicillin",8565,7270,5215,71.733149931
+"JPN","Japan","Western Pacific Region",2020,"URINE","Escherichia coli","Ampicillin",475584,363841,160978,44.24405166
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Escherichia coli","Ampicillin",8567,7293,4988,68.394350747
+"JPN","Japan","Western Pacific Region",2021,"URINE","Escherichia coli","Ampicillin",498905,381195,163390,42.862576896
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Escherichia coli","Ampicillin",9408,7901,5348,67.687634477
+"JPN","Japan","Western Pacific Region",2022,"URINE","Escherichia coli","Ampicillin",535682,407753,172830,42.385954242
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Escherichia coli","Ampicillin",2163,1813,1246,68.725868726

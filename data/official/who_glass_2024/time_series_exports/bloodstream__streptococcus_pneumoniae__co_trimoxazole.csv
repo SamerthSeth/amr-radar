@@ -1,0 +1,114 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+Antibiotic filter: Co-trimoxazole
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4.72972973,21.25984252,23.80952381,38.271604938,87.5
+2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5.882352941,21,27.619047619,48.507462687,80.769230769
+2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2.651515152,19.178571429,25.806451613,43.827245975,72.727272727
+2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",16.055045872,20.263157895,35.751879699,46.992230855,88.235294118
+2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",14.964370546,23.880597015,43.620178042,55.93220339,75.956284153
+2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4.275092937,23.880597015,33.486238532,48.936170213,87.012987013
+2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5.867014342,23.205431598,37.054671611,41.112256505,79.452054795
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",7385,381,81,21.25984252
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11313,115,64,55.652173913
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",1826,24,21,87.5
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",26268,556,127,22.841726619
+"MLI","Mali","African Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",422,50,11,22
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",631,12,2,16.666666667
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5595,151,21,13.907284768
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",3519,48,13,27.083333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2420,36,9,25
+"ZAF","South Africa","African Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",20691,405,155,38.271604938
+"CHE","Switzerland","European Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",19539,296,14,4.72972973
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2629,40,17,42.5
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2452,84,20,23.80952381
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5783,322,58,18.01242236
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11456,105,54,51.428571429
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2277,25,17,68
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",25194,600,126,21
+"MLI","Mali","African Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",387,40,10,25
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",8980,26,21,80.769230769
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",6468,143,19,13.286713287
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",3646,36,9,25
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2528,48,16,33.333333333
+"ZAF","South Africa","African Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",20489,428,157,36.682242991
+"CHE","Switzerland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10424,374,22,5.882352941
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5463,134,65,48.507462687
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2464,105,29,27.619047619
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",7376,135,19,14.074074074
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",9316,178,27,15.168539326
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10894,21,12,57.142857143
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",1854,16,10,62.5
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",20249,200,41,20.5
+"MLI","Mali","African Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",297,31,8,25.806451613
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",876,15,4,26.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5623,11,8,72.727272727
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4276,42,9,21.428571429
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4095,28,5,17.857142857
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2458,28,6,21.428571429
+"ZAF","South Africa","African Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",23840,265,101,38.113207547
+"CHE","Switzerland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10256,264,7,2.651515152
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",6159,109,54,49.541284404
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2925,50,13,26
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",9243,258,49,18.992248062
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",9783,218,35,16.055045872
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11056,17,8,47.058823529
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2037,17,15,88.235294118
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",24658,222,53,23.873873874
+"MLI","Mali","African Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",280,36,20,55.555555556
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",1621,19,4,21.052631579
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10931,122,72,59.016393443
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4850,42,8,19.047619048
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4488,20,4,20
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",1126,14,5,35.714285714
+"ZAF","South Africa","African Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",23334,265,124,46.79245283
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",6559,57,22,38.596491228
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",3989,95,34,35.789473684
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",8366,421,63,14.964370546
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10715,279,49,17.562724014
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10173,15,8,53.333333333
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2263,31,22,70.967741935
+"MLI","Mali","African Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",286,59,33,55.93220339
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2075,33,5,15.151515152
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",16099,183,139,75.956284153
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5937,67,16,23.880597015
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4484,28,15,53.571428571
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",1962,37,10,27.027027027
+"ZAF","South Africa","African Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",24658,337,147,43.620178042
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",9544,78,49,62.820512821
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4194,169,46,27.218934911
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11075,300,50,16.666666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",10749,47,23,48.936170213
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2925,32,25,78.125
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",27407,387,94,24.289405685
+"MLI","Mali","African Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",275,39,24,61.538461538
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2586,67,16,23.880597015
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",13338,154,134,87.012987013
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",7705,92,21,22.826086957
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",5416,27,9,33.333333333
+"ZAF","South Africa","African Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",26026,363,163,44.903581267
+"CHE","Switzerland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",12511,538,23,4.275092937
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",14722,220,92,41.818181818
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",3959,218,73,33.486238532
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11676,491,65,13.238289206
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11345,65,27,41.538461538
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2845,12,8,66.666666667
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",27538,306,73,23.85620915
+"MLI","Mali","African Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",135,21,14,66.666666667
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2452,87,20,22.988505747
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",8461,73,58,79.452054795
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",7930,118,23,19.491525424
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11870,67,26,38.805970149
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",2185,16,5,31.25
+"ZAF","South Africa","African Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",26226,1082,431,39.833641405
+"CHE","Switzerland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",11759,767,45,5.867014342
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",29787,643,249,38.724727838
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Co-trimoxazole",4539,260,92,35.384615385

@@ -1,0 +1,321 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Escherichia coli
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Escherichia coli","Ertapenem",0,0.186497576,1.234567901,3.225806452,54.545454545
+2019,"BLOOD","Escherichia coli","Ertapenem",0,0.171635095,1.155346924,3.894716395,41.666666667
+2020,"BLOOD","Escherichia coli","Ertapenem",0,0.166777852,0.782472613,3.896103896,58.333333333
+2021,"BLOOD","Escherichia coli","Ertapenem",0,0.168811986,1.234567901,4.6875,40
+2022,"BLOOD","Escherichia coli","Ertapenem",0,0.337703615,1.602564103,4.581151832,71.91011236
+2023,"BLOOD","Escherichia coli","Ertapenem",0,0.668073136,1.948503827,6.153846154,30.769230769
+2024,"BLOOD","Escherichia coli","Ertapenem",0,0.642673522,1.886792453,5.597964377,33.333333333
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Escherichia coli","Ertapenem",7385,1711,12,0.701344243
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",841,172,0,0
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Escherichia coli","Ertapenem",314,53,0,0
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",520,228,59,25.877192982
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",11313,6210,10,0.161030596
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",967,11,6,54.545454545
+"IND","India","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ertapenem",14459,1085,374,34.470046083
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",1381,301,6,1.993355482
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",345,41,0,0
+"XKX","Kosovo","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",164,12,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",330,157,5,3.184713376
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",26268,5698,37,0.649350649
+"MLI","Mali","African Region",2018,"BLOOD","Escherichia coli","Ertapenem",422,67,11,16.417910448
+"MLT","Malta","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",1116,352,1,0.284090909
+"MKD","North Macedonia","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",176,31,1,3.225806452
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",631,47,2,4.255319149
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",5595,846,24,2.836879433
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Escherichia coli","Ertapenem",3519,1724,3,0.174013921
+"RUS","Russian Federation","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",427,81,1,1.234567901
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",2420,327,12,3.669724771
+"ZAF","South Africa","African Region",2018,"BLOOD","Escherichia coli","Ertapenem",20691,3567,12,0.336417157
+"CHE","Switzerland","European Region",2018,"BLOOD","Escherichia coli","Ertapenem",19539,8043,15,0.186497576
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Escherichia coli","Ertapenem",2629,845,8,0.946745562
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",1660,273,4,1.465201465
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Escherichia coli","Ertapenem",2452,391,10,2.557544757
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Escherichia coli","Ertapenem",5783,1339,14,1.045556385
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",9533,614,23,3.745928339
+"AUT","Austria","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",10215,1550,0,0
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",1020,137,0,0
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Escherichia coli","Ertapenem",606,81,1,1.234567901
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",677,169,0,0
+"KHM","Cambodia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",650,99,4,4.04040404
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",11456,6284,7,0.111394017
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",1114,12,5,41.666666667
+"FIN","Finland","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",9354,2972,11,0.370121131
+"GEO","Georgia","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",433,57,1,1.754385965
+"DEU","Germany","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",41630,15279,12,0.078539171
+"GRC","Greece","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",5814,1416,20,1.412429379
+"IND","India","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ertapenem",24223,2688,494,18.37797619
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",2314,474,10,2.109704641
+"IRL","Ireland","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",5053,2374,1,0.042122999
+"ITA","Italy","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",37247,15054,162,1.076125947
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",627,78,3,3.846153846
+"XKX","Kosovo","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",151,17,0,0
+"LVA","Latvia","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",1712,346,1,0.289017341
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",218,79,4,5.063291139
+"LUX","Luxembourg","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",852,162,0,0
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",25194,5885,73,1.240441801
+"MLI","Mali","African Region",2019,"BLOOD","Escherichia coli","Ertapenem",387,78,16,20.512820513
+"MLT","Malta","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",624,358,2,0.558659218
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",12741,889,4,0.449943757
+"MKD","North Macedonia","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",276,48,4,8.333333333
+"NOR","Norway","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",6599,531,1,0.188323917
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",1007,208,12,5.769230769
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",8980,195,49,25.128205128
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",6468,1200,56,4.666666667
+"POL","Poland","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",6404,1057,1,0.094607379
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",3646,1939,6,0.309437855
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",91,12,2,16.666666667
+"RUS","Russian Federation","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",1173,122,5,4.098360656
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",2528,365,8,2.191780822
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Escherichia coli","Ertapenem",1057,487,5,1.026694045
+"ZAF","South Africa","African Region",2019,"BLOOD","Escherichia coli","Ertapenem",20489,3902,22,0.563813429
+"CHE","Switzerland","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",10424,3877,2,0.051586278
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Escherichia coli","Ertapenem",5463,1487,26,1.748486886
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",932,143,1,0.699300699
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",2464,381,9,2.362204724
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Escherichia coli","Ertapenem",39230,25500,31,0.121568627
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Escherichia coli","Ertapenem",1247,281,8,2.846975089
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Escherichia coli","Ertapenem",7376,1433,20,1.395673412
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",9316,639,5,0.782472613
+"AUT","Austria","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",8660,1743,1,0.057372347
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",568,46,11,23.913043478
+"BEL","Belgium","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",7424,2932,9,0.306957708
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",954,131,0,0
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Escherichia coli","Ertapenem",584,67,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",909,171,0,0
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",1191,126,8,6.349206349
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",10894,6074,12,0.197563385
+"CYP","Cyprus","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",739,58,0,0
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",901,12,7,58.333333333
+"FIN","Finland","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",8809,2998,5,0.166777852
+"GEO","Georgia","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",741,97,1,1.030927835
+"DEU","Germany","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",48396,19500,14,0.071794872
+"GRC","Greece","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",2415,401,1,0.249376559
+"IND","India","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ertapenem",12371,1889,414,21.916357861
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",1676,280,12,4.285714286
+"IRL","Ireland","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",3278,1316,6,0.455927052
+"ITA","Italy","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",41249,13773,134,0.972918028
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",446,70,0,0
+"XKX","Kosovo","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",161,10,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",565,113,7,6.194690265
+"LUX","Luxembourg","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",742,35,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",20249,4811,45,0.935356475
+"MLI","Mali","African Region",2020,"BLOOD","Escherichia coli","Ertapenem",297,70,9,12.857142857
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",12566,832,2,0.240384615
+"MKD","North Macedonia","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",293,30,0,0
+"NOR","Norway","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",5774,478,4,0.836820084
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",5623,129,32,24.80620155
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",4276,725,43,5.931034483
+"POL","Poland","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",4975,610,4,0.655737705
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",1116,453,11,2.428256071
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",4095,2209,1,0.045269353
+"RUS","Russian Federation","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",1305,67,4,5.970149254
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",2458,362,13,3.591160221
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Escherichia coli","Ertapenem",870,504,6,1.19047619
+"ZAF","South Africa","African Region",2020,"BLOOD","Escherichia coli","Ertapenem",23840,4240,22,0.518867925
+"CHE","Switzerland","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",10256,4463,10,0.224064531
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Escherichia coli","Ertapenem",6159,2088,35,1.676245211
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",917,77,3,3.896103896
+"UKR","Ukraine","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",292,21,2,9.523809524
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",2925,449,8,1.781737194
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Escherichia coli","Ertapenem",40326,21661,51,0.235446194
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Escherichia coli","Ertapenem",1313,278,2,0.71942446
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Escherichia coli","Ertapenem",9243,1602,27,1.685393258
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",9783,610,10,1.639344262
+"AUT","Austria","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",8978,1657,2,0.12070006
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",677,40,10,25
+"BEL","Belgium","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",8120,2782,6,0.215672178
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",1457,182,0,0
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Escherichia coli","Ertapenem",953,68,0,0
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",729,159,2,1.257861635
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",11056,5886,17,0.288820931
+"CYP","Cyprus","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",742,76,4,5.263157895
+"FIN","Finland","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",9416,3183,3,0.094250707
+"GEO","Georgia","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",666,70,2,2.857142857
+"DEU","Germany","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",52195,19334,16,0.082755767
+"GRC","Greece","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",3973,440,8,1.818181818
+"IND","India","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ertapenem",34056,3492,1040,29.782359679
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",3070,324,16,4.938271605
+"IRL","Ireland","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",4465,2223,3,0.134952767
+"ITA","Italy","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",42929,13398,102,0.761307658
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",1611,30,12,40
+"XKX","Kosovo","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",213,10,0,0
+"LVA","Latvia","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",1786,202,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",315,64,3,4.6875
+"LUX","Luxembourg","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",684,135,1,0.740740741
+"MLI","Mali","African Region",2021,"BLOOD","Escherichia coli","Ertapenem",280,69,9,13.043478261
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",11306,817,2,0.244798042
+"MKD","North Macedonia","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",284,33,4,12.121212121
+"NOR","Norway","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",6126,484,2,0.41322314
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",1621,11,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",10931,862,196,22.737819026
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",4850,808,63,7.797029703
+"POL","Poland","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",6358,865,1,0.115606936
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",742,324,4,1.234567901
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",4488,2165,4,0.184757506
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",200,15,2,13.333333333
+"RUS","Russian Federation","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",2762,211,18,8.530805687
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",1126,148,3,2.027027027
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Escherichia coli","Ertapenem",2011,1070,7,0.654205607
+"ZAF","South Africa","African Region",2021,"BLOOD","Escherichia coli","Ertapenem",23334,3871,42,1.084990958
+"CHE","Switzerland","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",10322,4739,8,0.168811986
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Escherichia coli","Ertapenem",6559,1974,25,1.266464032
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",854,124,1,0.806451613
+"UKR","Ukraine","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",662,29,1,3.448275862
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",3989,905,27,2.983425414
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Escherichia coli","Ertapenem",55018,29195,0,0
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Escherichia coli","Ertapenem",1236,264,7,2.651515152
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Escherichia coli","Ertapenem",8366,1737,38,2.187679908
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",10715,624,10,1.602564103
+"AUT","Austria","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",9738,1958,9,0.459652707
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",582,36,9,25
+"BEL","Belgium","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",8179,2226,6,0.269541779
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",1207,248,2,0.806451613
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Escherichia coli","Ertapenem",776,115,2,1.739130435
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",466,88,0,0
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",1086,178,128,71.91011236
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",10173,5174,23,0.444530344
+"CYP","Cyprus","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",837,84,1,1.19047619
+"FIN","Finland","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",8202,2958,3,0.101419878
+"GEO","Georgia","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",1007,118,0,0
+"DEU","Germany","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",58337,20883,16,0.076617344
+"GRC","Greece","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",5450,916,20,2.183406114
+"IND","India","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ertapenem",43929,4768,1301,27.286073826
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",5596,764,35,4.581151832
+"IRL","Ireland","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",4957,2181,10,0.458505273
+"ITA","Italy","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",52853,15644,136,0.869342879
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",2027,271,27,9.963099631
+"XKX","Kosovo","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",189,13,0,0
+"LVA","Latvia","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",845,303,6,1.98019802
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",1084,274,25,9.124087591
+"LUX","Luxembourg","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",883,173,0,0
+"MLI","Mali","African Region",2022,"BLOOD","Escherichia coli","Ertapenem",286,69,9,13.043478261
+"MLT","Malta","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",706,382,3,0.785340314
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",12954,796,12,1.507537688
+"MKD","North Macedonia","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",279,49,2,4.081632653
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",2075,30,7,23.333333333
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",16099,1094,257,23.491773309
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",5937,1109,119,10.730387737
+"POL","Poland","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",6631,931,5,0.537056928
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",1010,439,14,3.189066059
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",4484,2281,7,0.306882946
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",191,33,0,0
+"RUS","Russian Federation","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",4369,577,31,5.372616984
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",1962,303,13,4.290429043
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Escherichia coli","Ertapenem",2732,853,6,0.703399766
+"ZAF","South Africa","African Region",2022,"BLOOD","Escherichia coli","Ertapenem",24658,4245,88,2.073027091
+"CHE","Switzerland","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",11308,5034,17,0.337703615
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Escherichia coli","Ertapenem",9544,2823,49,1.735742118
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",858,102,0,0
+"UKR","Ukraine","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",1208,49,8,16.326530612
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Escherichia coli","Ertapenem",4194,1135,30,2.643171806
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Escherichia coli","Ertapenem",57886,29006,97,0.33441357
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Escherichia coli","Ertapenem",9290,1752,16,0.913242009
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",11075,1207,13,1.077050539
+"AUT","Austria","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",9268,2324,14,0.602409639
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",964,128,28,21.875
+"BEL","Belgium","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",8519,630,6,0.952380952
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",1233,302,3,0.993377483
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Escherichia coli","Ertapenem",3041,472,11,2.330508475
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",703,232,2,0.862068966
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",1186,272,39,14.338235294
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",10749,5911,31,0.524445948
+"CYP","Cyprus","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",939,129,2,1.550387597
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",919,39,12,30.769230769
+"FIN","Finland","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",5584,3026,5,0.165234633
+"GEO","Georgia","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",912,97,3,3.092783505
+"DEU","Germany","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",68742,26253,41,0.156172628
+"GRC","Greece","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",6577,1437,28,1.948503827
+"IND","India","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ertapenem",41375,5272,1583,30.026555387
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",9180,1052,47,4.467680608
+"IRL","Ireland","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",4975,2457,4,0.162800163
+"ITA","Italy","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",60627,17669,159,0.899881148
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",3297,297,19,6.397306397
+"XKX","Kosovo","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",146,22,0,0
+"LVA","Latvia","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",1252,246,2,0.81300813
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",54,10,1,10
+"LUX","Luxembourg","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",805,176,2,1.136363636
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",27407,7155,93,1.299790356
+"MLI","Mali","African Region",2023,"BLOOD","Escherichia coli","Ertapenem",275,71,5,7.042253521
+"MLT","Malta","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",859,497,3,0.60362173
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",13712,1101,6,0.544959128
+"MKD","North Macedonia","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",267,42,0,0
+"NOR","Norway","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",6606,291,6,2.06185567
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",2586,290,22,7.586206897
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",13338,1610,384,23.850931677
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",7705,1368,115,8.406432749
+"POL","Poland","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",7385,1206,15,1.243781095
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",1274,566,19,3.356890459
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",5416,2844,19,0.668073136
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",380,65,4,6.153846154
+"RUS","Russian Federation","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",9671,1153,75,6.504770165
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",1927,301,6,1.993355482
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Escherichia coli","Ertapenem",2967,909,2,0.220022002
+"ZAF","South Africa","African Region",2023,"BLOOD","Escherichia coli","Ertapenem",26026,4440,199,4.481981982
+"CHE","Switzerland","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",12511,5564,17,0.305535586
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Escherichia coli","Ertapenem",14722,4481,174,3.883061817
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",1332,156,5,3.205128205
+"UKR","Ukraine","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",1636,51,15,29.411764706
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",3959,1043,43,4.122722915
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Escherichia coli","Ertapenem",63207,30382,100,0.329142255
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Escherichia coli","Ertapenem",1066,299,11,3.678929766
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Escherichia coli","Ertapenem",8586,1895,24,1.266490765
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",11676,2144,12,0.559701493
+"AUT","Austria","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",10288,2209,9,0.407424174
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",1008,138,20,14.492753623
+"BEL","Belgium","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",9838,2974,13,0.437121722
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",1312,250,5,2
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Escherichia coli","Ertapenem",6911,502,17,3.386454183
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",1206,128,0,0
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",2184,413,35,8.474576271
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",11345,6068,59,0.972313777
+"CYP","Cyprus","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",1095,237,9,3.797468354
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",2815,168,56,33.333333333
+"FIN","Finland","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",8463,1923,6,0.31201248
+"GEO","Georgia","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",842,125,2,1.6
+"DEU","Germany","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",97443,36324,57,0.156921044
+"GRC","Greece","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",5168,1303,15,1.151189563
+"IND","India","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ertapenem",44440,6244,1930,30.909673286
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",9692,1396,76,5.444126074
+"IRL","Ireland","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",4623,2150,2,0.093023256
+"ITA","Italy","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",66863,23368,250,1.069839096
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",3023,396,36,9.090909091
+"XKX","Kosovo","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",137,25,0,0
+"LVA","Latvia","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",1581,301,2,0.664451827
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",303,69,4,5.797101449
+"LUX","Luxembourg","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",901,181,2,1.104972376
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",27538,7301,90,1.232707848
+"MLI","Mali","African Region",2024,"BLOOD","Escherichia coli","Ertapenem",135,50,4,8
+"MLT","Malta","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",978,603,5,0.829187396
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",16067,1439,7,0.486448923
+"MKD","North Macedonia","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",250,53,1,1.886792453
+"NOR","Norway","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",6730,107,1,0.934579439
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",2452,439,13,2.961275626
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",8461,2066,525,25.41142304
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",7930,1519,97,6.385780118
+"POL","Poland","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",8713,1480,7,0.472972973
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",1283,573,23,4.013961606
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",11870,3743,31,0.828212664
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",362,99,19,19.191919192
+"RUS","Russian Federation","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",2175,277,18,6.498194946
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",2185,393,22,5.597964377
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Escherichia coli","Ertapenem",2797,778,5,0.642673522
+"ZAF","South Africa","African Region",2024,"BLOOD","Escherichia coli","Ertapenem",26226,3087,90,2.915451895
+"CHE","Switzerland","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",11759,5250,23,0.438095238
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Escherichia coli","Ertapenem",29787,10864,341,3.138807069
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",1421,193,8,4.14507772
+"UKR","Ukraine","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",2769,108,16,14.814814815
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",4539,1661,44,2.649006623
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Escherichia coli","Ertapenem",66079,33287,121,0.363505272
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Escherichia coli","Ertapenem",1326,393,18,4.580152672

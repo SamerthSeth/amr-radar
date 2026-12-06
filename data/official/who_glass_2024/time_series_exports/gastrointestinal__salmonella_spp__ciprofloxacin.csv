@@ -1,0 +1,254 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Salmonella spp.
+Antibiotic filter: Ciprofloxacin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Salmonella spp.","Ciprofloxacin",0,2.857142857,6.726457399,13.725490196,53.125
+2019,"STOOL","Salmonella spp.","Ciprofloxacin",0,3.321026466,9.693877551,18.636363636,32.8125
+2020,"STOOL","Salmonella spp.","Ciprofloxacin",0,3.03030303,11.111111111,20,41.666666667
+2021,"STOOL","Salmonella spp.","Ciprofloxacin",0.499807766,3.199789045,9.847036329,13.937257416,90.909090909
+2022,"STOOL","Salmonella spp.","Ciprofloxacin",0,4.7095937,13.757209805,22.110307982,81.656804734
+2023,"STOOL","Salmonella spp.","Ciprofloxacin",0,5.649049932,17.03470823,25.463975096,53.333333333
+2024,"STOOL","Salmonella spp.","Ciprofloxacin",0,5.933682373,14.634146341,23.846153846,50.385208012
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"STOOL","Salmonella spp.","Ciprofloxacin",3376,436,17,3.899082569
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",205,178,6,3.370786517
+"CAN","Canada","Region of the Americas",2018,"STOOL","Salmonella spp.","Ciprofloxacin",1952,1952,51,2.612704918
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",3065,2762,128,4.634322954
+"HRV","Croatia","European Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",212,212,13,6.132075472
+"FIN","Finland","European Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",873,388,27,6.958762887
+"IND","India","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",168,140,32,22.857142857
+"JPN","Japan","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",317,161,1,0.621118012
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",42,35,1,2.857142857
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",115,96,51,53.125
+"MYS","Malaysia","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",1999,1641,43,2.620353443
+"MLT","Malta","European Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",106,102,14,13.725490196
+"NPL","Nepal","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",52,19,7,36.842105263
+"OMN","Oman","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",272,223,15,6.726457399
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",120,46,20,43.47826087
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",67,43,0,0
+"POL","Poland","European Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",539,136,26,19.117647059
+"KOR","Republic of Korea","Western Pacific Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",165,163,5,3.067484663
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",166,141,32,22.695035461
+"ZAF","South Africa","African Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",1481,629,66,10.492845787
+"CHE","Switzerland","European Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",592,397,50,12.594458438
+"THA","Thailand","South-East Asia Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",393,294,4,1.360544218
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",49,35,3,8.571428571
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Salmonella spp.","Ciprofloxacin",818,305,37,12.131147541
+"USA","United States of America","Region of the Americas",2018,"STOOL","Salmonella spp.","Ciprofloxacin",2915,2457,12,0.488400488
+"ARG","Argentina","Region of the Americas",2019,"STOOL","Salmonella spp.","Ciprofloxacin",2892,422,6,1.421800948
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",316,196,19,9.693877551
+"CAN","Canada","Region of the Americas",2019,"STOOL","Salmonella spp.","Ciprofloxacin",5116,5116,1284,25.097732604
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",2758,2506,69,2.75339186
+"HRV","Croatia","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",475,455,24,5.274725275
+"FIN","Finland","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",927,583,91,15.608919383
+"DEU","Germany","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",1610,1324,203,15.332326284
+"IND","India","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",224,212,56,26.41509434
+"JPN","Japan","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",306,215,1,0.465116279
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",30,20,2,10
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",72,64,21,32.8125
+"MYS","Malaysia","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",2165,1954,60,3.07062436
+"MLT","Malta","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",115,108,10,9.259259259
+"NPL","Nepal","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",89,54,5,9.259259259
+"NOR","Norway","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",438,330,57,17.272727273
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",209,39,10,25.641025641
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",77,44,0,0
+"POL","Poland","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",232,106,27,25.471698113
+"KOR","Republic of Korea","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",140,140,5,3.571428571
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",235,171,25,14.619883041
+"SGP","Singapore","Western Pacific Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",181,165,33,20
+"ZAF","South Africa","African Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",1225,560,43,7.678571429
+"CHE","Switzerland","European Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",640,465,43,9.247311828
+"THA","Thailand","South-East Asia Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",857,406,7,1.724137931
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",26,23,5,21.739130435
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Salmonella spp.","Ciprofloxacin",1005,416,48,11.538461538
+"USA","United States of America","Region of the Americas",2019,"STOOL","Salmonella spp.","Ciprofloxacin",2355,1983,10,0.504286435
+"ARG","Argentina","Region of the Americas",2020,"STOOL","Salmonella spp.","Ciprofloxacin",2201,488,4,0.819672131
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",2818,2561,36,1.405700898
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",172,156,4,2.564102564
+"BEL","Belgium","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",648,648,132,20.37037037
+"BFA","Burkina Faso","African Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",24,10,2,20
+"CAN","Canada","Region of the Americas",2020,"STOOL","Salmonella spp.","Ciprofloxacin",3865,3865,697,18.033635188
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",2347,2126,61,2.869238006
+"CYP","Cyprus","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",105,104,25,24.038461538
+"FIN","Finland","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",455,357,32,8.963585434
+"FRA","France","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",634,634,81,12.776025237
+"DEU","Germany","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",2065,1834,214,11.668484188
+"IND","India","South-East Asia Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",140,134,29,21.641791045
+"ITA","Italy","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",714,714,80,11.204481793
+"JPN","Japan","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",241,167,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",83,77,28,36.363636364
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",56,31,8,25.806451613
+"LUX","Luxembourg","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",86,86,6,6.976744186
+"MYS","Malaysia","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",2083,1992,44,2.208835341
+"MLT","Malta","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",152,27,3,11.111111111
+"MUS","Mauritius","African Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",91,91,0,0
+"NPL","Nepal","South-East Asia Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",18,16,3,18.75
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",439,439,70,15.945330296
+"NOR","Norway","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",314,276,39,14.130434783
+"OMN","Oman","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",228,193,17,8.808290155
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",117,12,5,41.666666667
+"PER","Peru","Region of the Americas",2020,"STOOL","Salmonella spp.","Ciprofloxacin",206,35,7,20
+"PHL","Philippines","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",43,33,1,3.03030303
+"POL","Poland","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",156,39,8,20.512820513
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",415,99,25,25.252525253
+"KOR","Republic of Korea","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",102,102,2,1.960784314
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",103,84,7,8.333333333
+"SGP","Singapore","Western Pacific Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",163,151,34,22.516556291
+"ZAF","South Africa","African Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",1138,580,41,7.068965517
+"CHE","Switzerland","European Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",482,398,44,11.055276382
+"THA","Thailand","South-East Asia Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",748,571,25,4.378283713
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Salmonella spp.","Ciprofloxacin",1068,776,52,6.701030928
+"USA","United States of America","Region of the Americas",2020,"STOOL","Salmonella spp.","Ciprofloxacin",1783,1558,2,0.128369705
+"ARG","Argentina","Region of the Americas",2021,"STOOL","Salmonella spp.","Ciprofloxacin",2270,622,5,0.803858521
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",2711,2601,13,0.499807766
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",178,168,6,3.571428571
+"BEL","Belgium","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",873,684,76,11.111111111
+"BFA","Burkina Faso","African Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",49,36,2,5.555555556
+"CAN","Canada","Region of the Americas",2021,"STOOL","Salmonella spp.","Ciprofloxacin",2616,2616,430,16.437308869
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",2293,2124,63,2.966101695
+"CYP","Cyprus","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",69,69,13,18.84057971
+"FRA","France","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",759,759,109,14.361001318
+"DEU","Germany","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",4257,4064,504,12.401574803
+"IND","India","South-East Asia Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",235,233,60,25.751072961
+"ITA","Italy","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",610,604,68,11.258278146
+"JPN","Japan","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",103,103,2,1.941747573
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",41,37,5,13.513513514
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",34,18,2,11.111111111
+"LUX","Luxembourg","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",113,113,14,12.389380531
+"MYS","Malaysia","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",1647,1507,38,2.521566025
+"MLT","Malta","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",188,187,16,8.556149733
+"MUS","Mauritius","African Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",79,79,1,1.265822785
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",550,550,61,11.090909091
+"NOR","Norway","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",188,188,24,12.765957447
+"OMN","Oman","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",476,385,17,4.415584416
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",108,33,9,27.272727273
+"PER","Peru","Region of the Americas",2021,"STOOL","Salmonella spp.","Ciprofloxacin",60,23,5,21.739130435
+"PHL","Philippines","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",46,35,1,2.857142857
+"POL","Poland","European Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",260,143,130,90.909090909
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",322,293,24,8.19112628
+"KOR","Republic of Korea","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",157,157,4,2.547770701
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",97,92,9,9.782608696
+"SGP","Singapore","Western Pacific Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",191,186,33,17.741935484
+"ZAF","South Africa","African Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",995,511,34,6.653620352
+"THA","Thailand","South-East Asia Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",503,466,16,3.433476395
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",14,11,2,18.181818182
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Salmonella spp.","Ciprofloxacin",1289,1046,103,9.847036329
+"USA","United States of America","Region of the Americas",2021,"STOOL","Salmonella spp.","Ciprofloxacin",1815,1584,11,0.694444444
+"ARG","Argentina","Region of the Americas",2022,"STOOL","Salmonella spp.","Ciprofloxacin",2265,648,14,2.160493827
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",2171,2019,59,2.922238732
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",234,222,11,4.954954955
+"BEL","Belgium","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",1214,922,187,20.281995662
+"BFA","Burkina Faso","African Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",94,56,5,8.928571429
+"CAN","Canada","Region of the Americas",2022,"STOOL","Salmonella spp.","Ciprofloxacin",3727,3727,1047,28.092299437
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",1883,1738,33,1.898734177
+"HRV","Croatia","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",616,211,48,22.748815166
+"CYP","Cyprus","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",89,89,11,12.359550562
+"FRA","France","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",1114,1114,209,18.761220826
+"DEU","Germany","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",2713,2625,278,10.59047619
+"IND","India","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",26,25,13,52
+"ITA","Italy","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",926,919,141,15.342763874
+"JPN","Japan","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",187,173,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",203,185,41,22.162162162
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",67,14,3,21.428571429
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",63,52,8,15.384615385
+"LUX","Luxembourg","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",120,120,23,19.166666667
+"MLT","Malta","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",174,152,21,13.815789474
+"MUS","Mauritius","African Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",55,55,0,0
+"NPL","Nepal","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",24,14,3,21.428571429
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",625,625,154,24.64
+"NOR","Norway","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",383,311,40,12.861736334
+"OMN","Oman","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",630,504,27,5.357142857
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",234,73,29,39.726027397
+"PER","Peru","Region of the Americas",2022,"STOOL","Salmonella spp.","Ciprofloxacin",467,73,10,13.698630137
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",70,50,0,0
+"POL","Poland","European Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",293,169,138,81.656804734
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",446,89,29,32.584269663
+"KOR","Republic of Korea","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",171,170,4,2.352941176
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",92,86,19,22.093023256
+"SGP","Singapore","Western Pacific Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",138,130,38,29.230769231
+"ZAF","South Africa","African Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",1107,520,56,10.769230769
+"THA","Thailand","South-East Asia Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",712,604,24,3.973509934
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Salmonella spp.","Ciprofloxacin",1509,1139,121,10.623353819
+"USA","United States of America","Region of the Americas",2022,"STOOL","Salmonella spp.","Ciprofloxacin",2069,1794,10,0.557413601
+"ARG","Argentina","Region of the Americas",2023,"STOOL","Salmonella spp.","Ciprofloxacin",3273,883,22,2.491506229
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",2584,2271,125,5.504183179
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",389,263,16,6.08365019
+"BEL","Belgium","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",854,372,113,30.376344086
+"BFA","Burkina Faso","African Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",49,13,0,0
+"CAN","Canada","Region of the Americas",2023,"STOOL","Salmonella spp.","Ciprofloxacin",4578,4578,1458,31.847968545
+"HRV","Croatia","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1354,554,196,35.379061372
+"CYP","Cyprus","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",124,122,38,31.147540984
+"FIN","Finland","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",94,94,10,10.638297872
+"FRA","France","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1191,1191,303,25.440806045
+"DEU","Germany","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",2858,2645,357,13.497164461
+"IND","India","South-East Asia Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",540,340,96,28.235294118
+"ITA","Italy","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1478,1463,255,17.429938483
+"JPN","Japan","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",181,149,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",246,231,52,22.510822511
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",63,26,6,23.076923077
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",18,15,8,53.333333333
+"LUX","Luxembourg","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",189,149,29,19.463087248
+"MYS","Malaysia","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",2818,2399,109,4.543559817
+"MLT","Malta","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",138,114,23,20.175438596
+"MUS","Mauritius","African Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",55,55,1,1.818181818
+"NPL","Nepal","South-East Asia Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",37,17,2,11.764705882
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1186,1186,281,23.693086003
+"NOR","Norway","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",455,341,54,15.835777126
+"OMN","Oman","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",980,885,66,7.457627119
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",162,42,16,38.095238095
+"PER","Peru","Region of the Americas",2023,"STOOL","Salmonella spp.","Ciprofloxacin",175,69,7,10.144927536
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",60,33,1,3.03030303
+"POL","Poland","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1052,822,341,41.484184915
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",594,106,27,25.471698113
+"KOR","Republic of Korea","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",194,194,1,0.515463918
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",206,129,29,22.480620155
+"SGP","Singapore","Western Pacific Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",238,234,43,18.376068376
+"CHE","Switzerland","European Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",836,613,102,16.639477977
+"THA","Thailand","South-East Asia Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1243,1125,56,4.977777778
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",99,26,8,30.769230769
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Salmonella spp.","Ciprofloxacin",1777,1053,90,8.547008547
+"USA","United States of America","Region of the Americas",2023,"STOOL","Salmonella spp.","Ciprofloxacin",2256,1865,7,0.375335121
+"ARG","Argentina","Region of the Americas",2024,"STOOL","Salmonella spp.","Ciprofloxacin",2907,775,16,2.064516129
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",2880,2597,161,6.199460916
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",617,526,14,2.661596958
+"BEL","Belgium","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",678,381,126,33.070866142
+"BFA","Burkina Faso","African Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",60,19,0,0
+"CAN","Canada","Region of the Americas",2024,"STOOL","Salmonella spp.","Ciprofloxacin",5431,5113,1713,33.502835908
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",2329,2139,69,3.225806452
+"HRV","Croatia","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",1366,326,6,1.840490798
+"CYP","Cyprus","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",152,150,27,18
+"FIN","Finland","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",67,67,11,16.417910448
+"FRA","France","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",1720,1243,265,21.319388576
+"DEU","Germany","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",2613,2307,238,10.316428262
+"ITA","Italy","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",1039,1034,168,16.247582205
+"JPN","Japan","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",151,103,1,0.970873786
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",346,315,60,19.047619048
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",95,42,17,40.476190476
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",41,28,12,42.857142857
+"LUX","Luxembourg","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",184,184,22,11.956521739
+"MYS","Malaysia","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",3390,2979,215,7.217186975
+"MLT","Malta","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",226,69,9,13.043478261
+"MUS","Mauritius","African Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",77,77,1,1.298701299
+"NPL","Nepal","South-East Asia Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",107,47,12,25.531914894
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",939,939,212,22.577209798
+"NOR","Norway","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",518,424,71,16.745283019
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",183,37,10,27.027027027
+"PER","Peru","Region of the Americas",2024,"STOOL","Salmonella spp.","Ciprofloxacin",171,67,15,22.388059701
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",105,66,6,9.090909091
+"POL","Poland","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",650,649,327,50.385208012
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",505,123,18,14.634146341
+"KOR","Republic of Korea","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",519,517,26,5.02901354
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",133,96,33,34.375
+"SGP","Singapore","Western Pacific Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",267,260,62,23.846153846
+"ZAF","South Africa","African Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",1408,573,34,5.933682373
+"CHE","Switzerland","European Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",884,690,86,12.463768116
+"THA","Thailand","South-East Asia Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",2476,2311,44,1.903937689
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",65,16,5,31.25
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Salmonella spp.","Ciprofloxacin",1517,1285,96,7.470817121

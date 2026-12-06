@@ -1,0 +1,183 @@
+﻿Filters
+Region filter: All
+Infection type filter: Urinary tract
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Ertapenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"URINE","Klebsiella pneumoniae","Ertapenem",0.369482724,4.308171384,7.725321888,18.800820829,100
+2019,"URINE","Klebsiella pneumoniae","Ertapenem",0.454338937,3.573444003,12.658227848,14.197546782,49.6
+2020,"URINE","Klebsiella pneumoniae","Ertapenem",0,2.045114327,5.0788252,15.880694436,67.441860465
+2021,"URINE","Klebsiella pneumoniae","Ertapenem",0.465547192,2.308762093,8.128544423,25.47525846,79.72972973
+2022,"URINE","Klebsiella pneumoniae","Ertapenem",0.625372245,3.362308677,7.692307692,19.414481521,86.757990868
+2023,"URINE","Klebsiella pneumoniae","Ertapenem",0.713115823,5.494553941,10.025140491,19.994623479,48.4193606
+2024,"URINE","Klebsiella pneumoniae","Ertapenem",0.681925996,3.796375923,12.642699013,18.921868293,44.750926307
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",3706,31,31,100
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",32579,1278,6,0.469483568
+"FIN","Finland","European Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",159588,662,32,4.833836858
+"IND","India","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",25203,2055,844,41.070559611
+"IDN","Indonesia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",2820,438,46,10.502283105
+"JOR","Jordan","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",2676,407,20,4.914004914
+"LVA","Latvia","European Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",1229,233,18,7.725321888
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",3964,423,16,3.78250591
+"MYS","Malaysia","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",19914,4692,248,5.285592498
+"MLT","Malta","European Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",4168,966,182,18.84057971
+"OMN","Oman","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",3636,142,34,23.943661972
+"PHL","Philippines","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",8074,1410,160,11.34751773
+"KOR","Republic of Korea","Western Pacific Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",8554,1299,13,1.000769823
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",5627,1235,396,32.064777328
+"CHE","Switzerland","European Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",118114,10014,37,0.369482724
+"THA","Thailand","South-East Asia Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",4301,565,106,18.761061947
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",12711,2268,212,9.347442681
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",22331,2381,176,7.391852163
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"URINE","Klebsiella pneumoniae","Ertapenem",863293,32648,508,1.555991179
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",4535,125,62,49.6
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",34384,1489,11,0.738750839
+"FIN","Finland","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",159676,639,27,4.225352113
+"DEU","Germany","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",416849,32703,167,0.510656515
+"IND","India","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",47746,4248,1788,42.09039548
+"IDN","Indonesia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",3383,780,108,13.846153846
+"JOR","Jordan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",5265,512,41,8.0078125
+"LVA","Latvia","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",1477,247,35,14.170040486
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",1363,235,30,12.765957447
+"MYS","Malaysia","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",19312,4499,203,4.512113803
+"MLT","Malta","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",4623,937,130,13.874066169
+"OMN","Oman","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",8941,657,127,19.330289193
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",15455,471,67,14.225053079
+"PHL","Philippines","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",9132,2054,260,12.658227848
+"KOR","Republic of Korea","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",8565,1295,18,1.38996139
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",5587,1177,316,26.847918437
+"SGP","Singapore","Western Pacific Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",5180,1198,35,2.921535893
+"CHE","Switzerland","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",139721,11005,50,0.454338937
+"THA","Thailand","South-East Asia Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",9011,1231,245,19.902518278
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",5444,919,119,12.948857454
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",27055,3981,197,4.948505401
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",880701,44910,541,1.204631485
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"URINE","Klebsiella pneumoniae","Ertapenem",6931,818,40,4.88997555
+"AUS","Australia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",87257,523,25,4.780114723
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",3517,185,74,40
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",30866,1362,19,1.395007342
+"FIN","Finland","European Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",146108,609,14,2.298850575
+"DEU","Germany","European Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",555313,37317,209,0.560066458
+"IND","India","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",18235,2395,1143,47.724425887
+"IDN","Indonesia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",1595,369,57,15.447154472
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",1502,10,0,0
+"JOR","Jordan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",5385,418,20,4.784688995
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",3918,287,33,11.49825784
+"MYS","Malaysia","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",18124,4800,243,5.0625
+"OMN","Oman","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",3343,86,58,67.441860465
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",28695,492,72,14.634146341
+"PHL","Philippines","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",4560,1263,217,17.181314331
+"QAT","Qatar","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",8236,1953,42,2.150537634
+"KOR","Republic of Korea","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",8567,1274,37,2.904238619
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",4464,1276,355,27.821316614
+"SGP","Singapore","Western Pacific Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",4844,1099,19,1.728844404
+"CHE","Switzerland","European Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",153286,12061,50,0.414559323
+"THA","Thailand","South-East Asia Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",11131,2299,482,20.965637234
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",5309,629,57,9.06200318
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",29681,4887,249,5.095150399
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",651538,36044,479,1.328931306
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"URINE","Klebsiella pneumoniae","Ertapenem",5548,831,56,6.738868833
+"AUS","Australia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",127745,529,43,8.128544423
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",4056,113,77,68.14159292
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",36070,2797,19,0.679299249
+"FIN","Finland","European Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",137778,2925,15,0.512820513
+"DEU","Germany","European Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",599868,43175,201,0.465547192
+"IND","India","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",64919,7806,3517,45.055085831
+"IDN","Indonesia","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",3900,635,156,24.566929134
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",3797,18,1,5.555555556
+"JOR","Jordan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",13316,264,77,29.166666667
+"LVA","Latvia","European Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",1431,187,11,5.882352941
+"LBN","Lebanon","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",2927,133,16,12.030075188
+"OMN","Oman","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",7380,74,59,79.72972973
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",47908,4886,860,17.601309865
+"PHL","Philippines","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",5654,1543,215,13.93389501
+"QAT","Qatar","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",8379,2056,39,1.89688716
+"KOR","Republic of Korea","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",9408,1507,41,2.720637027
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",2641,616,168,27.272727273
+"SGP","Singapore","Western Pacific Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",8314,2076,33,1.589595376
+"THA","Thailand","South-East Asia Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",10402,2096,553,26.383587786
+"TUN","Tunisia","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",5334,1178,117,9.932088285
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",49312,9609,673,7.003850557
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",725182,41121,496,1.206196347
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"URINE","Klebsiella pneumoniae","Ertapenem",5931,970,45,4.639175258
+"AUS","Australia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",127640,631,45,7.131537242
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",4214,258,75,29.069767442
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",32976,2979,28,0.939912722
+"FIN","Finland","European Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",114665,3358,21,0.625372245
+"DEU","Germany","European Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",609086,50642,374,0.738517436
+"IND","India","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",96309,9750,4384,44.964102564
+"IDN","Indonesia","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",7106,834,177,21.223021583
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",5960,130,10,7.692307692
+"JOR","Jordan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",18196,1369,201,14.682249817
+"LVA","Latvia","European Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",1972,433,55,12.702078522
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",3672,174,18,10.344827586
+"MLT","Malta","European Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",4930,1120,86,7.678571429
+"OMN","Oman","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",9426,219,190,86.757990868
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",79700,5853,892,15.240047839
+"PHL","Philippines","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",8324,2289,403,17.605941459
+"QAT","Qatar","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",9365,2201,38,1.72648796
+"KOR","Republic of Korea","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",10028,1563,50,3.198976328
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",6824,1140,320,28.070175439
+"SGP","Singapore","Western Pacific Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",8978,1248,44,3.525641026
+"THA","Thailand","South-East Asia Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",6488,1412,401,28.399433428
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",5231,789,57,7.224334601
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",57098,9843,569,5.780757899
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"URINE","Klebsiella pneumoniae","Ertapenem",945966,47247,648,1.371515652
+"AUS","Australia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",136303,1052,91,8.650190114
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",7827,822,179,21.776155718
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",38197,3696,57,1.542207792
+"FIN","Finland","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",96123,3408,36,1.056338028
+"DEU","Germany","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",690728,68993,492,0.713115823
+"IND","India","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",104947,11198,5422,48.4193606
+"IDN","Indonesia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",11518,1224,248,20.261437908
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",8451,245,56,22.857142857
+"JOR","Jordan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",25767,1946,177,9.095580678
+"LVA","Latvia","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",2076,490,46,9.387755102
+"LBN","Lebanon","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",619,41,6,14.634146341
+"MYS","Malaysia","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",26434,7331,533,7.270495158
+"MLT","Malta","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",5617,1282,143,11.154446178
+"OMN","Oman","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",11541,928,291,31.357758621
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",78151,5361,1029,19.19418019
+"PHL","Philippines","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",10948,3006,573,19.061876248
+"QAT","Qatar","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",11744,2921,71,2.430674427
+"KOR","Republic of Korea","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",2163,350,26,7.428571429
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",12683,1866,426,22.829581994
+"SGP","Singapore","Western Pacific Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",9899,1399,92,6.576125804
+"CHE","Switzerland","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",196935,19666,151,0.767822638
+"THA","Thailand","South-East Asia Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",22725,4489,1240,27.623078637
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",8083,1071,137,12.79178338
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",58693,11005,565,5.134029986
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",1011886,53096,858,1.615940937
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"URINE","Klebsiella pneumoniae","Ertapenem",6814,966,103,10.66252588
+"AUS","Australia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",151102,1161,80,6.890611542
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",9056,938,116,12.36673774
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",41361,4228,84,1.986754967
+"FIN","Finland","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",110070,3443,64,1.858844031
+"DEU","Germany","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",849487,81324,642,0.789434853
+"IND","India","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",132858,17003,7609,44.750926307
+"IDN","Indonesia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",11977,1720,316,18.372093023
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",12004,443,97,21.896162528
+"JOR","Jordan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",30798,2109,260,12.328117591
+"LVA","Latvia","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",2122,512,94,18.359375
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",4699,421,56,13.301662708
+"MYS","Malaysia","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",28704,8472,561,6.621813031
+"MLT","Malta","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",5435,1254,162,12.918660287
+"OMN","Oman","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",12471,1899,397,20.905739863
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",42272,4018,642,15.978098556
+"PHL","Philippines","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",12875,3589,682,19.002507662
+"QAT","Qatar","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",12379,3228,83,2.571251549
+"KOR","Republic of Korea","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",58317,7196,703,9.769316287
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",11958,1958,446,22.77834525
+"SGP","Singapore","Western Pacific Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",10015,1445,82,5.674740484
+"CHE","Switzerland","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",162796,16864,115,0.681925996
+"THA","Thailand","South-East Asia Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",43948,8832,2117,23.969655797
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",7648,1606,300,18.679950187
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",51578,10220,324,3.170254403
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",1024360,62247,972,1.561521037
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"URINE","Klebsiella pneumoniae","Ertapenem",6746,1267,260,20.520915549

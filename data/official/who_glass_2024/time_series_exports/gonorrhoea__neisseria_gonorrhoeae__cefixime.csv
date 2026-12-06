@@ -1,0 +1,124 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gonorrhoea
+Bacterial pathogen filter: Neisseria gonorrhoeae
+Antibiotic filter: Cefixime
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0.882352941,3.305785124,28.857890148
+2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0.346715328,0.835648933,33.366141732
+2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0,1.01010101,33.128834356
+2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,1.104362231,8.333333333,23.80952381
+2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0.22675737,1.050397101,25.920679887
+2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0.472964546,1.771270546,22.210953347
+2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",0,0,0.229357798,1.144767899,24.315068493
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"AUT","Austria","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",242,242,8,3.305785124
+"CAN","Canada","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",22429,3123,17,0.544348383
+"FRA","France","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",65,65,0,0
+"DEU","Germany","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",166,166,2,1.204819277
+"GRC","Greece","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",79,79,5,6.329113924
+"IRL","Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",98,97,0,0
+"ITA","Italy","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",86,86,4,4.651162791
+"JPN","Japan","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",1167,1147,331,28.857890148
+"NLD","Netherlands (Kingdom of the)","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",148,147,0,0
+"NOR","Norway","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",226,226,0,0
+"PHL","Philippines","Western Pacific Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",103,95,4,4.210526316
+"ZAF","South Africa","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",167,167,0,0
+"SWE","Sweden","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",129,129,3,2.325581395
+"THA","Thailand","South-East Asia Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",170,121,0,0
+"UGA","Uganda","African Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",340,340,3,0.882352941
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",132,132,2,1.515151515
+"USA","United States of America","Region of the Americas",2018,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",5160,5160,15,0.290697674
+"JPN","Japan","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",1023,1016,339,33.366141732
+"NOR","Norway","European Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",325,325,4,1.230769231
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",12,12,0,0
+"PHL","Philippines","Western Pacific Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",140,65,0,0
+"ZAF","South Africa","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",227,227,1,0.440528634
+"UGA","Uganda","African Region",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",329,328,0,0
+"USA","United States of America","Region of the Americas",2019,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",5480,5480,19,0.346715328
+"AUT","Austria","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",198,198,0,0
+"FRA","France","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",162,162,0,0
+"DEU","Germany","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",998,925,9,0.972972973
+"GRC","Greece","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",99,99,1,1.01010101
+"IRL","Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",50,50,0,0
+"ITA","Italy","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",90,90,0,0
+"JPN","Japan","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",825,815,270,33.128834356
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",125,125,0,0
+"NOR","Norway","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",254,254,5,1.968503937
+"PHL","Philippines","Western Pacific Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",44,25,0,0
+"ZAF","South Africa","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",316,316,0,0
+"SWE","Sweden","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",108,108,4,3.703703704
+"THA","Thailand","South-East Asia Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",42,23,0,0
+"UGA","Uganda","African Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",290,290,2,0.689655172
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",292,145,2,1.379310345
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",129,129,0,0
+"USA","United States of America","Region of the Americas",2020,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",3741,3741,12,0.320769848
+"CAN","Canada","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",16954,1811,20,1.104362231
+"JPN","Japan","Western Pacific Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",698,675,148,21.925925926
+"NOR","Norway","European Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",115,115,3,2.608695652
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",58,57,0,0
+"ZAF","South Africa","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",510,510,0,0
+"THA","Thailand","South-East Asia Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",70,64,0,0
+"UGA","Uganda","African Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",34,12,1,8.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",269,63,15,23.80952381
+"USA","United States of America","Region of the Americas",2021,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",3823,3823,6,0.156944808
+"AUT","Austria","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",307,307,3,0.977198697
+"CAN","Canada","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",16661,1994,6,0.300902708
+"FRA","France","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",200,200,0,0
+"DEU","Germany","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",148,148,0,0
+"GRC","Greece","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",83,83,0,0
+"IRL","Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",143,143,1,0.699300699
+"ITA","Italy","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",81,81,0,0
+"JPN","Japan","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",950,706,183,25.920679887
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",190,190,0,0
+"NOR","Norway","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",441,441,1,0.22675737
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",48,40,0,0
+"PHL","Philippines","Western Pacific Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",42,29,2,6.896551724
+"ZAF","South Africa","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",362,362,0,0
+"SWE","Sweden","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",89,89,1,1.123595506
+"THA","Thailand","South-East Asia Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",96,59,0,0
+"UGA","Uganda","African Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",148,105,10,9.523809524
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",424,161,26,16.149068323
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",3619,1290,9,0.697674419
+"USA","United States of America","Region of the Americas",2022,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",3684,3684,5,0.135722041
+"AUT","Austria","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",303,303,0,0
+"CAN","Canada","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",1738,1738,31,1.783659379
+"FRA","France","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",174,174,1,0.574712644
+"DEU","Germany","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",164,164,0,0
+"GRC","Greece","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",72,72,0,0
+"IRL","Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",108,108,0,0
+"ITA","Italy","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",75,75,0,0
+"JPN","Japan","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",1134,986,219,22.210953347
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",72,72,0,0
+"NOR","Norway","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",815,815,2,0.245398773
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",65,63,2,3.174603175
+"PHL","Philippines","Western Pacific Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",26,23,1,4.347826087
+"ZAF","South Africa","African Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",341,341,0,0
+"SWE","Sweden","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",93,93,1,1.075268817
+"THA","Thailand","South-East Asia Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",264,173,3,1.734104046
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",377,211,33,15.639810427
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",4247,2798,39,1.393852752
+"USA","United States of America","Region of the Americas",2023,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",3502,3502,13,0.371216448
+"AUT","Austria","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",330,329,0,0
+"CAN","Canada","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",21715,1271,54,4.248623131
+"FRA","France","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",197,197,1,0.507614213
+"DEU","Germany","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",163,163,0,0
+"GRC","Greece","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",80,80,0,0
+"IRL","Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",115,115,0,0
+"ITA","Italy","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",82,82,0,0
+"JPN","Japan","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",788,584,142,24.315068493
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",75,51,0,0
+"NOR","Norway","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",775,775,6,0.774193548
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",14,13,0,0
+"PHL","Philippines","Western Pacific Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",135,77,7,9.090909091
+"ZAF","South Africa","African Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",236,236,0,0
+"SWE","Sweden","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",118,118,0,0
+"THA","Thailand","South-East Asia Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",394,218,1,0.458715596
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",239,74,1,1.351351351
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",2830,2050,26,1.268292683
+"USA","United States of America","Region of the Americas",2024,"UROGENITAL","Neisseria gonorrhoeae","Cefixime",1820,1820,9,0.494505495

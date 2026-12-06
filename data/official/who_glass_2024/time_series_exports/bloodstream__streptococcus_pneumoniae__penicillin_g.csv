@@ -1,0 +1,239 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Streptococcus pneumoniae
+Antibiotic filter: Penicillin G
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,4.444444444,14.634146341,25.641025641,49.333333333
+2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,0.338852522,1.587301587,10.282651072,37.974683544
+2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,0.835886763,2.791014295,18.713639302,54.838709677
+2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,0.597020245,1.818181818,6.958629046,54.87804878
+2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,1.042836978,2.155172414,15.552995392,54.237288136
+2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,0.459876184,2.092931234,8.085020243,53.846153846
+2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",0,0.996268953,2.502923977,7.852564103,88.888888889
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",7385,408,78,19.117647059
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",841,30,14,46.666666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",11313,148,0,0
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",126859,3262,4,0.122624157
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",26268,412,67,16.262135922
+"MLI","Mali","African Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",422,39,10,25.641025641
+"MLT","Malta","European Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",1116,36,4,11.111111111
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",5595,123,18,14.634146341
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",3519,48,4,8.333333333
+"ZAF","South Africa","African Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",20691,405,18,4.444444444
+"CHE","Switzerland","European Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",19539,1395,24,1.720430108
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",2629,75,37,49.333333333
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Streptococcus pneumoniae","Penicillin G",2452,67,26,38.805970149
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",5783,358,88,24.581005587
+"AUT","Austria","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",10215,462,6,1.298701299
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",1020,42,13,30.952380952
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",11456,131,2,1.526717557
+"HRV","Croatia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",2093,114,3,2.631578947
+"CZE","Czechia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",7711,371,1,0.269541779
+"FIN","Finland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",9354,628,4,0.636942675
+"FRA","France","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",24352,1264,25,1.977848101
+"DEU","Germany","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",41630,1962,29,1.478083588
+"IRL","Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",5053,348,0,0
+"ITA","Italy","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",37247,1011,40,3.956478734
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",136246,3239,6,0.185242359
+"LVA","Latvia","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",1712,83,0,0
+"LTU","Lithuania","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",2452,120,0,0
+"LUX","Luxembourg","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",852,38,5,13.157894737
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",25194,518,71,13.706563707
+"MLI","Mali","African Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",387,40,11,27.5
+"MLT","Malta","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",624,27,2,7.407407407
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",12741,1256,2,0.159235669
+"NOR","Norway","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",6599,504,8,1.587301587
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",8980,16,0,0
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",6468,130,18,13.846153846
+"POL","Poland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",6404,245,1,0.408163265
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",3646,36,1,2.777777778
+"RUS","Russian Federation","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",1173,15,1,6.666666667
+"ZAF","South Africa","African Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",20489,428,28,6.542056075
+"SWE","Sweden","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",18598,1069,0,0
+"CHE","Switzerland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",10424,657,8,1.217656012
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",5463,158,60,37.974683544
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",2464,98,36,36.734693878
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Streptococcus pneumoniae","Penicillin G",39230,3556,48,1.349831271
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",7376,128,33,25.78125
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",9316,325,0,0
+"AUT","Austria","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",8660,256,0,0
+"BEL","Belgium","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",7424,858,21,2.447552448
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",954,20,6,30
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",10894,28,0,0
+"HRV","Croatia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",1800,38,0,0
+"CYP","Cyprus","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",739,10,2,20
+"CZE","Czechia","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",6846,191,0,0
+"DNK","Denmark","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",15267,31,1,3.225806452
+"FIN","Finland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",8809,259,5,1.930501931
+"FRA","France","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",33629,668,18,2.694610778
+"DEU","Germany","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",48396,1275,19,1.490196078
+"IRL","Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",3278,136,24,17.647058824
+"ITA","Italy","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",41249,516,24,4.651162791
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",142185,1650,5,0.303030303
+"LTU","Lithuania","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",2507,96,1,1.041666667
+"LUX","Luxembourg","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",742,24,3,12.5
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",20249,182,36,19.78021978
+"MLI","Mali","African Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",297,31,17,54.838709677
+"MLT","Malta","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",530,16,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",12566,706,7,0.991501416
+"NOR","Norway","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",5774,242,6,2.479338843
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",876,14,6,42.857142857
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",5623,29,5,17.24137931
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",4276,37,5,13.513513514
+"POL","Poland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",4975,147,1,0.680272109
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",4095,28,3,10.714285714
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",2458,30,7,23.333333333
+"ZAF","South Africa","African Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",23840,265,16,6.037735849
+"SWE","Sweden","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",19343,541,0,0
+"CHE","Switzerland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",10256,433,11,2.540415704
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",6159,116,46,39.655172414
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",2925,52,12,23.076923077
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Streptococcus pneumoniae","Penicillin G",40326,1469,41,2.791014295
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",9243,157,0,0
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",9783,440,3,0.681818182
+"AUT","Austria","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",8978,321,3,0.934579439
+"BEL","Belgium","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",8120,843,36,4.270462633
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",11056,24,0,0
+"HRV","Croatia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",2164,36,0,0
+"CYP","Cyprus","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",742,11,5,45.454545455
+"CZE","Czechia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",7181,216,0,0
+"DNK","Denmark","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",15439,334,2,0.598802395
+"FIN","Finland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",9416,254,3,1.181102362
+"FRA","France","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",34356,1339,48,3.58476475
+"DEU","Germany","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",52195,1196,16,1.337792642
+"IRL","Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",4465,168,1,0.595238095
+"ITA","Italy","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",42929,480,23,4.791666667
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",148205,1419,3,0.21141649
+"LVA","Latvia","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",1786,55,1,1.818181818
+"LTU","Lithuania","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",2871,109,9,8.256880734
+"LUX","Luxembourg","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",684,21,0,0
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",24658,246,39,15.853658537
+"MLI","Mali","African Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",280,37,17,45.945945946
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",11306,555,5,0.900900901
+"NOR","Norway","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",6126,261,1,0.383141762
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",1621,30,14,46.666666667
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",10931,154,50,32.467532468
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",4850,38,5,13.157894737
+"POL","Poland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",6358,237,0,0
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",4488,20,1,5
+"RUS","Russian Federation","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",2762,28,1,3.571428571
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",1126,18,7,38.888888889
+"ZAF","South Africa","African Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",23334,265,15,5.660377358
+"SWE","Sweden","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",21163,668,7,1.047904192
+"CHE","Switzerland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",10322,419,5,1.193317422
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",6559,82,45,54.87804878
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",3989,88,4,4.545454545
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Streptococcus pneumoniae","Penicillin G",55018,1837,38,2.068590093
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",8366,437,96,21.967963387
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",10715,521,6,1.151631478
+"AUT","Austria","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",9738,522,5,0.957854406
+"BEL","Belgium","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",8179,1457,29,1.990391215
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",1207,18,8,44.444444444
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",10173,24,0,0
+"HRV","Croatia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",2333,55,0,0
+"CYP","Cyprus","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",837,14,5,35.714285714
+"CZE","Czechia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",8099,381,2,0.524934383
+"DNK","Denmark","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",9810,532,6,1.127819549
+"FIN","Finland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",8202,409,5,1.222493888
+"FRA","France","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",32868,928,20,2.155172414
+"DEU","Germany","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",58337,2334,42,1.799485861
+"IRL","Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",4957,286,5,1.748251748
+"ITA","Italy","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",52853,805,45,5.590062112
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",158356,1448,4,0.276243094
+"LVA","Latvia","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",845,56,5,8.928571429
+"LTU","Lithuania","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",2952,171,0,0
+"LUX","Luxembourg","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",883,44,1,2.272727273
+"MLI","Mali","African Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",286,59,32,54.237288136
+"MLT","Malta","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",706,14,0,0
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",12954,1024,16,1.5625
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",2075,45,16,35.555555556
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",16099,219,108,49.315068493
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",5937,62,6,9.677419355
+"POL","Poland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",6631,431,4,0.928074246
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",4484,28,6,21.428571429
+"RUS","Russian Federation","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",4369,87,6,6.896551724
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",1962,46,18,39.130434783
+"ZAF","South Africa","African Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",24658,337,121,35.90504451
+"SWE","Sweden","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",21788,273,7,2.564102564
+"CHE","Switzerland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",11308,733,6,0.818553888
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",9544,128,8,6.25
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",4194,163,7,4.294478528
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Streptococcus pneumoniae","Penicillin G",57886,2958,54,1.825557809
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",11075,609,6,0.985221675
+"AUT","Austria","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",9268,587,9,1.533219761
+"BEL","Belgium","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",8519,1654,34,2.055622733
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",1233,21,8,38.095238095
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",10749,68,0,0
+"HRV","Croatia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",3001,72,0,0
+"CYP","Cyprus","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",939,28,6,21.428571429
+"CZE","Czechia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",8388,416,1,0.240384615
+"DNK","Denmark","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",9735,568,2,0.352112676
+"FIN","Finland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",5584,411,2,0.486618005
+"FRA","France","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",919,863,18,2.085747393
+"DEU","Germany","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",68742,3476,73,2.100115075
+"IRL","Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",4975,339,4,1.179941003
+"ITA","Italy","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",60627,1137,41,3.605980651
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",169604,2033,5,0.245941958
+"LVA","Latvia","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",1252,54,0,0
+"LTU","Lithuania","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",3116,177,0,0
+"LUX","Luxembourg","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",805,62,2,3.225806452
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",27407,368,23,6.25
+"MLI","Mali","African Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",275,39,21,53.846153846
+"MLT","Malta","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",859,28,3,10.714285714
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",13712,847,8,0.944510035
+"NOR","Norway","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",6606,481,0,0
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",2586,79,26,32.911392405
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",13338,258,81,31.395348837
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",7705,71,1,1.408450704
+"POL","Poland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",7385,475,44,9.263157895
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",5416,27,3,11.111111111
+"RUS","Russian Federation","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",9671,161,9,5.590062112
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",1927,26,2,7.692307692
+"ZAF","South Africa","African Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",26026,363,123,33.884297521
+"SWE","Sweden","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",22276,1317,5,0.379650721
+"CHE","Switzerland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",12511,906,32,3.53200883
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",14722,264,14,5.303030303
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",3959,205,8,3.902439024
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Streptococcus pneumoniae","Penicillin G",63207,3620,63,1.740331492
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",11676,1136,12,1.056338028
+"AUT","Austria","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",10288,634,14,2.208201893
+"BEL","Belgium","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",9838,816,8,0.980392157
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",1312,33,13,39.393939394
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",11345,69,0,0
+"HRV","Croatia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",2485,93,1,1.075268817
+"CYP","Cyprus","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",1095,14,0,0
+"CZE","Czechia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",8898,437,5,1.14416476
+"DNK","Denmark","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",9761,563,3,0.53285968
+"FIN","Finland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",8463,276,14,5.072463768
+"FRA","France","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",38112,730,22,3.01369863
+"DEU","Germany","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",97443,5143,80,1.555512347
+"IRL","Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",4623,349,71,20.343839542
+"ITA","Italy","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",66863,1289,42,3.258339798
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",171754,2515,7,0.27833002
+"LVA","Latvia","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",1581,41,0,0
+"LTU","Lithuania","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",3728,208,0,0
+"LUX","Luxembourg","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",901,31,0,0
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",27538,312,25,8.012820513
+"MLT","Malta","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",978,24,2,8.333333333
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",16067,761,9,1.182654402
+"NOR","Norway","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",6730,494,5,1.012145749
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",2452,94,37,39.361702128
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",8461,126,67,53.174603175
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",7930,91,7,7.692307692
+"POL","Poland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",8713,545,15,2.752293578
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",11870,27,24,88.888888889
+"RUS","Russian Federation","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",2175,55,3,5.454545455
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",2185,21,3,14.285714286
+"ZAF","South Africa","African Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",26226,370,124,33.513513514
+"SWE","Sweden","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",21888,1266,5,0.394944708
+"CHE","Switzerland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",11759,1175,40,3.404255319
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",29787,603,20,3.316749585
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",4539,250,6,2.4
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Streptococcus pneumoniae","Penicillin G",66079,4275,107,2.502923977

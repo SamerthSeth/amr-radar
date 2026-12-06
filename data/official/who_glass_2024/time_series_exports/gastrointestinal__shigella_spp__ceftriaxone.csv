@@ -1,0 +1,82 @@
+﻿Filters
+Region filter: All
+Infection type filter: Gastrointestinal
+Bacterial pathogen filter: Shigella spp.
+Antibiotic filter: Ceftriaxone
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"STOOL","Shigella spp.","Ceftriaxone",1.759133965,7.09210004,12.5,29.045454545,41.463414634
+2019,"STOOL","Shigella spp.","Ceftriaxone",0.479233227,6.451612903,12.820512821,35.616438356,67.592592593
+2020,"STOOL","Shigella spp.","Ceftriaxone",1.455301455,13.782696177,27.380952381,44.878472222,63.636363636
+2021,"STOOL","Shigella spp.","Ceftriaxone",0.904977376,7.792207792,28.571428571,52.702702703,60
+2022,"STOOL","Shigella spp.","Ceftriaxone",0,12.075487013,53.03125,74.006849315,83.333333333
+2023,"STOOL","Shigella spp.","Ceftriaxone",0,33.117244482,48.563218391,58.028017241,63.963963964
+2024,"STOOL","Shigella spp.","Ceftriaxone",0,37.805735931,45.863636364,54.883307965,62.068965517
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ceftriaxone",205,25,6,24
+"OMN","Oman","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ceftriaxone",272,41,17,41.463414634
+"PHL","Philippines","Western Pacific Region",2018,"STOOL","Shigella spp.","Ceftriaxone",67,16,2,12.5
+"ZAF","South Africa","African Region",2018,"STOOL","Shigella spp.","Ceftriaxone",1481,739,13,1.759133965
+"CHE","Switzerland","European Region",2018,"STOOL","Shigella spp.","Ceftriaxone",592,110,12,10.909090909
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"STOOL","Shigella spp.","Ceftriaxone",818,44,15,34.090909091
+"USA","United States of America","Region of the Americas",2018,"STOOL","Shigella spp.","Ceftriaxone",2915,458,15,3.27510917
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ceftriaxone",316,39,5,12.820512821
+"DEU","Germany","European Region",2019,"STOOL","Shigella spp.","Ceftriaxone",1610,42,4,9.523809524
+"OMN","Oman","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ceftriaxone",119,108,73,67.592592593
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ceftriaxone",209,73,26,35.616438356
+"PHL","Philippines","Western Pacific Region",2019,"STOOL","Shigella spp.","Ceftriaxone",77,31,2,6.451612903
+"ZAF","South Africa","African Region",2019,"STOOL","Shigella spp.","Ceftriaxone",1225,626,3,0.479233227
+"CHE","Switzerland","European Region",2019,"STOOL","Shigella spp.","Ceftriaxone",640,95,23,24.210526316
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"STOOL","Shigella spp.","Ceftriaxone",1005,45,17,37.777777778
+"USA","United States of America","Region of the Americas",2019,"STOOL","Shigella spp.","Ceftriaxone",2355,372,22,5.913978495
+"AUS","Australia","Western Pacific Region",2020,"STOOL","Shigella spp.","Ceftriaxone",2818,213,29,13.615023474
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftriaxone",172,15,8,53.333333333
+"DEU","Germany","European Region",2020,"STOOL","Shigella spp.","Ceftriaxone",2065,28,6,21.428571429
+"OMN","Oman","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftriaxone",228,11,7,63.636363636
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftriaxone",117,18,7,38.888888889
+"QAT","Qatar","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftriaxone",415,21,7,33.333333333
+"ZAF","South Africa","African Region",2020,"STOOL","Shigella spp.","Ceftriaxone",1138,481,7,1.455301455
+"CHE","Switzerland","European Region",2020,"STOOL","Shigella spp.","Ceftriaxone",482,21,3,14.285714286
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"STOOL","Shigella spp.","Ceftriaxone",1068,32,15,46.875
+"USA","United States of America","Region of the Americas",2020,"STOOL","Shigella spp.","Ceftriaxone",1783,225,10,4.444444444
+"AUS","Australia","Western Pacific Region",2021,"STOOL","Shigella spp.","Ceftriaxone",2711,86,1,1.162790698
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftriaxone",178,10,6,60
+"DEU","Germany","European Region",2021,"STOOL","Shigella spp.","Ceftriaxone",4257,28,8,28.571428571
+"OMN","Oman","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftriaxone",476,11,3,27.272727273
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftriaxone",108,74,39,52.702702703
+"QAT","Qatar","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftriaxone",322,29,14,48.275862069
+"ZAF","South Africa","African Region",2021,"STOOL","Shigella spp.","Ceftriaxone",995,442,4,0.904977376
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"STOOL","Shigella spp.","Ceftriaxone",1289,22,13,59.090909091
+"USA","United States of America","Region of the Americas",2021,"STOOL","Shigella spp.","Ceftriaxone",1815,231,18,7.792207792
+"AUS","Australia","Western Pacific Region",2022,"STOOL","Shigella spp.","Ceftriaxone",2171,112,15,13.392857143
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftriaxone",234,12,10,83.333333333
+"DEU","Germany","European Region",2022,"STOOL","Shigella spp.","Ceftriaxone",2713,50,21,42
+"OMN","Oman","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftriaxone",630,38,29,76.315789474
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftriaxone",234,146,110,75.342465753
+"PHL","Philippines","Western Pacific Region",2022,"STOOL","Shigella spp.","Ceftriaxone",70,15,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftriaxone",446,64,41,64.0625
+"ZAF","South Africa","African Region",2022,"STOOL","Shigella spp.","Ceftriaxone",1107,557,5,0.897666068
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"STOOL","Shigella spp.","Ceftriaxone",1509,40,28,70
+"USA","United States of America","Region of the Americas",2022,"STOOL","Shigella spp.","Ceftriaxone",2069,275,32,11.636363636
+"AUS","Australia","Western Pacific Region",2023,"STOOL","Shigella spp.","Ceftriaxone",2584,226,62,27.433628319
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftriaxone",389,58,31,53.448275862
+"DEU","Germany","European Region",2023,"STOOL","Shigella spp.","Ceftriaxone",2858,108,37,34.259259259
+"OMN","Oman","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftriaxone",980,81,51,62.962962963
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftriaxone",162,111,71,63.963963964
+"PHL","Philippines","Western Pacific Region",2023,"STOOL","Shigella spp.","Ceftriaxone",60,16,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftriaxone",594,64,36,56.25
+"CHE","Switzerland","European Region",2023,"STOOL","Shigella spp.","Ceftriaxone",836,87,38,43.67816092
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"STOOL","Shigella spp.","Ceftriaxone",1777,29,17,58.620689655
+"USA","United States of America","Region of the Americas",2023,"STOOL","Shigella spp.","Ceftriaxone",2256,391,128,32.73657289
+"AUS","Australia","Western Pacific Region",2024,"STOOL","Shigella spp.","Ceftriaxone",2880,210,67,31.904761905
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftriaxone",617,58,36,62.068965517
+"DEU","Germany","European Region",2024,"STOOL","Shigella spp.","Ceftriaxone",2613,176,70,39.772727273
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftriaxone",183,146,78,53.424657534
+"PHL","Philippines","Western Pacific Region",2024,"STOOL","Shigella spp.","Ceftriaxone",105,19,0,0
+"QAT","Qatar","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftriaxone",505,44,21,47.727272727
+"CHE","Switzerland","European Region",2024,"STOOL","Shigella spp.","Ceftriaxone",884,100,44,44
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"STOOL","Shigella spp.","Ceftriaxone",1517,27,16,59.259259259

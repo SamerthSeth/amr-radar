@@ -1,0 +1,753 @@
+{
+  "source_url": "https://worldhealthorg.shinyapps.io/glass-dashboard/",
+  "dashboard_refreshed_at": "2026-11-30",
+  "export_type": "Time series of resistance to antibiotics; Data for line plots for individual CTAs",
+  "dashboard_observation_years": "2018-2024",
+  "file_count": 93,
+  "exports": [
+    {
+      "filename": "bloodstream__acinetobacter_spp__amikacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (1).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Amikacin",
+      "bytes": 40359
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__gentamicin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (2).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Gentamicin",
+      "bytes": 43727
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (3).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Doripenem",
+      "bytes": 2498
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (4).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Imipenem",
+      "bytes": 39589
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (5).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Meropenem",
+      "bytes": 43143
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__colistin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (6).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Colistin",
+      "bytes": 23379
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__minocycline.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (7).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Minocycline",
+      "bytes": 10285
+    },
+    {
+      "filename": "bloodstream__acinetobacter_spp__tigecycline.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (8).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Acinetobacter spp.",
+      "antibiotic": "Tigecycline",
+      "bytes": 7373
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (9).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Doripenem",
+      "bytes": 2317
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (10).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ertapenem",
+      "bytes": 34210
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (11).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Imipenem",
+      "bytes": 43655
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (12).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Meropenem",
+      "bytes": 44231
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (13).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Cefotaxime",
+      "bytes": 40135
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (14).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ceftazidime",
+      "bytes": 47456
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (15).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 42207
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__cefepime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (16).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Cefepime",
+      "bytes": 32824
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (17).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 52028
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (18).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Levofloxacin",
+      "bytes": 28990
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__ampicillin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (19).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ampicillin",
+      "bytes": 1670
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__colistin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (20).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Colistin",
+      "bytes": 18104
+    },
+    {
+      "filename": "bloodstream__escherichia_coli__co_trimoxazole.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (21).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Co-trimoxazole",
+      "bytes": 31239
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (22).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Doripenem",
+      "bytes": 3131
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (23).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ertapenem",
+      "bytes": 35356
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (24).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Imipenem",
+      "bytes": 46370
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (25).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Meropenem",
+      "bytes": 48963
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (26).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Cefotaxime",
+      "bytes": 39965
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (27).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ceftazidime",
+      "bytes": 48974
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (28).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 43336
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__cefepime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (29).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Cefepime",
+      "bytes": 34528
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (30).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 53758
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (31).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Levofloxacin",
+      "bytes": 27761
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__colistin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (32).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Colistin",
+      "bytes": 23130
+    },
+    {
+      "filename": "bloodstream__klebsiella_pneumoniae__co_trimoxazole.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (33).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Co-trimoxazole",
+      "bytes": 31607
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (34).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Doripenem",
+      "bytes": 956
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (35).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ertapenem",
+      "bytes": 8357
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (36).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Imipenem",
+      "bytes": 10496
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (37).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Meropenem",
+      "bytes": 16275
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (38).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Cefotaxime",
+      "bytes": 16173
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (39).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ceftazidime",
+      "bytes": 14680
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (40).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 19240
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (41).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 25470
+    },
+    {
+      "filename": "bloodstream__salmonella_spp__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (42).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Levofloxacin",
+      "bytes": 8315
+    },
+    {
+      "filename": "bloodstream__streptococcus_pneumoniae__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (43).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Cefotaxime",
+      "bytes": 19970
+    },
+    {
+      "filename": "bloodstream__streptococcus_pneumoniae__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (44).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 22064
+    },
+    {
+      "filename": "bloodstream__streptococcus_pneumoniae__oxacillin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (45).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Oxacillin",
+      "bytes": 13840
+    },
+    {
+      "filename": "bloodstream__streptococcus_pneumoniae__penicillin_g.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (46).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Penicillin G",
+      "bytes": 27110
+    },
+    {
+      "filename": "bloodstream__streptococcus_pneumoniae__co_trimoxazole.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-BLOOD (47).csv",
+      "infection_type": "Bloodstream",
+      "pathogen": "Streptococcus pneumoniae",
+      "antibiotic": "Co-trimoxazole",
+      "bytes": 13341
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL.csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Doripenem",
+      "bytes": 185
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (1).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ertapenem",
+      "bytes": 6635
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (2).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Imipenem",
+      "bytes": 6873
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (3).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Meropenem",
+      "bytes": 13918
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (4).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Cefotaxime",
+      "bytes": 16033
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (5).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ceftazidime",
+      "bytes": 14248
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (6).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 15755
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (7).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 27467
+    },
+    {
+      "filename": "gastrointestinal__salmonella_spp__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (8).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Salmonella spp.",
+      "antibiotic": "Levofloxacin",
+      "bytes": 5310
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (9).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Cefotaxime",
+      "bytes": 4838
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (10).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Ceftazidime",
+      "bytes": 5767
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (11).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 8098
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (12).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 12030
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (13).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Levofloxacin",
+      "bytes": 1623
+    },
+    {
+      "filename": "gastrointestinal__shigella_spp__azithromycin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-STOOL (14).csv",
+      "infection_type": "Gastrointestinal",
+      "pathogen": "Shigella spp.",
+      "antibiotic": "Azithromycin",
+      "bytes": 2023
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__gentamicin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL.csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Gentamicin",
+      "bytes": 4143
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__spectinomycin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL (1).csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Spectinomycin",
+      "bytes": 5683
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__cefixime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL (2).csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Cefixime",
+      "bytes": 12960
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL (3).csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 18281
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL (4).csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 18916
+    },
+    {
+      "filename": "gonorrhoea__neisseria_gonorrhoeae__azithromycin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-UROGENITAL (5).csv",
+      "infection_type": "Gonorrhoea",
+      "pathogen": "Neisseria gonorrhoeae",
+      "antibiotic": "Azithromycin",
+      "bytes": 10943
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE.csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Doripenem",
+      "bytes": 2514
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (1).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ertapenem",
+      "bytes": 24473
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (2).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Imipenem",
+      "bytes": 34498
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (3).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Meropenem",
+      "bytes": 34964
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (4).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Cefotaxime",
+      "bytes": 32457
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (5).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ceftazidime",
+      "bytes": 38593
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (6).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 34219
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__cefepime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (7).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Cefepime",
+      "bytes": 31437
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (8).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 41910
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (9).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Levofloxacin",
+      "bytes": 21638
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__ampicillin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (10).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Ampicillin",
+      "bytes": 1683
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__colistin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (11).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Colistin",
+      "bytes": 13825
+    },
+    {
+      "filename": "urinary_tract__escherichia_coli__co_trimoxazole.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (12).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Escherichia coli",
+      "antibiotic": "Co-trimoxazole",
+      "bytes": 38301
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__doripenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (13).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Doripenem",
+      "bytes": 2504
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__ertapenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (14).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ertapenem",
+      "bytes": 21264
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__imipenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (15).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Imipenem",
+      "bytes": 31523
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__meropenem.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (16).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Meropenem",
+      "bytes": 32797
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__cefotaxime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (17).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Cefotaxime",
+      "bytes": 28788
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__ceftazidime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (18).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ceftazidime",
+      "bytes": 33884
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__ceftriaxone.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (19).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ceftriaxone",
+      "bytes": 29112
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__cefepime.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (20).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Cefepime",
+      "bytes": 28743
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__ciprofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (21).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Ciprofloxacin",
+      "bytes": 38410
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__levofloxacin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (22).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Levofloxacin",
+      "bytes": 18821
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__colistin.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (23).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Colistin",
+      "bytes": 16317
+    },
+    {
+      "filename": "urinary_tract__klebsiella_pneumoniae__co_trimoxazole.csv",
+      "downloaded_filename": "Time series of resistance to antibiotics (2018-2024)_All-URINE (24).csv",
+      "infection_type": "Urinary tract",
+      "pathogen": "Klebsiella pneumoniae",
+      "antibiotic": "Co-trimoxazole",
+      "bytes": 34975
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Meropenem
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Meropenem",0,3.503922301,16.681818182,26.945314914,65.396825397
+2019,"BLOOD","Klebsiella pneumoniae","Meropenem",0,0.928874083,8.765440764,27.982345438,67.848101266
+2020,"BLOOD","Klebsiella pneumoniae","Meropenem",0,1.069549302,9.548611111,40.171277997,75.862068966
+2021,"BLOOD","Klebsiella pneumoniae","Meropenem",0,1.002603975,16.337117599,34.188596491,78.378378378
+2022,"BLOOD","Klebsiella pneumoniae","Meropenem",0,1.223091665,16,37.979565831,82.352941176
+2023,"BLOOD","Klebsiella pneumoniae","Meropenem",0,1.504890895,19.565217391,39.147180193,72.357723577
+2024,"BLOOD","Klebsiella pneumoniae","Meropenem",0.127742294,1.635192373,15.807898398,40.98583691,73.24120603
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",7385,1525,303,19.868852459
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",633,125,26,20.8
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",841,200,34,17
+"BRA","Brazil","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",314,86,21,24.418604651
+"KHM","Cambodia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",520,60,1,1.666666667
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",11313,1247,9,0.721732157
+"EGY","Egypt","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",967,315,206,65.396825397
+"ETH","Ethiopia","African Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",122,35,11,31.428571429
+"GEO","Georgia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",216,60,20,33.333333333
+"IND","India","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",14459,1289,711,55.159038014
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",1381,188,22,11.70212766
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",1826,332,138,41.56626506
+"IRQ","Iraq","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",43,13,4,30.769230769
+"JPN","Japan","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",126859,24537,51,0.20784937
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",345,55,9,16.363636364
+"XKX","Kosovo","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",164,65,1,1.538461538
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",275,13,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",330,30,1,3.333333333
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",26268,5354,215,4.015689204
+"MLT","Malta","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",1116,141,17,12.056737589
+"MOZ","Mozambique","African Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",51,19,0,0
+"NPL","Nepal","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",1202,55,14,25.454545455
+"NGA","Nigeria","African Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",395,35,12,34.285714286
+"MKD","North Macedonia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",176,37,6,16.216216216
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",631,139,38,27.338129496
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",5595,1219,224,18.375717801
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",3519,701,12,1.711840228
+"RUS","Russian Federation","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",427,163,42,25.766871166
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",2420,827,293,35.429262394
+"ZAF","South Africa","African Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",20691,5371,432,8.043194936
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",19539,1741,15,0.861573808
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",2629,325,29,8.923076923
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",1660,139,33,23.741007194
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Meropenem",2452,563,71,12.611012433
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",5783,1167,199,17.05227078
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",9533,1140,8,0.701754386
+"AUT","Austria","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",10215,1295,16,1.235521236
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",780,207,59,28.502415459
+"BIH","Bosnia and Herzegovina","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1020,211,88,41.706161137
+"BRA","Brazil","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",606,157,32,20.382165605
+"BRN","Brunei Darussalam","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",677,111,4,3.603603604
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",11456,1445,14,0.968858131
+"HRV","Croatia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2093,325,38,11.692307692
+"CYP","Cyprus","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",250,60,7,11.666666667
+"CZE","Czechia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",7711,1309,8,0.611153552
+"EGY","Egypt","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1114,395,268,67.848101266
+"ETH","Ethiopia","African Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",139,77,13,16.883116883
+"FIN","Finland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",9354,945,2,0.211640212
+"FRA","France","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",24352,848,10,1.179245283
+"GEO","Georgia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",433,134,48,35.820895522
+"DEU","Germany","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",41630,4717,41,0.869196523
+"GRC","Greece","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",5814,1374,801,58.296943231
+"IND","India","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",24223,3612,2079,57.558139535
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2314,648,96,14.814814815
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2277,290,112,38.620689655
+"IRL","Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",5053,527,5,0.948766603
+"ITA","Italy","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",37247,7314,2030,27.754990429
+"JPN","Japan","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",136246,26128,48,0.183710961
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",627,67,11,16.417910448
+"XKX","Kosovo","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",151,55,0,0
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",314,13,0,0
+"LVA","Latvia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1712,271,0,0
+"LBN","Lebanon","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",218,16,5,31.25
+"LTU","Lithuania","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2452,410,14,3.414634146
+"LUX","Luxembourg","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",852,103,1,0.970873786
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",25194,5049,211,4.179045356
+"MLT","Malta","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",624,137,9,6.569343066
+"MOZ","Mozambique","African Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",103,18,0,0
+"NPL","Nepal","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2380,187,46,24.598930481
+"NLD","Netherlands (Kingdom of the)","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",12741,1433,2,0.139567341
+"MKD","North Macedonia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",276,55,3,5.454545455
+"NOR","Norway","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",6599,807,2,0.247831475
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1007,356,99,27.808988764
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",8980,338,193,57.100591716
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",6468,1475,263,17.830508475
+"POL","Poland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",6404,1146,68,5.933682373
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",3646,716,7,0.977653631
+"MDA","Republic of Moldova","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",91,36,13,36.111111111
+"RUS","Russian Federation","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1173,322,126,39.130434783
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2528,857,372,43.407234539
+"SGP","Singapore","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1057,250,4,1.6
+"ZAF","South Africa","African Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",20489,5722,806,14.085983922
+"LKA","Sri Lanka","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1677,307,118,38.436482085
+"SWE","Sweden","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",18598,1793,2,0.111544897
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",10424,1047,6,0.573065903
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",5463,905,104,11.491712707
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",932,44,25,56.818181818
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",2464,520,57,10.961538462
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",39230,5074,34,0.670082775
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Meropenem",1247,100,6,6
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",7376,1764,463,26.247165533
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",9316,1140,2,0.175438596
+"AUT","Austria","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",8660,1055,9,0.853080569
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",568,168,72,42.857142857
+"BEL","Belgium","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",7424,881,10,1.13507378
+"BIH","Bosnia and Herzegovina","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",954,206,90,43.689320388
+"BRA","Brazil","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",584,165,68,41.212121212
+"BRN","Brunei Darussalam","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",909,169,9,5.325443787
+"KHM","Cambodia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1191,200,17,8.5
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",10894,1524,14,0.918635171
+"HRV","Croatia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1800,266,51,19.172932331
+"CYP","Cyprus","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",739,172,32,18.604651163
+"CZE","Czechia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",6846,1226,5,0.407830343
+"DNK","Denmark","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",15267,2280,19,0.833333333
+"EGY","Egypt","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",901,174,132,75.862068966
+"ETH","Ethiopia","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",431,152,27,17.763157895
+"FIN","Finland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",8809,991,1,0.100908174
+"FRA","France","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",33629,1609,19,1.180857676
+"GEO","Georgia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",741,230,127,55.217391304
+"DEU","Germany","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",48396,5762,26,0.451232211
+"GRC","Greece","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",2415,688,460,66.860465116
+"IND","India","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",12371,2610,1499,57.432950192
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1676,385,73,18.961038961
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1854,208,135,64.903846154
+"IRQ","Iraq","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",497,30,16,53.333333333
+"IRL","Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",3278,370,1,0.27027027
+"ITA","Italy","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",41249,8171,2343,28.674580835
+"JPN","Japan","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",142185,27550,41,0.148820327
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",446,43,7,16.279069767
+"XKX","Kosovo","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",161,77,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",351,126,60,47.619047619
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",422,69,1,1.449275362
+"LVA","Latvia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",980,186,2,1.075268817
+"LBN","Lebanon","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",565,18,3,16.666666667
+"LTU","Lithuania","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",2507,400,12,3
+"LUX","Luxembourg","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",742,87,1,1.149425287
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",20249,4366,215,4.924415941
+"MLT","Malta","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",530,132,9,6.818181818
+"MUS","Mauritius","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1353,364,140,38.461538462
+"MOZ","Mozambique","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",72,15,0,0
+"NPL","Nepal","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1515,401,64,15.960099751
+"NLD","Netherlands (Kingdom of the)","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",12566,1394,1,0.071736011
+"NGA","Nigeria","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",160,32,12,37.5
+"MKD","North Macedonia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",293,117,6,5.128205128
+"NOR","Norway","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",5774,687,1,0.145560408
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",876,156,74,47.435897436
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",5623,158,86,54.430379747
+"PER","Peru","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",793,206,92,44.660194175
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",4276,1092,227,20.787545788
+"POL","Poland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",4975,1069,85,7.951356408
+"QAT","Qatar","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1116,236,14,5.93220339
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",4095,870,34,3.908045977
+"MDA","Republic of Moldova","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",154,78,34,43.58974359
+"RUS","Russian Federation","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1305,513,329,64.132553606
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",2458,777,387,49.806949807
+"SGP","Singapore","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",870,282,3,1.063829787
+"ZAF","South Africa","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",23840,7169,913,12.735388478
+"LKA","Sri Lanka","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",907,230,90,39.130434783
+"SWE","Sweden","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",19343,1842,5,0.271444083
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",10256,1133,4,0.353045013
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",6159,1152,110,9.548611111
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",917,59,13,22.033898305
+"UKR","Ukraine","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",292,97,48,49.484536082
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",2925,623,96,15.409309791
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",40326,4545,14,0.308030803
+"TZA","United Republic of Tanzania","African Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",378,28,2,7.142857143
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Meropenem",1313,133,10,7.518796992
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",9243,2368,682,28.800675676
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",9783,1239,4,0.322841001
+"AUT","Austria","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",8978,1228,10,0.814332248
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",677,217,117,53.917050691
+"BEL","Belgium","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",8120,926,13,1.403887689
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1457,280,103,36.785714286
+"BRA","Brazil","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",953,290,65,22.413793103
+"BRN","Brunei Darussalam","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",729,114,2,1.754385965
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",11056,1589,19,1.195720579
+"HRV","Croatia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",2164,352,116,32.954545455
+"CYP","Cyprus","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",742,141,37,26.241134752
+"CZE","Czechia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",7181,1346,14,1.040118871
+"DNK","Denmark","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",15439,2072,16,0.772200772
+"ETH","Ethiopia","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",786,131,33,25.190839695
+"FIN","Finland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",9416,1079,0,0
+"FRA","France","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",34356,1712,22,1.285046729
+"GEO","Georgia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",666,185,145,78.378378378
+"DEU","Germany","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",52195,6523,46,0.705196995
+"GRC","Greece","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",3973,1274,940,73.783359498
+"IND","India","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",34056,6153,3586,58.280513571
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",3070,678,161,23.746312684
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",2037,216,133,61.574074074
+"IRQ","Iraq","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1242,97,51,52.577319588
+"IRL","Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",4465,497,3,0.60362173
+"ITA","Italy","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",42929,8492,2145,25.259067358
+"JPN","Japan","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",148205,28967,93,0.321054994
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1611,45,12,26.666666667
+"XKX","Kosovo","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",213,90,1,1.111111111
+"KWT","Kuwait","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",515,181,88,48.61878453
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",340,78,1,1.282051282
+"LVA","Latvia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1786,251,3,1.195219124
+"LTU","Lithuania","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",2871,506,5,0.988142292
+"LUX","Luxembourg","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",684,101,1,0.99009901
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",24658,5448,481,8.828928047
+"MLT","Malta","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",569,135,6,4.444444444
+"MUS","Mauritius","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1400,380,131,34.473684211
+"MOZ","Mozambique","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",78,31,0,0
+"NPL","Nepal","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1301,256,59,23.046875
+"NLD","Netherlands (Kingdom of the)","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",11306,1270,3,0.236220472
+"NGA","Nigeria","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",73,12,4,33.333333333
+"MKD","North Macedonia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",284,108,5,4.62962963
+"NOR","Norway","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",6126,783,2,0.255427842
+"OMN","Oman","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1621,320,172,53.75
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",10931,1344,825,61.383928571
+"PER","Peru","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1363,341,179,52.492668622
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",4850,1278,288,22.535211268
+"POL","Poland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",6358,1416,251,17.725988701
+"QAT","Qatar","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",742,146,3,2.054794521
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",4488,957,61,6.374085684
+"MDA","Republic of Moldova","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",200,108,62,57.407407407
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1126,402,214,53.233830846
+"SGP","Singapore","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",2011,548,5,0.912408759
+"ZAF","South Africa","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",23334,6671,1182,17.718482986
+"LKA","Sri Lanka","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1628,267,127,47.565543071
+"SWE","Sweden","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",21163,1997,3,0.150225338
+"CHE","Switzerland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",10322,1083,10,0.923361034
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",6559,1130,169,14.955752212
+"UKR","Ukraine","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",662,226,140,61.946902655
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",3989,1141,299,26.20508326
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",55018,6496,0,0
+"TZA","United Republic of Tanzania","African Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1410,236,14,5.93220339
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Meropenem",1236,138,31,22.463768116
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",8366,1836,616,33.551198257
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",10715,1392,7,0.502873563
+"AUT","Austria","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",9738,1365,11,0.805860806
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",582,152,45,29.605263158
+"BEL","Belgium","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",8179,835,11,1.317365269
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1207,296,130,43.918918919
+"BRA","Brazil","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",776,222,99,44.594594595
+"BRN","Brunei Darussalam","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",466,66,3,4.545454545
+"KHM","Cambodia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1086,117,65,55.555555556
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",10173,1506,17,1.128818061
+"HRV","Croatia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2333,366,83,22.677595628
+"CYP","Cyprus","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",837,183,59,32.240437158
+"CZE","Czechia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",8099,1325,20,1.509433962
+"DNK","Denmark","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",9810,1312,6,0.457317073
+"ETH","Ethiopia","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1371,266,32,12.030075188
+"FIN","Finland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",8202,932,0,0
+"FRA","France","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",32868,2014,32,1.588877855
+"GEO","Georgia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1007,200,133,66.5
+"DEU","Germany","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",58337,6921,70,1.011414535
+"GRC","Greece","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",5450,1661,1197,72.065021072
+"IND","India","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",43929,7553,4614,61.088309281
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",5596,1489,341,22.901276024
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2263,273,180,65.934065934
+"IRQ","Iraq","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1525,130,65,50
+"IRL","Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",4957,468,3,0.641025641
+"ITA","Italy","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",52853,10895,2562,23.515374025
+"JPN","Japan","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",158356,31600,55,0.174050633
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2027,307,101,32.899022801
+"XKX","Kosovo","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",189,111,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1853,361,125,34.626038781
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",461,64,0,0
+"LVA","Latvia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",845,147,8,5.442176871
+"LBN","Lebanon","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1084,33,4,12.121212121
+"LTU","Lithuania","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2952,512,2,0.390625
+"LUX","Luxembourg","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",883,117,2,1.709401709
+"MLT","Malta","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",706,145,5,3.448275862
+"MUS","Mauritius","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1305,301,107,35.548172757
+"MOZ","Mozambique","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",80,25,4,16
+"NPL","Nepal","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2829,438,231,52.739726027
+"NLD","Netherlands (Kingdom of the)","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",12954,1384,6,0.433526012
+"NGA","Nigeria","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",187,10,2,20
+"MKD","North Macedonia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",279,99,3,3.03030303
+"OMN","Oman","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2075,326,154,47.239263804
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",16099,3633,1862,51.252408478
+"PER","Peru","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1005,170,50,29.411764706
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",5937,1473,343,23.28581127
+"POL","Poland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",6631,1324,204,15.407854985
+"QAT","Qatar","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1010,212,7,3.301886792
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",4484,1003,62,6.181455633
+"MDA","Republic of Moldova","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",191,76,35,46.052631579
+"RUS","Russian Federation","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",4369,1571,528,33.609166136
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1962,659,304,46.130500759
+"SGP","Singapore","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2732,654,7,1.070336391
+"ZAF","South Africa","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",24658,6842,1559,22.785735165
+"LKA","Sri Lanka","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2487,146,59,40.410958904
+"SWE","Sweden","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",21788,2161,4,0.185099491
+"CHE","Switzerland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",11308,1096,11,1.003649635
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",9544,1657,221,13.337356669
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",858,34,28,82.352941176
+"UKR","Ukraine","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",1208,459,298,64.923747277
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",4194,1079,204,18.90639481
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",57886,6782,60,0.88469478
+"TZA","United Republic of Tanzania","African Region",2022,"BLOOD","Klebsiella pneumoniae","Meropenem",2072,574,42,7.317073171
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",9290,2109,710,33.665244192
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",11075,1349,6,0.444773907
+"AUT","Austria","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",9268,1329,20,1.504890895
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",964,231,85,36.796536797
+"BEL","Belgium","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",8519,919,21,2.285092492
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1233,377,167,44.297082228
+"BRA","Brazil","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3041,743,305,41.049798116
+"BRN","Brunei Darussalam","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",703,204,0,0
+"KHM","Cambodia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1186,220,15,6.818181818
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",10749,1491,16,1.073105298
+"HRV","Croatia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3001,564,147,26.063829787
+"CYP","Cyprus","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",939,220,71,32.272727273
+"CZE","Czechia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",8388,1370,20,1.459854015
+"DNK","Denmark","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",9735,1326,5,0.377073906
+"EGY","Egypt","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",919,184,114,61.956521739
+"ETH","Ethiopia","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1761,467,190,40.685224839
+"FIN","Finland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",5584,715,0,0
+"GEO","Georgia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",912,179,114,63.687150838
+"DEU","Germany","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",68742,8327,82,0.984748409
+"GRC","Greece","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",6577,1953,1321,67.63952893
+"IND","India","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",41375,8610,5405,62.775842044
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",9180,2280,547,23.99122807
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",2925,369,267,72.357723577
+"IRQ","Iraq","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",2164,251,155,61.752988048
+"IRL","Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",4975,559,2,0.357781753
+"ITA","Italy","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",60627,13331,3380,25.354437026
+"JPN","Japan","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",169604,34891,58,0.16623198
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3297,306,125,40.849673203
+"XKX","Kosovo","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",146,63,0,0
+"KWT","Kuwait","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1731,462,133,28.787878788
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",605,92,2,2.173913043
+"LVA","Latvia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1252,237,14,5.907172996
+"LTU","Lithuania","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3116,531,19,3.578154426
+"LUX","Luxembourg","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",805,82,2,2.43902439
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",27407,6618,624,9.428830462
+"MLT","Malta","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",859,168,8,4.761904762
+"MUS","Mauritius","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1551,298,109,36.577181208
+"MOZ","Mozambique","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",51,17,3,17.647058824
+"NPL","Nepal","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",2740,371,202,54.447439353
+"NLD","Netherlands (Kingdom of the)","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",13712,1480,6,0.405405405
+"NGA","Nigeria","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",302,42,16,38.095238095
+"MKD","North Macedonia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",267,90,21,23.333333333
+"NOR","Norway","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",6606,786,4,0.508905852
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",2586,578,170,29.411764706
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",13338,2476,1304,52.665589661
+"PER","Peru","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1623,46,9,19.565217391
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",7705,1870,443,23.689839572
+"POL","Poland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",7385,1552,264,17.010309278
+"QAT","Qatar","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1274,268,10,3.731343284
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",5416,1244,76,6.109324759
+"MDA","Republic of Moldova","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",380,177,121,68.361581921
+"RUS","Russian Federation","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",9671,3635,1423,39.147180193
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1927,514,234,45.525291829
+"SGP","Singapore","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",2967,750,8,1.066666667
+"ZAF","South Africa","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",26026,6849,1717,25.06935319
+"LKA","Sri Lanka","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3208,266,89,33.458646617
+"SWE","Sweden","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",22276,2164,11,0.50831793
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",12511,1239,13,1.049233253
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",14722,2390,482,20.167364017
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1332,146,64,43.835616438
+"UKR","Ukraine","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1636,610,423,69.344262295
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",3959,960,152,15.833333333
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",63207,7446,84,1.128122482
+"TZA","United Republic of Tanzania","African Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1810,459,29,6.318082789
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Meropenem",1066,139,20,14.388489209
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",8586,1934,663,34.281282316
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",11676,1447,7,0.483759502
+"AUT","Austria","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",10288,1619,23,1.420630019
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1008,236,67,28.389830508
+"BEL","Belgium","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",9838,1131,22,1.945181256
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1312,374,190,50.802139037
+"BRA","Brazil","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",6911,1140,540,47.368421053
+"BRN","Brunei Darussalam","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1206,259,7,2.702702703
+"KHM","Cambodia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2184,375,45,12
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",11345,1632,25,1.531862745
+"HRV","Croatia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2485,495,152,30.707070707
+"CYP","Cyprus","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1095,322,155,48.136645963
+"CZE","Czechia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",8898,1432,31,2.164804469
+"DNK","Denmark","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",9761,1359,6,0.441501104
+"EGY","Egypt","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2815,536,345,64.365671642
+"ETH","Ethiopia","African Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1794,616,264,42.857142857
+"FIN","Finland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",8463,690,2,0.289855072
+"FRA","France","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",38112,2862,38,1.327742837
+"GEO","Georgia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",842,190,119,62.631578947
+"DEU","Germany","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",97443,12244,138,1.127082653
+"GRC","Greece","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",5168,1598,954,59.699624531
+"IND","India","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",44440,9888,6088,61.569579288
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",9692,2501,493,19.712115154
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2845,349,238,68.194842407
+"IRQ","Iraq","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2841,340,198,58.235294118
+"IRL","Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",4623,491,1,0.203665988
+"ITA","Italy","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",66863,15050,3404,22.617940199
+"JPN","Japan","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",171754,36010,46,0.127742294
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",3023,349,138,39.541547278
+"XKX","Kosovo","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",137,48,5,10.416666667
+"KWT","Kuwait","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1614,445,91,20.449438202
+"LAO","Lao People's Democratic Republic","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",657,107,1,0.934579439
+"LVA","Latvia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1581,351,34,9.686609687
+"LBN","Lebanon","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",303,34,5,14.705882353
+"LTU","Lithuania","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",3728,715,51,7.132867133
+"LUX","Luxembourg","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",901,136,1,0.735294118
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",27538,6309,453,7.180218735
+"MLT","Malta","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",978,196,6,3.06122449
+"MUS","Mauritius","African Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1383,280,85,30.357142857
+"MOZ","Mozambique","African Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",28,10,1,10
+"NPL","Nepal","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2866,492,194,39.430894309
+"NLD","Netherlands (Kingdom of the)","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",16067,1682,13,0.772889417
+"MKD","North Macedonia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",250,42,20,47.619047619
+"NOR","Norway","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",6730,901,7,0.776914539
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2452,544,170,31.25
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",8461,1092,698,63.919413919
+"PER","Peru","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1611,406,119,29.310344828
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",7930,2097,541,25.798760134
+"POL","Poland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",8713,1987,336,16.909914444
+"QAT","Qatar","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1283,330,10,3.03030303
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",11870,2493,171,6.859205776
+"MDA","Republic of Moldova","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",362,130,89,68.461538462
+"RUS","Russian Federation","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2175,796,583,73.24120603
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2185,699,282,40.343347639
+"SGP","Singapore","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2797,790,8,1.012658228
+"ZAF","South Africa","African Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",26226,5344,1484,27.769461078
+"LKA","Sri Lanka","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",3326,336,165,49.107142857
+"SWE","Sweden","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",21888,2483,11,0.443012485
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",11759,1487,19,1.277740417
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",29787,4870,643,13.203285421
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1421,206,64,31.067961165
+"UKR","Ukraine","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",2769,1004,649,64.641434263
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",4539,1057,83,7.852412488
+"GBR","United Kingdom of Great Britain and Northern Ireland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",66079,8213,89,1.083647875
+"TZA","United Republic of Tanzania","African Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1805,377,41,10.875331565
+"PSE","occupied Palestinian territory, including east Jerusalem","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Meropenem",1326,250,103,41.2

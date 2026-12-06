@@ -1,0 +1,216 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Klebsiella pneumoniae
+Antibiotic filter: Colistin
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Klebsiella pneumoniae","Colistin",0,0.321888412,3.793025362,11.019736842,35.714285714
+2019,"BLOOD","Klebsiella pneumoniae","Colistin",0,0,3.398791541,11.346792391,39.655172414
+2020,"BLOOD","Klebsiella pneumoniae","Colistin",0,0.72515213,5.025766147,10.415877226,32.911392405
+2021,"BLOOD","Klebsiella pneumoniae","Colistin",0,2.480769231,5.254515599,14.386547184,47.058823529
+2022,"BLOOD","Klebsiella pneumoniae","Colistin",0,1.909722222,5.910598917,14.162561576,27.302631579
+2023,"BLOOD","Klebsiella pneumoniae","Colistin",0,2.256711409,4.837973528,13.909774436,29.133858268
+2024,"BLOOD","Klebsiella pneumoniae","Colistin",0,3.827375763,7.218683652,17.182890855,51.875
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"ARG","Argentina","Region of the Americas",2018,"BLOOD","Klebsiella pneumoniae","Colistin",7385,1457,135,9.265614276
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",633,29,8,27.586206897
+"BIH","Bosnia and Herzegovina","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",841,14,5,35.714285714
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",11313,10,0,0
+"GEO","Georgia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",216,11,0,0
+"IND","India","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",14459,51,0,0
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",1826,80,7,8.75
+"JOR","Jordan","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",345,24,3,12.5
+"XKX","Kosovo","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",164,64,3,4.6875
+"MYS","Malaysia","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",26268,182,2,1.098901099
+"MLT","Malta","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",1116,69,2,2.898550725
+"MKD","North Macedonia","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",176,30,0,0
+"OMN","Oman","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",631,38,4,10.526315789
+"PHL","Philippines","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",5595,332,5,1.506024096
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",3519,699,3,0.429184549
+"RUS","Russian Federation","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",427,160,30,18.75
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",2420,410,90,21.951219512
+"CHE","Switzerland","European Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",19539,237,3,1.265822785
+"THA","Thailand","South-East Asia Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",2629,34,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2018,"BLOOD","Klebsiella pneumoniae","Colistin",1660,77,6,7.792207792
+"ARG","Argentina","Region of the Americas",2019,"BLOOD","Klebsiella pneumoniae","Colistin",5783,1053,92,8.73694207
+"AUS","Australia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",9533,134,0,0
+"AUT","Austria","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",10215,70,0,0
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",780,58,23,39.655172414
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",11456,10,0,0
+"CYP","Cyprus","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",250,14,5,35.714285714
+"CZE","Czechia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",7711,1324,45,3.398791541
+"FRA","France","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",24352,281,10,3.558718861
+"GEO","Georgia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",433,13,0,0
+"IND","India","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",24223,722,73,10.110803324
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",2277,47,0,0
+"ITA","Italy","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",37247,4495,449,9.988876529
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",627,41,6,14.634146341
+"XKX","Kosovo","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",151,52,1,1.923076923
+"MYS","Malaysia","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",25194,51,0,0
+"MLT","Malta","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",624,47,1,2.127659574
+"MKD","North Macedonia","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",276,28,0,0
+"OMN","Oman","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",1007,88,3,3.409090909
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",8980,151,19,12.582781457
+"PHL","Philippines","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",6468,331,5,1.510574018
+"POL","Poland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",6404,414,24,5.797101449
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",3646,716,3,0.418994413
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",2528,485,136,28.041237113
+"CHE","Switzerland","European Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",10424,76,0,0
+"THA","Thailand","South-East Asia Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",5463,250,0,0
+"TUN","Tunisia","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",932,33,7,21.212121212
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2019,"BLOOD","Klebsiella pneumoniae","Colistin",2464,24,5,20.833333333
+"ARG","Argentina","Region of the Americas",2020,"BLOOD","Klebsiella pneumoniae","Colistin",7376,1486,193,12.987886945
+"AUS","Australia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",9316,139,0,0
+"AUT","Austria","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",8660,85,1,1.176470588
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",568,79,26,32.911392405
+"BEL","Belgium","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",7424,401,5,1.246882793
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",10894,16,0,0
+"CYP","Cyprus","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",739,68,10,14.705882353
+"CZE","Czechia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",6846,1243,35,2.815768302
+"FRA","France","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",33629,136,12,8.823529412
+"GEO","Georgia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",741,42,0,0
+"IND","India","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",12371,1049,56,5.338417541
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",1854,36,4,11.111111111
+"ITA","Italy","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",41249,4187,371,8.860759494
+"XKX","Kosovo","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",161,77,0,0
+"MYS","Malaysia","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",20249,31,0,0
+"MLT","Malta","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",530,63,1,1.587301587
+"MUS","Mauritius","African Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",1353,364,38,10.43956044
+"MKD","North Macedonia","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",293,17,1,5.882352941
+"OMN","Oman","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",876,25,5,20
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",5623,88,3,3.409090909
+"PHL","Philippines","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",4276,488,23,4.713114754
+"POL","Poland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",4975,366,32,8.743169399
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",4095,870,5,0.574712644
+"RUS","Russian Federation","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",1305,144,12,8.333333333
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",2458,399,99,24.812030075
+"CHE","Switzerland","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",10256,51,0,0
+"THA","Thailand","South-East Asia Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",6159,470,13,2.765957447
+"TUN","Tunisia","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",917,12,0,0
+"UKR","Ukraine","European Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",292,58,6,10.344827586
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2020,"BLOOD","Klebsiella pneumoniae","Colistin",2925,25,3,12
+"ARG","Argentina","Region of the Americas",2021,"BLOOD","Klebsiella pneumoniae","Colistin",9243,1490,177,11.879194631
+"AUS","Australia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",9783,160,0,0
+"AUT","Austria","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",8978,76,1,1.315789474
+"BEL","Belgium","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",8120,294,5,1.700680272
+"BIH","Bosnia and Herzegovina","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",1457,21,1,4.761904762
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",11056,28,2,7.142857143
+"CYP","Cyprus","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",742,70,9,12.857142857
+"CZE","Czechia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",7181,1359,51,3.752759382
+"FRA","France","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",34356,87,5,5.747126437
+"GEO","Georgia","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",666,52,1,1.923076923
+"IND","India","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",34056,3592,143,3.981069042
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",2037,25,0,0
+"ITA","Italy","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",42929,5080,370,7.283464567
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",1611,17,8,47.058823529
+"XKX","Kosovo","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",213,89,19,21.348314607
+"MYS","Malaysia","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",24658,209,7,3.349282297
+"MLT","Malta","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",569,54,0,0
+"MUS","Mauritius","African Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",1400,379,24,6.332453826
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",10931,655,94,14.351145038
+"PHL","Philippines","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",4850,378,124,32.804232804
+"POL","Poland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",6358,576,89,15.451388889
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",4488,957,10,1.044932079
+"RUS","Russian Federation","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",2762,29,1,3.448275862
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",1126,214,45,21.028037383
+"CHE","Switzerland","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",10322,75,2,2.666666667
+"THA","Thailand","South-East Asia Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",6559,352,10,2.840909091
+"UKR","Ukraine","European Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",662,117,17,14.52991453
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2021,"BLOOD","Klebsiella pneumoniae","Colistin",3989,69,10,14.492753623
+"ARG","Argentina","Region of the Americas",2022,"BLOOD","Klebsiella pneumoniae","Colistin",8366,939,121,12.886048988
+"AUS","Australia","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",10715,138,0,0
+"AUT","Austria","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",9738,54,1,1.851851852
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",582,55,14,25.454545455
+"BEL","Belgium","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",8179,277,3,1.083032491
+"BIH","Bosnia and Herzegovina","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",1207,15,0,0
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",10173,27,1,3.703703704
+"CYP","Cyprus","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",837,107,21,19.626168224
+"CZE","Czechia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",8099,1328,54,4.06626506
+"FRA","France","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",32868,83,5,6.024096386
+"GEO","Georgia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",1007,69,4,5.797101449
+"IND","India","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",43929,4668,150,3.213367609
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",2263,38,0,0
+"ITA","Italy","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",52853,5661,372,6.57127716
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",2027,59,3,5.084745763
+"XKX","Kosovo","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",189,111,0,0
+"MLT","Malta","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",706,55,1,1.818181818
+"MUS","Mauritius","African Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",1305,301,24,7.973421927
+"MKD","North Macedonia","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",279,11,1,9.090909091
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",16099,1424,99,6.952247191
+"PHL","Philippines","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",5937,378,54,14.285714286
+"POL","Poland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",6631,400,72,18
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",4484,1003,11,1.09670987
+"RUS","Russian Federation","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",4369,971,183,18.846549949
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",1962,304,83,27.302631579
+"CHE","Switzerland","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",11308,48,1,2.083333333
+"THA","Thailand","South-East Asia Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",9544,732,18,2.459016393
+"TUN","Tunisia","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",858,71,16,22.535211268
+"UKR","Ukraine","European Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",1208,145,20,13.793103448
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2022,"BLOOD","Klebsiella pneumoniae","Colistin",4194,69,17,24.637681159
+"ARG","Argentina","Region of the Americas",2023,"BLOOD","Klebsiella pneumoniae","Colistin",9290,716,59,8.240223464
+"AUS","Australia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",11075,137,0,0
+"AUT","Austria","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",9268,108,5,4.62962963
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",964,93,26,27.956989247
+"BEL","Belgium","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",8519,133,1,0.751879699
+"BIH","Bosnia and Herzegovina","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",1233,14,1,7.142857143
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",10749,22,0,0
+"CYP","Cyprus","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",939,100,16,16
+"CZE","Czechia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",8388,1375,52,3.781818182
+"GEO","Georgia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",912,92,9,9.782608696
+"IND","India","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",41375,5961,156,2.617010569
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",2925,40,1,2.5
+"ITA","Italy","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",60627,4382,212,4.837973528
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",3297,43,2,4.651162791
+"XKX","Kosovo","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",146,63,1,1.587301587
+"MYS","Malaysia","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",27407,138,2,1.449275362
+"MLT","Malta","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",859,67,3,4.47761194
+"MUS","Mauritius","African Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",1551,298,6,2.013422819
+"MKD","North Macedonia","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",267,14,2,14.285714286
+"OMN","Oman","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",2586,40,11,27.5
+"PAK","Pakistan","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",13338,460,100,21.739130435
+"PHL","Philippines","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",7705,174,5,2.873563218
+"POL","Poland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",7385,546,58,10.622710623
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",5416,1244,6,0.482315113
+"RUS","Russian Federation","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",9671,1878,354,18.849840256
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",1927,254,74,29.133858268
+"CHE","Switzerland","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",12511,50,1,2
+"THA","Thailand","South-East Asia Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",14722,1744,132,7.568807339
+"TUN","Tunisia","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",1332,133,18,13.533834586
+"UKR","Ukraine","European Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",1636,191,18,9.42408377
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2023,"BLOOD","Klebsiella pneumoniae","Colistin",3959,43,12,27.906976744
+"ARG","Argentina","Region of the Americas",2024,"BLOOD","Klebsiella pneumoniae","Colistin",8586,479,40,8.350730689
+"AUS","Australia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",11676,156,0,0
+"AUT","Austria","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",10288,155,6,3.870967742
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",1008,51,20,39.215686275
+"BEL","Belgium","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",9838,185,7,3.783783784
+"BIH","Bosnia and Herzegovina","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",1312,160,83,51.875
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",11345,30,0,0
+"CYP","Cyprus","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",1095,113,20,17.699115044
+"CZE","Czechia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",8898,1440,21,1.458333333
+"FRA","France","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",38112,322,18,5.590062112
+"GEO","Georgia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",842,114,17,14.912280702
+"IND","India","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",44440,7438,115,1.546114547
+"IRN","Iran (Islamic Republic of)","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",2845,122,20,16.393442623
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",3023,96,16,16.666666667
+"XKX","Kosovo","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",137,48,3,6.25
+"MYS","Malaysia","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",27538,191,75,39.267015707
+"MLT","Malta","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",978,79,1,1.265822785
+"MUS","Mauritius","African Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",1383,280,18,6.428571429
+"MKD","North Macedonia","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",250,27,8,29.62962963
+"OMN","Oman","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",2452,84,18,21.428571429
+"PAK","Pakistan","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",8461,608,64,10.526315789
+"PHL","Philippines","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",7930,214,10,4.672897196
+"POL","Poland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",8713,685,72,10.510948905
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",11870,1061,3,0.282752121
+"RUS","Russian Federation","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",2175,441,23,5.215419501
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",2185,227,47,20.704845815
+"CHE","Switzerland","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",11759,162,6,3.703703704
+"THA","Thailand","South-East Asia Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",29787,3027,120,3.96432111
+"TUN","Tunisia","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",1421,116,26,22.413793103
+"UKR","Ukraine","European Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",2769,471,34,7.218683652
+"ARE","United Arab Emirates","Eastern Mediterranean Region",2024,"BLOOD","Klebsiella pneumoniae","Colistin",4539,23,3,13.043478261

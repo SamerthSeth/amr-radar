@@ -1,0 +1,71 @@
+﻿Filters
+Region filter: All
+Infection type filter: Bloodstream
+Bacterial pathogen filter: Acinetobacter spp.
+Antibiotic filter: Tigecycline
+
+Data for time series
+"Year","Specimen","PathogenName","AbTargets","Min","Q1","Median","Q3","Max"
+2018,"BLOOD","Acinetobacter spp.","Tigecycline",1.713469776,12.32568601,22.580645161,31.365740741,36.322869955
+2019,"BLOOD","Acinetobacter spp.","Tigecycline",1.243599122,3.670634921,4.944855169,16.945205479,31.578947368
+2020,"BLOOD","Acinetobacter spp.","Tigecycline",1.843317972,2.297493252,5.45112782,12.949507389,41.379310345
+2021,"BLOOD","Acinetobacter spp.","Tigecycline",0,2.628417861,9.022152786,17.396064741,50.670640835
+2022,"BLOOD","Acinetobacter spp.","Tigecycline",0,1.620259878,7.892325315,15.562080537,28.346456693
+2023,"BLOOD","Acinetobacter spp.","Tigecycline",2.030456853,3.898809524,9.93901772,12.872501138,16.666666667
+2024,"BLOOD","Acinetobacter spp.","Tigecycline",1.19047619,2.052998697,7.407407407,7.943310292,16.666666667
+
+
+Data for line plots for individual CTAs
+"Iso3","CountryTerritoryArea","WHORegionName","Year","Specimen","PathogenName","AbTargets","TotalSpecimenIsolates","InterpretableAST","Resistant","PercentResistant"
+"BHR","Bahrain","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",633,54,17,31.481481481
+"HKG","China, Hong Kong SAR","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",11313,18,4,22.222222222
+"IDN","Indonesia","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",1381,186,42,22.580645161
+"PAK","Pakistan","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",7410,16,5,31.25
+"KOR","Republic of Korea","Western Pacific Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",3519,247,6,2.429149798
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",2420,223,81,36.322869955
+"ZAF","South Africa","African Region",2018,"BLOOD","Acinetobacter spp.","Tigecycline",20691,2101,36,1.713469776
+"BHR","Bahrain","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",780,54,2,3.703703704
+"HKG","China, Hong Kong SAR","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",11456,28,1,3.571428571
+"IDN","Indonesia","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",2314,223,10,4.484304933
+"JOR","Jordan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",627,37,2,5.405405405
+"PAK","Pakistan","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",8980,38,12,31.578947368
+"KOR","Republic of Korea","Western Pacific Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",3646,225,32,14.222222222
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",2528,219,55,25.114155251
+"ZAF","South Africa","African Region",2019,"BLOOD","Acinetobacter spp.","Tigecycline",20489,1367,17,1.243599122
+"BHR","Bahrain","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",568,88,2,2.272727273
+"HKG","China, Hong Kong SAR","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",10894,28,3,10.714285714
+"IDN","Indonesia","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",1676,266,22,8.270676692
+"JOR","Jordan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",446,38,1,2.631578947
+"PAK","Pakistan","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",5623,116,48,41.379310345
+"KOR","Republic of Korea","Western Pacific Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",4095,217,4,1.843317972
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",2458,290,57,19.655172414
+"ZAF","South Africa","African Region",2020,"BLOOD","Acinetobacter spp.","Tigecycline",23840,3166,73,2.305748579
+"BHR","Bahrain","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",677,105,2,1.904761905
+"HKG","China, Hong Kong SAR","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",11056,41,0,0
+"IDN","Indonesia","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",3070,471,37,7.855626327
+"JOR","Jordan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",1611,137,31,22.627737226
+"PAK","Pakistan","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",10931,671,340,50.670640835
+"KOR","Republic of Korea","Western Pacific Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",4488,265,27,10.188679245
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",1126,115,18,15.652173913
+"ZAF","South Africa","African Region",2021,"BLOOD","Acinetobacter spp.","Tigecycline",23334,3659,105,2.869636513
+"BHR","Bahrain","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",582,90,1,1.111111111
+"HKG","China, Hong Kong SAR","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",10173,45,2,4.444444444
+"IDN","Indonesia","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",5596,894,111,12.416107383
+"JOR","Jordan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",2027,39,0,0
+"PAK","Pakistan","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",16099,508,144,28.346456693
+"KOR","Republic of Korea","Western Pacific Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",4484,388,44,11.340206186
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",1962,140,35,25
+"ZAF","South Africa","African Region",2022,"BLOOD","Acinetobacter spp.","Tigecycline",24658,4190,75,1.789976134
+"BHR","Bahrain","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",964,56,5,8.928571429
+"HKG","China, Hong Kong SAR","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",10749,45,1,2.222222222
+"IDN","Indonesia","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",9180,1306,143,10.949464012
+"JOR","Jordan","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",3297,12,2,16.666666667
+"KOR","Republic of Korea","Western Pacific Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",5416,394,8,2.030456853
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2023,"BLOOD","Acinetobacter spp.","Tigecycline",1927,74,10,13.513513514
+"BHR","Bahrain","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",1008,84,1,1.19047619
+"HKG","China, Hong Kong SAR","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",11345,27,2,7.407407407
+"IDN","Indonesia","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",9692,1117,92,8.236347359
+"JOR","Jordan","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",3023,37,1,2.702702703
+"KOR","Republic of Korea","Western Pacific Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",11870,183,14,7.650273224
+"SAU","Saudi Arabia","Eastern Mediterranean Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",2185,72,12,16.666666667
+"ZAF","South Africa","African Region",2024,"BLOOD","Acinetobacter spp.","Tigecycline",26226,3278,46,1.403294692
