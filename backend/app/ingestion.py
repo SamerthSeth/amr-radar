@@ -77,9 +77,9 @@ def normalize_frame(frame: pd.DataFrame, mapping: dict[str, str | None]) -> tupl
             year = None
             issues.append("invalid reporting year")
         percentage = row.get("resistance_percentage")
-      if pd.isna(percentage):
-          percentage = None
-      else:
+        if pd.isna(percentage):
+            percentage = None
+        else:
             try:
                 percentage = float(str(percentage).replace("%", "").strip())
                 if not 0 <= percentage <= 100:
